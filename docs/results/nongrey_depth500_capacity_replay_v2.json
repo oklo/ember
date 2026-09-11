@@ -1,0 +1,254 @@
+{
+  "passed": true,
+  "scope": "Replay an existing atmosphere with a larger source array capacity.\n\nThis checks the actual input decks and full saved numerical outputs. It does\nnot authorize combining executable identities in an atmosphere table.\n",
+  "input_sha256": {
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/provenance.json": "6ef9323f5016def43151dcb6e42f0ef3d0558d000608df44841d5c5a0c0b262c",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/validated.json": "a6a2ba2cf6aa18a7077a08345af7deb04b084e9d066195b5267e23381d716b72",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/completed.json": "c31107f9497388a4a53d42e91a40c2323a24c006696ac30048fe9235dd06a378",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/run.log.gz": "3362076bd262258b6e5c209e86ab8d2e5781a1d9e5ffa52ff93ccb91b359c39e",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/fort.9.gz": "ee06b233ac10bec861e560673a838cb3de83a6a0e68ded0ac7d5696234ff2b29",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/fort.5.gz": "32925fb802e16647da828269e6845faa0a3490d37aa0efa8f0d61b051b1adc56",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/fort.8.gz": "aa6cd5b7eccc545d288bbf0d01ee4231af5591464048757f5660df1019dabc71",
+    "/private/tmp/ember-tlusty-depth500-freq24000-v1/prepared.json": "754f5df8d10d304ab6b66ff1bf7558924d6b50f12773941a13cbb898162c0fd4",
+    "/Users/greglaughlin/Projects/ember/scripts/check_atmosphere_capacity.py": "a9145793aee219b2ed7a7c027441a1e6a276929482e3c8530a031a8126921cc3",
+    "/private/tmp/ember-tlusty-depth500-freq24000-v1/tlusty/tlusty.exe": "c3b64144ffa83cf5f8e05a9e0faa4305f697552c073e1d965866eb09194c9034"
+  },
+  "parameter": "MDEPTH",
+  "original_capacity": 400,
+  "new_capacity": 500,
+  "coordinates": [
+    0.15,
+    0.0,
+    6000.0,
+    5.15
+  ],
+  "additional_capacities": {
+    "MFREQ": {
+      "original": 32000,
+      "value": 24000
+    }
+  },
+  "depths": 400,
+  "frequencies": 20000,
+  "original_executable_sha256": "646336af37d41900c3fb07199b600667a5a37517ff8dfff48f7d898789c60797",
+  "new_executable_sha256": "c3b64144ffa83cf5f8e05a9e0faa4305f697552c073e1d965866eb09194c9034",
+  "outputs": {
+    "fort.7": {
+      "original_sha256": "c1a2076d8bb6cd6516b36b5504a4e4b636b11c7203710668767b98ee0d3cc297",
+      "replay_sha256": "c1a2076d8bb6cd6516b36b5504a4e4b636b11c7203710668767b98ee0d3cc297",
+      "exact": true
+    },
+    "fort.9": {
+      "original_sha256": "ab74137a9f883b779d3bc854b2fd4f1400fa7a4bae3a8dac95e2dd9936b795f9",
+      "replay_sha256": "ab74137a9f883b779d3bc854b2fd4f1400fa7a4bae3a8dac95e2dd9936b795f9",
+      "exact": true
+    },
+    "fort.10": {
+      "original_sha256": "eac95385fa080c17780b8fa2fe7a901c5ddad28d43a6a74b2a3c8c872522976c",
+      "replay_sha256": "eac95385fa080c17780b8fa2fe7a901c5ddad28d43a6a74b2a3c8c872522976c",
+      "exact": true
+    },
+    "fort.11": {
+      "original_sha256": "84b4c89227cd791d48e7b2951b32150a0186b64fa56ccd38aa5b0fee707e444e",
+      "replay_sha256": "84b4c89227cd791d48e7b2951b32150a0186b64fa56ccd38aa5b0fee707e444e",
+      "exact": true
+    },
+    "fort.13": {
+      "original_sha256": "789327ef6481240bd49087044968cc651eca29bd0d47b8bce05bfd249b4a48d1",
+      "replay_sha256": "789327ef6481240bd49087044968cc651eca29bd0d47b8bce05bfd249b4a48d1",
+      "exact": true
+    },
+    "fort.14": {
+      "original_sha256": "4d8e1018d0b2fb3011a0e160c10a226444ac0303ff304d86cccc59dbfa5adaff",
+      "replay_sha256": "4d8e1018d0b2fb3011a0e160c10a226444ac0303ff304d86cccc59dbfa5adaff",
+      "exact": true
+    },
+    "fort.17": {
+      "original_sha256": "4959aeb3141b3b8e6bef3204f8ce71455a930e5070504c93f291071153732de0",
+      "replay_sha256": "4959aeb3141b3b8e6bef3204f8ce71455a930e5070504c93f291071153732de0",
+      "exact": true
+    },
+    "fort.18": {
+      "original_sha256": "23f46b5dce9551f576ac8afe92518c9d5c280168d4861091cf4c6ea17933cd87",
+      "replay_sha256": "23f46b5dce9551f576ac8afe92518c9d5c280168d4861091cf4c6ea17933cd87",
+      "exact": true
+    }
+  },
+  "diagnostics_exact": true,
+  "timed_phase_sequence_exact": true,
+  "phase_timings": {
+    "original": [
+      {
+        "iteration": 0,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 3.89,
+        "stage_cpu_seconds": 3.89
+      },
+      {
+        "iteration": 1,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 52.27,
+        "stage_cpu_seconds": 48.39
+      },
+      {
+        "iteration": 1,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 58.3,
+        "stage_cpu_seconds": 6.02
+      },
+      {
+        "iteration": 2,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 107.01,
+        "stage_cpu_seconds": 48.72
+      },
+      {
+        "iteration": 2,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 113.11,
+        "stage_cpu_seconds": 6.09
+      },
+      {
+        "iteration": 3,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 161.77,
+        "stage_cpu_seconds": 48.66
+      },
+      {
+        "iteration": 3,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 167.91,
+        "stage_cpu_seconds": 6.14
+      },
+      {
+        "iteration": 4,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 216.63,
+        "stage_cpu_seconds": 48.72
+      },
+      {
+        "iteration": 4,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 222.66,
+        "stage_cpu_seconds": 6.02
+      }
+    ],
+    "replay": [
+      {
+        "iteration": 0,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 7.49,
+        "stage_cpu_seconds": 7.49
+      },
+      {
+        "iteration": 1,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 136.52,
+        "stage_cpu_seconds": 129.04
+      },
+      {
+        "iteration": 1,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 148.13,
+        "stage_cpu_seconds": 11.61
+      },
+      {
+        "iteration": 2,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 242.13,
+        "stage_cpu_seconds": 94.0
+      },
+      {
+        "iteration": 2,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 253.69,
+        "stage_cpu_seconds": 11.56
+      },
+      {
+        "iteration": 3,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 347.42,
+        "stage_cpu_seconds": 93.73
+      },
+      {
+        "iteration": 3,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 358.84,
+        "stage_cpu_seconds": 11.43
+      },
+      {
+        "iteration": 4,
+        "stage": 2,
+        "label": "LINEARIZATION",
+        "cumulative_cpu_seconds": 454.79,
+        "stage_cpu_seconds": 95.95
+      },
+      {
+        "iteration": 4,
+        "stage": 1,
+        "label": "FORMAL SOLUTION",
+        "cumulative_cpu_seconds": 480.65,
+        "stage_cpu_seconds": 25.86
+      }
+    ]
+  },
+  "timing_note": "fort.69 contains CPU timings, not physical outputs. Compare its iteration/stage labels exactly; elapsed CPU values are recorded separately and may differ. These phases exclude final diagnostic output processing.",
+  "timing_files_sha256": {
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final/fort.69": "639fb630aab5662cd587f7dc0c24fbcf7565651daf23b9795223bdb3b13b9754",
+    "/private/tmp/ember-tlusty-depth500-replay400-v1/fort.69": "0c156519e20758236bd9ce31021b7d48baa4efad6fb6c2f4bdbc860a2d63d40b"
+  },
+  "diagnostics": {
+    "T": 10592.98710812479,
+    "Pgas": 1220836.338296052,
+    "source_density": 3.7846368337690515e-06,
+    "column_mass": 8.643070432517215,
+    "flux_error": 1.16400626168911e-05,
+    "correction": 5.87e-07,
+    "effective_flux_error": 0.00020749072950654313,
+    "hydrostatic_error": 2.5431216753135644e-05,
+    "chemical_density_error": 2.1316282072803006e-14,
+    "iterations": 4,
+    "depths": 400,
+    "tau_bracket": [
+      90.21374607597713,
+      100.68093117331247
+    ],
+    "optical_depth_range": [
+      2.7864444971860696e-09,
+      239.59869775536274
+    ],
+    "column_mass_range": [
+      4.332797999999998e-05,
+      10.682895559552998
+    ],
+    "temperature_range": [
+      3692.002673811089,
+      11248.77647565632
+    ],
+    "density_range": [
+      5.5592469028623366e-11,
+      4.361750576144787e-06
+    ]
+  },
+  "work": "/private/tmp/ember-tlusty-depth500-replay400-v1",
+  "seconds": 2461.627552986145
+}

@@ -1,0 +1,1542 @@
+{
+  "scope": "Check condensates on verified warm gas-atmosphere profiles.\n\nThis is a fixed-structure equilibrium diagnostic, not an atmosphere with\ngrain feedback. The independent chemistry query stops at 6000 K and uses\nthe existing explicit vaporized-join check for hotter atmosphere layers.\n",
+  "chemistry_source": {
+    "repository": "https://github.com/NewStrangeWorlds/FastChem",
+    "commit": "ae67cbd559bc64a3233a1cee6030b8e6b50520de",
+    "archive_sha256": "6e7c04d8e9d7e8f79b929e6865f5d06d5f5fc4077b5fae7e6ab39675a75706de",
+    "source": "/private/tmp/ember-fastchem/verified-source/FastChem-ae67cbd559bc64a3233a1cee6030b8e6b50520de",
+    "executable": "/private/tmp/ember-fastchem/verified-probe",
+    "executable_sha256": "b233d7d5e547a76350aa70ce4eafb31a2738463ec384d57c261fb4a211b99d77",
+    "commands": [
+      [
+        "cmake",
+        "-S",
+        "/private/tmp/ember-fastchem/verified-source/FastChem-ae67cbd559bc64a3233a1cee6030b8e6b50520de",
+        "-B",
+        "/private/tmp/ember-fastchem/verified-build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_CXX_COMPILER=c++",
+        "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -DNDEBUG -mcpu=apple-m4"
+      ],
+      [
+        "cmake",
+        "--build",
+        "/private/tmp/ember-fastchem/verified-build",
+        "--target",
+        "fastchem_lib",
+        "-j",
+        "4"
+      ],
+      [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-mcpu=apple-m4",
+        "-I/private/tmp/ember-fastchem/verified-source/FastChem-ae67cbd559bc64a3233a1cee6030b8e6b50520de/fastchem_src",
+        "/Users/greglaughlin/Projects/ember/scripts/fastchem_probe.cpp",
+        "/private/tmp/ember-fastchem/verified-build/libfastchem_lib.a",
+        "-o",
+        "/private/tmp/ember-fastchem/verified-probe"
+      ]
+    ],
+    "adapter_sha256": "72e99604e985708a437e684fe934f8c12db936d29309636d708fe4186c003afc",
+    "chemistry_data_sha256": {
+      "logK.dat": "eda9b9d7e62ccf7398036ee84349bd0a721b779acdc9d191cbf9fe1dd01f619c",
+      "logK_condensates.dat": "566b029470a9affb361dc4e891aa8c4918baeff0f93cf07e804d57e2ebac8467"
+    }
+  },
+  "input_sha256": {
+    "/tmp/ember-nongrey-exhaustion-t6400-v1.manifest.json": "61a4b9ac6f12e70461d8ed598b5b58b5741144073141ba6ddc7470500d073b45",
+    "/tmp/ember-fastchem/prepared.json": "0ac41f58be64514c06134cdcd14582c378193cba9aa819938d9efafe0bcbf03c",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_warm_condensation.py": "dc02fd4094b8aab775ed4d3fae3d6988f33bcfbe756b2c80be9f2af0cdd7fce6"
+  },
+  "helper_sha256": {
+    "audit_condensates.py": "1456e60d9a04629f6a45fb0b6d91d6b99d1f3384c925a9a88ae4a919f75544e0",
+    "condensate_chemistry_profile.py": "f8ab77d52d8b778314cb5482cd92b298130c25c23b016d465c4b9f8daa216630"
+  },
+  "records": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5800.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.173639294753229e-13,
+        "pressure_closure": 5.829781102306697e-13,
+        "nuclei_closure": 3.5149660959632456e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.8968828164342995e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.8968828164342995e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.8968828164342995e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.8968828164342995e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 47,
+          "actual_temperature_range_K": [
+            6000.940508647769,
+            11104.722664585555
+          ],
+          "pressure_range_bar": [
+            0.4967854654741105,
+            2.4191445928439896
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.339373470609644e-13,
+            "pressure_closure": 6.378231276471524e-13,
+            "nuclei_closure": 3.863576125695545e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/provenance.json": "c28bf8f5658769853d5ea35cb534c75d24ba7b7159cd376f7ca1f7e83808484f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/validated.json": "34be50629c2d707919863540dda5e7a2bd93b517391dd396d888824138c9a027",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/completed.json": "ce3d7c21004877b4a2b0ae24f9f19f2644f67741e966ce8d69691eed79a23e14",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/run.log.gz": "51d4b5f930c25ab3315954bc8af783f9ad6136b93b1d01133e048e536ca14f8b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/fort.9.gz": "aebb30a98a45ca5aba07c777ed88df1bddd200e2afa021b13b4f7bdcb8e8041f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/fort.5.gz": "bdc331d73c4b12cd8504662d3ba75b199e7c59acc0ff65437f48c8b2e1ce3a1f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/final/fort.8.gz": "f7b8adffb1bd2d82af92561242028d5948d1286fbb02b4b848541343366e5d44",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/fort.5.gz": "bdc331d73c4b12cd8504662d3ba75b199e7c59acc0ff65437f48c8b2e1ce3a1f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/fort.7.gz": "125a4096c1e80bcba6c6263a9cd86b4f882e6f76a7a8d8f28e8a599ea3260e4a",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/fort.8.gz": "3a7a3032bbdd5fc018dd5f20800c647d6a1f7d8efb380cdf97312ff988cf3719",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/fort.9.gz": "9a278069f8d5f348facf1a2b8ffed7d57c1662d8d67f31aff7cb7a9103065ed8",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/completed.json.gz": "00b672655c8f51ee36cafb1d625aeed107f0d34a1dd26c9b875ed95662fc5c68",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/initializer/run.log.gz": "cb64fe36fb982cd1ebf0f6bffdb7d140df02beab29ca1ed2f909924bcd15eabc",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/fort.5.gz": "bdc331d73c4b12cd8504662d3ba75b199e7c59acc0ff65437f48c8b2e1ce3a1f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/fort.7.gz": "675256a6204f43f4cd20e0bb587169e2dbabb777eea05c017091e82d230c3ca3",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/fort.8.gz": "542351185a39bf0b900620cc04a8bca875f68511efb474266390522d2aca1c1a",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/fort.9.gz": "cb26063d2b942c308d6342a18adca86650d0199e5659c34dc3339fb169759853",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/completed.json.gz": "d684a7bac962787253d7b146d847fd78833e55df11b3628d59feaaf422df550c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540/refined_initializer/run.log.gz": "4d883c40ed0d250b31f65beee9970579f40102ef32745b1a84fedf6bccabde22"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/cool.input": "de31fc2b6b8fbcda7198f160b36008d9e4126a134dcc6fdd24ce05f7e72b9d0e",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/hot-join.json.gz": "a75d7db1e0aaa610a7972548cbe1ddba08b44db6e142ca91ebf39e844961bcba",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/abundances.dat": "2095cd18e6199c43b0819831b96ae98fdd44abd40d0aa490a0b1c9144fd399ca",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/cool.json.gz": "282e7898af1f999baacc7d1e856e25e995dcde0f069568c17f8d3000bff71740",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t5800-g5.4/hot-join.input": "7b4e8d45c386ee7a0001bf19bcafaf91c7e5e7609e692b7dbadfe46e4e682b87"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5800.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.031530747601209e-13,
+        "pressure_closure": 5.63660229602192e-13,
+        "nuclei_closure": 3.410605131648481e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.341771304121721e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.341771304121721e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.341771304121721e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 3.341771304121721e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 46,
+          "actual_temperature_range_K": [
+            6051.590339723957,
+            11102.91126220898
+          ],
+          "pressure_range_bar": [
+            0.518422751113373,
+            2.4410877078914055
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.405986852087153e-13,
+            "pressure_closure": 6.071809721674981e-13,
+            "nuclei_closure": 3.6770586575585185e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/provenance.json": "12e61ef1169a9addbf89f67aea90005066d8cf0773fd2ca4406422f7dfa48403",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/validated.json": "3262e8172f71d9467c060d11ef5be1c0f21ccd5c5346dd470fc8b82e784ca271",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/completed.json": "414d0d135c08a9b93df05453533174a4b241f20ec23a8f46f57ac330fcdb0bcf",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/run.log.gz": "ad8d6881a45eb763de0599031ec831f86e3bdfd198ac293d3569767b29d06d19",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/fort.9.gz": "22807528db0aadb787010a4cf9cce6b4553704c0913a256e2fe0d07c674c8420",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/fort.5.gz": "bce048b584222d52d922673fb74481d8214ec67c7701acf1e43b40e0efc89152",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/final/fort.8.gz": "3db1167a795f79fcb2204ec041f319b1625e98cabfb66cbe1d67d96498234335",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/fort.5.gz": "bce048b584222d52d922673fb74481d8214ec67c7701acf1e43b40e0efc89152",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/fort.7.gz": "2122e85afb858a694b7efdbb8c371e9f0b6c454d9af5fd351e3417e42ef24575",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/fort.8.gz": "eae771ba32087195ace0b2df888f299502f2e83567e86096dc00312baaa93d22",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/fort.9.gz": "9fffe31de5407e8f9424a56b86588da9d58562c2937c0e00d6249f5c9c069976",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/completed.json.gz": "54a3e7c314691234c04fb3a6f5d788839bdb996029b40d456786ea66f9fa6d3f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/initializer/run.log.gz": "b5203b310c95065f89243313a1cede5ce7627258140140849a5aa91203ce4499",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/fort.5.gz": "bce048b584222d52d922673fb74481d8214ec67c7701acf1e43b40e0efc89152",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/fort.7.gz": "7ce885ef7e2a9d0f29d6741a5b87ac966131d50842f46ede89535b6037102dd1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/fort.8.gz": "e6854fe6a7097563d4b6246c0ffda960ee261b5f715a4aca5098d426a1fd2847",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/fort.9.gz": "ca72c836fa3aac4e8bb5e8d2201358d3083b087530f1419ef6db7967f6108094",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/completed.json.gz": "02879bf92b86fe641f15fac30af01ca8e45e8565b0873286986f656f94f01ca3",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540/refined_initializer/run.log.gz": "245c99f4fa90b47bbf4bbf91e20e3d4fbe4810761510d3c0344a90ace22bad23"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/cool.input": "a7bf96995e5612d43683243c70b47f251d1a22623bc692a427e405f08d375a89",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/hot-join.json.gz": "da692c3cdc1f310c2b414124e9728bf9ae73e6182501142931924b53837fb961",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/abundances.dat": "e20b485882c84fa69056922cd7fd277eefcc3a81c60483f47dc481d723a601d6",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/cool.json.gz": "c34d2418028b647c160ab13b9cd4fb0edd8dfcd874656dcae3545569d3bb1864",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t5800-g5.4/hot-join.input": "f3fe798f155df66b6cc27abc84a8b91e83005b9deb18fe94c54896347e1b0db3"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5800.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 4.958256027975949e-13,
+        "pressure_closure": 5.538902669854906e-13,
+        "nuclei_closure": 3.6992631180510216e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.43689570931383e-15
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.43689570931383e-15
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.43689570931383e-15
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.43689570931383e-15
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 44,
+          "actual_temperature_range_K": [
+            6045.504124726422,
+            10972.167624776168
+          ],
+          "pressure_range_bar": [
+            0.46834729740005726,
+            2.1295220648322255
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.261657858885883e-13,
+            "pressure_closure": 5.823119764158946e-13,
+            "nuclei_closure": 3.850253449400043e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/provenance.json": "c4bc90cec92c4fae017c17cfe34fc28ce6325b84af13320354d6f5754d5b7c3c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/validated.json": "82de4e7375d9bbbf0c01fb82e6d8b8be629ce736454e9747b3e63d84fdaed80c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/completed.json": "72e8d529133f27ce7e4c2c1d618adb6626930296e40bae517687c28bdba1fa12",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/run.log.gz": "19adbe0fac07c341089ea4db50a58ea4800a6f56dc08c414663dbd84aa877a8c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/fort.9.gz": "fd03233cc96f15b17a9b860b95b9524764776f99d7aad628660f2654c8ee232a",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/fort.5.gz": "778352a464983d87387b78a5138ae84e6b8c9c34b9216afd7aa8f699f09ddf9d",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/final/fort.8.gz": "672b00edb89ae8cbe2afbb6372a0e4ddc6a6b335c3e73339d750dfaa05cf03e0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/fort.5.gz": "778352a464983d87387b78a5138ae84e6b8c9c34b9216afd7aa8f699f09ddf9d",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/fort.7.gz": "1f8f6468fa45a25453b89ab94ee5328c5af413cf254a0820d43c4b1248e637d0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/fort.8.gz": "4d940c30c9aedf070a0518e94f2a35ff8a6fe238e62b925e6cae842fe8cbfa78",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/fort.9.gz": "71a24d3974fbe3d4899ffee8e35de2fe4dc8e9b06255f28503d705e12c83aa52",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/completed.json.gz": "8dbd3a11a94102775ea3f54bc58a4ebf179f71c6634e0e35b74552b2e9c0c339",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/initializer/run.log.gz": "442be97c7238c5299addb8293c444633cc912df75656560916f0007667af97ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/fort.5.gz": "778352a464983d87387b78a5138ae84e6b8c9c34b9216afd7aa8f699f09ddf9d",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/fort.7.gz": "b33bbac2d9c0ce47878294b6c4f61e59de03519f04d5172a5c7d8d2ce3334392",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/fort.8.gz": "359f833cd0f76a97fb9409aebd48e01fafd07f0c616832a1adc3467abd68f61c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/fort.9.gz": "bafc32a5ef354d59334b63423b65b6377a914d4c36b4d93d539416677c5dbc22",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/completed.json.gz": "47130748b0c735d893f7db4fe303894f9b26adde9c3c55d357acc2d54c998c19",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540/refined_initializer/run.log.gz": "ef182ad9a126b5aad51a2c25990419733f613bcf57bf4082ec63aeff609d5f86"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/cool.input": "2c337d9c28e0d15d0790839d8d5e634180388ece2b7fda24873c3a54a585d64f",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/hot-join.json.gz": "5174142db95b90466e516889ce216947a94cc67632233911499294e2a1593d68",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/abundances.dat": "fcc6ef14ee100ae766343ea0eb5031d7c895db17e69446941e220ce3f8a0bac5",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/cool.json.gz": "389967732af866385d7ac2b008e6c69c0a3f2a9859033292c7c3ff6b02ce37f4",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t5800-g5.4/hot-join.input": "0343abf7d00e4b9627d812fdc47a41b80c2b0158d6db8617bd1441f18dea88d0"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5800.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 4.878319970202938e-13,
+        "pressure_closure": 5.366818101038007e-13,
+        "nuclei_closure": 3.5837999234900053e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.18554080283684e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.18554080283684e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.18554080283684e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.18554080283684e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 44,
+          "actual_temperature_range_K": [
+            6034.119497578977,
+            10969.85288273547
+          ],
+          "pressure_range_bar": [
+            0.4695658381098837,
+            2.1470914882811587
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.248335182590381e-13,
+            "pressure_closure": 5.944134073843088e-13,
+            "nuclei_closure": 3.7214675785435247e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/provenance.json": "0248083ac081c738a4fb71267619f177471412eadd2f3114f3103eb6969c1e84",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/validated.json": "9b0e02b10366ec30363159d2591ff9891a154909ebe768d8d88f5ace07a53f80",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/completed.json": "ede46e9dc6faeba1c981ad9574e1bed8ad0987bd565bd0f6444d11bc5773cce4",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63": "1da6810bebfda1aa730de858c221ef0f246a4ed3a3afc35fd235cb3b565a3ba4",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/run.log.gz": "990e7631b05beff964592bac2d1874b0efa4f9a7c4b6eb0da8105c793cee9010",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/fort.9.gz": "2f79961fe2c7e61e261786e18c6102f9cea8a7777234f0b3e8f4e1ab0517e23e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/fort.5.gz": "584d797fa883e2051fcde2a668d5b9161c60b277416397fa8caa8ea35e22920c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/final/fort.8.gz": "dc135616527c6d8826b8f2d56649cc33ecbe0a97a3dffd37daea5cbb04dd4111",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/fort.5.gz": "584d797fa883e2051fcde2a668d5b9161c60b277416397fa8caa8ea35e22920c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/fort.7.gz": "11007cb7f1d96717ce8669c402ab3ebe9bbbce93976e1febdd98cd8aa0dcdd99",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/fort.8.gz": "604216b8ef4214c0f55b00d5f3f362cb86ecc5698ff117bbe1ae10616cc7ec54",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/fort.9.gz": "aa54994b583c0671fa47efe278b8d48ac94918dc780e7596f5ac085fb6a737cd",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/completed.json.gz": "32cd40f93f7cc25581e57eadb2150244553f1653434040afa87a054f760ca8ef",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/initializer/run.log.gz": "98afec1426336fe059a89fa42f1ebe93cf8d2adfead51045fac8c5e4348be97d",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/fort.5.gz": "584d797fa883e2051fcde2a668d5b9161c60b277416397fa8caa8ea35e22920c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/fort.7.gz": "e60ee6c3072938ebeff719f2fd9a441b08f7a4ac36c52a1275635427f47640b8",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/fort.8.gz": "73379bdd81656189d2c8d81fb9d00132cf5f27c28fa154bd08fd3fe0063487c2",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/fort.9.gz": "5bdf797bd31ba01124e381ad13074f884734f308d39cbf32f58c88d2eb55aeb0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/completed.json.gz": "12ec9688f59d987336895bdb3f21b9caaeac0474cd453be320f846d88d9ceb9e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540/refined_initializer/run.log.gz": "66fba6e9946ab68df711dcbc24d53e8364d204c75f887fe42ea4deaa76c99506"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/cool.input": "e389e2b21a64e23641002ea38a55d29967c2432387b42c4a4483a1de6212703e",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/hot-join.json.gz": "2b492c4451ce10fa1d93140c1749624cdbaac3f2b8efd188d0f2ddb70cf08583",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/abundances.dat": "02a4fdaffc7447c1d55f46f5fdf91ac99db41656d7f19f8438dfc68f4eff392d",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/cool.json.gz": "6297f1e78cfa42f21de2a62bf639d9213c1df2eda7ca3075403686fd2d7dd321",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t5800-g5.4/hot-join.input": "e8aac92cb86c41e599e88a02ac579ca56d60252150ad2dec8b21812d28037635"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.351274978693255e-13,
+        "pressure_closure": 6.327161017338767e-13,
+        "nuclei_closure": 4.518607710224387e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.929390229335695e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.929390229335695e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.929390229335695e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 4.929390229335695e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 60,
+          "actual_temperature_range_K": [
+            6015.0822127636375,
+            12494.921744962234
+          ],
+          "pressure_range_bar": [
+            0.4207515822134315,
+            3.359654341619163
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.3860028376439e-13,
+            "pressure_closure": 6.467049118441537e-13,
+            "nuclei_closure": 3.934630399271555e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/provenance.json": "cf75c153c0699ab6806c782a5329b1899a066226d53697347c3849508afb3416",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/validated.json": "ea2f7d4c7aa7f9a37394d69d06f452f36273f75591ba24b9c9ce36b65a9a2408",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/completed.json": "07654e2d7407066a24e9f53392728a4022851f7632e6b5e8484e665e2134c457",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/run.log.gz": "4709e8284d6d601b818a5a617604f4cfec20635f7bee2ad7664f4fee5e2d03a9",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.9.gz": "13fc681f94212d1848d97cc7aa48276ed45c449af601f048df12ff074bbeceff",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.8.gz": "cdf39e7413b3e7f30e5e5b08206e27a783f9bc8ebd3b428952131355762cab8b",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.7.gz": "ed2c9d166512ddc4e9ec1b721f6ed15085c51f6eadf2d4f2b82ee10d7bbf86b8",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.8.gz": "34bb1705889d9531a9d5f46ffe6b3c3cfee93af8e38ecfc3bfc5144cc2683e25",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.9.gz": "83bc083e6c8a4cfdea0c665d9d06ea637d146642cafb08fe9455eecfee4fb770",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/completed.json.gz": "49de8c3c966ebbfc1292cef055c7ebe729770df192fe1c6c3553a0312709fd5a",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/run.log.gz": "5aa316b297410faa92cc91a789b28ecea8538b6f3498903cb09a996350890c71",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.7.gz": "89539759ab2490d87dd98d1f2afcd9e355c0832e7abbfa1c4cf5b7e6015da324",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.8.gz": "2d0b60a3e9d842674ff8d89b97a384a151a824d6950cccb7034fedffc7a1bb85",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.9.gz": "7e120843e86b6f95fab8b3039ade3adaf813b651dacef73c6d6eebca6bede0ab",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/completed.json.gz": "494761451f8f2705c82fc3349b12317daa2bd7299b7ca6f88542881610719566",
+        "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/run.log.gz": "e73595f6873b1cc266d776e8ab7a058a8fdd477862d3b7b21ce2ab37756e0378"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/cool.input": "b1c69604d1dfd27a73222cda55e08bf5c3be86586510a5cb12147f6783981263",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/hot-join.json.gz": "e86b2e3c2cfc837b6cf81cdddeaaf85473e5ed1b48a544b8f9154f380585b5f6",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/abundances.dat": "2095cd18e6199c43b0819831b96ae98fdd44abd40d0aa490a0b1c9144fd399ca",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/cool.json.gz": "10085203a61777be4f2af950d39e605fbce265ee23858d12210f0ccbd0142b73",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6000-g5.4/hot-join.input": "23036961358533bf726ce2e16ce22c8200d451d0d14bf78e34ca4c2469b2f24f"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.38680211548126e-13,
+        "pressure_closure": 6.178391132038996e-13,
+        "nuclei_closure": 4.440892098500626e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.617728504603292e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.617728504603292e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.617728504603292e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.617728504603292e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 47,
+          "actual_temperature_range_K": [
+            6033.4910580580045,
+            11275.370145424098
+          ],
+          "pressure_range_bar": [
+            0.4310764036051533,
+            2.2033909144199897
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.306066779870889e-13,
+            "pressure_closure": 6.297184995673888e-13,
+            "nuclei_closure": 3.83026943495679e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/provenance.json": "482aacf5281d7eddd47d32f34127887bcb870fb7009bed5b0b9fbe6c89b73ab4",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/validated.json": "83ce26b8d838a6d8cdca7875696c6dc58db2fcb1bac7e2a03aa7c913110a9c7b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/completed.json": "a2c2d751017e36761054cf15b36ac135c180d629aa4a105c76657549237b9889",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/run.log.gz": "c676203e6a9ed9e7de8a78175aa355071c3fee58094f1308d61c752eacf35b83",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/fort.9.gz": "4a7e4392941734e166e2d08083b921f7aaf2edfed0b8586d91a22af3fdcf427c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/fort.5.gz": "00eaccd83d71220abaf5e675b25ea913d30c117214ac66563dcb589c2454e7e1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/final/fort.8.gz": "81c309a7bfa2a63f65b57289111f2cce70789cdda03e2c757b0479f55e481ec4",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/fort.5.gz": "00eaccd83d71220abaf5e675b25ea913d30c117214ac66563dcb589c2454e7e1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/fort.7.gz": "26365e7a2bdf6acf32d9f439b21c0ab8e3954e84f8a50a5a2e35ec4b463d83e6",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/fort.8.gz": "4d0d42d0c360f6429650e635e4a70c1c5b147fb049aed0a4c1b1dd62bfa1a1e4",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/fort.9.gz": "de924b06cd715e25a52ccda7ff2847da9d46a10b13926a4e31ffbea26c960743",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/completed.json.gz": "834ca387485b52da3e68b9a271922ce3c749912f50b7ba8370825d49ac7a627a",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/initializer/run.log.gz": "5e8672f75e50f19f5598f9fd9cd477bcf2131cc42852cbbdb98a8bf3b01574e5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/fort.5.gz": "00eaccd83d71220abaf5e675b25ea913d30c117214ac66563dcb589c2454e7e1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/fort.7.gz": "d65ee2c560aeb318535f6f964b1d65e94c843c0ddae7654073e9baf445446021",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/fort.8.gz": "b1d90e0a8ddd4569c9f48f8b0e838185c6848624dd532e8b6cdf670134b2d5b3",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/fort.9.gz": "0702e0d4e5a3a3a7c1871c8e1d69399928b4c58056b4b06b37141d4e87cd6f2b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/completed.json.gz": "d7bd0d7886a9ac25ca090247689af9ebc60ab3418352520093ecd751a4922e95",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540/refined_initializer/run.log.gz": "182e2c9a383bc4cc3f1cb3ab3e36093f0aa82301935f03e2c650476cce68e3cb"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/cool.input": "ebc93e04954d7c43be4c3b04027e0c5d9c6af0f19b91fc34524ebf3a6a8df945",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/hot-join.json.gz": "335854c87b383353ef64618fdbd031f8e3466bf6c8eb3bdceb779280707d3b17",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/abundances.dat": "e20b485882c84fa69056922cd7fd277eefcc3a81c60483f47dc481d723a601d6",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/cool.json.gz": "150e19e761ec1009cfec498f8708df438fe44990b87082c3c4df7d50bb79692e",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6000-g5.4/hot-join.input": "c7dccbf34348829adcc9602333583d6ea2bee5acab4a7bdf99aabd3df426c76d"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 4.5141668181258865e-13,
+        "pressure_closure": 5.99631455600047e-13,
+        "nuclei_closure": 4.618527782440651e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.992007221626409e-15
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.882583474838611e-15
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.549516567451064e-15
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.549516567451064e-15
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 61,
+          "actual_temperature_range_K": [
+            6019.435032807513,
+            11139.795568601055
+          ],
+          "pressure_range_bar": [
+            0.3877322832266861,
+            1.9170801842142724
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.279421427279885e-13,
+            "pressure_closure": 5.830891325331322e-13,
+            "nuclei_closure": 3.8391512191537913e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/provenance.json": "399960bac37d86643825cb0527aa1807c07513c8fa2abe45e1cd0e949ceedef9",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/validated.json": "236724a3f259b30553a8fffa380c11d08b5e4d40bc104020d0ccec9c4011debd",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/completed.json": "3817b61faac15990147de3f31e48df1e599de19b8bdcb424779bc0d41a24aedc",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/run.log.gz": "6f7474de41188f576fb141565c897de51f8f03b88c3aa16d925bb02d4f56161f",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/fort.9.gz": "933846e0ecd4f3e98eb5cffbde0f5b968dc616fa672ddc7aed5adb0fe3e6a5da",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/fort.5.gz": "23721b27c006796e989719dcce02e6e74c5b1a86566b05f132560327e6bbd56c",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep/final/fort.8.gz": "ac8c1f280a9dc54c769fb2e94f0e2519104bbeb488a9f16db4d4a849962b2eca"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/cool.input": "dd15fea454749eaafed1c07812850eb792b2e76b1a3b4720e505d9dda691df34",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/hot-join.json.gz": "aff758bdab14870cad81a1f42c33824a0ea0fe0d4b9b60f338bda1b659d68d18",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/abundances.dat": "fcc6ef14ee100ae766343ea0eb5031d7c895db17e69446941e220ce3f8a0bac5",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/cool.json.gz": "e4837a4309380216a94b5db2e8be1c1b36b96f42a5f1b4133537907b7e2ff336",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6000-g5.4/hot-join.input": "951d153d724e5a5379bc5aeddd96beaedd273c54689320e8a532d8b91d1cad83"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540",
+      "profile_layers": 300,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 4.580780199603396e-13,
+        "pressure_closure": 5.864198016070077e-13,
+        "nuclei_closure": 4.518607710224387e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.1736392947532295e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.1736392947532295e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.1736392947532295e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 5.1736392947532295e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 46,
+          "actual_temperature_range_K": [
+            6007.52660355689,
+            11138.823063904849
+          ],
+          "pressure_range_bar": [
+            0.38811189170641597,
+            1.9331002585765038
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.09734485124136e-13,
+            "pressure_closure": 5.85420600884845e-13,
+            "nuclei_closure": 3.6770586575585185e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/provenance.json": "e7b853ea8644c3b74042e1ad0e2275d22096dd834cb80f2d7e82adec61f46025",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/validated.json": "55f6a3e797b2ac0e9d8426a9e3c353ba04dd8b4ab504d7581523ed6f2cef12db",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/completed.json": "524efc017c01b80657ed65e2d828f509bd5245526e2c7d159a7430425d60946e",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63": "1da6810bebfda1aa730de858c221ef0f246a4ed3a3afc35fd235cb3b565a3ba4",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/run.log.gz": "7ba269ae70354d16cb5689790bd096843e50606dede072596365c7348048fd0f",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/fort.9.gz": "8832a2e92f709e3de6d480f642a069dbe2332e91d334c987d9e5be35ec3cc223",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/fort.5.gz": "80f728b1a9e50e0e0e0acda9ebc54a863911d3aa1b1d24f1d984ed52e170b82b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/final/fort.8.gz": "2a4c1c6c78f3a179140cee18e772a78125fdafa307d22b09c0995eebf1c3d356",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/fort.5.gz": "80f728b1a9e50e0e0e0acda9ebc54a863911d3aa1b1d24f1d984ed52e170b82b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/fort.7.gz": "7c2e9a17ac8b9f674b196654c7b062f79783246ab66f3346fdea5f316fa33852",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/fort.8.gz": "e1314b7d2a9722fa27e86f4520828caacec950079e23564cf14c5a2d6b6203ff",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/fort.9.gz": "4d7bb9f26da3d747d0f39d62f5e229be86a78dae689b454de7bb80cf731d3e30",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/completed.json.gz": "fa01306b47923a84ecf6b7d1bd91679daa8e02773cdf1acbe990e88ed0434bd3",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/initializer/run.log.gz": "483ff338386a7236146c3b44b6a3ad1b80ef14e833936e90dc848a79500f3eb3",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/fort.5.gz": "80f728b1a9e50e0e0e0acda9ebc54a863911d3aa1b1d24f1d984ed52e170b82b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/fort.7.gz": "a1189e1bf3ea1f5b476d8f0f6402f040bc50a78f5248da647c166ea7823e31bf",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/fort.8.gz": "ae109ca563f95883f2ffb12554c2f27d45c1db9dda0a4f0393b2f6e67693e9ee",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/fort.9.gz": "7f41ea58e20508c06120387ab4b7c7c4f4531fe4ff3f3a18a97963168693ddd0",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/completed.json.gz": "9759484dd8d61793be58e8da6e7b7f2c270d6049fbc11230d6def7b3da64d84c",
+        "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540/refined_initializer/run.log.gz": "1184bb29ea1e3812e42cf328c08ad01bea05e7577965e9c0024b1e61c679c950"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/cool.input": "2aca42176a093320c792b7c3395b8b1eccf4a157daf05c2fc3c946a7a7bdea13",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/hot-join.json.gz": "a81bf936b4eebdafa214456cf14bd976e8ad09c1691bc59936dd59fe44159e8f",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/abundances.dat": "02a4fdaffc7447c1d55f46f5fdf91ac99db41656d7f19f8438dfc68f4eff392d",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/cool.json.gz": "0687b7516576fff42a1fa4e55b236a233525e59db2e35b0343dfa193bf5a873f",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6000-g5.4/hot-join.input": "a784b122690c34bf740f2206827a267d0702d77785d835e34e14520e9b3edf37"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6200.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 6.137312880127865e-13,
+        "pressure_closure": 7.193134976546389e-13,
+        "nuclei_closure": 5.200284647344233e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 70,
+          "actual_temperature_range_K": [
+            6008.289193459322,
+            11808.865490968172
+          ],
+          "pressure_range_bar": [
+            0.3474197147357797,
+            2.225551299408339
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.432632204678157e-13,
+            "pressure_closure": 6.504796701278792e-13,
+            "nuclei_closure": 4.4142467459096224e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/provenance.json": "e230c726012aecdf3feedfc816d2b2c92946584c8b1759f2c8f2acfdd70e0714",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/validated.json": "6a9e9c33a17f706d0bafd3e1d23be795a54fdda3e897515a129a712dcd83c834",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/completed.json": "b5ebd3b293b17163afb1bf26f84110af95bf385aecf24909e2464f26dd4a2727",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/run.log.gz": "44b90c3dbb5320a84b549560ded43a6893f8853018221f82611c3269f19775df",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/fort.9.gz": "4b8c7297b38edd50c8f42faa1d7a36375e4224d9305005343242d679caea1b7b",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/fort.5.gz": "2a30fce8a22e382f017ea748bb32db0a6f485f575a135541588ecadb3cb87ec0",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep/final/fort.8.gz": "8473e43052789d9c66d5ff8b0b777cae69ecde3bd353e53eff85b8fb30d9e487"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/cool.input": "b2a8c6a16c32a9c577175113b0acc70d0ccc10c87df300e04c997f803630a818",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/hot-join.json.gz": "9c40273e614e66de260ab401e60fadeb85a0fafe63da75a9c64b7f6c57743c6c",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/abundances.dat": "2095cd18e6199c43b0819831b96ae98fdd44abd40d0aa490a0b1c9144fd399ca",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/cool.json.gz": "600583e41ace263763068b3bb2863714be4d8c28ab1f843ca515b42fee0a6005",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6200-g5.4/hot-join.input": "e691dc464c6c66ae6023deee3d920f04437bc1f44d99e83c1137a3900c3a0836"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6200.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.919709167301335e-13,
+        "pressure_closure": 6.800116025829084e-13,
+        "nuclei_closure": 5.007105841059456e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.194245199571014e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 69,
+          "actual_temperature_range_K": [
+            6002.320633339275,
+            11753.73216072131
+          ],
+          "pressure_range_bar": [
+            0.3493640827258894,
+            2.2033838023383265
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.470379787515412e-13,
+            "pressure_closure": 6.373790384373024e-13,
+            "nuclei_closure": 4.3298697960381105e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/provenance.json": "2f3718e19f012e529cc6fc530d34f63d8530621c55c672dd88345e273f32db6d",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/validated.json": "590ef909c77c98affa8e1d92d31b79ffb804ca96199032e994b7fc841d0681b1",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/completed.json": "ec674baa6d82b3f73263f8c83459a003ece68a3a00e7e5e2c7dbb01f7cad7318",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/run.log.gz": "7ffbb4840b91c976a1d2ed245d1f820af2adec338d2ede0bedad2f04815e5a2a",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/fort.9.gz": "80f5f080b59ecaec09b201af8496ac72516af5d5bcceb969cc5dfd8a99806185",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/fort.5.gz": "0b12a5c53ddd5af11743509e885109599b3e3cdbf3684610f3448fe0ebb2c1a1",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep/final/fort.8.gz": "448e5ecf42074c637829cfdb58886146c9aea3c19cafa54aba884ed27b3bf565"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/cool.input": "a691e75944dc65d1fdb10d8291edd9e93ff76461f521257091e57a3c247e8b6b",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/hot-join.json.gz": "43f2db653164721e25bf60a539d254f666048023ca235b8776f0093d7c001fe8",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/abundances.dat": "e20b485882c84fa69056922cd7fd277eefcc3a81c60483f47dc481d723a601d6",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/cool.json.gz": "8ebd472eb8aaac0e8563b8e2191b4c0c603dcd86023c4a65e08aa0855e610a08",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6200-g5.4/hot-join.input": "05803ffdc1e9141a0c3032953d5ad9ac55c61ad25065b6014daff7ac21c33cc6"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6200.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.553335569175033e-13,
+        "pressure_closure": 6.03073146976385e-13,
+        "nuclei_closure": 4.702904732312163e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.992806499463768e-15
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.771561172376096e-15
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.771561172376096e-15
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 6.217248937900877e-15
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 67,
+          "actual_temperature_range_K": [
+            6012.738687081482,
+            11611.287607827924
+          ],
+          "pressure_range_bar": [
+            0.32067107042394305,
+            1.9170734353492314
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.294964549624638e-13,
+            "pressure_closure": 5.798694857617193e-13,
+            "nuclei_closure": 3.843592111252292e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/provenance.json": "abc153f6619935c089967924a6594042c06748255440e85b61522afe95225858",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/validated.json": "8d6bab4e5a3395af2cd84ca7ed0fd4d59a81db9da4d6d74449a972872628a544",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/completed.json": "bc2db9bda5330fec495af2c3f65d96f4d98bc53918cf5b07824c54c4a5bf0a51",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/run.log.gz": "f0491cf4d30945b90b9995343a3fa1c27fc4a6f5285f41f1f5a90fafa926adbe",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/fort.9.gz": "6d3d6e7b949c9478c86fc5a3dc0c99828d5b98f1f7d575f09a04a2ec2ec513e2",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/fort.5.gz": "57eb38dc9523fbcd9515350d8f30485be2ac34318063148825965666a2a226d1",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final/fort.8.gz": "97771a2becbf93e8116c58c92270cf0420a396153f4ab8119ccaf03199a29d6b"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/cool.input": "5f0a19b87c0878649cb56b977bf4623dafeb5cf3bd5a147b715aadf5005dab28",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/hot-join.json.gz": "6242fbbc31d042dd2259836b41aed0066131b826978aa6daafbda03aa96fed3f",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/abundances.dat": "fcc6ef14ee100ae766343ea0eb5031d7c895db17e69446941e220ce3f8a0bac5",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/cool.json.gz": "b444ade01781f3d4aa6299cc01fb5c9cb6509750a51aaa94e75ce83f4b899fb2",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6200-g5.4/hot-join.input": "94662c5b9ebdb009254577941cafa29542773fce8abe5868b0e780c006d00fb3"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6200.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.508926648190027e-13,
+        "pressure_closure": 5.916378498227459e-13,
+        "nuclei_closure": 4.560796185160143e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 6.439293542825908e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 6.439293542825908e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 6.439293542825908e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 6.439293542825908e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 67,
+          "actual_temperature_range_K": [
+            6004.390688237824,
+            11610.379498235954
+          ],
+          "pressure_range_bar": [
+            0.3214864243699673,
+            1.9330935104629559
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.232792060245629e-13,
+            "pressure_closure": 5.908606937055083e-13,
+            "nuclei_closure": 3.708144902248023e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/provenance.json": "078223ad1cc56ffe0074a4ede6399819357de53415f1ab025c009abdea0bdcaf",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/validated.json": "2355a32c41ca888fdc12f7c1aa86c9b4d9b3ced5a9600ea9b6cc24c185fa2967",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/completed.json": "8c249c603733a6640358d98e5c7c66dc129f735add70eed7704378e5a726cf04",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63": "1da6810bebfda1aa730de858c221ef0f246a4ed3a3afc35fd235cb3b565a3ba4",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/run.log.gz": "0f365ef1fae4b1e0e6647e0cba13adfe4ec599d338ab50eb5b6f80c41d47be4a",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/fort.9.gz": "be0fdb0250c647f077162f956f894db4bd1bfa36e49bc2527a8ea933b4f9a562",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/fort.5.gz": "25418dc9f5b598d5b4cbe5ef23a55cfaf3b15b3f755a0ce393ad26f46e089ad1",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep/final/fort.8.gz": "a922cc6437fef66f4a3bba3e46d93973a012da940313a4a828d79ed73fc7266a"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/cool.input": "4eeaee99e2c739520c5f77d7002cf879ca12e95b3fa3fd58355271d1ae38df35",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/hot-join.json.gz": "b3e723a393d7082b4ea23ab63931e69e57926482ffa38a5977aa1987275797b0",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/abundances.dat": "02a4fdaffc7447c1d55f46f5fdf91ac99db41656d7f19f8438dfc68f4eff392d",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/cool.json.gz": "d302e5357eeeffd47a54a3205f8c469ec75b5141d022dbfdc1b484fbf0f5d2ae",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6200-g5.4/hot-join.input": "a26dee82c168ab620d23230181790ae425976458cb188dac58e7c6b77af88d81"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6400.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.855316231873076e-13,
+        "pressure_closure": 7.200906537718765e-13,
+        "nuclei_closure": 5.229150445984487e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.748557434046234e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.748557434046234e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.748557434046234e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.748557434046234e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 76,
+          "actual_temperature_range_K": [
+            6016.696544355099,
+            12285.98067588338
+          ],
+          "pressure_range_bar": [
+            0.2859223203560166,
+            2.22554317468924
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.461498003318411e-13,
+            "pressure_closure": 6.900036098045348e-13,
+            "nuclei_closure": 4.75397499144492e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/provenance.json": "9e7552c4c9d9505bbc04873379718a037d1104b8287aa0a4f17076e172ccc4e5",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/validated.json": "09f653bc7ae74d4d917b5192c70013bd15dac843266b216f6f4ef9f82c5a867c",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/completed.json": "68f6a06cb8e1a216f87063781e359ba93a2541bcbed41688ee0e913679808d46",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/run.log.gz": "64543ef6af1ae29c883d71f7a15d78365a5ba4a98c54000d8675a32771651bdf",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/fort.9.gz": "935269b87c9054d12d8464d20a60d3294879f8bbf865e2570f7d9843d2942179",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/fort.5.gz": "51cfcab84c661d82e459b6f65362c8d9fa44dcc20518bb6fa3ada1e38035ff23",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final/fort.8.gz": "c3d4aac3c0dd2d5c60d8efd11075cbd7508fdbb8ab639f7bc2316a534e082add"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/cool.input": "97823501c94be4bd1a6cc985ab2d5069e71f2898bdccf232b12ea63e292b2f3a",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/hot-join.json.gz": "3bf1cc9c8c5c034ca57801703c83899aa3fd55cb2aeed0fe388f07c96bf06158",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/abundances.dat": "2095cd18e6199c43b0819831b96ae98fdd44abd40d0aa490a0b1c9144fd399ca",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/cool.json.gz": "99413355a79e8967eff64b54a0f7d515e18113c612666f7c80e43008ebe71acc",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0-t6400-g5.4/hot-join.input": "30bcc9a6e66767de3a6975dc3f8fd68fe54ac880ac6c902cd3b1a0149d8feabc"
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6400.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.881961584464079e-13,
+        "pressure_closure": 7.148726055561383e-13,
+        "nuclei_closure": 5.040412531798211e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.670841822322473e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.670841822322473e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.670841822322473e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 8.670841822322473e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 75,
+          "actual_temperature_range_K": [
+            6012.2324028489265,
+            12233.76409439197
+          ],
+          "pressure_range_bar": [
+            0.2877133747273287,
+            2.203375737447062
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.425970866530406e-13,
+            "pressure_closure": 6.761258219967203e-13,
+            "nuclei_closure": 4.636291350834654e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/provenance.json": "599cd3536dc3118ee0e16acff699c59178f2366027aa39f9ac3f1c84227d96ae",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/validated.json": "5f33b8d87cd4dced11a4cef506337867934809165b861fa386f5660f22cc9ac9",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/completed.json": "270cc42afa278aaa030124dee2150c0671f15799169c9318de0aeebd74f290cf",
+        "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/run.log.gz": "cdca0c9878cac883f4430325fa12e361229b8dc149521f3c8f91a558c7f1ee20",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/fort.9.gz": "be58e778d5f9848fab8aad55a071b5905df9113d54033ff154358e1d39a39fa4",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/fort.5.gz": "0ae0be55ba8300782730b8e9674f193233a4c1b2dbb53dcf4c332eb4716f4842",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep/final/fort.8.gz": "5e05a4ab4682acfd9a7483ff534288d3ca95d9b4d1ed0514edd8505829991c2e"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/cool.input": "a9ac4a037713d0385311f7a1135238f8abaedc152fc529f3846be042948134f0",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/hot-join.json.gz": "04da8444d2405a6d3e91fa6198d72d906fb4a201193ebc11b8ec2421f985d5fb",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/abundances.dat": "e20b485882c84fa69056922cd7fd277eefcc3a81c60483f47dc481d723a601d6",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/cool.json.gz": "0d4bb14e1a237739313ba124214fe8bf80e1ec088ccbdd0b8b71b4a2c73b2d12",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.15-y0.12-t6400-g5.4/hot-join.input": "d753b3c687505a0aa9c8f30f453bd0faebe85f1c4aacbff09473a04a8e94e4b3"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6400.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.402345237826012e-13,
+        "pressure_closure": 6.008527009271347e-13,
+        "nuclei_closure": 4.731770530952417e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 1.0547118733938987e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 1.0547118733938987e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 1.0547118733938987e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 9.103828801926284e-15
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 73,
+          "actual_temperature_range_K": [
+            6023.356356976271,
+            12083.39503860208
+          ],
+          "pressure_range_bar": [
+            0.2645081203976726,
+            1.917065801621528
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.23945339839338e-13,
+            "pressure_closure": 5.827560656257447e-13,
+            "nuclei_closure": 3.8347103270552907e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/provenance.json": "61bf254b266bad599f0290181f83086c0dfd91d1d5708ecc862299a7834d6c1d",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/validated.json": "f19b0dfad17ca4d9bfe242e71865bede70fbb0dfb3aea8035b9b8363ebd65e3d",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/completed.json": "65fb7541a01610dff733aaac4193a07c73043dc8e12e8f735ec16b436cfa9afa",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/run.log.gz": "528d640cff88e8787b5c1f69df1ebc6c78dc27f64c16e0fb389fe72de097eca1",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/fort.9.gz": "67a38b5c89a9d5b6c2fd96291359b82c4cecac3f58366628ace1a98f8cd7e335",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/fort.5.gz": "a9f1576cdc99f0adceba5cff1606f1a583742472961645dce12e7b80281c2e41",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final/fort.8.gz": "2f3ff7d84979ba50613b15c8547dbae9bf1a0d2d033dfcd7f2da6fd33b129cfe"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/cool.input": "196c7b606f9cc564bcaefb0605b9af2d964d1df4db8a611e3e5c0e3d65eb404c",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/hot-join.json.gz": "37b3094d274409ec4e6efab45c0c77532ebfe7216317c1a5a1ca947464cdb65a",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/abundances.dat": "fcc6ef14ee100ae766343ea0eb5031d7c895db17e69446941e220ce3f8a0bac5",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/cool.json.gz": "6e216fcf8a043de2de206c411a63379666f54a13e1278c8d1a43c18e6d756f70",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0-t6400-g5.4/hot-join.input": "bd60dc0cf3459f612e6ff45321fd43e2bee9bc558d6a992851609525187de47e"
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6400.0,
+        5.4
+      ],
+      "atmosphere": "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep",
+      "profile_layers": 400,
+      "layers_with_condensates": 0,
+      "chemistry": {
+        "element_closure": 5.693223670277803e-13,
+        "pressure_closure": 6.400435736964027e-13,
+        "nuclei_closure": 4.625189120588402e-13,
+        "thresholds": {
+          "0": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.51620987671231e-14
+          },
+          "0.001": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.51620987671231e-14
+          },
+          "0.01": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.51620987671231e-14
+          },
+          "0.1": {
+            "max_condensed_mass_fraction": 0.0,
+            "max_element_gas_depletion": 7.51620987671231e-14
+          },
+          "1": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          },
+          "100": {
+            "max_condensed_mass_fraction": null,
+            "max_element_gas_depletion": null
+          }
+        },
+        "condensates": [],
+        "vaporized_continuation": {
+          "layers": 73,
+          "actual_temperature_range_K": [
+            6016.0954409257965,
+            12084.416516147401
+          ],
+          "pressure_range_bar": [
+            0.2651798775614257,
+            1.933085844298324
+          ],
+          "independently_queried_temperature_K": 6000.0,
+          "maximum_join_condensate_particles_per_nucleus": 0.0,
+          "join_closure": {
+            "element_closure": 6.16839912481737e-13,
+            "pressure_closure": 5.908606937055083e-13,
+            "nuclei_closure": 3.7059244561987725e-13
+          },
+          "scope": "Actual T/P chemistry is audited through6000K. Hotter layers use the native fully vaporized prescription; independent equilibrium is checked at6000K and each actual pressure, not extrapolated to the hotter temperature."
+        }
+      },
+      "atmosphere_input_sha256": {
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/provenance.json": "26ba48bba9b2613e317839c84555b3721ed5cc80951b313130f2c4fa79442c6f",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/validated.json": "27b6811186bb090263cb4ad1b95cdc53cc452e351d1e83778a4d638dcbe631fa",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/completed.json": "e74987e7337c80c062172adaf3d8588df85d8a1f9891c34f409e00723120580d",
+        "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63": "1da6810bebfda1aa730de858c221ef0f246a4ed3a3afc35fd235cb3b565a3ba4",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/run.log.gz": "4e9789a90ea662f79cc2d4e8a4c555dc0b9b3cf2827e8cc741700ff5e51f7eec",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/fort.9.gz": "e39771fb5db32c479bbfd194e7d7fd967baca863452573e6d3d279038baac2d3",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/fort.5.gz": "3bf1cf5eacaa1eb44cbaa8588b4639d4b12593c3eff74aca091153d67eaa1374",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+        "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep/final/fort.8.gz": "478155e174b40869cdae324a015c8f6b22deb1314aff48222fcc65ff0554dc79"
+      },
+      "diagnostic_files_sha256": {
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/cool.input": "aa5d3db90499d2a5ff6d19072503d512c97ae7d23bf39c5277318d316e37b2fe",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/hot-join.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/hot-join.json.gz": "00f5ac9f100f3b074bcb83ee18e07e7935209294a460ef3a191be6651af14e6d",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/cool.log": "d726b101c196b3f3d725a4441b27d790ba70a6b83a82bc400ae31714f233a7d1",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/abundances.dat": "02a4fdaffc7447c1d55f46f5fdf91ac99db41656d7f19f8438dfc68f4eff392d",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/cool.json.gz": "4b9b191fd1341702f418a51b88b9f5ed3cd5b7e7c29dbc435aa468f173a33859",
+        "/tmp/ember-condensation-t6400-g540-v1/x0.2-y0.12-t6400-g5.4/hot-join.input": "f97b5eb956ef6b2a3e563c93bc3cc782d8b9919fe92bdd7a2a3cbda07c9a8a33"
+      }
+    }
+  ]
+}

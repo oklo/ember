@@ -1,0 +1,83 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Repeat the six higher-temperature controls whose starting structures were rejected before source calculation because native fort.7 mass rounding was not recognized. Exact E15.6 checkpoint serialization is now accepted against full-precision run.log masses. Source physics and depth-comparison criteria are unchanged. Retain all failed v2 preparations.",
+  "planning_reference": "docs/reports/2026-09-11/lba97_digitized_hr.csv",
+  "planning_reference_sha256": "54e99d9068af6448c146fe10b7a3b71bb14a83aa5ed7a849189d49fe1ad9cac7",
+  "requests": [
+    {
+      "name": "x200-y000-t6200-g515-400-depth120",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 6200,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_forward_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g515-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    },
+    {
+      "name": "x200-y000-t6200-g540-400-depth120",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 6200,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_forward_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    },
+    {
+      "name": "x150-y000-t6400-g515-400-depth120",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_forward_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g515-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    },
+    {
+      "name": "x150-y000-t6400-g540-400-depth120",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6400,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_forward_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    },
+    {
+      "name": "x200-y000-t6400-g515-400-depth120",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 6400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_forward_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g515-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    },
+    {
+      "name": "x200-y000-t6400-g540-400-depth120",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 6400,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_forward_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    }
+  ]
+}

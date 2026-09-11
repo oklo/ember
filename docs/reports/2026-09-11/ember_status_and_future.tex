@@ -374,19 +374,17 @@ differ by at most 0.1012\% in heat capacity. Interpolation uses thermodynamicall
 consistent source states and excludes unsupported derivative stencils.
 These are sampled comparisons, not error bounds across the full table.
 
-At an independently calculated 3900 K atmosphere, interpolated matching
-temperature differs by $-0.4427\%$ and gas pressure by $+0.4107\%$.
-The largest change in four lower-boundary comparisons is $0.005127\%$.
-Independent atmospheres at
-4100 and 4300 K differ from the table by at most 0.5986\% in the matching
-state; eight lower-boundary comparisons change it by at most 0.006377\%.
-At 4500, 4700 and 4900 K, independent matching temperatures differ by at most
-0.05225\% and gas pressures by 0.5376\%. Twelve lower-boundary comparisons
-at 4600--5000 K change matching values by at most 0.007810\%.
-Equilibrium chemistry finds no condensates in the tested structures from
-3800 through 5600~K. At 5100, 5300 and 5500 K, independent matching-state
-comparisons differ by at most 0.4449\%. Eight lower-boundary comparisons
-at 5400--5600 K change matching values by at most 0.008695\%.
+Independent matching-state comparisons between 3900 and 5500 K differ by at
+most 0.5986\%. Lower-boundary comparisons at 4000--5600 K change the matching
+values by at most 0.008695\%.
+
+For further evolution, a 252-model atmosphere grid extends through 6400 K.
+Independent atmospheres at 5700, 5900, 6100 and 6300 K differ from its matching
+temperatures and pressures by at most 0.4336\%. Sixteen lower-boundary
+comparisons at 5800--6400 K change these values by at most 0.009437\%.
+All 252 atmospheres have support in the equation of state. Equilibrium
+chemistry finds no condensates in the 32 structures at 5800--6400 K or in
+the tested structures from 3800 through 5600 K.
 
 The high-temperature ATOMIC opacity tables include additional mixtures with
 $X=0$, 0.025, 0.05 and 0.075 at three metal fractions. Twelve independent
@@ -399,7 +397,7 @@ The current evolving atmosphere uses gas-only opacity. Independent chemistry
 checks found no condensates in the tested 3000--3200 K atmospheres, but found
 them in the cool upper layers of 2600--2800 K models. Effective temperature
 alone is therefore insufficient to decide whether grains form. Checks on the
-warm hydrogen-poor structures through 5600 K find no condensates;
+warm hydrogen-poor structures through 6400 K find no condensates;
 colder structures still require atmosphere calculations with grain formation
 and opacity included.
 

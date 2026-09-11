@@ -84,9 +84,11 @@ and their missing-state masks remain exact.
 The accepted atmosphere extension through **5600 K** contains 220 source
 models and was used for the 3.890-trillion-year continuation.
 [Acceptance record](docs/results/nongrey_t5600_acceptance_v1.json).
-Forward source calculations through **6400 K** have completed, but the full
-extension is not accepted: one refined 6000 K lower-boundary comparison remains
-outside its criterion, and further interpolation and runtime checks are required.
+A separately accepted **252-model grid through 6400 K** passes source,
+interpolation, lower-boundary, chemistry and EOS checks. Its four independent
+matching-state comparisons differ by at most **0.4336%**; all 220 existing
+source states and missing-data flags remain exact.
+[6400 K acceptance](docs/results/nongrey_t6400_acceptance_v1.json).
 
 The **numerical-electron EOS** evaluates electron integrals directly.
 All 4736 independent source comparisons, 2240 thermodynamic identities and
@@ -100,9 +102,9 @@ state and every interpolation stencil touching it are explicitly excluded.
 
 A separate hot dense EOS source calculation passes checks on 949.6 thousand states.
 Its restricted hydrogen-poor addition also passes the general, profile,
-atmosphere and retained-data checks; combined acceptance and installation are
-pending. It has not been selected for stellar evolution.
-[Source validation](docs/results/numerical_electron_hot_dense_source_validation_v4.json).
+atmosphere and retained-data checks and is accepted and installed separately.
+The plotted track uses the base EOS.
+[Dense EOS acceptance](docs/results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json).
 
 Independent spectral integration identifies a normalization issue in the TOPS
 plasma-cutoff means that requires attention before using the dense opacity

@@ -63,27 +63,31 @@ family byte for byte.
 [Source repair](../../docs/results/numerical_electron_source_repair_v4.json),
 [installation](numerical_electron_base_v1/sources/installation_specification.json).
 
-A separate hot density addition reuses the completed source isotherms. One
-exchange iteration fails at the nominal electron quadrature accuracy. Tightening
-the relative integration target from 1e-9 to 1e-11 resolves that failure with
-unchanged physical formulas and Newton tolerance. The 100 converged controls
-agree within 6.382e-10 in scaled physical response; a 605-state pilot also
-passes. The generator records the actual executable and input hashes for
-every isotherm requiring this fallback. No unsuccessful source values are
-filled or extrapolated.
-[Precision specification](sources/numerical_electron_precision_fallback_v1_specification.json),
-[controls](../../docs/results/numerical_electron_precision_controls_v1.json),
-[pilot](../../docs/results/numerical_electron_precision_fallback_pilot_v1.json).
+The accepted hot, hydrogen-poor density extension is installed separately in
+`numerical_electron_hot_dense_exhaustion_v1/`. It adds 630200 material-potential
+states while preserving every original value and missing-state mask exactly.
+New dense states require X < 0.2; the exact X = 0.2 knot selects the higher-H
+interval and has no added density support. Uncomputed cooler dense states and
+all touching derivative stencils remain masked.
 
-At five dense isotherms, independent quadrature targets of 1e-11 and 1e-13
-agree within 2.446e-10 across 605 states. A fresh build reproduces all 605
-reference responses exactly. The dense family is therefore being recalculated
-at 1e-11, retaining any source isotherm already calculated at that accuracy.
-Changes larger than 1e-5 require an independent 1e-13 calculation of the entire
-isotherm, agreeing within 1e-8; thermodynamic and coordinate criteria remain
-unchanged. This source calculation is not yet an accepted dense EOS.
-[Convergence comparison](../../docs/results/numerical_electron_dense_quadrature_convergence_v1.json),
-[build reproduction](../../docs/results/numerical_electron_quadrature13_builder_v1.json).
+Its 2688 independent source comparisons and 672 thermodynamic identity states
+pass. The largest general heat-capacity difference is 0.2613%; all 512 zones
+of the 3.890-trillion-year model pass with a maximum difference of 0.1012%.
+The 220 accepted atmospheres and 34 interior atmosphere queries also pass.
+The installed files repeat the exact-retention and supported/masked runtime
+controls. This is hot gas coverage, not a cold helium-remnant equation of state.
+[Acceptance](../../docs/results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json),
+[profile](../../docs/results/numerical_electron_hot_dense_profile_3890gyr_v1.json),
+[atmosphere support](../../docs/results/nongrey_t5600_dense_eos_support_v1.json).
+
+Dense source values use an electron quadrature target of 1e-11. Changes above
+1e-5 also require a full independent isotherm at 1e-13, agreeing within 1e-8;
+thermodynamic and coordinate criteria are unchanged. Across five dense
+isotherms, the two targets agree within 2.446e-10 over 605 states, and a fresh
+build reproduces those responses exactly. All 72 final source cubes pass the
+1e-7 first-law criterion without filling failed or unrequested states.
+[Source checks](../../docs/results/numerical_electron_hot_dense_source_validation_v4.json),
+[convergence comparison](../../docs/results/numerical_electron_dense_quadrature_convergence_v1.json).
 
 The offline builder requires a fresh working directory and accepts
 `--electron-quadrature-error 1e-9`, `1e-11` or `1e-13`.
@@ -91,7 +95,7 @@ The offline builder requires a fresh working directory and accepts
 The density merger preserves the original source rows and the numerical
 precision record for each added interval. Unrequested cold dense states are
 explicitly absent, and every derivative stencil touching them is masked.
-The added domain still requires complete source and interpolation checks.
+The accepted extension retains these explicit limits at runtime.
 
 The following paragraphs describe the original smaller families.
 

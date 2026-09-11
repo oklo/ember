@@ -14,13 +14,34 @@ import tempfile
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from generate_nongrey_grid import composition, resample_initial_structure, input_fingerprint, continuation_structure, truncate_initial_structure
+from generate_nongrey_grid import composition, resample_initial_structure, input_fingerprint, continuation_structure, truncate_initial_structure, scale_initial_column
 from import_nongrey_grid import source_state, source_inputs, import_grid, source_diagnostics_match
 from nongrey_opacity import read_table, validate_table, merge_isotherms
 from assemble_nongrey_grid import complete_cells
 
 
 class SourceAcceptance(unittest.TestCase):
+    def test_trial_column_scaling_retains_temperature_and_hydrostatic_relation(self):
+        n=24
+        mass=[10**(-5+6*i/(n-1)) for i in range(n)]
+        rows=[[3000+100*i,1e10*(i+1),1e-7*(i+1),1e13*(i+1)] for i in range(n)]
+        seed=f'{n} -4\n'+'\n'.join(map(str,mass))+'\n'+'\n'.join(' '.join(map(str,r)) for r in rows)+'\n'
+        self.assertEqual(scale_initial_column(seed,1),seed)
+        trial=continuation_structure(seed,3000,5.4,3200,5.7)
+        scaled=scale_initial_column(trial,2).split();original=trial.split()
+        for i in range(n):
+            self.assertEqual(float(scaled[2+i]),2*float(original[2+i]))
+            for j in range(4):
+                k=2+n+4*i+j
+                self.assertEqual(float(scaled[k]),float(original[k])*(1 if j==0 else 2))
+            # n*T and g*m increase by the same factor at the target gravity.
+            k=2+n+4*i
+            pressure_ratio=float(scaled[k])*float(scaled[k+3])/(float(original[k])*float(original[k+3]))
+            self.assertAlmostEqual(pressure_ratio,float(scaled[2+i])/float(original[2+i]))
+        for factor in [0,-1,math.inf,math.nan]:
+            with self.assertRaisesRegex(ValueError,'finite and positive'):
+                scale_initial_column(seed,factor)
+
     def test_plan_cancellation_checks_work_and_original_plan(self):
         from run_nongrey_plan import check_cancellation, PlanCancelled
         with tempfile.TemporaryDirectory() as temporary:
@@ -74,6 +95,17 @@ class SourceAcceptance(unittest.TestCase):
             truncate_initial_structure(seed,log,1e5)
         with self.assertRaisesRegex(ValueError,'mass grid'):
             truncate_initial_structure(seed,log.replace(f'1 {mass[0]} ', '1 99 '),1000)
+
+        # The native fort.7 checkpoint rounds mass to E15.6; run.log keeps
+        # the full source value. This is serialization, not a new mass grid.
+        printed=[format(m,'.6e') for m in mass]
+        rounded=f'{n} -4\n'+'\n'.join(printed)+'\n'+'\n'.join(' '.join(map(str,r)) for r in rows)+'\n'
+        truncated=truncate_initial_structure(rounded,log,1000).split()
+        self.assertEqual(int(truncated[0]),count)
+        self.assertAlmostEqual(float(truncated[1+count]),2000,delta=.001)
+        damaged=rounded.replace(printed[1],format(float(printed[1])*1.000002,'.6e'),1)
+        with self.assertRaisesRegex(ValueError,'mass grid'):
+            truncate_initial_structure(damaged,log,1000)
 
     def test_warm_composition_extension_preserves_complete_old_cells(self):
         old_axes = [[.3, .7], [0, .12], [2600, 2800, 3000, 3200], [4.9, 5.15, 5.4]]

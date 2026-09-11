@@ -42,7 +42,17 @@ The selected 220-model extension through 5600 K also passes these checks;
 its independent matching-state comparisons differ by at most 0.4169%.
 [5600 K acceptance](results/nongrey_t5600_acceptance_v1.json).
 Atmosphere source calculations through 6400 K, independent controls and
-higher-gravity trials are prepared along the region inferred from LBA97.
+higher-gravity trials follow the region inferred from LBA97. The 6000 K
+lower-boundary comparison passes at 500 depth points, with a maximum
+temperature/pressure change of 0.0009514% against the 0.01% limit. The larger
+source executable reproduces the physical outputs of its 400-point control
+exactly. The 252-model extension through 6400 K is accepted and installed separately.
+Its four independent matching-state comparisons differ by at most 0.4336%;
+all 16 lower-boundary checks pass. All 32 new structures have EOS support and
+no equilibrium condensates. All 220 existing values and missing-state flags
+remain exact. [Acceptance](results/nongrey_t6400_acceptance_v1.json).
+[Depth comparison](results/nongrey_x150_y000_t6000_g515_depth500_v1.json),
+[executable comparison](results/nongrey_depth500_capacity_replay_v2.json).
 The [atmosphere and cooling plan](WHITE_DWARF_ATMOSPHERES.md) describes the
 required composition, density and low-temperature physics; consult HANDOFF.md
 for current jobs and acceptance status. The
@@ -58,8 +68,12 @@ a maximum heat-capacity difference of 0.06584%. One inconsistent source state
 and all touching derivative stencils are explicitly excluded.
 [EOS acceptance](results/numerical_electron_base_acceptance_v1.json),
 [final profile comparison](results/numerical_electron_profile_3875gyr_v1.json).
-The separate hot dense source addition passes its source checks; its restricted
-hydrogen-poor extension requires interpolation and runtime checks before use.
+The hot dense hydrogen-poor EOS extension is accepted and installed separately.
+It adds 630200 states, retaining original values and masks exactly; 2688 source
+comparisons, 672 identity states, the current 512-zone profile and 254 atmosphere
+queries pass. Its new density coverage requires X < 0.2 and excludes uncomputed
+cooler dense material.
+[Dense EOS acceptance](results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json).
 
 The paper plots the checked trajectory through **3.890 trillion years**.
 Its core transports heat by radiation and conduction, with conduction supplying

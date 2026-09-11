@@ -1,6 +1,6 @@
 {
-  "validated_utc": "2026-09-11T15:42:44.777860+00:00",
-  "scope": "Three actual run segments checked and assembled through 3.890 Tyr; independent final-profile EOS and transport checks; all current figures and lifetime milestones rebuilt. No new stellar integration or CTest run in this paper update.",
+  "validated_utc": "2026-09-11T22:25:40.364423+00:00",
+  "scope": "Paper includes the accepted 252-source atmosphere extension through 6400 K. Plotted stellar data, figures and lifetime timeline are unchanged from the checked 3.890 Tyr publication. Existing history/source checks are retained; no new stellar integration or full CTest run is claimed.",
   "history": {
     "states": 9169,
     "accepted_steps": 9168,
@@ -25,10 +25,10 @@
   "paper": {
     "pages": 16,
     "compiler": "Tectonic",
-    "build_log": "/tmp/ember-paper-sept11-3890-v2.log",
-    "build_log_sha256": "cbcc3a5cb9211d2c5371a4f67bb48c2174ee77917ce514329a4907e8d6141ca8",
+    "build_log": "/tmp/ember-paper-sept11-atmo6400-v1.log",
+    "build_log_sha256": "89e2dde6e889618358fc8349b0bdd50f730bc1cbf2d6534d714caafb0878b6e8",
     "warnings": [],
-    "visual_inspection": "All sixteen rendered pages inspected. Final pages 3, 5 and 6 rechecked after correcting the radiative complement, central-core label and photospheric endpoint annotation.",
+    "visual_inspection": "Changed pages 8\u201312 rendered and visually inspected. Pages 1\u20137 and 13\u201316 have identical rendered pixels to the previously published PDF at e0a1613. All 16 pages retained; timeline starts on page 13.",
     "four_significant_figure_prose_check": true,
     "figure_titles": false,
     "f77_opacity": 0.3,
@@ -45,8 +45,8 @@
       "convection_transition.pdf": "d56be608666ed707f2e1526c02b8a98a34d3cdd3af7c5b535b83032c41205566",
       "convection_transition.png": "f58effc65b9cf1247efd19b6305a1d81519ec0eeeff183826a1ef9c9537478c9",
       "current_evolution.py": "efaa60c048116ca1aa5f04d4b62ed8402ffda8ae87120e3a54ab57bd300bf9d4",
-      "ember_status_and_future.pdf": "78aa74bb0be79f892e15d048d62c544fe2b60272ec7a47a67463dadb21e9b135",
-      "ember_status_and_future.tex": "d95c8ceb95186c83e51d0880ea8cf79f157c17a9dd8e1cc07f2ba2ee4ac322f4",
+      "ember_status_and_future.pdf": "70bde2f09051dd055b98b51b7642e1521daf14602b86647236bb8c9c1162fe56",
+      "ember_status_and_future.tex": "b58261d53e5fa7d4dde13e9b5b9027b73976bfb6418e3a0cedfae07cba8cd808",
       "ember_transition_trial.json": "069df004afe7ba9b2865eace6629dd358e5c364cb37b9a9601b20aac6aed9d3a",
       "evolution_1024_continuation.csv": "14eda0e3354c40935b31100a02f62cf275871d7935f6fb11f216735d2207826f",
       "evolution_history.csv": "d883dd4c0fc12ad82a3a21a72bb670bcdd9701179c15bdd2090d4874dde1584e",
@@ -89,7 +89,7 @@
         15,
         16
       ],
-      "stellar_data_unchanged": false,
+      "stellar_data_unchanged": true,
       "analytic_benchmark_checks": {
         "fractional_loss_identity": true,
         "quantile_cdf_identity": true
@@ -131,5 +131,14 @@
     "scripts/check_evolution_chain.py": "67ddc8e0d9de0ed75b3d191ec84a99778b3326ebdde67dcaf82d42fdd34d555b",
     "scripts/archive_paper_continuation.py": "7dc30f568387e524eddecd8e8be4d91b3ece6038697270ec698da1d7d81bad49",
     "scripts/export_photospheric_evolution.py": "9746232f24407f37e25df215465741499c7ff2710c629445c5f91c0bdb834b2f"
+  },
+  "atmosphere_extension": {
+    "record": "../../results/nongrey_t6400_acceptance_v1.json",
+    "sha256": "4e1317c644d592261879f4849364253682a3c4c76f673d036aba0fea734ceda8",
+    "source_models": 252,
+    "maximum_independent_relative_difference": 0.004336321243140873,
+    "used_by_plotted_stellar_track": false,
+    "source_acceptance_tests_passed": 29,
+    "batched_and_unbatched_numerical_results_exact": true
   }
 }

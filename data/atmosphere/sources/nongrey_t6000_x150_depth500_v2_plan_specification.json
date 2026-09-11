@@ -1,0 +1,35 @@
+{
+  "prepared": "/tmp/ember-tlusty-depth500-freq24000-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "planning_reference": "docs/reports/2026-09-11/lba97_digitized_hr.csv",
+  "planning_reference_sha256": "54e99d9068af6448c146fe10b7a3b71bb14a83aa5ed7a849189d49fe1ad9cac7",
+  "scope": "Two 500-depth, 20000-frequency gas-atmosphere lower-boundary controls at 6000 K. The source capacities have a passing exact 400-depth replay. No table installation or stellar evolution is authorized by this controller.",
+  "requests": [
+    {
+      "name": "x150-y000-t6000-g515-500-deep",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6000,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t6000_x150_depth500_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x150-y000-t6000-g515-500-depth120",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6000,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t6000_x150_depth500_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-depth-controls-v2/x150-y000-t6000-g515-400-deep/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 120
+    }
+  ],
+  "capacity_replay": "docs/results/nongrey_depth500_capacity_replay_v2.json"
+}

@@ -247,7 +247,14 @@ def truncate_initial_structure(text, log, bottom_tau):
         row = line.replace('D', 'E').split()
         if len(row) == 11 and row[0].isdigit():
             profile.append(list(map(float, row)))
-    if len(profile) != n or any(r[0] != i+1 or not math.isclose(r[1], m, rel_tol=1e-7)
+    # TLUSTY writes fort.7 column masses with E15.6 (seven significant
+    # digits), while the final diagnostic profile retains full precision.
+    # Accept that exact printed representation, without allowing additional
+    # disagreement between the checkpoint and its optical-depth profile.
+    def same_mass(source, checkpoint):
+        return (math.isclose(source, checkpoint, rel_tol=1e-7)
+                or float(format(source, '.6e')) == checkpoint)
+    if len(profile) != n or any(r[0] != i+1 or not same_mass(r[1], m)
                                for i, (r, m) in enumerate(zip(profile, mass))):
         raise ValueError('seed optical depths do not match its mass grid')
     tau = [r[2] for r in profile]
@@ -306,6 +313,29 @@ def continuation_structure(initial, source_teff, source_logg, teff, logg):
     for row in rows:
         row[0]*=ratio
         for j in range(1,4):row[j]/=ratio
+    result=f'{n} -4\n'+'\n'.join(format(v,'.17g') for v in mass)+'\n'+'\n'.join(
+        ' '.join(format(v,'.17g') for v in row) for row in rows)+'\n'
+    resample_initial_structure(result,n)
+    return result
+
+
+def scale_initial_column(initial, factor):
+    """Scale a trial column and its hydrostatic pressure at fixed temperature.
+
+    This is a starting guess only. Number and mass densities scale together,
+    preserving the initial composition. The source must solve chemistry,
+    hydrostatic balance and energy transport again. A deeper trial column is
+    useful when gravity continuation would otherwise lose the matching depth.
+    """
+    if not math.isfinite(factor) or factor <= 0:
+        raise ValueError('initial column factor must be finite and positive')
+    words=initial.replace('D','E').split();n=int(words[0])
+    resample_initial_structure(initial,n)
+    if factor==1:return initial
+    mass=[float(v)*factor for v in words[2:2+n]]
+    rows=[list(map(float,words[2+n+4*i:2+n+4*i+4])) for i in range(n)]
+    for row in rows:
+        for j in range(1,4):row[j]*=factor
     result=f'{n} -4\n'+'\n'.join(format(v,'.17g') for v in mass)+'\n'+'\n'.join(
         ' '.join(format(v,'.17g') for v in row) for row in rows)+'\n'
     resample_initial_structure(result,n)

@@ -1,0 +1,186 @@
+{
+  "scope": "Compare independently validated atmosphere solutions at different columns.\n\nThe final optical depths, not TAULAS or the seed trimming parameter, define\nthe tested lower boundaries. This local comparison does not bound all grid\ncells, spectral errors or the physical uncertainty of the source model.\n",
+  "coordinates": [
+    0.15,
+    0.0,
+    6000.0,
+    5.4
+  ],
+  "models": [
+    {
+      "work": "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120",
+      "state": {
+        "T": 10654.782868826705,
+        "Pgas": 1785650.9249527715,
+        "source_density": 5.518073815803623e-06,
+        "column_mass": 7.108925596387755,
+        "flux_error": 1.983821810491726e-05,
+        "correction": 4.33e-07,
+        "effective_flux_error": 0.0002077386778026602,
+        "hydrostatic_error": 1.724669605263074e-05,
+        "chemical_density_error": 2.8199664825478976e-14,
+        "iterations": 1,
+        "depths": 300,
+        "tau_bracket": [
+          95.8584340400802,
+          107.33332040705515
+        ],
+        "optical_depth_range": [
+          1.5573331115798995e-09,
+          119.99144732611694
+        ],
+        "column_mass_range": [
+          2.436510999999999e-05,
+          7.426270000000001
+        ],
+        "temperature_range": [
+          3666.6777001344226,
+          10794.38532908067
+        ],
+        "density_range": [
+          5.5976475014290473e-11,
+          5.680399358418845e-06
+        ]
+      },
+      "seed_bottom_tau": 120.0,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "f5f59c15145596dd5d80a33b97ca398174d1869ae32096d5a1973801b40088ff",
+      "relative_difference_from_deepest": {
+        "T": 8.617290993884197e-06,
+        "Pgas": 6.372777064567181e-05,
+        "source_density": 5.63657644760962e-05
+      }
+    },
+    {
+      "work": "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540",
+      "state": {
+        "T": 10654.69105425344,
+        "Pgas": 1785537.1366516475,
+        "source_density": 5.5177628028850405e-06,
+        "column_mass": 7.1084725925397105,
+        "flux_error": 2.1351224585686168e-05,
+        "correction": 4.36e-07,
+        "effective_flux_error": 0.00020783101716814745,
+        "hydrostatic_error": 1.7858637845979963e-05,
+        "chemical_density_error": 3.086420008457935e-14,
+        "iterations": 1,
+        "depths": 300,
+        "tau_bracket": [
+          95.64878040766553,
+          109.6987937941157
+        ],
+        "optical_depth_range": [
+          1.5573380375212537e-09,
+          958.941738627866
+        ],
+        "column_mass_range": [
+          2.436510999999999e-05,
+          13.375259999999999
+        ],
+        "temperature_range": [
+          3666.6896758785215,
+          12494.921744962234
+        ],
+        "density_range": [
+          5.597629217810838e-11,
+          8.60915162884769e-06
+        ]
+      },
+      "seed_bottom_tau": 150.0,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "ea2f7d4c7aa7f9a37394d69d06f452f36273f75591ba24b9c9ce36b65a9a2408",
+      "relative_difference_from_deepest": {
+        "T": 0.0,
+        "Pgas": 0.0,
+        "source_density": 0.0
+      }
+    }
+  ],
+  "relative_matching_state_tolerance": 0.0001,
+  "maximum_matching_state_relative_difference": 6.372777064567181e-05,
+  "passed": true,
+  "input_files_sha256": {
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/provenance.json": "cf75c153c0699ab6806c782a5329b1899a066226d53697347c3849508afb3416",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/validated.json": "ea2f7d4c7aa7f9a37394d69d06f452f36273f75591ba24b9c9ce36b65a9a2408",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/completed.json": "07654e2d7407066a24e9f53392728a4022851f7632e6b5e8484e665e2134c457",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/run.log.gz": "4709e8284d6d601b818a5a617604f4cfec20635f7bee2ad7664f4fee5e2d03a9",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.9.gz": "13fc681f94212d1848d97cc7aa48276ed45c449af601f048df12ff074bbeceff",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final/fort.8.gz": "cdf39e7413b3e7f30e5e5b08206e27a783f9bc8ebd3b428952131355762cab8b",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.7.gz": "ed2c9d166512ddc4e9ec1b721f6ed15085c51f6eadf2d4f2b82ee10d7bbf86b8",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.8.gz": "34bb1705889d9531a9d5f46ffe6b3c3cfee93af8e38ecfc3bfc5144cc2683e25",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.9.gz": "83bc083e6c8a4cfdea0c665d9d06ea637d146642cafb08fe9455eecfee4fb770",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/completed.json.gz": "49de8c3c966ebbfc1292cef055c7ebe729770df192fe1c6c3553a0312709fd5a",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/initializer/run.log.gz": "5aa316b297410faa92cc91a789b28ecea8538b6f3498903cb09a996350890c71",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.7.gz": "89539759ab2490d87dd98d1f2afcd9e355c0832e7abbfa1c4cf5b7e6015da324",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.8.gz": "2d0b60a3e9d842674ff8d89b97a384a151a824d6950cccb7034fedffc7a1bb85",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.9.gz": "7e120843e86b6f95fab8b3039ade3adaf813b651dacef73c6d6eebca6bede0ab",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/completed.json.gz": "494761451f8f2705c82fc3349b12317daa2bd7299b7ca6f88542881610719566",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/refined_initializer/run.log.gz": "e73595f6873b1cc266d776e8ab7a058a8fdd477862d3b7b21ce2ab37756e0378",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/provenance.json": "1e20ef5c81f04eca0737555c732c82d7f72480692c15435153b25da52f46302a",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/validated.json": "f5f59c15145596dd5d80a33b97ca398174d1869ae32096d5a1973801b40088ff",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/completed.json": "67cb260362246efa1b1805a1be4b2872508714b72b86dbe2b483966b46a9bbf0",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/run.log.gz": "173f1c54ff883db7217a5427a62a83204fa835d95b307e17dd8818474dbb90bd",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/fort.9.gz": "e1ade5cb84a6e1d63c97b2c6e4da035719d4aa34cf5964bb079714a75ed8b242",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/tas.gz": "a7dc0e0d026c86ba5e6d3249d1240f43d18b49e617d0d531f99d1ab02fbb50ea",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/final/fort.8.gz": "a63fb0b5c1e72171c05ca19fa12a83e33e270b1d5a021e1e5a91326af38f4790",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/fort.7.gz": "90f156aaf5044c6c0d50969bf159b4ae2ee972881ea38149483011ff9fe7cf6d",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/fort.8.gz": "f1884b8f6ec629db9b9950ef8d69e6e79c77c7fb919612889462808c7755a008",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/fort.9.gz": "67031c647dce6880dddfa551ef59a7085aecd6e1b1166f8b6c0117c33a6be585",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/completed.json.gz": "3834f0b1d8f3b5c317bb9546642e835437f45797be757ef889bc2744ec9cf135",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/initializer/run.log.gz": "2197bfdedc48f450b3dbe7de75abf7c6fe26d810bf1cc64f48e3bcfeb95c1cda",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/fort.5.gz": "23cce46a0fde1459e11339d054be4937e23decadea8a4a1a7b7ea8b9a6b0c8ef",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/fort.7.gz": "af7234829aa92cb677bd74d8daca25cbe9015c3fff9825ab20ffa21ca3759332",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/fort.8.gz": "09503440d3b375289f5d881069bb682cbc8e5c8e593cee4cca9c9de3f07a5fd4",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/fort.9.gz": "46e2428f2060b78005ad00e9bba767460ae04091de02becaae1b2b6af62f47f3",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/tas.gz": "3e71e8fb9dd58d76fe61cb33c71126ebf4a74cb9503d8a7b80d24e3cb8e9791e",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/completed.json.gz": "db675b32fe4b122f472ddff18f53fefd17dcf5d629a2d2e29a958be7c3f4dd9b",
+    "/private/tmp/ember-nongrey-t6000-depth-v1/x150-y000-t6000-g540-depth120/refined_initializer/run.log.gz": "2c62bf7f41314f0f3d317399bf3ea3c82f0e282e283f6d6cc151468ce4abf482"
+  },
+  "script_sha256": "21d03327582104aeb75173f535f59fcb2d6d9475e144f26d7feadf89e5bce061"
+}

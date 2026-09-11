@@ -1,0 +1,108 @@
+{
+  "scope": "Accept the 252-source gas-atmosphere extension through 6400 K with independently checked lower boundaries, intermediate atmospheres, EOS support and equilibrium condensation. All 220 previously accepted nodes and missing-state flags remain exact. This is local numerical/source validation, not dense cold white-dwarf coverage or a global physical error bound. The active stellar checkpoint and input selections are unchanged.",
+  "checked_utc": "2026-09-11T22:11:29.531155+00:00",
+  "accepted_for_gas_trajectory": true,
+  "table": "data/atmosphere/nongrey_gs98_z020_exhaustion_t6400_v1.dat",
+  "table_sha256": "547b59a516b91a0e7bd0d67e183545f351a7bb01a3922c7a65c78939ab59c5e0",
+  "assembly_manifest": "/tmp/ember-nongrey-exhaustion-t6400-v1.manifest.json",
+  "assembly_manifest_sha256": "61a4b9ac6f12e70461d8ed598b5b58b5741144073141ba6ddc7470500d073b45",
+  "assembly_specification": "data/atmosphere/sources/nongrey_t6400_assembly_specification.json",
+  "assembly_specification_sha256": "d9b6fef06d5c158270d34af009cf852538e922ea05c2ff32c2f019b4eff22d93",
+  "EOS": "data/eos/numerical_electron_hot_dense_exhaustion_v1/freeeos300_gs98_z020.dat",
+  "EOS_sha256": "544db28d28b7382eca2646f1ae6d6980d2b1f9eccff3781a69c08626c6a5f321",
+  "previous_acceptance": "docs/results/nongrey_t5600_acceptance_v1.json",
+  "source_models": 252,
+  "retained_source_models": 220,
+  "retained_missing_masks": 356,
+  "source_values_and_masks_exact": true,
+  "independent_matching_state_relative_criterion": 0.01,
+  "maximum_independent_matching_state_relative_difference": 0.004336321243140873,
+  "independent_comparisons": [
+    {
+      "coordinates": [
+        0.175,
+        0.005,
+        5700.0,
+        5.275
+      ],
+      "relative_difference": {
+        "T": 0.000501662898470645,
+        "Pgas": 0.0041375163861496755
+      }
+    },
+    {
+      "coordinates": [
+        0.175,
+        0.005,
+        5900.0,
+        5.275
+      ],
+      "relative_difference": {
+        "T": 0.0005930095903909915,
+        "Pgas": 0.004336321243140873
+      }
+    },
+    {
+      "coordinates": [
+        0.175,
+        0.005,
+        6100.0,
+        5.275
+      ],
+      "relative_difference": {
+        "T": 0.0006859451758647328,
+        "Pgas": 0.003862315827403151
+      }
+    },
+    {
+      "coordinates": [
+        0.175,
+        0.005,
+        6300.0,
+        5.275
+      ],
+      "relative_difference": {
+        "T": 0.00077739710763014,
+        "Pgas": 0.0033620832171235016
+      }
+    }
+  ],
+  "depth_comparisons": 16,
+  "maximum_depth_matching_state_relative_difference": 9.437212506668846e-05,
+  "condensation_profiles": 32,
+  "profiles_with_condensates": 0,
+  "capacity_replays": [
+    "/Users/greglaughlin/Projects/ember/docs/results/nongrey_depth500_capacity_replay_v2.json"
+  ],
+  "actual_executable_identities_retained": true,
+  "runtime_supported_source_nodes": 252,
+  "reports_sha256": {
+    "docs/results/nongrey_t6400_interpolation_v1.json": "dcc0c1ba46849e67e0262f758b5ec20972fe67dbdc79a69dbf7da3afcda2cb7f",
+    "docs/results/nongrey_t6400_interpolation_v2.json": "c0e378cadff5e45e2ceddb84e207ca0c787ec217be65e5b89bc92d02cdc4bdfa",
+    "docs/results/nongrey_t6400_retained_v1.json": "65850b4fa9c7d715710483ced54a613ad71f25bc6f3c4ecc2c5d0b10ed8134ed",
+    "docs/results/nongrey_t5600_acceptance_v1.json": "c37f6b242b2cd5fdb2af28cd3d7a950aa1110d2428fdcc45797a73710b0e46d3",
+    "docs/results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json": "d4079ff118e64cd2ac9f3e910dbc87d03fcc677974263ccdcf330f16735f8567",
+    "docs/results/nongrey_depth500_capacity_replay_v2.json": "3b9300f36b1db2977faf5ad4c4300af43886a7f0710ab110ba99b5c038590eca",
+    "docs/results/nongrey_capacity_assembly_controls_v1.json": "47d8e95ee5833a0ab17743f8a135b2dc92ff321cfd1c2fa1c2aefa55299dd0d2",
+    "docs/results/nongrey_x150_y000_t5800_g515_depth400_v1.json": "7a0bfc0fd4304d986c167d25545d98313245903b0aba4ee17009f7263dde9912",
+    "docs/results/nongrey_x150_y000_t5800_g540_depth120_v1.json": "fbff2a5025048fca5edcbc948e1b1a4f52bbaaf33cd59bc9ef40e14582dc1522",
+    "docs/results/nongrey_x200_y000_t5800_g515_depth120_v1.json": "9ceeb4e6a46414d2ab066c06fdecc89a8094aec577bd571e346880757a4eea16",
+    "docs/results/nongrey_x200_y000_t5800_g540_depth120_v1.json": "6685d97dee967117de1ac7041c975bfce9568cd8daa576824efd207690a1668c",
+    "docs/results/nongrey_x150_y000_t6000_g515_depth500_v1.json": "a00793be55bbd995cf3ecf4970b302061f6730bcc4fe9d0de27545e4d04f4a85",
+    "docs/results/nongrey_x150_y000_t6000_g540_depth120_v1.json": "4300842bd9cb503479b47953d0f42c4cb199571872ef8cbd51dd5a4c9f3d124a",
+    "docs/results/nongrey_x200_y000_t6000_g515_depth400_v2.json": "5ea97038a389ca7fffd32b19545ad39ebfee5f79a0bd3e26ea504ee7f38ad90a",
+    "docs/results/nongrey_x200_y000_t6000_g540_depth400_v2.json": "a089992ee3061fe0c78dbcd086e602e27ad19e0d106cec9122a1f8b0797c30ef",
+    "docs/results/nongrey_x150_y000_t6200_g515_depth400_v1.json": "b7e5d6098a1ad001d827fbf6345c60b2fd00acf8824900ea80a6e8c8f15e14a2",
+    "docs/results/nongrey_x150_y000_t6200_g540_depth400_v1.json": "a3e7c76534892051006b9828edc4115944a90688d19d76878809d3402786205b",
+    "docs/results/nongrey_x200_y000_t6200_g515_depth400_v2.json": "5636df2965d844785e931254be446d0d3f5967797ce0a3e7f2d6b3c51bb3d024",
+    "docs/results/nongrey_x200_y000_t6200_g540_depth400_v2.json": "2377dcaa4df2124def11486a7bbafd9a52d010ad16ef6f2d32c44fcbbe332ff3",
+    "docs/results/nongrey_x150_y000_t6400_g515_depth400_v2.json": "74c8aaa6ff10b9d1be797b476f2c1914fc5e46f8dd8c13a032a3b3025184f3aa",
+    "docs/results/nongrey_x150_y000_t6400_g540_depth400_v2.json": "c7d0f0f13191cb85891cb4c3415baec1014f378124c80f41fd19d4e81c1399cd",
+    "docs/results/nongrey_x200_y000_t6400_g515_depth400_v2.json": "2ad6330033596f190992e4cf35185eb3ea3b4d804ba75b40735921f21dabf46d",
+    "docs/results/nongrey_x200_y000_t6400_g540_depth400_v2.json": "7496021ec1fdfdb485f025daeeb05a5a1f9ebe954d0dde12e7a5e2e9fa646902",
+    "docs/results/nongrey_t6400_condensation_g515_v1.json": "c57d8530cfc9a19a87d699f1f712664b07a40b5f9e1519c060225dbaedec1a83",
+    "docs/results/nongrey_t6400_condensation_g540_v1.json": "d63153ef73f65376eb4eb81a5112b9df0dfd6a7bfc503dad0e06ad35bfbc46dd",
+    "docs/results/nongrey_t6400_query_batching_v1.json": "3e3c0b136344b2bab7ebf882c81bf598c2c54e1c9cd5ed01cdf7ab2ffada48ac"
+  },
+  "installation_script_sha256": "6fda55649caaf45c77e7eff7f77286c6144eb3dd6a1fec67e9bff8e232bccf9d"
+}
