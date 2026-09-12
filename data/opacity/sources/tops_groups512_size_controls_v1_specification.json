@@ -1,0 +1,53 @@
+{
+  "scope": "Check smaller group matrices at the same X=0, Z=.02 composition and dilute conditions as the empty 144-state reply.",
+  "baseline": "/tmp/ember-tops-core-reference-v1",
+  "photon_boundaries": 513,
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 200.0,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "requests": [
+    {
+      "work": "/tmp/ember-tops-group-size-controls-v1/twelve",
+      "temperatures_keV": [
+        0.025,
+        0.03,
+        0.04,
+        0.05,
+        0.06,
+        0.07
+      ],
+      "densities_g_cm3": [
+        1e-10,
+        1e-06
+      ],
+      "density_spacing": "log"
+    },
+    {
+      "work": "/tmp/ember-tops-group-size-controls-v1/seventy-two",
+      "temperatures_keV": [
+        0.025,
+        0.03,
+        0.04,
+        0.05,
+        0.06,
+        0.07
+      ],
+      "densities_g_cm3": [
+        1e-10,
+        1.5848931924611135e-10,
+        2.5118864315095804e-10,
+        3.981071705534973e-10,
+        6.309573444801933e-10,
+        9.999999999999999e-10,
+        1.5848931924611136e-09,
+        2.5118864315095808e-09,
+        3.981071705534972e-09,
+        6.3095734448019305e-09,
+        9.999999999999997e-09,
+        1.5848931924611133e-08
+      ],
+      "density_spacing": "log"
+    }
+  ]
+}

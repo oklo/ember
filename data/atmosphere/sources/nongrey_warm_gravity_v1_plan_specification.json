@@ -1,0 +1,980 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Compute only missing warm contraction atmosphere nodes for X=0.15/0.2, X3=0/0.12, Teff=5400..6400 K and log g=5.7/6.0. Retain five existing source nodes and reuse all wavelength opacities and verified converged seeds. Include nine separate lower-boundary controls; source completion does not install or accept a grid. Complete interpolation, interior EOS, condensation and lower-boundary checks remain required.",
+  "requests": [
+    {
+      "name": "x150-y000-t6400-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y120-t6400-g570",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y000-t6400-g570",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y120-t6400-g570",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y000-t6200-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6200,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y120-t6200-g570",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 6200,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y000-t6200-g570",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6200,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y120-t6200-g570",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 6200,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y000-t5800-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5800,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y120-t5800-g570",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5800,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y000-t5800-g570",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5800,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y120-t5800-g570",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5800,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y000-t5600-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5600,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y120-t5600-g570",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5600,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y000-t5600-g570",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5600,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y120-t5600-g570",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5600,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y000-t5400-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y120-t5400-g570",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y000-t5400-g570",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x200-y120-t5400-g570",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false
+    },
+    {
+      "name": "x150-y000-t6400-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t6400-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t6400-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t6400-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y000-t6200-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6200,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t6200-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 6200,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t6200-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6200,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t6200-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 6200,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t6000-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t6000-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t6000-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y000-t5800-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5800,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t5800-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5800,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t5800-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5800,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t5800-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5800,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y000-t5600-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5600,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t5600-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5600,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t5600-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5600,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t5600-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5600,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y000-t5400-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y120-t5400-g600",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y000-t5400-g600",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x200-y120-t5400-g600",
+      "XH": 0.2,
+      "X3": 0.12,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 400
+    },
+    {
+      "name": "x150-y000-t5400-g570-shallower",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 150,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x150-y000-t5400-g600-shallower",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 240,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x150-y000-t6400-g570-shallower",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 150,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x150-y000-t6400-g600-shallower",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 240,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x200-y000-t5400-g570-shallower",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 150,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x200-y000-t5400-g600-shallower",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 240,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x200-y000-t6400-g570-shallower",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 150,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x200-y000-t6400-g600-shallower",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 240,
+      "validation_role": "lower_boundary_control"
+    },
+    {
+      "name": "x200-y000-t6000-g600-shallower",
+      "XH": 0.2,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 240,
+      "validation_role": "lower_boundary_control"
+    }
+  ],
+  "retained_source_nodes": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10732.970259930878,
+        "Pgas": 2807107.7757684654,
+        "source_density": 8.634596570560322e-06,
+        "column_mass": 5.600978631545105,
+        "flux_error": 1.5038695787117362e-05,
+        "correction": 5.15e-07,
+        "effective_flux_error": 0.00020748046957708155,
+        "hydrostatic_error": 1.1516290168156473e-05,
+        "chemical_density_error": 1.7541523789077473e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.50519770681015,
+          107.41782949245993
+        ],
+        "optical_depth_range": [
+          7.746245876106391e-10,
+          201.58162038759843
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3640.279251799983,
+          11295.88117602865
+        ],
+        "density_range": [
+          5.638243419382657e-11,
+          9.759755974815046e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10730.162309688483,
+        "Pgas": 2832254.5256136567,
+        "source_density": 8.480562717566468e-06,
+        "column_mass": 5.6511529149831,
+        "flux_error": 1.4826716491223024e-05,
+        "correction": 7.92e-07,
+        "effective_flux_error": 0.0002075095393773152,
+        "hydrostatic_error": 1.1397054028083886e-05,
+        "chemical_density_error": 1.7985612998927536e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          94.96864774700134,
+          103.61959029596316
+        ],
+        "optical_depth_range": [
+          7.686593711068095e-10,
+          195.33722236281469
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3639.0188274077955,
+          11268.17394664446
+        ],
+        "density_range": [
+          5.4872066520741464e-11,
+          9.525234268717172e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10614.74711788293,
+        "Pgas": 2466210.125534523,
+        "source_density": 6.937535803100299e-06,
+        "column_mass": 4.920795631304544,
+        "flux_error": 1.016512603380093e-05,
+        "correction": 4.8e-07,
+        "effective_flux_error": 0.00020741378003541477,
+        "hydrostatic_error": 1.2572863184234784e-05,
+        "chemical_density_error": 2.042810365310288e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.6240118933388,
+          107.69148456899046
+        ],
+        "optical_depth_range": [
+          8.423251353637588e-10,
+          320.76601384327614
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3674.4235360523517,
+          11532.929685759316
+        ],
+        "density_range": [
+          5.057107509997457e-11,
+          8.599473302956493e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10611.87257511672,
+        "Pgas": 2486728.1438151533,
+        "source_density": 6.827017651190507e-06,
+        "column_mass": 4.961734383419629,
+        "flux_error": 1.0221976857627268e-05,
+        "correction": 4.57e-07,
+        "effective_flux_error": 0.00020742232997661425,
+        "hydrostatic_error": 1.2469342152598983e-05,
+        "chemical_density_error": 1.6542323066914832e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          95.34766666198549,
+          104.16377266856034
+        ],
+        "optical_depth_range": [
+          8.360017324726066e-10,
+          312.4790082910942
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3673.421933482987,
+          11510.334523625399
+        ],
+        "density_range": [
+          4.933943756153879e-11,
+          8.410779319720685e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320",
+      "matching_state": {
+        "T": 10824.247171222034,
+        "Pgas": 4376602.873597188,
+        "source_density": 1.3377098916025448e-05,
+        "column_mass": 4.376634907479778,
+        "flux_error": 2.6397284168533375e-05,
+        "correction": 4.41e-07,
+        "effective_flux_error": 0.000207436009882489,
+        "hydrostatic_error": 7.728284518782047e-06,
+        "chemical_density_error": 2.2426505097428162e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          92.96956898219243,
+          103.05030309739215
+        ],
+        "optical_depth_range": [
+          1.9300104811186444e-09,
+          1218.437108151445
+        ],
+        "column_mass_range": [
+          1.9584760000000003e-05,
+          9.262732
+        ],
+        "temperature_range": [
+          3693.947971224955,
+          13089.526226817512
+        ],
+        "density_range": [
+          1.778029067411441e-10,
+          2.2807429872946647e-05
+        ]
+      }
+    }
+  ],
+  "lower_boundary_pairs": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5400,
+        5.7
+      ],
+      "deeper": "x150-y000-t5400-g570",
+      "shallower": "x150-y000-t5400-g570-shallower"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5400,
+        6.0
+      ],
+      "deeper": "x150-y000-t5400-g600",
+      "shallower": "x150-y000-t5400-g600-shallower"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6400,
+        5.7
+      ],
+      "deeper": "x150-y000-t6400-g570",
+      "shallower": "x150-y000-t6400-g570-shallower"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6400,
+        6.0
+      ],
+      "deeper": "x150-y000-t6400-g600",
+      "shallower": "x150-y000-t6400-g600-shallower"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5400,
+        5.7
+      ],
+      "deeper": "x200-y000-t5400-g570",
+      "shallower": "x200-y000-t5400-g570-shallower"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5400,
+        6.0
+      ],
+      "deeper": "x200-y000-t5400-g600",
+      "shallower": "x200-y000-t5400-g600-shallower"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6400,
+        5.7
+      ],
+      "deeper": "x200-y000-t6400-g570",
+      "shallower": "x200-y000-t6400-g570-shallower"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6400,
+        6.0
+      ],
+      "deeper": "x200-y000-t6400-g600",
+      "shallower": "x200-y000-t6400-g600-shallower"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000,
+        6.0
+      ],
+      "deeper": "x200-y000-t6000-g600",
+      "shallower": "x200-y000-t6000-g600-shallower"
+    }
+  ],
+  "planning_reference": "docs/reports/2026-09-11/lba97_digitized_hr.csv",
+  "planning_reference_sha256": "54e99d9068af6448c146fe10b7a3b71bb14a83aa5ed7a849189d49fe1ad9cac7"
+}

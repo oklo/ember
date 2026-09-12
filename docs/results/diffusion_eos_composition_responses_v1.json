@@ -1,0 +1,336 @@
+{
+  "scope": "Check the pressure and energy composition derivatives for the smooth EOS pilot.\n\nNo source or runtime query is repeated. Composition derivatives of pressure\nand energy give the density/composition and temperature/composition responses\nof Phi=F/T through Phi_(lnrho,X)=P_X/(rho*T) and Phi_(lnT,X)=-E_X/T.\nThis tests these responses at six saved comparison coordinates; full runtime\nEOS, heat-capacity derivatives, domain boundaries and transport remain pending.\n",
+  "created_utc": "2026-09-12T12:40:51.086392+00:00",
+  "outcome": "completed_response_pilot",
+  "all_comparisons_pass": true,
+  "accepted_for_evolution": false,
+  "new_source_queries": 0,
+  "new_runtime_queries": 0,
+  "criteria": {
+    "relative_value": 0.003,
+    "relative_composition_derivative": 0.005,
+    "source_precision_and_spacing": 0.0001
+  },
+  "comparisons": [
+    {
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "relative_value_errors_P_E": [
+        1.224911672093043e-07,
+        1.1764544383119357e-07
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          -7.177967853433387e-08,
+          -2.7919815019927796e-06
+        ],
+        [
+          -7.19830266504573e-08,
+          -2.6577930667404104e-06
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          3.208974512811213e+19,
+          8.785970935007744e+18
+        ],
+        [
+          4716922068769333.0,
+          1271324377078875.0
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          3.208974282472054e+19,
+          8.785946404739416e+18
+        ],
+        [
+          4716921729231006.0,
+          1271320998161760.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        243512699.27867603,
+        66672068.28119871
+      ],
+      "candidate_Phi_lnT_composition": [
+        -357701769.0527565,
+        -96409013.3737529
+      ],
+      "source_precision_error": 2.1954438267357546e-11,
+      "source_spacing_error": 3.09526182462605e-09,
+      "passed": true
+    },
+    {
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "relative_value_errors_P_E": [
+        -1.1828311896611154e-07,
+        -1.1358846474518458e-07
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          7.03238793864358e-08,
+          -2.6937915095226472e-06
+        ],
+        [
+          7.036032356744215e-08,
+          -2.5642143719473154e-06
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          3.2383824200242516e+19,
+          8.886132531182421e+18
+        ],
+        [
+          4760072177329333.0,
+          1286282035962875.0
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          3.2383826477598663e+19,
+          8.886108593794056e+18
+        ],
+        [
+          4760072512249552.0,
+          1286278737659992.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        245744350.19957146,
+        67432148.07228905
+      ],
+      "candidate_Phi_lnT_composition": [
+        -360974053.88336825,
+        -97543314.55292895
+      ],
+      "source_precision_error": 1.1130429911077044e-11,
+      "source_spacing_error": 3.001410675551597e-09,
+      "passed": true
+    },
+    {
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "relative_value_errors_P_E": [
+        3.8311420702541454e-10,
+        -1.6765653643169287e-08
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          -1.2524973969085806e-07,
+          -2.923607388405358e-07
+        ],
+        [
+          -1.261233920635263e-07,
+          4.923152820968113e-07
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          5321525280017068.0,
+          1023849338325125.0
+        ],
+        [
+          565295475203546.9,
+          109971828722203.12
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          5321524613497412.0,
+          1023849038991776.0
+        ],
+        [
+          565295403906564.0,
+          109971882863015.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        104469609.61057426,
+        20099711.48725656
+      ],
+      "candidate_Phi_lnT_composition": [
+        -153634404.81488445,
+        -29887850.94177787
+      ],
+      "source_precision_error": 1.894484569220367e-12,
+      "source_spacing_error": 9.250948895811462e-10,
+      "passed": true
+    },
+    {
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "relative_value_errors_P_E": [
+        1.1334915228644604e-09,
+        1.7579169675485673e-08
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          3.606127640942702e-08,
+          1.1744557082415952e-07
+        ],
+        [
+          3.511463275707172e-08,
+          8.195482865680503e-07
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          5322752206409708.0,
+          1023905494558666.6
+        ],
+        [
+          565358062219833.5,
+          109906062016380.2
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          5322752398354946.0,
+          1023905614811832.0
+        ],
+        [
+          565358082072174.2,
+          109906152089705.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        104493712.89188334,
+        20100822.15652222
+      ],
+      "candidate_Phi_lnT_composition": [
+        -153651439.3115421,
+        -29869986.815931957
+      ],
+      "source_precision_error": 1.831201856816733e-12,
+      "source_spacing_error": 8.708669341217501e-10,
+      "passed": true
+    },
+    {
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686,
+      "relative_value_errors_P_E": [
+        -1.542234335794035e-07,
+        -3.352348765250923e-07
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          -1.8051182220091277e-06,
+          1.20799921377035e-06
+        ],
+        [
+          -3.887678143410511e-06,
+          3.2475655911134993e-06
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          1.8733619457241434e+17,
+          4.0270222043426664e+16
+        ],
+        [
+          990580004663103.6,
+          200125834680135.4
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          1.8733585640843587e+17,
+          4.027027068982323e+16
+        ],
+        [
+          990576153606870.2,
+          200126484601910.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        134322678.36909762,
+        28874400.883044433
+      ],
+      "candidate_Phi_lnT_composition": [
+        -196635633.268408,
+        -39726373.27295736
+      ],
+      "source_precision_error": 6.754374837214527e-12,
+      "source_spacing_error": 6.169379862530633e-08,
+      "passed": true
+    },
+    {
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686,
+      "relative_value_errors_P_E": [
+        -9.910897946774355e-08,
+        -2.0169514403090005e-07
+      ],
+      "relative_derivative_errors_rows_P_E_columns_X_Y3": [
+        [
+          -1.0903300298181762e-06,
+          6.934626665788812e-06
+        ],
+        [
+          -2.319213814105936e-06,
+          1.6260966287040546e-05
+        ]
+      ],
+      "source_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          1.878635564572749e+17,
+          4.0435293573090664e+16
+        ],
+        [
+          993278144187247.0,
+          200895292055916.66
+        ]
+      ],
+      "candidate_derivatives_rows_P_E_columns_X_Y3": [
+        [
+          1.878633516239978e+17,
+          4.043557397675571e+16
+        ],
+        [
+          993275840562853.8,
+          200898558807488.0
+        ]
+      ],
+      "candidate_Phi_lnrho_composition": [
+        134700900.5180208,
+        28992925.871638052
+      ],
+      "candidate_Phi_lnT_composition": [
+        -197171538.20846063,
+        -39879634.88721209
+      ],
+      "source_precision_error": 3.5778047191570295e-12,
+      "source_spacing_error": 6.236030369866086e-08,
+      "passed": true
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_eos_composition_responses.py": "6bad4998f464d4d4fdfe4f3e8d1c4db6702f1c5b3ab641ea36c5dc8347b9d747",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_two_compositions_v2.json": "4f78a3384f7a1ad45f0036bdce2f5ceafb0be3d97067bae7ce31cd8f9524aa0c",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_two_compositions_v1.json": "b2c517ea04fa6e8efccdcd142da538e48abdddbbfd163d99a9a437fa2bfdf355",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_z020.dat": "544db28d28b7382eca2646f1ae6d6980d2b1f9eccff3781a69c08626c6a5f321",
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/direct_source.jsonl": "da6de71bfcecf61ac6526c86c53ab1ae0e43d914ee3a36644533c00802717e13",
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/runtime_stdout.txt": "231c2e421eaf9b0eb17eaa30e0f3c44a1925220f99cc3ed98aa7d9d24f3ca88f"
+  }
+}

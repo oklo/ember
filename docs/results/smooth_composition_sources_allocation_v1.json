@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-09-12T16:16:06.508155+00:00",
+  "outcome": "partial_sources_preserved_deadline_termination_verified",
+  "accepted_for_evolution": false,
+  "classified_stop": "fixed_allocation_deadline",
+  "receipt_stop_reason": "three consecutive source-process failures",
+  "explanation": "The controller sets its deadline stop event, then replaces the reason while counting the resulting terminated children. All eight incomplete processes exited on SIGTERM within one second of the fixed deadline, before their individual limits, with empty stderr. The original receipt is preserved.",
+  "completed_isotherms": 5762,
+  "completed_states": 2776482,
+  "remaining_isotherms": 7834,
+  "remaining_states": 3650994,
+  "cpu_seconds": 17947.28566900005,
+  "awake_elapsed_seconds": 2270.063883041963,
+  "wall_elapsed_seconds": 5400.018933,
+  "termination_checks": [
+    {
+      "task_id": 5767,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.254524,
+      "elapsed_seconds": 1.1166080422699451,
+      "stderr": ""
+    },
+    {
+      "task_id": 5769,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.254487,
+      "elapsed_seconds": 0.5769675420597196,
+      "stderr": ""
+    },
+    {
+      "task_id": 5762,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.261096,
+      "elapsed_seconds": 1.8600372914224863,
+      "stderr": ""
+    },
+    {
+      "task_id": 5766,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.261084,
+      "elapsed_seconds": 1.3243040423840284,
+      "stderr": ""
+    },
+    {
+      "task_id": 5765,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.264518,
+      "elapsed_seconds": 1.3929673749953508,
+      "stderr": ""
+    },
+    {
+      "task_id": 5763,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.272167,
+      "elapsed_seconds": 1.760248750448227,
+      "stderr": ""
+    },
+    {
+      "task_id": 5768,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.272187,
+      "elapsed_seconds": 0.8075650008395314,
+      "stderr": ""
+    },
+    {
+      "task_id": 5764,
+      "exit_code": -15,
+      "seconds_after_deadline": 0.276369,
+      "elapsed_seconds": 1.6330483332276344,
+      "stderr": ""
+    }
+  ],
+  "inputs_sha256": {
+    "/tmp/ember-smooth-composition-source-run-v1/receipt.json": "501357f8cc94f6f78e501a4e65897363bb2ce2a21701f0dbf36a9a26be8deb18",
+    "/tmp/ember-smooth-composition-source-run-v1/source_manifest.json": "c16623c2f153b5b43e35920f511eb64b3d8e168cf7904cfa5f442b207789e34e",
+    "scripts/collect_smooth_composition_sources.py": "ab393045a50cd43d900093bdca34a975946abfc8d36f5b91c6ce78f4e45c06e7"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-09-12T19:08:11.214054+00:00",
+  "outcome": "source_collection_and_assembly_complete_sampled_physical_checks_passed",
+  "accepted_for_evolution": false,
+  "new_composition_planes": 44,
+  "referenced_existing_planes": 108,
+  "total_planes": 152,
+  "requested_states_returned": 6427476,
+  "completed_isotherms": 13596,
+  "source_nonconvergence_states_preserved": 5,
+  "flagged_first_law_isotherms": 3,
+  "tighter_precision_isotherms_applied": [
+    "7399",
+    "7637",
+    "12851"
+  ],
+  "tighter_precision_states": 1563,
+  "retained_new_family_bytes": 2193156981,
+  "checks": {
+    "docs/results/smooth_eos_refined_chemical_domain_v1.json": "29fd769ec28d935b08a2f8748fa35d1453a8ff2e89c0b5575fd79ea955ad48cc",
+    "docs/results/smooth_eos_refined_retained_sources_v1.json": "43518b4c9f65ae7b0b96d28c4a28a3be5b4a3dd5deceadc4e4957e56c55fde43",
+    "docs/results/smooth_eos_refined_physical_profile_v1.json": "ff8ae511d7f38892e171e5f182fc34c5f75f3b068464a6ac94ebe20202da97c4",
+    "docs/results/nongrey_warm_refined_eos_support_v1.json": "5807dbd6d0ca1d64c8a197dbeb01daf2ea6bc494e985b504052645f1b0a70dc8",
+    "docs/results/smooth_eos_source_precision_v1.json": "e09dd7451afd55f89a1b0c451cab00e7e6b77bc3e7e24688b6079ad4ede75bbb",
+    "docs/results/smooth_eos_source_precision_v2.json": "b94360ca8b1b6264734300ecc310f6edd815181e35dd951876633fdbe13e6340",
+    "docs/results/smooth_composition_source_time_accounting_v1.json": "f8d5bfc35a48bdeb892c1157b0f05842b4be2e27112d3873bd1ba31c0c76ce89",
+    "docs/results/smooth_eos_refined_runtime_cost_v1.json": "5449024eacd4ffb379f5b89bdc7ea848eb162332d63595dba236eba1f90bd7ac"
+  },
+  "inputs_sha256": {
+    "/tmp/ember-smooth-composition-source-run-v2/source_manifest.json": "7248a506650e2cfc1b22be712cc52e7be2838d164539ace0943ecd5fe9ee1ca1",
+    "/tmp/ember-smooth-eos-refined-family-v1/sources/freeeos300_gs98_manifest.json": "2e09a29a0ce95e2105cb16f57f5113bb9a59c1c213d0fafa9c6754f7d67eb141",
+    "/tmp/ember-smooth-composition-source-run-v1/receipt.json": "501357f8cc94f6f78e501a4e65897363bb2ce2a21701f0dbf36a9a26be8deb18",
+    "/tmp/ember-smooth-composition-source-run-v2/receipt.json": "fc024b0da50dd0efe9c35b83259c1913fa9fc4cc3603460199e3503197aa1328",
+    "/tmp/ember-smooth-eos-refined-assembly-run-v1/receipt.json": "1930fa51d1f82575a88ced7e9068c8e494a0cddc855ffdc7c47e0e7174f0e2c5"
+  },
+  "limits": [
+    "Source nonconvergence and unsupported derivative stencils remain masked.",
+    "The original three-plane failed chemical comparison remains preserved.",
+    "Thermal diffusion, active-species chemical derivatives and conservative stellar transport remain required.",
+    "The plotted star and selected evolution inputs are unchanged."
+  ]
+}

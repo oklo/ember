@@ -1,0 +1,13 @@
+{
+  "scope": "Check that an atmosphere gravity extension retains every source and mask.\n\nThis compares the stored matching states, including missing-state flags. It\ndoes not compare derivatives at the old upper gravity boundary, where\nthe adjacent interpolation interval changes when the grid is extended.\n",
+  "passed": true,
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/atmosphere/nongrey_gs98_z020_exhaustion_t6400_v1.dat": "547b59a516b91a0e7bd0d67e183545f351a7bb01a3922c7a65c78939ab59c5e0",
+    "/private/tmp/ember-nongrey-warm-gravity-candidate-v1.dat": "88ee0d061b07c41e51ae8cabd73253ab5e99174c8a71024407598a24138f0345",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_atmosphere_gravity_retention.py": "2ccab6440d71f84225aca04ac15268109438854b9669aa3c091a83f452547877"
+  },
+  "retained_source_states": 252,
+  "retained_missing_states": 468,
+  "candidate_source_states": 300,
+  "source_values_and_masks_exact": true
+}

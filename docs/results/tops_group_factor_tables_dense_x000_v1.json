@@ -1,0 +1,3363 @@
+{
+  "scope": "Check candidate group tables in Ember and compare saved independent spectra.\n\nSupports nonzero hydrogen and temperature-dependent density limits. Tests\nconversion, derivatives and source exclusions without accepting stellar inputs.\nOptional density compression compares omitted source nodes, not fresh sources.\n",
+  "accepted_for_stellar_opacity": false,
+  "X": 0.0,
+  "Z": 0.02,
+  "source_states": 3915,
+  "source_coordinates_tested_per_table": 3859,
+  "source_coordinates_omitted_for_derivative_support": 56,
+  "source_node_checks": [
+    {
+      "table": "factor.dat",
+      "queries": 3859,
+      "maximum_relative_error": 7.993605777301127e-15
+    },
+    {
+      "table": "normalized_transport.dat",
+      "queries": 3859,
+      "maximum_relative_error": 7.549516567451064e-15
+    },
+    {
+      "table": "group_transport.dat",
+      "queries": 3859,
+      "maximum_relative_error": 7.993605777301127e-15
+    }
+  ],
+  "derivative_checks": [
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -2.500504800590234e-10,
+      "finite_difference": -2.498001805138415e-10,
+      "scaled_error": 2.5029954518194354e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 1.0670193762812144e-10,
+      "finite_difference": 1.0547118732808075e-10,
+      "scaled_error": 1.230750300040689e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -2.2923062342323407e-06,
+      "finite_difference": -2.292308337709082e-06,
+      "scaled_error": 2.103476741170619e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 1.029808065600267e-06,
+      "finite_difference": 1.0298084712380931e-06,
+      "scaled_error": 4.056378260663843e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.006065928513756078,
+      "finite_difference": -0.006065928495244641,
+      "scaled_error": 1.8511437174795198e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.002411481978389496,
+      "finite_difference": 0.0024114819781990114,
+      "scaled_error": 1.9048478072658526e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -4.853462667036909,
+      "finite_difference": -4.853462659237806,
+      "scaled_error": 1.6069151515188254e-09
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 2.240373829491226,
+      "finite_difference": 2.240373829953679,
+      "scaled_error": 2.0641786681883526e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "temperature",
+      "runtime_derivative": -99.02259583105547,
+      "finite_difference": -99.02259570431225,
+      "scaled_error": 1.27994237827141e-09
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "density",
+      "runtime_derivative": 47.542546142049225,
+      "finite_difference": 47.54254609196095,
+      "scaled_error": 1.0535463269347542e-09
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -2.6534426322689468e-11,
+      "finite_difference": -2.7755575615265403e-11,
+      "scaled_error": 1.2211492925759356e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 1.2804889580336082e-11,
+      "finite_difference": 1.665334536913501e-11,
+      "scaled_error": 3.848455788798928e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -2.2359402015527448e-07,
+      "finite_difference": -2.235988920092454e-07,
+      "scaled_error": 4.871853970928895e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 1.0864809855028706e-07,
+      "finite_difference": 1.0864641296905144e-07,
+      "scaled_error": 1.6855812356208703e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.000805598973126272,
+      "finite_difference": -0.0008055989714374341,
+      "scaled_error": 1.6888378716328756e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.0005585976228652918,
+      "finite_difference": 0.0005585976278673363,
+      "scaled_error": 5.002044568477859e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.8914040477595512,
+      "finite_difference": -0.8914040488194884,
+      "scaled_error": 1.0599372490815995e-09
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.43624493610009396,
+      "finite_difference": 0.43624493619581756,
+      "scaled_error": 9.572359571663469e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "temperature",
+      "runtime_derivative": -64.5836726667861,
+      "finite_difference": -64.5836726977933,
+      "scaled_error": 4.801090216821609e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "density",
+      "runtime_derivative": 31.37563595673143,
+      "finite_difference": 31.375635944996812,
+      "scaled_error": 3.740041110234182e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -4.9373507659580235e-12,
+      "finite_difference": -5.5511151231156845e-12,
+      "scaled_error": 6.13764357157661e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 2.4583399044693087e-12,
+      "finite_difference": 0.0,
+      "scaled_error": 2.4583399044693087e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -5.5835681777189104e-08,
+      "finite_difference": -5.583866562591788e-08,
+      "scaled_error": 2.9838487287746805e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 2.500956083165436e-08,
+      "finite_difference": 2.5007773003754078e-08,
+      "scaled_error": 1.787827900283391e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.00038322443988162043,
+      "finite_difference": -0.0003832244347554071,
+      "scaled_error": 5.126213310172739e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.0001879604770054985,
+      "finite_difference": 0.00018796048019005505,
+      "scaled_error": 3.1845565409954063e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.17075687126427255,
+      "finite_difference": -0.17075687152694194,
+      "scaled_error": 2.6266938624175395e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.08364409114862122,
+      "finite_difference": 0.0836440911745201,
+      "scaled_error": 2.5898880262609225e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -32.33323168260024,
+      "finite_difference": -32.33323169764546,
+      "scaled_error": 4.6531744085424247e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 15.592755353709135,
+      "finite_difference": 15.592755358273534,
+      "scaled_error": 2.9272559800719067e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -1.596785266563493e-12,
+      "finite_difference": 0.0,
+      "scaled_error": 1.596785266563493e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 7.7966514043382e-13,
+      "finite_difference": 0.0,
+      "scaled_error": 7.7966514043382e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -1.5243746377668333e-08,
+      "finite_difference": -1.5248913125766878e-08,
+      "scaled_error": 5.1667480985451316e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 7.47671451882086e-09,
+      "finite_difference": 7.477352013278659e-09,
+      "scaled_error": 6.374944577986363e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.0001696879741698615,
+      "finite_difference": -0.0001696879719107814,
+      "scaled_error": 2.259080102888847e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 5.548809600794015e-05,
+      "finite_difference": 5.548809814505731e-05,
+      "scaled_error": 2.1371171569613615e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.052606926048395064,
+      "finite_difference": -0.052606926026921984,
+      "scaled_error": 2.1473080258349597e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.024252693359511544,
+      "finite_difference": 0.02425269336626262,
+      "scaled_error": 6.7510753931632195e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -17.301974438632072,
+      "finite_difference": -17.301974424599464,
+      "scaled_error": 8.110408447475819e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 8.335099920562167,
+      "finite_difference": 8.335099921286115,
+      "scaled_error": 8.685545556307473e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -4.696192011358384e-13,
+      "finite_difference": 0.0,
+      "scaled_error": 4.696192011358384e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 2.330267888449999e-13,
+      "finite_difference": 0.0,
+      "scaled_error": 2.330267888449999e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -4.637291490629163e-09,
+      "finite_difference": -4.6351811169326035e-09,
+      "scaled_error": 2.110373696559212e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 2.290808358153227e-09,
+      "finite_difference": 2.2926105404742743e-09,
+      "scaled_error": 1.8021823210472157e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -3.423801161906523e-05,
+      "finite_difference": -3.423800992263291e-05,
+      "scaled_error": 1.696432314827849e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 1.6565126168844535e-05,
+      "finite_difference": 1.6565124792700114e-05,
+      "scaled_error": 1.3761444207208064e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.014710811480621247,
+      "finite_difference": -0.01471081150165431,
+      "scaled_error": 2.1033064179221128e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.006988627821043699,
+      "finite_difference": 0.006988627821368983,
+      "scaled_error": 3.25284070512577e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -7.619393691752632,
+      "finite_difference": -7.619393696889353,
+      "scaled_error": 6.741640443985799e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 3.701627307823483,
+      "finite_difference": 3.7016273082279834,
+      "scaled_error": 1.0927638021516772e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -1.780954214582646e-13,
+      "finite_difference": 0.0,
+      "scaled_error": 1.780954214582646e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 8.867637637377101e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 8.867637637377101e-14
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -1.7831967932724177e-09,
+      "finite_difference": -1.7819079529258835e-09,
+      "scaled_error": 1.2888403465341914e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 8.7871548934351e-10,
+      "finite_difference": 8.826273037860079e-10,
+      "scaled_error": 3.911814442497906e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -1.2263106998229983e-05,
+      "finite_difference": -1.226310835098703e-05,
+      "scaled_error": 1.3527570465302107e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 6.5924207066271094e-06,
+      "finite_difference": 6.59241833630034e-06,
+      "scaled_error": 2.370326769132497e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.005084973770893745,
+      "finite_difference": -0.0050849737803369995,
+      "scaled_error": 9.443254338215024e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.0027487740581351107,
+      "finite_difference": 0.002748774056364044,
+      "scaled_error": 1.7710668001602592e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -3.680989415389136,
+      "finite_difference": -3.6809894183420506,
+      "scaled_error": 8.022068161495445e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 1.7951261773575402,
+      "finite_difference": 1.7951261775839276,
+      "scaled_error": 1.2611222327159828e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -5.939294009573107e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 5.939294009573107e-14
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 3.062071761357893e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 3.062071761357893e-14
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -6.244140272934651e-10,
+      "finite_difference": -6.272760087180505e-10,
+      "scaled_error": 2.861981424585401e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 3.0502713836716383e-10,
+      "finite_difference": 3.0531133167756776e-10,
+      "scaled_error": 2.8419331040392727e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -5.271521915869563e-06,
+      "finite_difference": -5.2715242511467665e-06,
+      "scaled_error": 2.335277203919714e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 2.608705651942078e-06,
+      "finite_difference": 2.608706064933346e-06,
+      "scaled_error": 4.129912680590731e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.002153996068719752,
+      "finite_difference": -0.0021539960702674638,
+      "scaled_error": 1.5477116116491274e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.0011355638687604189,
+      "finite_difference": 0.0011355638694394033,
+      "scaled_error": 6.789844294446956e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -1.4946892957779427,
+      "finite_difference": -1.4946892970130186,
+      "scaled_error": 8.263094021364898e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 0.7295046815965005,
+      "finite_difference": 0.7295046814431715,
+      "scaled_error": 1.5332901615039418e-10
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -3.73341231465618e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 3.73341231465618e-14
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 1.7598039564999587e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 1.7598039564999587e-14
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -3.381589976359002e-10,
+      "finite_difference": -3.386180224531578e-10,
+      "scaled_error": 4.590248172575694e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 1.6667043231367373e-10,
+      "finite_difference": 1.6653345366533912e-10,
+      "scaled_error": 1.369786483346121e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.9205472203094957e-06,
+      "finite_difference": -2.9205481789596433e-06,
+      "scaled_error": 9.586501476372105e-13
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 1.4667266382402312e-06,
+      "finite_difference": 1.466730026396851e-06,
+      "scaled_error": 3.38815661978805e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -0.0014374355891473877,
+      "finite_difference": -0.0014374355996644862,
+      "scaled_error": 1.051709847682547e-11
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.0006856085878314781,
+      "finite_difference": 0.0006856085867356373,
+      "scaled_error": 1.0958408659667018e-12
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -0.8621130895800266,
+      "finite_difference": -0.8621130954900024,
+      "scaled_error": 5.9099757310221435e-09
+    },
+    {
+      "table": "factor.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 0.43178883125266104,
+      "finite_difference": 0.43178883095545956,
+      "scaled_error": 2.9720148564393867e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.5680464586209697,
+      "finite_difference": -0.5680464556512277,
+      "scaled_error": 2.969742007863374e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.039942451764533864,
+      "finite_difference": 0.03994245176275335,
+      "scaled_error": 1.7805132368486909e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -4.130229882780392,
+      "finite_difference": -4.130229887699954,
+      "scaled_error": 1.1911110686047848e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.8433477811282302,
+      "finite_difference": 0.8433477810876332,
+      "scaled_error": 4.0596970229955787e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -4.367580953861796,
+      "finite_difference": -4.3675809509924335,
+      "scaled_error": 6.569683666246512e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.6137524712071944,
+      "finite_difference": 0.6137524709792785,
+      "scaled_error": 2.2791590836845899e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -6.995362505155202,
+      "finite_difference": -6.995362497264067,
+      "scaled_error": 1.128052313350187e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 2.479547596075654,
+      "finite_difference": 2.4795475963124147,
+      "scaled_error": 9.548549643215302e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "temperature",
+      "runtime_derivative": -99.7338685970537,
+      "finite_difference": -99.73386847441644,
+      "scaled_error": 1.229645075158697e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "density",
+      "runtime_derivative": 47.47055032684855,
+      "finite_difference": 47.47055027749524,
+      "scaled_error": 1.039661651943825e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": 0.0,
+      "finite_difference": -1.1657341758564144e-10,
+      "scaled_error": 1.1657341758564144e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.002679504272530661,
+      "finite_difference": 0.0026795042795679787,
+      "scaled_error": 7.0373177771254625e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.7323093730323461,
+      "finite_difference": -0.7323093758782039,
+      "scaled_error": 2.845857771660576e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.21186087107304882,
+      "finite_difference": 0.21186087105773407,
+      "scaled_error": 1.5314749468586797e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.3250315216079227,
+      "finite_difference": -2.3250315240197494,
+      "scaled_error": 1.0373307688123718e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.42237766954595873,
+      "finite_difference": 0.4223776696621328,
+      "scaled_error": 1.1617407036368377e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.517620262657477,
+      "finite_difference": -3.5176202606734814,
+      "scaled_error": 5.64016433356594e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.7200309727497101,
+      "finite_difference": 0.7200309728894182,
+      "scaled_error": 1.3970813395047799e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "temperature",
+      "runtime_derivative": -66.75897000015067,
+      "finite_difference": -66.75897003063369,
+      "scaled_error": 4.5661313100794907e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "density",
+      "runtime_derivative": 31.74136772243776,
+      "finite_difference": 31.741367710225173,
+      "scaled_error": 3.8475305729700865e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.005536847348664784,
+      "finite_difference": -0.005536847341724992,
+      "scaled_error": 6.939791623306046e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.00020845108154495437,
+      "finite_difference": 0.00020845107862044185,
+      "scaled_error": 2.9245125201735056e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.541063365150513,
+      "finite_difference": -0.541063361980676,
+      "scaled_error": 3.169837059502356e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.07063360853690731,
+      "finite_difference": 0.07063360852321843,
+      "scaled_error": 1.3688883360174486e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.9416421625380664,
+      "finite_difference": -2.9416421612471484,
+      "scaled_error": 4.388426490385992e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.6435461704030305,
+      "finite_difference": 0.6435461704867862,
+      "scaled_error": 8.375566906693166e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.1458815402847393,
+      "finite_difference": -3.145881538046957,
+      "scaled_error": 7.113371483218323e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.6042833621022634,
+      "finite_difference": 0.6042833620156784,
+      "scaled_error": 8.658496142288641e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -34.92778794776168,
+      "finite_difference": -34.927787963390244,
+      "scaled_error": 4.474536184515467e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 16.096520283047855,
+      "finite_difference": 16.096520286978944,
+      "scaled_error": 2.4421976139239176e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.00874227727185374,
+      "finite_difference": -0.008742277257667297,
+      "scaled_error": 1.4186443686448058e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": -9.34920418823157e-06,
+      "finite_difference": -9.349204743713813e-06,
+      "scaled_error": 5.554822433869984e-13
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.040182552207779706,
+      "finite_difference": -0.04018255220228362,
+      "scaled_error": 5.496089694467798e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.005449812256195669,
+      "finite_difference": 0.005449812251479002,
+      "scaled_error": 4.716667161008825e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -3.5564854816115963,
+      "finite_difference": -3.5564854881764414,
+      "scaled_error": 1.8458799097569657e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.5963826736537777,
+      "finite_difference": 0.5963826737787059,
+      "scaled_error": 1.2492817891285313e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.061198368775875,
+      "finite_difference": -3.0611983699246887,
+      "scaled_error": 3.7528242016546616e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.5875119845831759,
+      "finite_difference": 0.5875119845288879,
+      "scaled_error": 5.428801852502829e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -19.941446270642217,
+      "finite_difference": -19.941446253302075,
+      "scaled_error": 8.695528665058005e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 8.774889645035795,
+      "finite_difference": 8.774889647344963,
+      "scaled_error": 2.631563541827204e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.01976305704661147,
+      "finite_difference": -0.01976305684103785,
+      "scaled_error": 2.055736171568956e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 2.3322951729124006e-13,
+      "finite_difference": 0.0,
+      "scaled_error": 2.3322951729124006e-13
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.018992858619203152,
+      "finite_difference": -0.018992858474842222,
+      "scaled_error": 1.4436092946046308e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.0005572051063628848,
+      "finite_difference": 0.00055720510983015,
+      "scaled_error": 3.4672652119219216e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.4761505653452565,
+      "finite_difference": -2.4761505619363966,
+      "scaled_error": 1.376677132950703e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.4461240252400403,
+      "finite_difference": 0.446124025232919,
+      "scaled_error": 7.121303546853142e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.155631231202709,
+      "finite_difference": -3.1556312277358773,
+      "scaled_error": 1.098617505213209e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.5413487164034868,
+      "finite_difference": 0.5413487163985486,
+      "scaled_error": 4.938160991230234e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -10.112451344387148,
+      "finite_difference": -10.112451349453266,
+      "scaled_error": 5.00978251123559e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 4.063429571132491,
+      "finite_difference": 4.063429571621313,
+      "scaled_error": 1.2029796686330133e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.01915730247052905,
+      "finite_difference": -0.01915730246659919,
+      "scaled_error": 3.9298599097126186e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 8.908971353757271e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 8.908971353757271e-14
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.02110852898541815,
+      "finite_difference": -0.021108528969193685,
+      "scaled_error": 1.622446621496465e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.0004198066223411561,
+      "finite_difference": 0.00041980662834895094,
+      "scaled_error": 6.007794847544268e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.34260489819075907,
+      "finite_difference": -0.3426049007826392,
+      "scaled_error": 2.5918801549451587e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.1021557018893587,
+      "finite_difference": 0.10215570188654154,
+      "scaled_error": 2.817163169410719e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -2.5807092845875297,
+      "finite_difference": -2.5807092846774626,
+      "scaled_error": 3.484815221532629e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.469488508899723,
+      "finite_difference": 0.46948850886963095,
+      "scaled_error": 3.0092039970952555e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -5.9247152193391495,
+      "finite_difference": -5.924715222382914,
+      "scaled_error": 5.137401946636041e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 1.9922039029503176,
+      "finite_difference": 1.9922039032449488,
+      "scaled_error": 1.4789209469960716e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.030789229063300432,
+      "finite_difference": -0.03078922935495498,
+      "scaled_error": 2.9165454773494304e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 3.06773594096517e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 3.06773594096517e-14
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.03030026998032637,
+      "finite_difference": -0.030300270320582353,
+      "scaled_error": 3.4025598311115957e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 9.397101039819828e-05,
+      "finite_difference": 9.397100320107653e-05,
+      "scaled_error": 7.197121750564944e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.20753041960452534,
+      "finite_difference": -0.20753041978793793,
+      "scaled_error": 1.8341259067078397e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.03530037462922641,
+      "finite_difference": 0.03530037462340374,
+      "scaled_error": 5.822668736055192e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -1.7457049268810523,
+      "finite_difference": -1.745704926593705,
+      "scaled_error": 1.6460242087593495e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.30405971921579583,
+      "finite_difference": 0.30405971924371555,
+      "scaled_error": 2.7919722089819743e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -3.9813628779569914,
+      "finite_difference": -3.98136287745876,
+      "scaled_error": 1.2514087495159863e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 1.0770571564740308,
+      "finite_difference": 1.0770571550078323,
+      "scaled_error": 1.3613005467113071e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.04485426595650697,
+      "finite_difference": -0.044854265918159435,
+      "scaled_error": 3.834753348197495e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 1.808595608764829e-14,
+      "finite_difference": 0.0,
+      "scaled_error": 1.808595608764829e-14
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.04485426629462312,
+      "finite_difference": -0.04485426626232857,
+      "scaled_error": 3.229454897946127e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 1.6667031974797638e-10,
+      "finite_difference": 1.6653345369377346e-10,
+      "scaled_error": 1.368660542029218e-13
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.09758266798385196,
+      "finite_difference": -0.09758266883985732,
+      "scaled_error": 8.560053638140275e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.010607719035149558,
+      "finite_difference": 0.010607719042043938,
+      "scaled_error": 6.8943791647901875e-12
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -1.4279655935436084,
+      "finite_difference": -1.427965594957836,
+      "scaled_error": 9.90379340294154e-10
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.20498853371936998,
+      "finite_difference": 0.20498853376682555,
+      "scaled_error": 4.7455567253607e-11
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -3.1361664392399553,
+      "finite_difference": -3.136166446093824,
+      "scaled_error": 2.1854288353623595e-09
+    },
+    {
+      "table": "normalized_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 0.643861040397676,
+      "finite_difference": 0.6438610421044544,
+      "scaled_error": 1.7067783852908747e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.5688265259161435,
+      "finite_difference": -0.5688265229453204,
+      "scaled_error": 2.9708230320224516e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.03995561895312003,
+      "finite_difference": 0.039955618952314254,
+      "scaled_error": 8.057790545912269e-13
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -4.129552748951783,
+      "finite_difference": -4.129552753884269,
+      "scaled_error": 1.1944359869642684e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.8433050889786781,
+      "finite_difference": 0.8433050889489201,
+      "scaled_error": 2.9757973862842846e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -4.367494880437367,
+      "finite_difference": -4.3674948775329625,
+      "scaled_error": 6.650047215257451e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.6136909168798004,
+      "finite_difference": 0.6136909166176707,
+      "scaled_error": 2.6212965131833244e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -6.995453004396502,
+      "finite_difference": -6.995452996338968,
+      "scaled_error": 1.1518245051967161e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 2.4795102876165696,
+      "finite_difference": 2.479510287889397,
+      "scaled_error": 1.1003283175374567e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "temperature",
+      "runtime_derivative": -99.73383367335316,
+      "finite_difference": -99.73383355017516,
+      "scaled_error": 1.2350673090848057e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.027386127875258306,
+      "density_atomic_g_cm3": 18301.928532261292,
+      "axis": "density",
+      "runtime_derivative": 47.47063663314019,
+      "finite_difference": 47.47063658321337,
+      "scaled_error": 1.051741071455957e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": 0.0,
+      "finite_difference": -1.0547118733938986e-10,
+      "scaled_error": 1.0547118733938986e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.002680214428032387,
+      "finite_difference": 0.00268021442262345,
+      "scaled_error": 5.4089371870347236e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.73269771692215,
+      "finite_difference": -0.732697719751929,
+      "scaled_error": 2.829778966706442e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.21196904443906903,
+      "finite_difference": 0.2119690444224442,
+      "scaled_error": 1.662481263764448e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.3253370772097917,
+      "finite_difference": -2.3253370796672,
+      "scaled_error": 1.0567966770926516e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.42236029842365574,
+      "finite_difference": 0.42236029853537355,
+      "scaled_error": 1.1171780167629208e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.5176418984765765,
+      "finite_difference": -3.5176418965221496,
+      "scaled_error": 5.556071081123789e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.7200363550525969,
+      "finite_difference": 0.7200363552506416,
+      "scaled_error": 1.9804469175710437e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "temperature",
+      "runtime_derivative": -66.75873940861035,
+      "finite_difference": -66.7587394389102,
+      "scaled_error": 4.538708289871383e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.07483314773547883,
+      "density_atomic_g_cm3": 68785.9944320063,
+      "axis": "density",
+      "runtime_derivative": 31.740854940344335,
+      "finite_difference": 31.74085492823053,
+      "scaled_error": 3.81647094664743e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.00563342690258333,
+      "finite_difference": -0.005633426891638037,
+      "scaled_error": 1.0945292415465158e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 0.0001872134554831544,
+      "finite_difference": 0.00018721345584893354,
+      "scaled_error": 3.6577913007512786e-13
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.5411603922445596,
+      "finite_difference": -0.5411603890781436,
+      "scaled_error": 3.1664160182742762e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.07061772358538744,
+      "finite_difference": 0.07061772357985774,
+      "scaled_error": 5.529701696538325e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.941747261444918,
+      "finite_difference": -2.941747260154503,
+      "scaled_error": 4.3865593178907444e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.6435603338666996,
+      "finite_difference": 0.6435603339682849,
+      "scaled_error": 1.0158529573089936e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.1458882145415092,
+      "finite_difference": -3.1458882123081007,
+      "scaled_error": 7.099453053903665e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.6042584352403867,
+      "finite_difference": 0.6042584352217162,
+      "scaled_error": 1.8670509582818795e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -34.92789625077744,
+      "finite_difference": -34.92789626626802,
+      "scaled_error": 4.435017985847113e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.1620185174601965,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 16.096351693956986,
+      "finite_difference": 16.09635169739221,
+      "scaled_error": 2.1341617959835174e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.008624284847496534,
+      "finite_difference": -0.008624284841829422,
+      "scaled_error": 5.6671126125174e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 2.3577196160353982e-06,
+      "finite_difference": 2.3577195751300906e-06,
+      "scaled_error": 4.0905307688575724e-14
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.04063366838647796,
+      "finite_difference": -0.040633668363376785,
+      "scaled_error": 2.3101173751705062e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.005500318493572053,
+      "finite_difference": 0.005500318500661904,
+      "scaled_error": 7.089851275510206e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -3.556429066680996,
+      "finite_difference": -3.556429073259259,
+      "scaled_error": 1.8496821198838402e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.5963893669745687,
+      "finite_difference": 0.5963893670968279,
+      "scaled_error": 1.2225920276165425e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.0611634045187026,
+      "finite_difference": -3.0611634056265653,
+      "scaled_error": 3.61909033813255e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.5875073799188562,
+      "finite_difference": 0.5875073798566888,
+      "scaled_error": 6.216738235309549e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -19.941333280945837,
+      "finite_difference": -19.941333263595595,
+      "scaled_error": 8.700642974798241e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.2872281323269014,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 8.774982632964447,
+      "finite_difference": 8.774982635451067,
+      "scaled_error": 2.833761376450568e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.020113886822720656,
+      "finite_difference": -0.02011388660072555,
+      "scaled_error": 2.2199510632536779e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 3.497762522743933e-06,
+      "finite_difference": 3.4977631901966784e-06,
+      "scaled_error": 6.674527454473731e-13
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.01949910330492779,
+      "finite_difference": -0.019499103143250096,
+      "scaled_error": 1.616776955370991e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.0005844884375540275,
+      "finite_difference": 0.0005844884409800244,
+      "scaled_error": 3.425996899369954e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -2.4759550894511606,
+      "finite_difference": -2.4759550860509183,
+      "scaled_error": 1.373305325457399e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.4460931770925822,
+      "finite_difference": 0.4460931770755571,
+      "scaled_error": 1.7025103549173082e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -3.1559626177055775,
+      "finite_difference": -3.1559626142318993,
+      "scaled_error": 1.1006715397885388e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.5413802161853382,
+      "finite_difference": 0.5413802161569059,
+      "scaled_error": 2.8432256549137946e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -10.112334582024397,
+      "finite_difference": -10.112334587031313,
+      "scaled_error": 4.951295596269946e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.5244044240850758,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 4.064107070730497,
+      "finite_difference": 4.064107071188872,
+      "scaled_error": 1.1278607170613526e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.018849476852362705,
+      "finite_difference": -0.018849476857152325,
+      "scaled_error": 4.789620089429292e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": -6.975561348115625e-08,
+      "finite_difference": -6.975531263719859e-08,
+      "scaled_error": 3.0084395766477755e-13
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.021001280669631812,
+      "finite_difference": -0.021001280658961008,
+      "scaled_error": 1.0670804517776133e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 0.0003259448919752032,
+      "finite_difference": 0.0003259448988490732,
+      "scaled_error": 6.873869962814583e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.3427500613818441,
+      "finite_difference": -0.3427500639696656,
+      "scaled_error": 2.5878215126340365e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.1021612899262113,
+      "finite_difference": 0.10216128993878469,
+      "scaled_error": 1.257338677618236e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -2.580355483015366,
+      "finite_difference": -2.580355483108865,
+      "scaled_error": 3.6234924584264084e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.4694317562100303,
+      "finite_difference": 0.46943175618374683,
+      "scaled_error": 2.6283475396127187e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -5.924708384909568,
+      "finite_difference": -5.9247083879609965,
+      "scaled_error": 5.150343685197249e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 0.8485281374238571,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 1.9926485987459583,
+      "finite_difference": 1.9926485989474327,
+      "scaled_error": 1.0110884218682625e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.030387065205749082,
+      "finite_difference": -0.030387065530490528,
+      "scaled_error": 3.247414455398445e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": 4.9590220049835336e-11,
+      "finite_difference": 5.551115123125782e-11,
+      "scaled_error": 5.920931181422485e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.030500196731097644,
+      "finite_difference": -0.030500197056859687,
+      "scaled_error": 3.2576204234135986e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 1.214378535737047e-05,
+      "finite_difference": 1.2143791527918777e-05,
+      "scaled_error": 6.170548308290702e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.20761751227878572,
+      "finite_difference": -0.20761751247100332,
+      "scaled_error": 1.922176029456324e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.03537710502534385,
+      "finite_difference": 0.035377105017664334,
+      "scaled_error": 7.679516744740766e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -1.7456377401955023,
+      "finite_difference": -1.7456377399104048,
+      "scaled_error": 1.6331996874141733e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.3040764648327262,
+      "finite_difference": 0.3040764648604144,
+      "scaled_error": 2.7688185078034167e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -3.9809449318838537,
+      "finite_difference": -3.9809449314143204,
+      "scaled_error": 1.1794518868318796e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.4361406616345072,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 1.0765676135313746,
+      "finite_difference": 1.0765676120905177,
+      "scaled_error": 1.3383803963322073e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "temperature",
+      "runtime_derivative": -0.04431539856424894,
+      "finite_difference": -0.04431539856186716,
+      "scaled_error": 2.381775332516156e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014372e-09,
+      "axis": "density",
+      "runtime_derivative": -3.9083772007487085e-11,
+      "finite_difference": -3.885780586188048e-11,
+      "scaled_error": 2.2596614560660617e-13
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "temperature",
+      "runtime_derivative": -0.044296344650963396,
+      "finite_difference": -0.04429634464786502,
+      "scaled_error": 3.0983757226543673e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 1.2589281155014373e-05,
+      "axis": "density",
+      "runtime_derivative": 4.329258534043109e-07,
+      "finite_difference": 4.3293146845257974e-07,
+      "scaled_error": 5.6150482688473605e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "temperature",
+      "runtime_derivative": -0.09753466352501267,
+      "finite_difference": -0.09753466437834034,
+      "scaled_error": 8.533276724120853e-10
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 0.1258928115501437,
+      "axis": "density",
+      "runtime_derivative": 0.010584466073283557,
+      "finite_difference": 0.01058446607582475,
+      "scaled_error": 2.5411929505114728e-12
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "temperature",
+      "runtime_derivative": -1.4277700948647594,
+      "finite_difference": -1.427770096298908,
+      "scaled_error": 1.0044674428958635e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 125.89281155014372,
+      "axis": "density",
+      "runtime_derivative": 0.20500166740051404,
+      "finite_difference": 0.20500166745263113,
+      "scaled_error": 5.211708842267626e-11
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "temperature",
+      "runtime_derivative": -3.1360549778984703,
+      "finite_difference": -3.1360549847758707,
+      "scaled_error": 2.193010154578523e-09
+    },
+    {
+      "table": "group_transport.dat",
+      "temperature_keV": 1.9364916731037085,
+      "density_atomic_g_cm3": 91727.50269139567,
+      "axis": "density",
+      "runtime_derivative": 0.6439102012008665,
+      "finite_difference": 0.6439102028910071,
+      "scaled_error": 1.690140583043842e-09
+    }
+  ],
+  "maximum_scaled_derivative_error": 5.9099757310221435e-09,
+  "excluded_queries_rejected": 2,
+  "runtime_numerical_checks_passed": true,
+  "source_uncut_recovery_check_passed": false,
+  "spectral_comparisons": [
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 10000.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 13.70977160201307,
+      "runtime_opacity": 13.712434447696527,
+      "relative_error": 0.00019422976259253488
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 20000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 20.10118547515985,
+      "runtime_opacity": 20.107829865217077,
+      "relative_error": 0.0003305471742172106
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 50000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 39.082430893250006,
+      "runtime_opacity": 39.10998542512483,
+      "relative_error": 0.0007050362847205172
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 10000.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 7.816429212621296,
+      "runtime_opacity": 7.817416267733629,
+      "relative_error": 0.00012627954344401893
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 20000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.155910936220945,
+      "runtime_opacity": 11.158568413905162,
+      "relative_error": 0.00023821252243849678
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 50000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 19.517836864797147,
+      "runtime_opacity": 19.52645969305146,
+      "relative_error": 0.0004417922085344639
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 14142.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 16.66852086002353,
+      "runtime_opacity": 16.672282248848738,
+      "relative_error": 0.000225658224673575
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 31623.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 27.159748120590095,
+      "runtime_opacity": 27.172834597340604,
+      "relative_error": 0.00048183350936858993
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 14142.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.254395096893177,
+      "runtime_opacity": 9.25608786835783,
+      "relative_error": 0.00018291540904935566
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 31623.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 14.47643085403021,
+      "runtime_opacity": 14.481730905039697,
+      "relative_error": 0.0003661158653627261
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 10000.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 10.160686611360152,
+      "runtime_opacity": 10.162201655780292,
+      "relative_error": 0.00014910846856008853
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 20000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 14.654931572481097,
+      "runtime_opacity": 14.658695843188049,
+      "relative_error": 0.0002568603400388003
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 50000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 26.80079400191923,
+      "runtime_opacity": 26.818493247506844,
+      "relative_error": 0.0006604000458474424
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 14142.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.25989880142204,
+      "runtime_opacity": 12.26212898630872,
+      "relative_error": 0.00018190891481273397
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 31623.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 19.343750153205708,
+      "runtime_opacity": 19.35217294703975,
+      "relative_error": 0.00043542714144528816
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 14142.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 7.223359310348121,
+      "runtime_opacity": 7.22447998148763,
+      "relative_error": 0.00015514542352956795
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 31623.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 11.055352134159012,
+      "runtime_opacity": 11.058767251050403,
+      "relative_error": 0.0003089107293867688
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 11892.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.10303471452273,
+      "runtime_opacity": 11.105020878572564,
+      "relative_error": 0.00017888479149186232
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 16818.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 13.445090462570196,
+      "runtime_opacity": 13.448957184083694,
+      "relative_error": 0.0002875935661617035
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 10000.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 19.466415259588572,
+      "runtime_opacity": 19.470623425479122,
+      "relative_error": 0.00021617569719101226
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 20000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 29.22055991911504,
+      "runtime_opacity": 29.2277968417016,
+      "relative_error": 0.00024766543168897037
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 10000.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 6.13913264152089,
+      "runtime_opacity": 6.139745367781161,
+      "relative_error": 9.980664957898178e-05
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 20000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 8.748865255289651,
+      "runtime_opacity": 8.749018077239766,
+      "relative_error": 1.746763101917459e-05
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 14142.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 23.45345368188897,
+      "runtime_opacity": 23.460868097140903,
+      "relative_error": 0.00031613319524281813
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 31623.0,
+      "on_group_table_coordinate": true,
+      "reference_opacity": 40.48819631035827,
+      "runtime_opacity": 40.51301578154795,
+      "relative_error": 0.0006130051089316968
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 40000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 49.32510777930141,
+      "runtime_opacity": 49.36192650988934,
+      "relative_error": 0.0007464500787848216
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 50000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 62.140706047791326,
+      "runtime_opacity": 62.194772296948415,
+      "relative_error": 0.0008700617130985577
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 40000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.75065272891079,
+      "runtime_opacity": 12.755584472095881,
+      "relative_error": 0.00038678358590304995
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 50000.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 14.66029998445954,
+      "runtime_opacity": 14.667161464291864,
+      "relative_error": 0.00046803133903106087
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 25149.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 23.316189778690298,
+      "runtime_opacity": 23.325799892271736,
+      "relative_error": 0.00041216483793671266
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 39764.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 32.2728726428794,
+      "runtime_opacity": 32.293164871781954,
+      "relative_error": 0.0006287704576874997
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 25149.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 16.75052660790032,
+      "runtime_opacity": 16.75678142992742,
+      "relative_error": 0.00037341047081751455
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 39764.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 22.63233775066885,
+      "runtime_opacity": 22.64386362615531,
+      "relative_error": 0.0005092657954046675
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 25149.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.562334589529678,
+      "runtime_opacity": 12.565973850342857,
+      "relative_error": 0.0002896962174698814
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 39764.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 16.62247126534345,
+      "runtime_opacity": 16.62974741894289,
+      "relative_error": 0.00043772995502844303
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 11892.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 15.14231575470593,
+      "runtime_opacity": 15.145713944408083,
+      "relative_error": 0.0002244167772751382
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 16818.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 18.18653368558638,
+      "runtime_opacity": 18.19137389082585,
+      "relative_error": 0.0002661422634544497
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 11892.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 8.46466721079966,
+      "runtime_opacity": 8.465888065196868,
+      "relative_error": 0.00014422946192738095
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 16818.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 10.22359497002643,
+      "runtime_opacity": 10.22578191759119,
+      "relative_error": 0.00021391179630780854
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 11892.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 21.454265532338404,
+      "runtime_opacity": 21.459228564522892,
+      "relative_error": 0.000231330789534967
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 16818.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 25.983536595414282,
+      "runtime_opacity": 25.992700715821595,
+      "relative_error": 0.00035268949527567095
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 11892.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 6.661414829970154,
+      "runtime_opacity": 6.662259531568516,
+      "relative_error": 0.00012680513373264368
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 16818.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 7.908235806919676,
+      "runtime_opacity": 7.909646031891845,
+      "relative_error": 0.00017832358652425384
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 25149.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 33.95320888158623,
+      "runtime_opacity": 33.97048508351641,
+      "relative_error": 0.0005088238343078366
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 39764.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 49.054631905795944,
+      "runtime_opacity": 49.09092552600653,
+      "relative_error": 0.0007398612281972472
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 25149.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.744719075950066,
+      "runtime_opacity": 9.747117133562583,
+      "relative_error": 0.00024608791631930416
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 39764.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.70762214722739,
+      "runtime_opacity": 12.712513768720752,
+      "relative_error": 0.0003849360200272045
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 10905.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 14.388375752441048,
+      "runtime_opacity": 14.391365079430495,
+      "relative_error": 0.00020775986399579338
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 12968.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 15.981610852589366,
+      "runtime_opacity": 15.97460581223851,
+      "relative_error": -0.00043831879123257256
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 10905.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 10.608142412209073,
+      "runtime_opacity": 10.609765750158562,
+      "relative_error": 0.00015302754114809858
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 12968.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.651145429212221,
+      "runtime_opacity": 11.653718963808416,
+      "relative_error": 0.00022088253998986396
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 10905.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 8.124838900467724,
+      "runtime_opacity": 8.125879903881671,
+      "relative_error": 0.0001281260375374238
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 12968.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 8.839605599088722,
+      "runtime_opacity": 8.841097772579776,
+      "relative_error": 0.00016880543756458977
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 15422.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 17.3842993949576,
+      "runtime_opacity": 17.389252965191826,
+      "relative_error": 0.0002849450600039827
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 18340.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 19.087010211311483,
+      "runtime_opacity": 19.093025574072747,
+      "relative_error": 0.00031515479347832276
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 15422.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.934012511006353,
+      "runtime_opacity": 12.909995587239779,
+      "relative_error": -0.0018568811299769505
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 18340.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 14.015972838651251,
+      "runtime_opacity": 14.019663516580767,
+      "relative_error": 0.00026331942648583073
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 15422.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.713752684918727,
+      "runtime_opacity": 9.715583984754765,
+      "relative_error": 0.00018852650416767425
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 18340.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 10.72328492724764,
+      "runtime_opacity": 10.732615682101885,
+      "relative_error": 0.0008701395997168238
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 22427.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 21.645464372122017,
+      "runtime_opacity": 21.654030906080354,
+      "relative_error": 0.000395765773885115
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 28201.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 25.07944259159125,
+      "runtime_opacity": 25.09139984570243,
+      "relative_error": 0.00047677511441945875
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 22427.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 15.620884040273719,
+      "runtime_opacity": 15.625902360229071,
+      "relative_error": 0.0003212571031456779
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 28201.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 18.060948043037186,
+      "runtime_opacity": 18.067957272226906,
+      "relative_error": 0.00038808755625763247
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 22427.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.806560616448895,
+      "runtime_opacity": 11.809798078057707,
+      "relative_error": 0.00027420869751870747
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 28201.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 13.443858073488153,
+      "runtime_opacity": 13.448086073027202,
+      "relative_error": 0.0003144930209719732
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 35461.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 29.626799909452515,
+      "runtime_opacity": 29.64391425691278,
+      "relative_error": 0.0005776643954991112
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 44589.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 35.339506254650935,
+      "runtime_opacity": 35.363817011246034,
+      "relative_error": 0.0006879200976923627
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 35461.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 20.851866922258463,
+      "runtime_opacity": 20.861703641508747,
+      "relative_error": 0.00047174285578166497
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 44589.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 24.63662502431543,
+      "runtime_opacity": 24.649708291550894,
+      "relative_error": 0.0005310494932870835
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 35461.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 15.4870440188231,
+      "runtime_opacity": 15.493539799497185,
+      "relative_error": 0.0004194332156730596
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 44589.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 17.958539259979677,
+      "runtime_opacity": 17.966866547345994,
+      "relative_error": 0.00046369513944122254
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 12968.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 22.396248327060164,
+      "runtime_opacity": 22.403116117470454,
+      "relative_error": 0.0003066491454282172
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 15422.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 24.6426497088387,
+      "runtime_opacity": 24.650169453940247,
+      "relative_error": 0.00030515164523281513
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 12968.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 6.928648895260098,
+      "runtime_opacity": 6.929643719988426,
+      "relative_error": 0.00014358134513181575
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 15422.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 7.548559236201622,
+      "runtime_opacity": 7.549805040080612,
+      "relative_error": 0.00016503863055294943
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 28201.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 36.986207682015156,
+      "runtime_opacity": 37.00600956737887,
+      "relative_error": 0.0005353856641361343
+    },
+    {
+      "temperature_keV": 1.0,
+      "density_atomic_g_cm3": 35461.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 44.34590313815058,
+      "runtime_opacity": 44.376066250029496,
+      "relative_error": 0.0006801780941285696
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 28201.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 10.350511408387371,
+      "runtime_opacity": 10.353414802011335,
+      "relative_error": 0.0002805072628209171
+    },
+    {
+      "temperature_keV": 1.5,
+      "density_atomic_g_cm3": 35461.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.879433148204969,
+      "runtime_opacity": 11.88376788053029,
+      "relative_error": 0.000364893869197358
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 12418.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 15.550347301562661,
+      "runtime_opacity": 15.557329707003007,
+      "relative_error": 0.0004490192601449561
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 13542.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 16.339319161602713,
+      "runtime_opacity": 16.35351516591636,
+      "relative_error": 0.0008688247149861716
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 12418.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.36978499486653,
+      "runtime_opacity": 11.37191254825249,
+      "relative_error": 0.00018712344929316949
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 13542.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 11.947336951761512,
+      "runtime_opacity": 11.95011708226734,
+      "relative_error": 0.0002326987609919673
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 12418.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 8.647356518878373,
+      "runtime_opacity": 8.648696852920548,
+      "relative_error": 0.0001549992809071199
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 13542.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.041679948971808,
+      "runtime_opacity": 9.043258646628082,
+      "relative_error": 0.00017460224927057233
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 14768.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 17.016270907744886,
+      "runtime_opacity": 17.02087461730741,
+      "relative_error": 0.00027054750053534526
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 16105.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 17.773875899012396,
+      "runtime_opacity": 17.77884009660519,
+      "relative_error": 0.0002792974149814498
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 14768.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.589410487148168,
+      "runtime_opacity": 12.596868795757924,
+      "relative_error": 0.0005924271527542047
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 16105.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 13.182594953019079,
+      "runtime_opacity": 13.191972843655174,
+      "relative_error": 0.0007113842661112812
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 14768.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.478063908281202,
+      "runtime_opacity": 9.479838690770686,
+      "relative_error": 0.00018725158499233174
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 16105.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 9.96200224817124,
+      "runtime_opacity": 9.964029986917478,
+      "relative_error": 0.0002035473086356987
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 26631.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 24.16193470298134,
+      "runtime_opacity": 24.17197132112986,
+      "relative_error": 0.0004153896727185913
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 29863.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 26.07624469275081,
+      "runtime_opacity": 26.08922616351879,
+      "relative_error": 0.0004978274640745628
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 26631.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 17.386743466332796,
+      "runtime_opacity": 17.393393347382204,
+      "relative_error": 0.00038246846295764136
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 29863.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 18.676953927075438,
+      "runtime_opacity": 18.68510712287552,
+      "relative_error": 0.00043653776905583364
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 26631.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 12.985914874526852,
+      "runtime_opacity": 12.989666715301734,
+      "relative_error": 0.00028891616887483096
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 29863.0,
+      "on_group_table_coordinate": false,
+      "reference_opacity": 13.939519915756406,
+      "runtime_opacity": 13.944121639258944,
+      "relative_error": 0.00033012065912951805
+    }
+  ],
+  "maximum_spectral_relative_error": 0.0018568811299769505,
+  "spectral_relative_criterion": 0.005,
+  "sampled_spectral_comparisons_passed": true,
+  "density_compression": null,
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_groups512_family_x000_z020_dense_v1_specification.json": "14553f6d7f676d61570df447042df2ccc0512236855310a3a87a7f7df281c582",
+    "/private/tmp/ember-tops-core-reference-v1/receipt.json": "65bb33301a71ed678ca72c731fc39c54fdc87e2bbca278ebfb501f89fdb8579b",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_factors.py": "774abc67b490b34957c168740cf3187f34d2820fe3b26dd7ecb0ab54919f9d1e",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_groups.py": "a418fb2501b0d41a323152f27290e5d072c8ebb1e46ea9b60274c8cb7d5ca20d",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_plan.py": "fbcf8b1fe77668a955f9b8123112f0984a143cb1cb7ede285750f10a619d5486",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_group_plan.py": "e070dd4fd286a7cda2af6487d9c34eb13c12c81f4304d0526df82bfb2321447a",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_groups512_family_x000_z020_v3_specification.json": "577e854c8d4f869955e774912f41a96417a56ff97cce78803259d51bd091a2a4",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_groups512_size_controls_v1_specification.json": "1c458154ef60fea986968aeaa512942628ce9d7419783a430ebc2d6f987f8ba1",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r12/receipt.json": "3a9ccf0a0b09e621dce65e2df8bcc53ae2be3d142ca04d93c8cbd3bec3dc96b5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r12/request.json": "d1e72b8b9f105c38ee8ed7d71b599c4fcc39ab989583a5a59c1b2af1ed673786",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r12/source.txt": "f3a8c1f4d5284878a9c98308e5d4fc7297d1061f6342d5a9f79de4f4fabf3e62",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r12/recipe.json": "ee78135953d0e1357a91619109c800ac7886db043c28cab9e003547280bd8393",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r24/receipt.json": "1e28662529be9bcbd1cbf7cf5f0043e5fbf8d451c5c65e3880d434ed50e74195",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r24/request.json": "6ba6e289dbd14b0484131429f16a12bcba140db965328f3805dcee152711f216",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r24/source.txt": "01e44221ed68ae6fa5e149ff0f44765babbc1fac0dcfbce2d34516f69d949a98",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r24/recipe.json": "ec06074550db2c61aa892e2a4d2a05013d7b9bcdaf036dd4b174fddad6157d78",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r36/receipt.json": "14710bf6a7767f8f849111ceb8c3f15fd9113db8f2a47426ad8cdb8fd649e457",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r36/request.json": "69e689fa0614262749f160f4d0e0f95982fd8380ed323873a41239ceaa1c4e28",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r36/source.txt": "50f837884626dd09b8605d22f528cef7cdb088a5025d439f5bd45aabd1056158",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r36/recipe.json": "9e2e16decabca85beebc5719e8f2cf5d213c6df50a3e772660fcba97b73bc80a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r48/receipt.json": "a3fafdd3f6d79c9d1fedc7a1479b9e9a63e9d288dded312626e1ecdd01e13ddd",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r48/request.json": "324ab31ac1bc4634b2187df21733f655cd5945fcbf8026d308ab2dac7915019c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r48/source.txt": "b3f2c19c3041b3a51b41a37d5e37942fd06de02d6cf3ab3b32fdf9574a0662a1",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r48/recipe.json": "51a65d480d922d1c5d5083e31513fea3d4e599b1f554a277b460a9f7160fbf2b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r60/receipt.json": "5d0f02ee529d493fdb8f3ce7a9be84fad071a5e5f01689b36471e0da0071dbed",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r60/request.json": "49dad7589de9b14b36605c35662c13d267f3b22231622f940424965f8f41a000",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r60/source.txt": "2afe5370bb7ff92bc077ae2deb6ce4f3d4000f3e8081bddc72fff3ea8e992922",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t0-r60/recipe.json": "3fcc8e23e032a4d32f72b1a31320b9c2854bfe923424354f1fe0b2e132880a37",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r0/receipt.json": "996fb03c427b5e7b6cd5b9eff32105161499cc86503c02bdaa1e9b01a607e098",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r0/request.json": "c3ca5964a48d0241b287a43de7260736b3351e4bb836d2ad40869595404cf4cf",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r0/source.txt": "218903a51b29fbf176e1133c0d63c36b1a8d9cb9d7286458cc0cb111e80ab83a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r0/recipe.json": "281227eb2a52c74ec6effa47af190f9ca745b45f6af45e7084147fedfdf2c22b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r12/receipt.json": "592d39429003a58c86e53df3b6e7d8f99f0bacfc51eb6cbbd219e2246e2a355e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r12/request.json": "ff83e00a5a35a912472ace73dc35414008e34d3569dac0437deb721f6755ed94",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r12/source.txt": "ebee4e65b263354c003108d914982663e0fa5811da21fc75157544a1a0ee2b76",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r12/recipe.json": "d999b9be1a26c924bbd7c0060f03be6e143f3390d48d3a4538bb2511d6484713",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r24/receipt.json": "9c7c3a9cc491af70060219fe2b28dd42c6b2178741b0d46edeaadbc61578e92a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r24/request.json": "21a65829ad64b5810e28b489884349db39285b70fb14c811b0e4cd00aa485703",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r24/source.txt": "49fb5aa2af8e1681653e1e7d36ceac1d79b549a1e8578845516dd8c797ef6ac3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r24/recipe.json": "568c13fb6eb6a925968375fe708829acdaf9ebdb63bc8fbe905ce7dfce1cf653",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r36/receipt.json": "0fd5497ebc7ef8508dabdcef98d1734c0205a28fa848cead030471122c224113",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r36/request.json": "22f3a29c9c6c968b66c49c9730ad9115993efc565d76905ee2af097f1e54f605",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r36/source.txt": "3dfca6a515be14626d9568daf6627b5244f95315b59c3bbdeba87a0359f64dd3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r36/recipe.json": "8c380c17f68df9b04964216677105e20810201691c5ce71ede5400d09f1bd79a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r48/receipt.json": "4e5b0afd77c80b0048a86f2d1e43f8e93991f77e30ac068bbbae4a71868c3450",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r48/request.json": "05e3d6293d2e1ac9dbf8776e5833982b67ce389862e204f164e72f12d89c4691",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r48/source.txt": "86e43db8e42fdde207f8cf07528b95dba8f8f04e41bc23af8f3118ecc96f7546",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r48/recipe.json": "d0453100abfdb00b66445496f249b817660b98da8d37ea179331d5d8a30e32c4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r60/receipt.json": "3954f532aae324291f77a906292d25191803bea9fee56c392e3e06c51c7de3a2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r60/request.json": "b868cb28fe1a417b45cac358bcf30398ed7f9007277ea384d7ddaf29ec6d7f03",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r60/source.txt": "bd9e8dd2c0bfefec4d1e1e1110b5c3bb7bc57fb14192b1c69b11be5b362c49ce",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t6-r60/recipe.json": "3bfe7bdb05fcb3a2485216bab3cafa8206cbe552e83c6ac89a17405ba2c81920",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r0/receipt.json": "eda2b29e1eda7d389dd64330728e235d356acb3daa9c7e8505e23d7a8ce6c530",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r0/request.json": "82cfb8587c0c52bb5dcf03ce02f3a89f2315498cf2ab4a38f8883eb4cb666936",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r0/source.txt": "3c8173a6cb2c976fb8f7fb7b34e823e8c5b22cd66ff9f4a8f7b51d0f37449efa",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r0/recipe.json": "7204602889708da9144f36814a89d7967b0216c76fc50f425eff5aa682badfa2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r12/receipt.json": "bc7289f87585edde9e468dc0750d568d12c8f4a2affbd935bc456141fa8af3a3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r12/request.json": "015bfff83cd02f1ad8881d9a3a12ca5c8e417f4ad228ba0943fb45d5822f39ed",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r12/source.txt": "b23c5f36c104c21c78ef6df2f25b974a70d58b004f0911504f97a8b0b664a19e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r12/recipe.json": "8e7f5ede4f821157eded6e10b82455053e31a5ac84a692aab311b20ddb78acbb",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r24/receipt.json": "27b80a109b1d9f529d2a44514b24540fefdea86e5c8be450ed2a30b3e5e817b3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r24/request.json": "dd131b85a26684bebb3c3e3b649f3504342d89374068bd5e64a7d0ceb5d10f4e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r24/source.txt": "8fb7e3b5a0c9090bcce43252a1ff22a88450694668bab09cd003dcbb357e3150",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r24/recipe.json": "4080b3b20b469f76ba2abc1ceaf526a7f88eb74980cb857007dc63ff07827389",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r36/receipt.json": "6bda7d84cf3209842ec366f87b231e7dae6ce0e728aa210f8357862d50e0fdd6",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r36/request.json": "9a1a0b11f606d3206c89c1af3466ae34030ed4cf744898fde21a642e900be422",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r36/source.txt": "352ab61d33867d8fb75d0a79428b8cc6ee8f35757d23b47013a134578c4c53de",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r36/recipe.json": "9f4f860a6453cc57196e9439579a6d69f5433ec8c506b0456895618d70b2c938",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r48/receipt.json": "97f615eb8351a6331011caa7b84c9e4c1a3957d0b4bc9c2496add1d3bef59ec5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r48/request.json": "853c97dfb6f553194028f54daf758fe6e9ba20dcf81da241e317b6cd7ec401b2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r48/source.txt": "068c2d4aacc4048a3d2e5a24bbd70c83011e174464f8c7f9688cb27160f78249",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r48/recipe.json": "0fb6ccbf29e918962efc1b655fc3bfd83ed10b3053fbd9c3a97e0ea03e652aa4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r60/receipt.json": "3a38f91d24b5501870f67460c93e1328991ffe5ba839e7687fc64ca2e2b4792b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r60/request.json": "47aa02594c74dc7795afe0c5d4bd9993f9cafcc00918464015ed4173862c66d7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r60/source.txt": "56132b0be58eee2c10676ba36c29ae2443ffb297cd7c984d5ab283ffe35a3ba2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t12-r60/recipe.json": "1e09f1aa563abfee51c775d55c31339fa70b71b1d6c5487991af6cd792d7def5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r0/receipt.json": "25f2eeedc98fef319154618a5f6ba93404e73096efa0005b329057966ace874c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r0/request.json": "6020cb70d7c7da92bf9f614981e8f8c537f9a426ce5109e93faf725d8bffaa38",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r0/source.txt": "ec71120641b8cef34e57321dc87aa7445c27b334d6e95e54368e1a5f0e470fd9",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r0/recipe.json": "775c2acfa79414a0d15909b4123ecdfe9808eed5e674c55b78c4fba1b9405eab",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r12/receipt.json": "dd26b2b72722ea3ceca0cba21a8db8b0e73b4e1e70330fb238bf3efe23382578",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r12/request.json": "b27412f2f817c6a6dbc2e4032f0029a419b06806da13c95ffa33d07ffd5e1509",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r12/source.txt": "a4249b64bd810d15ce02cbc1f0f8351647210a277ea40557a42e2aa5f204403c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r12/recipe.json": "1798f6ac7f73cc351bbae75b5389b2133c03a4c72a63b8b461fc924105c44727",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r24/receipt.json": "6d82efbb14756dd1d8e5a69fc72c3bb7805edb95d1e8f92232139394ccdf64d2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r24/request.json": "b4525dcb42eaaf34aa85ef6214a63ae83ae041437dab94e07a0768233f3ee7a3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r24/source.txt": "2a7a416a6a0453720d2fdea9b7e78d51ebaadff14785f7809a5cf34b1e7a83d7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r24/recipe.json": "912079409a2b1a00f430468296e02db480f124e115e5ce16ea0f0384db279bab",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r36/receipt.json": "28a1866f79f726f55123819c5dcb433b9739d50d493845047710aa7a14f7860e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r36/request.json": "18a5d2915cf9a85d60d13a88fd4b4ab023858720c03b1c7cce0f8527556ff309",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r36/source.txt": "b20b686ba18a36a56676f8a36eb2e44fb65ddb78ae361914eb19c087a1281af4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r36/recipe.json": "1c254622f9e1ac8a6998698f34f278a3b8db82751fea6e7f53e0543a8d1dd017",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r48/receipt.json": "7dedb5365f8020fc5488bb033cc39e6f365e76cfaada4449fdf8d4a26f3064e0",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r48/request.json": "cd45421e0c20443ba109f0bd69ad8eea3512cb0f180c129076f2fc92c67ba914",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r48/source.txt": "4ce367c3db27acf5cf7301291144ad2689754fd2ca2567c17370177772ffd111",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r48/recipe.json": "5ddd5908696d6334627a826a550cb330f41d466fabfed1ece6a8bf6f8073b76d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r60/receipt.json": "7847e25227c27bff8810cc4bab0c8b1b5cbf49641e1c7e33fca8d8df2ca801b9",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r60/request.json": "82959a5572bb8788a82d852855ded71ae61b2afbb7c8c075bcb85d1f6c297128",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r60/source.txt": "8ab0ab8d099a841182e98ab213b4882ac408b3721d5e4423e5ffb614cad76f15",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t18-r60/recipe.json": "8b7f3fa734993b79bf9863ab8f36a316b2afd53b4a80d5e98cbfc8a29abab22d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r0/receipt.json": "888e8e6268409191b1b8665bf38f7cfb80c06def9b7d325195b3ffcf5b17686a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r0/request.json": "bb2b39942ca917a819d17b6523717c638962e0888aa7a28b71177f0fcce316db",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r0/source.txt": "58b86482af50aebc875ac81f9f483a8389cd05d13cdac200b1532f1b68893b09",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r0/recipe.json": "9a2030d420f794d900c5872bec46221975c0b085e308fdb1fd3711e74e401c54",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r12/receipt.json": "83c54e8c0d93735404733c556e14ec17c106d5cd274905187b081b232d917ac4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r12/request.json": "16536682499283fa4031cc626a1fb8799f589b0bd6c98c60e049fe52527ba11a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r12/source.txt": "9c12c2ba7ee6874ae70e6541aa9ac40b7d419afa8b3c8016ca1dd1ba3051eb55",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r12/recipe.json": "bf624c001fca870243237bdca9d0f5af6e7db3f844168490140b61a8cf5bf990",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r24/receipt.json": "5ffff2e6f5b726f4a991234019b6a18dce11cb78010e578abe94ff0b4e317d7b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r24/request.json": "890a9e8e3f37917342ef7b3974a6512da9e4dcb6c2ce4f52a8d0af3c1792c675",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r24/source.txt": "5051b8db3acf01b2ccb69a766cc4416551853dc3967afa058995ae419cd0e7da",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r24/recipe.json": "3053966935242ac9392ec3983a00284f40558237afd4e2bce1d15065b727f6ac",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r36/receipt.json": "9f5fb13e58bf9290d9eb8961577a4844ebdea4a2e2d52d86cbfd339612d71a30",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r36/request.json": "0946c1e90a4e1a52a83480b19eca2e04235e3ddb3007c2aea01de72a8cd1c2b8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r36/source.txt": "575e3846fa9ef0541655b9cdf4e963873debd052731b88864240530f10e4b135",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r36/recipe.json": "84cedd11db32c7a61184abdc4ed078e81bcc2a197861ad3dab54f4e5eb77f3ff",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r48/receipt.json": "024c7005577b1023137c2a90dfc02b75da33d6d59d39b876478f0a5ece90f895",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r48/request.json": "157854be51e63a045b5bb6383d212d3d26b7face73ca7042b3ec5b00187db8ae",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r48/source.txt": "830f0380645936998d3b5f907c5e66dd0d15ce885a005c4c12036ef1d7df0243",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r48/recipe.json": "45cd3fdc06dcbcd0bbf2f6de8df6e8836bed6e3e0ae2ae21f8c0e41b72761531",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r60/receipt.json": "eb28c9a1d8e87a2b658da7c14d0b6f4930992c631d67ed66fef2b34b7e295438",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r60/request.json": "1ed9406d9b875111c5fe36826fbbed897f78a60f0b321443b4ac8d186b26ba06",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r60/source.txt": "9a16642a8497581dd43f224eb28b352e76b7aec5f494edf1f1c8ea8afa4caee7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t24-r60/recipe.json": "9886fd2dcca3ce54b6acf64e35e55bcea6d8bd682eaa994fa2201ae618115e99",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r0/receipt.json": "067692c336b720ca4d777bf7ba3d693676a8f0fb677da14b824a1841d5e44c22",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r0/request.json": "c9e46fdbb67f6c9dad11ab05beae2bb4b4c4895a700f48ea102cf6b20066330b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r0/source.txt": "47102dc026102d06951853328031143f296a84e4270bbbb3d0a70743610aa883",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r0/recipe.json": "bd3de2ad5842be223f043da72bc59e537394988dac644ae3ae29a8bf9450e703",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r12/receipt.json": "6881b6560036be5fbf56990c5b1a79940e1c0b842d584d426b45260dcb53e682",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r12/request.json": "bc70c450490889650fcae808b1c610097e3541567330949a795e65154934b808",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r12/source.txt": "67ac0869e45a532e661b7105f157dab6bfdc6706fad3d561f037eef796e439d2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r12/recipe.json": "27dba67841de9e97952bd30b3c9125a23d2c3c3933cee8e3883e7b21712dd3ee",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r24/receipt.json": "bb113077189038b094d988c19802e7271bd7c17c219e6a01bffb99e0cef8b8db",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r24/request.json": "bf66caddc97ecd4f8de84c497810668d35329d0626438e2c360e160a731f6472",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r24/source.txt": "3094f06618aeebb8c4eaa0728977e6471acbb21228395fde7bc9ea0c2f489dd4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r24/recipe.json": "797d90932ee987df4076480bdf9ffd625efeb562ab4545dd6a478dbfce908953",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r36/receipt.json": "32a9f47626aa2a74ee1f710834279f0408991861a0e22942feb21c1651c39c1d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r36/request.json": "d90b2386c4628ef19d609a2de6f4fe5965ef0ad4212ef6e2749ef441583d371a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r36/source.txt": "47f72d4b7d658cadb194be27eccfa0c8798356d7f38ad20c7f91a9f194c5b55e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r36/recipe.json": "8ffdd4fc2c78fa69d13b36798b85411fd8c64880845954e1869893407d863cfb",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r48/receipt.json": "a354a7ba9b5dfeef90129a07749b4459cbeb23b48824ef941011db86a13d58eb",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r48/request.json": "6498845e26d83c6aa8360bf21d1207990dfa19e6c8ef99b9e8e18a771ff8ac16",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r48/source.txt": "9ae2b5b0504311fddfa81be2147d7126efa1b02fadba2859afaea1788cc10b59",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r48/recipe.json": "9bdbe2e122ab3c1775ee78d2dffc4e66eb6dcfe1989693a82fff2f9afac4d6fa",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r60/receipt.json": "85013137a58e57b5cab216eae15c7d860efb923ddd04949d8196762ec63f97c2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r60/request.json": "6fc4b9574debc79b75ea19352770b762ed7ed08e2e17dc46c5d82a37534ce2e8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r60/source.txt": "5f2e9c7d28a6578840810a3ab2db633bf1d2e5f4702ef0db202a5872dcb903a2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-v3/base-t30-r60/recipe.json": "1686de20ea31077733cd1574a2c421770c82b42d9e321485b2afebb3e0f98187",
+    "/private/tmp/ember-tops-group-size-controls-v1/seventy-two/receipt.json": "fff8be0707110e22e0018256c00139d7ed21f1b6f7c6fb49a452d1011b412a4d",
+    "/private/tmp/ember-tops-group-size-controls-v1/seventy-two/request.json": "a49ca302cd2ccb5a48969d85bd9a197a21b94034209bf36a108c8612f44c6677",
+    "/private/tmp/ember-tops-group-size-controls-v1/seventy-two/source.txt": "6a4e4eede4c42b07a29dc2521a66d15b9134047189360471ca07798030bb7aeb",
+    "/private/tmp/ember-tops-group-size-controls-v1/seventy-two/recipe.json": "5e6c80050cbc99ba3ec1d6e103b47e10235e0232909759f5932636da6f85de8b",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_groups512_family_x000_z020_v3.json": "97cb11c324ef9f5d66fbf19c629f04669485d9ecca26ac99d55d1808785e85f8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n12-t0-r0/receipt.json": "7f8fb29264ea73f2f706c01560425f2ea14620b52d24e136a4ed3f6b738c4f48",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n12-t0-r0/request.json": "e0eee35f57f07fbaa9553e9481aa619dba52d0f7c7d556caff3c49c7a543aa11",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n12-t0-r0/source.txt": "35801668e33c01ef0ff5af7442cc5cb5bf1dca4b8493770e5be633649fad642e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n12-t0-r0/recipe.json": "2c3df501d2a9558ce472f164f157af8fbbb25e992117e55f096372d394c501d5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n17-t0-r0/receipt.json": "a15217df233e1b200a27bf298424765bad6f5dbe6ca44cf37bc1e5f087a35e7c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n17-t0-r0/request.json": "4aa0b03ba8a8608fdcb4944a724ecc43d42b2399bc96652be5ed2d4ec0c5f147",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n17-t0-r0/source.txt": "535e28f63ba6e91679203d745f97f067c922a620dd7eb6abab46cd304f1b765d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n17-t0-r0/recipe.json": "5a317ee8a62ea75442c9424f63c218e5aa873c31f638e3d22f7f44e67b7ff69f",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n25-t0-r0/receipt.json": "7a0995cbd1ec7f68bcf4d121e213cc5e28f8aba154f27984d26242b42df2a65a",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n25-t0-r0/request.json": "2d81b78c4324acf708189839826633e1164859edaaa092cfd2a91eff537655db",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n25-t0-r0/source.txt": "e85e8064a56987bad265f384946421d8c0d80888787e7d7e4d522efcb12568ea",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n25-t0-r0/recipe.json": "34080db705a1f1dd30517ff97e212454162c57b0bdb3a561a33935390bbcc489",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n31-t0-r0/receipt.json": "f93432be61449e189221901372fb1a29d7e4cd8926818f00c500a6db11c0190d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n31-t0-r0/request.json": "641236a3f990ced5963522fef7372661128b2962095756283791f9555ad50d37",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n31-t0-r0/source.txt": "8d571cba28928ee56cf576bf561c7f674434d0a05367ae1907c3b7d6bb87a463",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n31-t0-r0/recipe.json": "4fe4f271c285f44c8ae892fdc01c653c890d1d3d0e139e437cb3a7fa7d88ceea",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n35-t0-r0/receipt.json": "77803e382e9ca7d8d0878d9b5ed9c85126315b8c09bf480ee4c771b6308be50c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n35-t0-r0/request.json": "7e5544bac0792284809035db443ff90dd87c93447efed692e7ecade97b3f15d6",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n35-t0-r0/source.txt": "34dd7e1b3d242dc57275ddb5febaebb4c7305992e3a9505185eae4f077bd5299",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n35-t0-r0/recipe.json": "04a56e7df6ca72046634fabac406116698d5d99523219545375fb7f1322b4c5e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n39-t0-r0/receipt.json": "c54995f3be5dbc5f8888d69a36a4cd985f28d2ff14cb4d0e6d784ddae218ffe1",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n39-t0-r0/request.json": "6f277332b5a331d3410465800ce78918aa1077d75c8baae15f5ef642852a7365",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n39-t0-r0/source.txt": "cf149262c2027012a19beaa6e67aba56aa394521a00052720339388717f9a44b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n39-t0-r0/recipe.json": "a511169b2a159b42327b5c268933def50364a488f5317824e8ace36ba0d280df",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r0/receipt.json": "8a273be640a6e67ab509a6f71306e4a71c3be93029da52f47a06c6c5db783541",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r0/request.json": "a2fc76dc95a27bf1ba9c542b3f46788299dbcce2380a0a8f9b66cb6d2940439d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r0/source.txt": "6ff455b2f81262033ac7fce7f03b571fa9d8a5c16df68eac4b400ada4d69e096",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r0/recipe.json": "b9355058e15a8881ef96621dea2fc91cca3ae476d65104838cd30f87303108f5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r1/receipt.json": "cb4ef79a3cc550d5c6ee30cc9fbfa19d0752b39bef1691cd3354a18b04c0e8ba",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r1/request.json": "edceec58364c9754cb0b43d8cfed9126d8b19e7bce5652f06d30ca42e3b335ce",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r1/source.txt": "aa64bf837db5c5ffff64299fadc5f7c04f16cb384a61521730382c6e9d2dead0",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r1/recipe.json": "2da5ae28fe8fe5df0ba976b3d71085bc05f6fad4d5faf822ddd5e76fcb0eb13b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r2/receipt.json": "bf31497f727e5610525402a7ba99919e21a20dfe487c1ca068ce4018280a38ef",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r2/request.json": "56e7e54dbb11ed3312ca855ea404148bf890caaf591bc1a0a39bb94b42768dd1",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r2/source.txt": "a17993c3df42af94164c0c0401e37e1d38f45c2eb9b114e5ed552d0d543bc7a2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r2/recipe.json": "d4ea020748fad47e01b2ef28e80e39010daa3adba8db4b8c73eff43d5b53907b",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r3/receipt.json": "73f2466e789f3a1f0de2b6d824761df683db6f25d19136966471959d38abebe3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r3/request.json": "9498cc1f639ab92cab6f72451063264b318015a8a9a0b2006c35e9ba038674b8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r3/source.txt": "0e225b9be85f90d2459097f74c8b8d9b769d7edf3caeba2aa95489d04386d1ef",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t0-r3/recipe.json": "9399efac9b9ffcf5c483edbaf3b6c073494f4191abc8c2b0e09fb9a2fd9005ed",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r0/receipt.json": "5b17dc9bb49e393af2f17d64d8434ed0c19f430b18f0c9c4ad5a5982a7524387",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r0/request.json": "e8d96e9e3c49b652ee45a8165793178d09d062c774c0305cfd307aff78d0431f",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r0/source.txt": "e712fbb030a7b130d954673c955f162c29561b0b9e94e9b24a770d5a7d5043e3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r0/recipe.json": "e9733ad5cf4177b3efcdd77c5d2f8607005d1d015d869fafdfd15389857c5edf",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r1/receipt.json": "aa3ff5173537b164d3e1ee8de6713da1e08ef38cb2edc86709b3975c10b06985",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r1/request.json": "0df3f33d4846790e28424f116997a12db3b2750377c1229e5e502785296ae022",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r1/source.txt": "9af824530cff0ce396cac94737c4dace1a9026bead51a39bce725b2cd76b2989",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r1/recipe.json": "b2a0618b8af3d8cfb3ec7d2a9470d366c8177d997b1c1120e9c65dd060e97bb0",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r2/receipt.json": "de6923bf231aab0ae86a43ea18b565102ca6d67f6f87e30a9078bdf72c2394d8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r2/request.json": "8048ab00fbfdbcc5000fa969093477d81f3c89b8f79df206847b0a7a56835cb4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r2/source.txt": "404e0c13a6595d7ec09b236a6b9d89b986aadf92f35a7dec9b4ecdf33fc06fc5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r2/recipe.json": "7e00644537157be55140ed66fba7fc790e25b5718b77f772c4e10ba7d8dbf944",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r3/receipt.json": "886cfe9ad6246e625d2135a63a25da00a8c58296ded767c6e6b28c84a478ce0c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r3/request.json": "8547f900605ff50e7f0ee51f2a689bee567d4c7f8c86caa90ef227a9be287197",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r3/source.txt": "0747335737d623e8bea2d045bec832fa6d0c2d6234e20719876c7806caece82f",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t6-r3/recipe.json": "1d762e9eb22df305bcefc458b333850cee8badb82e5aae59e499beea61388acc",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r0/receipt.json": "e08a45a6b8b9b4c1876fa94e521fc2a917082a60e9925e5e05b4c156b9648cae",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r0/request.json": "25e27614c3cc7c1ea1e67acaefd6622da780b65c02992c55363487d629033a68",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r0/source.txt": "30326f11a355d60cccd92abe65fd39752b3ead56e01a53be58e33324b5df81aa",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r0/recipe.json": "e5e027d116945982cc8541c3e38a0c15551a8f84b14e832653730b8069a7f781",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r1/receipt.json": "e28535da882b35977784ee14994957e195f07a05c76e16c39689fa1797da3b5d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r1/request.json": "0f1a7657170842b585135e394c20e363e20db37ec3136af0f613300f430db1b4",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r1/source.txt": "e9cca7254957793b7613c2b566c9bcdd81b7331b81a1441247623e3bf2a55201",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r1/recipe.json": "4c3014187665b0fc73647999ceddc91f00d891314fe4495e4bb8da885e0f7e4c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r2/receipt.json": "e67496e3784eb9db6b0afc425a0aab5bd6ae078fc9088a8fdbd710043517a4db",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r2/request.json": "62b5978a420cdcca5927487a495b5b5e397385a28d28813345a973241b8de975",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r2/source.txt": "3c7048757819f8ed5570a74ff97cc0c0027354fe732d967c7b155f61b411a736",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r2/recipe.json": "a48e1068a425d1defd9bc9c10a6b3a8659d1ede09ebe6833bcc4b066aeb26922",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r3/receipt.json": "874c38b6ed472f7637e73b424be4c35f285ad0bb2af704721d1591a719835d51",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r3/request.json": "69bfd3f8ad818c4fc0b7f56ba921c697b3acfd94c302da79c198e1776d880ca9",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r3/source.txt": "26c9df5d39f9a6ea5198375f47acda814a6425a8dfd9937630a303cbb7854bee",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t12-r3/recipe.json": "7eb84aa62066909fa969d6c85f5a4d1f9de8145f2b3b3e03fc02ad1b54ff5057",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r0/receipt.json": "31f06bdc7022334d371274fa7067357d56e4e374567a3760e690afa649601a0f",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r0/request.json": "02a1636b35cb2ab79d5daed32bc1a0cda65f36253abbfccc5b159eb9ebd1e3e7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r0/source.txt": "1520888ddc59368d6dbe730d833e9256142138987c234e00fc4d4533c5548d74",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r0/recipe.json": "bade8af1096e0064bfc02b955c565f9b16930e9241e8936d13c0a460ac02f4d5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r1/receipt.json": "acaa68f2efbdf6cdcc7d828352c86410c2061780eb2a9ef37701e91d4ae89224",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r1/request.json": "fc8a0efa3174a864185aff8ed2392d799c2037376e87f905ba3fbec1d11dc669",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r1/source.txt": "561f0b466a9feb9523c67260c498d705c3b35c0b2376c9a2930c686c77f9108f",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r1/recipe.json": "3c429df81f279dd372b84cba05c2726d883455374320494eb2d676fe124180bb",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r2/receipt.json": "2b287201af89edb1eeb973c753364ba01403e916ae21086ad395fe09f3748f99",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r2/request.json": "1a6fa9e1b6e13295383d4bd1f8fe76db505ad4a78a00893e8b27d94f26e2dea5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r2/source.txt": "89d2790546c920ace6cdf43ffa42584d66f5dc9f99f5bc8be7f25d136a33bd7e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r2/recipe.json": "fe327c0c15caf8aac1c04e2de01a9a5c0a65f3773a970a4ab6cfef008de58da7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r3/receipt.json": "aae9771f02795e510e09520ae67d08a062143df328fb04fb4b5816654c858265",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r3/request.json": "9fc0dfcabda44bf21a5b33ded7d697e003ad0c8f441df9b3063c8df001670883",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r3/source.txt": "2fea69fa99d08d82034603b2d9680131b7ca10155502351fb6b01bd48726f3c2",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t18-r3/recipe.json": "7e5b0b10c5edd99435da9ad508b5b997bf250ab69a34fff2a2af34258f288cb6",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r0/receipt.json": "3334236c22845d88f9aff1fd0c0fd33f9a1bf095a4a40be45384d93d24962b1c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r0/request.json": "2cc9356ad4004b3bbc1c745d6f5c8d738098aa1852e22d346dea317e671410f1",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r0/source.txt": "19dcb20f22bd8398a3643a3c3491ab34e9b14030b9bc8048a8b60a29c563d9ab",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r0/recipe.json": "c4a141a3f78368fec4b0b87f199a56074bb879e62391d9646da9f3c9fb512b5c",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r1/receipt.json": "d98e6ae964a6f9c05ac611b5667873441c740467232b97212be67f87829856a8",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r1/request.json": "453428ff4cee9c8d5e7b2d1e49e9bd482c239d2cea8d227066065b697ab250e7",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r1/source.txt": "112b0bab6b162a58253a599e41d3ee652614ab48a27010ab3bd6d6b25c1863d3",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r1/recipe.json": "6dfbbfc3ef93d9c5144b363fd82e1ed94df654fad2a2914a03b1a7fa2976165d",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r2/receipt.json": "af781f7be1bc1b6029c11fb650cd2af6fe5a6ea570b4ef0bcb8529ea790cc8ec",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r2/request.json": "9d9632d6f7ec63be6e3d634256c2d2ec50b3cf9efb772d297287627ffb368d10",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r2/source.txt": "f49cdccf56b20be7fb8256d45959f851888e4dc32c1e40352ca70e9bcc61205e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r2/recipe.json": "48ad7088fb9a232d691eb0d698921e79861da4c6efa414f4a25e01e1e049fbd5",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r3/receipt.json": "251ec09de5bb249d32fce17a2f0bea9796f39bd9d6b209099bb5eca79108045e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r3/request.json": "f601d37a7de07cf61f2e72e6f8cbe6dac24935827364681b5dbf40eca53cb792",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r3/source.txt": "41497082b57a988d40dc49656bb31c01abe4156b5ca15f2b89d69b424f71aa8e",
+    "/private/tmp/ember-tops-groups512-family-x000-z020-dense-v1/n40-t24-r3/recipe.json": "a08b52960ac3cf37f758b7e61aad83905254c247b61fb763a740471e764c68fc",
+    "/private/tmp/ember-group-factors-dense-x000-v1/group_transport.dat": "1c7a828e9e4e13ecc4c093ac3d785603c6fbfecbd2d280bd28f8c82f0aaef7c3",
+    "/private/tmp/ember-group-factors-dense-x000-v1/factor.dat": "bbfc01239e24fa7744361098b70c389335c3573b6768967c8d6a7a80c6a8ddcd",
+    "/private/tmp/ember-group-factors-dense-x000-v1/normalized_transport.dat": "3c34e69da5715ceb183dc93a8f85083d9b1ee42d8a5b3e7f8b92785eb10ff42a",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_pilot_v2.json": "071c23352a0524524d210f5b0ba61b3760caa29a00ffcfb2a7348ef799ba30da",
+    "/Users/greglaughlin/Projects/ember/scripts/build_tops_spectral_pilot.py": "499e6ea56cc186dc1f44dd1aa5b7354efcefb958b37fc3b791962914b4cc49aa",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/receipt.json": "246542f7bd2802818b7d7a4f1a42858595f7fb5610be0405ed4be3baaa890373",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/request.json": "664812d712006711ec5cb5a5bca23dc2f6410e7b899411d43edc709961c0a5d4",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/source.txt": "8c1742054b2d4d77b32a38a0ef1b450d2ef82e90ab70ce89de1c32031edf7274",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/receipt.json": "d903ed4e99b1af80a1fda5feb52e1bb4af3ee4bfbd1eeae60a8c289d8b8d80f3",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/request.json": "35463cee56486e79568bdaeaab9c9f49c8d033a71fcab635c818df97aa8eff42",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/source.txt": "efeb11044237b21dd8bb98f4ad6f93af391b42149901ace753044ab95492ae1e",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/receipt.json": "615b7dcf325524d3819e2e3b43f988b24dbe2ab887ce3bd1ec1eec05d78d9855",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/request.json": "02af782cb9a19d68f7bded640963ca26b91a4c6a4bdaf1029cdeed407f7c30f2",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/source.txt": "72b1559a5f464ea682e594ade8fe2b4d80d5197070b2a653aab60b8c03629850",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_electron_dispersion_v1.json": "cf55dc9ba12e3152d30c16b7582dd7d39b33725bd95efdd2f31484f577c72972",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_pilot_v2.json": "f93bf1cd13227777fead6b0e4dcfa7c30145fe5747d13173f73fa071b32f727b",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/receipt.json": "ca6dc8a3eb86cc596a741688189d0bb0483f79cc52d419dc38881f1b1bf06c5e",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/request.json": "555f9e6a2005be0555b5b4450384165dd61ccc6d66586ac0da8ceee91f133988",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/source.txt": "1b9458ea811e371cdbe998ca2b90d375fe8b78fe0234c5370509e0993f1ac464",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/receipt.json": "a6659e61fbb0ffb9fb25bc5f9fca672fc7253a9d0ca6a2035f1b03cc8f940f79",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/request.json": "31d7b1e6208b534a4d602187a1d5b18a3d3c351f810f819b31acc59e08e43e43",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/source.txt": "5556ce18a00685085793bd3255760a521d852ffffc71000f05972133489e7db0",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/receipt.json": "391f94962041d84b7a66a537874bd27bc4017924ece833c5004ec23edb6bcffc",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/request.json": "c81afb26e08ecd27d67ee3ee0a2ded8d13e6620083955e63e5f230e30408b6af",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/source.txt": "1d9262b9fbc428db11042266d08655a2db4de0c4ae94f5a37f565f9440d78e97",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/receipt.json": "be9e13fe53783f8539e9f0b4c2738661f850b5a49d951591f36cc1b0d2145afa",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/request.json": "cda82ece11d130e438a1a39b2ba260d177971d4bf1a375c4aaf41d20b1e15d69",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/source.txt": "466a7924b9fc8622c03c6752801700051acc87c4de2d5193811795d97b425597",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/receipt.json": "b8ef28627853d1b0b3b963d2d7fe63525da92c17b99cc196c9c96b28a5c8a208",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/request.json": "ebce359aeb5f8b171547dbbcb946491de85b9e27eafd8efeb0208ec5fb56ce99",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/source.txt": "f28d33c66992acaee386c7036bb55059c8ff4d492187e7d8e94f1fa426b4df74",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/receipt.json": "42897277919aa9a2eb707b361bf6c787b17189b2365b8c6ed05ba3b24793e2a3",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/request.json": "c18a1f8fe3c65420f53dea8dce3b5016206a8cb3360796e737896181e9af01a2",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/source.txt": "ffe056e366152726f20dcf0111323ab779e9d7dbdc7d33b0dfb8d1a2374230ae",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/receipt.json": "b8c636a601c6075f3cf876e2cc4039468be54afe12530fb5416d18308e435d5c",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/request.json": "bb11b0bb3a109b99134dcda766eab1b40c19142397e7b9db9f2ab95d09812c0b",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/source.txt": "9ae37970b910c79e1fc512ce7a34a05d4631072edef6c57e350e5b49b73d8841",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_v5.json": "663d9c976e595ae0b07c41f0cf99de663859b245ee17b259af252cb5e11df240",
+    "/private/tmp/ember-tops-spectral-runtime-probe-v1": "9cb1cf12413f33e68546b37351586ddaed246bf25a15921d8104363aec2320c5",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_runtime.py": "a9950b1e87cf2e30a40357e2d292c76ab4ad675f2843f20f2a5153a7e5afc759",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_table_probe.cpp": "3dbcb22211359e4aa7767768dc2eca6630b8ec68373fb41631dc0e26af9bbca2",
+    "/Users/greglaughlin/Projects/ember/src/composition.cpp": "001d8ffee38da9d15003c0fd1bcdb89d8a6a3a6e507c2b24d2e9a0a72a11c746",
+    "/Users/greglaughlin/Projects/ember/src/opacity_table.cpp": "1c29a6c2ffce9f3eae36867e28847d0c0849f5bcfe8b2393ac25f1e05d27a335",
+    "/Users/greglaughlin/Projects/ember/src/interp.cpp": "7b98222e6ece17ebedfe11d63d188479b344c7d5c55b0fea739e9a678fd9655a",
+    "/Users/greglaughlin/Projects/ember/src/opacity_blend.cpp": "8dbbd44a2a14f4f5c7bf6e83434c0dd6d049edf79759d12ac3fc2fba2b9a0081",
+    "/Users/greglaughlin/Projects/ember/include/ember/composition.hpp": "32b882c578c7ce8b8a6c0dec36d58a77cbe8dd0e2a17545b742a278b3eb2442e",
+    "/Users/greglaughlin/Projects/ember/include/ember/opacity_table.hpp": "76f509e22c59c4a1e42e74087cd8f7a91bca630c58ed4201b1b40fcdbf3e173b",
+    "/Users/greglaughlin/Projects/ember/include/ember/interp.hpp": "93b846717f1e3f07dacfd53794dd8a8b5c408e9e6d85ae992d9c477a2e68b459",
+    "/Users/greglaughlin/Projects/ember/include/ember/opacity_blend.hpp": "eafb02c6813a905454734f2d8ddd85bf299b1afddaaad2c4ac1334d98b7e1435",
+    "/private/tmp/ember-tops-runtime-check-v1/full.dat": "8832f210c13f85fbe26c7ffdc7a0e070e92394f670b8f8cad037658a7c5792e8",
+    "/private/tmp/ember-tops-runtime-check-v1/temperature-withheld.dat": "c0de7fbf66dbe9615176ee6160381f2099bed790d89e1a5dab82042bfcfac291",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_v1.json": "59bebd635f68d5269aaf0e6dd12515d356eead78f9ab7c12314bab448676c811",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/receipt.json": "a173d2854221d270e0ebbb087c1152a468d6c31da71e80ad59b8f42771e37004",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/request.json": "fbe33504f9ea196400a6926e91829b5532a464da75ae7a03bd0eaf622a7eaad0",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/source.txt": "b7443b0cd23ff3f545a4f1e5b5bfa215485025ee15f7a8c233993349a557f139",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/receipt.json": "a2c173627314bf9a1322ee132c71391c04bfd64b57beade6ddd675932a8fe97e",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/request.json": "ec02d501b28b3a6e937d4194cdf02f381fcf55aa5b96be4fdb5c90f1db96b026",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/source.txt": "d63901c9cc38a1179a4c45f528ad041714d630c51939aa2240d1cbd081df52ba",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/receipt.json": "f18b15debd78be9c0d598af2cd09c78569321afaa5e669cbbcaae21bb79d82ae",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/request.json": "95838542e5dea9243f682882a2fa0f686fe67d9da96b4ee44a6c29a80009e7cd",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/source.txt": "eaba5ac61fbe9c9e8ab32282bbdc2098b1207d2f2eb8463117f5f0bc53af328d",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/receipt.json": "11e5fe5b53aa8c3a1dfebf974b7948df21d5527544832d949d8a3c687031670f",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/request.json": "cda55f4285f16f72db7fa78853a6dd544171f06b61076729647b5d009423f313",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/source.txt": "0b820a5cfd88130de4f70cd8be230d1ed0ac8f1ee4bbde3950e14621c4931083",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/receipt.json": "cf7427806158f37edc14b6f7f0775f3f6ed071fb5b386046d8ec970bf74693fa",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/request.json": "0f9a78710a268f2b2a08e573efe1cf79cb364b789c9305c427f333ea5bef8a62",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/source.txt": "3dd58e8d162e9b2a60ec7da58ecc7621aa54b552f772e6afa49a0564a24b0eab",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/receipt.json": "b604333100d449a25a6662d006a4fd4e59dcfd67cee462f39cd4ab7408961523",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/request.json": "b09e40edd50e50d457c82ad53828e1b3a7cc3d3041d6ae2ee6a35f62de20bcf8",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/source.txt": "39b5e84d50b2fa833443baaa2338b209152601e22a7bd491b8c9bab794e86fd2",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_fine_v1.json": "9a7b5484fa22c291ecf72b550d43a39c7ce29c5f8c6bd26dfa06640e1a11d229",
+    "/private/tmp/ember-tops-runtime-fine-check-v1/full.dat": "e0b5b68a91b3094d35290a589bd270007078ac93d6de7c595c5cc45e2838fd1c",
+    "/private/tmp/ember-tops-runtime-fine-check-v1/temperature-withheld.dat": "45b558bd5431a387d58f5a3ac1bcf489527d9bd66e2dbd0912b42cccf7fa5ea8",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_fine_v1.json": "f4038b82a1ec6b546d28dceb4ea7ee369a2e7ff461cf53ced9dddfb5dbe5aa8a",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/receipt.json": "f36a6ca84db7fbe05d2e47240c86af04debe8b718875b8603f7de396ddada33d",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/request.json": "aafcf8c6724bf94c3e53ffcd988436ad02515af90358049e762d44dd8ab9c22d",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/source.txt": "32e8912cec2d80f090f0824046400faed8a3aabfea6ea10143831c8dcba0200a",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/receipt.json": "d135261021fc747b9ccedd3e1abb41a90809feadfadedb4a53dfd7149b47d4c9",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/request.json": "3a2d2080be1fe9b922729ce1ce8d48954d3a0bc6e83b68a65a0ad8d6aa7a70db",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/source.txt": "25b7e131c616e9a0cbfb4f87586e5dda4d4ff0220c846047ab6ab3c3df1bc4bb",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/receipt.json": "c06d5dc01e9cbb13cab6a394ad862e32358202d9d2580560736e1cfe700bc804",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/request.json": "4d1bc630550abec1c44288cbbbb680d50685801a30d941c2cdaa9a0785802ac2",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/source.txt": "006d04a111172b39ff01417ff05464dd436847db70679f493ca70bcb2538d4e3",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/receipt.json": "df56d8d9a95d4580768e1b465bc384d11414f4b5d42b1027403cbe6b5ddb5665",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/request.json": "c4d995541f7aa5ca0f33be8c767141dda74189ead0713b0d2d47ecf8f0685e3c",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/source.txt": "a2b0fafe2e8cd70b230d4bf6e8203eea130d77aac8d46a42282fe7151b150258",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/receipt.json": "c86cda3a45c7eb72c6f7dcba6d87bf06097defd1ec381a4ba3e9813981292bf9",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/request.json": "862c04351981e97a569324ddd96398f3b6163914504279557646e5247f9d9b24",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/source.txt": "b9ad4c1449abdf86ccb30bd51bf5debd78ff8ba60feb3644ab47c4ac2afed956",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_adaptive_v1.json": "5099dc4614863cbd3ad24c1c3aeadf1cc24282b3e3783d4089a28b94a7d1174a",
+    "/private/tmp/ember-tops-runtime-adaptive-check-v1/full.dat": "05ad4724c11f5cd634ed12f8c697e0aa0c575ecc9b7bccf3707d9ad38585e594",
+    "/private/tmp/ember-tops-runtime-adaptive-check-v1/temperature-withheld.dat": "aaf101e15c5cbc2676acb54ae65d2b175cf7c865cb88444c6fb4d4dc78eade3f",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_group_factors_dense_x000_v1.json": "e962d03446ba1000570259cfea1b3d8979eebd6996020324bf751456f8c9f4e5",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_adaptive_v1.json": "e9a366f02e9d88f850dce7dea54954e65bca0913506325d5e6e8d2cfa538f5de",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_group_factor_tables.py": "20569aad833c2405b932d5a332be246b284ce8cd3b604306f36029e47d5980bb"
+  },
+  "scratch_sha256": {
+    "spectral.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "normalized_transport.dat-derivatives.request.txt": "7f1398392a6a0695de555b15b02a3079183f5f482d2d8c75665d2312df891962",
+    "excluded-0.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factor.dat-nodes.request.txt": "a166669f6e63b69993ccba5b55d3d85ea754d59882ec7172e644501be354e74b",
+    "group_transport.dat-nodes.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factor.dat-derivatives.request.txt": "7f1398392a6a0695de555b15b02a3079183f5f482d2d8c75665d2312df891962",
+    "excluded-0.request.txt": "436fe963081b055ef6a6f6f28e0c3f8abddf197956079a1c1eec7cad5b6fdb3e",
+    "group_transport.dat-nodes.stdout": "17450bb3968b44b9ccf7f18b2a5ef2a7f125e9012e4ccfd412598f4ca0fa1f11",
+    "excluded-0.stderr": "0e422a56034701fad9e9f741cc0610cb435f76752bcf9b93996353dbd4f62c52",
+    "group_transport.dat-nodes.request.txt": "a166669f6e63b69993ccba5b55d3d85ea754d59882ec7172e644501be354e74b",
+    "spectral.stdout": "864e2b8e6530ee95165cad0b3d36ca11a092ee698aea315d05f0bcab6a5aba5f",
+    "excluded-1.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factor.dat-nodes.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "normalized_transport.dat-derivatives.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factor.dat-derivatives.stdout": "d745884631c441b695785aeab03d7399255f8c7800dd27b0c7dca1fb8d3e7dc8",
+    "group_transport.dat-derivatives.stdout": "bc2609a67cfd1c4367a14dcd5d40ffcc8c142b61a80e4b36124a59500cd31bbb",
+    "normalized_transport.dat-nodes.request.txt": "a166669f6e63b69993ccba5b55d3d85ea754d59882ec7172e644501be354e74b",
+    "normalized_transport.dat-nodes.stdout": "d9230e7df1c73dc872b0ff55b10f7520d67b85f0b411d741d17f78f4a262c88c",
+    "spectral.request.txt": "ef423ea4ebe8a52fe8dccfa6d448f1641e092afd9073fff7697d69886213698d",
+    "normalized_transport.dat-nodes.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "group_transport.dat-derivatives.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factor.dat-derivatives.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "normalized_transport.dat-derivatives.stdout": "8eb77eba307bb8f7f9308008d667d4d58850901217b5dcddfe71f403a1078a34",
+    "excluded-1.request.txt": "15ad788be8f3848a2d938c049c896fa4f3c33a1d39ec64db45daa6ff803a3dfe",
+    "group_transport.dat-derivatives.request.txt": "7f1398392a6a0695de555b15b02a3079183f5f482d2d8c75665d2312df891962",
+    "factor.dat-nodes.stdout": "3356d2c5acb62f9956ba45a230a840ea478731c2a7d2ba16de847d321c147134",
+    "excluded-1.stderr": "509c829d473acc67880ac222e6f71ffcc4131d336746a30722a315bba8836ab0"
+  }
+}

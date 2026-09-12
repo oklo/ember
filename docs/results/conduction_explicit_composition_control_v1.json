@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "scope": "The explicit-metal-fraction conduction probe reproduces the original six Z=0.02 outputs exactly, accepts six pure-helium states with Z=0, and rejects the inconsistent Z=0.02/pure-He composition.",
+  "original_composition_outputs_exact": true,
+  "pure_helium_response": "0.94193227377541389 1.8973398568318283 -1.8436440383372361 -1.5845110112374581 -0.28121467944574541\n0.25610750615918754 2.0018820206925723 -1.9319925780312417 -1.5436575741413769 -0.31066419267708056\n0.041751844563548607 2.2915368095244557 -2.0117290374267425 -1.6432330156442532 -0.33724301247558081\n1.3711597877958857 1.8537536901432698 -1.8248890221263141 -1.5946933052970726 -0.274963007375438\n0.38014986264562495 1.943318130537963 -1.8826240309942575 -1.5341586041142534 -0.29420801033141919\n0.065867217633277131 2.2456014699853877 -1.9428084332477242 -1.5441477087098181 -0.31426947774924152\nchecksum 3.0569684925729375\n",
+  "inconsistent_composition_rejected": true,
+  "compile_command": [
+    "c++",
+    "-std=c++23",
+    "-O2",
+    "-I",
+    "include",
+    "scripts/conduction_composition_probe.cpp",
+    "/tmp/ember-eos-density-restart-build-v1/src/libember.a",
+    "-o",
+    "/tmp/ember-conduction-composition-probe-v1"
+  ],
+  "input_sha256": {
+    "/private/tmp/ember-plasma-conduction-probe-v1": "4cb8e7015fb3c88f623aec33442d234ec158869e3c724fada94a887a180e637a",
+    "/private/tmp/ember-conduction-composition-probe-v1": "6b08d87e1f54661bd48b108a06934d704de37d2f613ce0057d6dc8afed09ae32",
+    "/Users/greglaughlin/Projects/ember/data/conduction/condtab21wd_metals.dat": "6bcab3766cbfe74400aca70da1befe91b6b008ec6f1af4bd2380ac04e9e9e31a",
+    "/private/tmp/ember-tops-contraction-spectra-v2/tops_contraction_classical_cutoff_v1.conduction.txt": "31327835cc476b0d7eda8569ab40795357d0b5657b39a7e711c82552ea598375",
+    "/private/tmp/ember-causal-helium-v1/conduction.txt": "40fd45238deeff833e6cfa356325e2f9db61c9e4390b41db85bf60b0654228b1",
+    "/Users/greglaughlin/Projects/ember/scripts/conduction_composition_probe.cpp": "0e5c2bf630b2c5d58b8151a7091339a43a268e9309744f8363f1ea4a406ecfa9",
+    "/private/tmp/ember-eos-density-restart-build-v1/src/libember.a": "4f2825292673156a63061d0211c215685c2d6e67d1c7fc6d94e16f809fe0fa40"
+  }
+}

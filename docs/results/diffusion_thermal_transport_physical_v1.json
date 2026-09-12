@@ -1,0 +1,599 @@
+{
+  "scope": "Check material exchange enthalpies with native EOS and retained FreeEOS data.\n\nOne persistent native process supplies only previously unqueried neighboring\nstates for independent fixed-pressure finite differences. Saved full replies\nand physical composition derivatives are reused. This validates sampled EOS\nidentities, not kinetic coefficients or stellar diffusion velocities.\n",
+  "created_utc": "2026-09-12T20:02:20.944566+00:00",
+  "outcome": "passed",
+  "accepted_for_stellar_evolution": false,
+  "new_FreeEOS_queries": 0,
+  "new_native_queries": 312,
+  "reused_native_replies": 78,
+  "cases": [
+    {
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "material_delta": 0.193229278195111,
+      "exchange_enthalpies_erg_g": [
+        5337408315321373.0,
+        1441209594950168.0
+      ],
+      "source_enthalpies_erg_g": [
+        5337408314783989.0,
+        1441209619273615.8
+      ],
+      "normalization_scales_erg_g": [
+        6433815232578237.0,
+        2537616512207032.0
+      ]
+    },
+    {
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "material_delta": 0.18997728214927978,
+      "exchange_enthalpies_erg_g": [
+        5375706381832866.0,
+        1455212323030209.8
+      ],
+      "source_enthalpies_erg_g": [
+        5375706424092609.0,
+        1455212285634628.2
+      ],
+      "normalization_scales_erg_g": [
+        6472113299089730.0,
+        2551619240287073.5
+      ]
+    },
+    {
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "material_delta": 1.0377439039415728,
+      "exchange_enthalpies_erg_g": [
+        964198417958399.4,
+        186719779555935.5
+      ],
+      "source_enthalpies_erg_g": [
+        964198036704617.8,
+        186719772621430.25
+      ],
+      "normalization_scales_erg_g": [
+        1270127777313694.2,
+        492649138911230.4
+      ]
+    },
+    {
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "material_delta": 1.0378069850562142,
+      "exchange_enthalpies_erg_g": [
+        964377116796612.1,
+        186662978738952.62
+      ],
+      "source_enthalpies_erg_g": [
+        964376978588892.1,
+        186662906043636.47
+      ],
+      "normalization_scales_erg_g": [
+        1270306476151907.0,
+        492592338094247.5
+      ]
+    },
+    {
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686,
+      "material_delta": 0.6792407273334267,
+      "exchange_enthalpies_erg_g": [
+        1450195574353413.8,
+        298927902784564.2
+      ],
+      "source_enthalpies_erg_g": [
+        1450201378126753.0,
+        298927109081656.75
+      ],
+      "normalization_scales_erg_g": [
+        1869046840662610.2,
+        717779169093760.6
+      ]
+    },
+    {
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686,
+      "material_delta": 0.6756483012348268,
+      "exchange_enthalpies_erg_g": [
+        1451752460728274.8,
+        299580825401814.2
+      ],
+      "source_enthalpies_erg_g": [
+        1451763561741000.8,
+        299578574792466.7
+      ],
+      "normalization_scales_erg_g": [
+        1870603727037471.2,
+        718432091711010.6
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 1.687710616465304e-08,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 3.408651369657505e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 4.3019404025336674e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 1.3218102622745136e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 3.907479324662793e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 0,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 1.5450903805108679e-16,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 2.5697681272455397e-08,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 3.1836646595775217e-12,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 1.3063665406539954e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 1.3142575858794575e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 3.8704514031797245e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 1,
+      "material": "late_center",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178
+    },
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 3.954102446920841e-07,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 2.558045169398087e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 3.0236211886861856e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 2.007666213231873e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 6.005301306087546e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 2,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 9.84014506315499e-17,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 3.894470395701217e-07,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 1.058488093861176e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 7.189895631958389e-12,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 2.0164034609658197e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 6.037913010751902e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 3,
+      "material": "late_outer_nonconvective",
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386
+    },
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 1.3375801748840632e-16,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 4.002046492844202e-06,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 4.3563711997213784e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 4.208580271023999e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 1.3685894298364179e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 4.119746938642915e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 4,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.03,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "native pressure-energy derivative identity",
+      "normalized_error": 1.336466919137022e-16,
+      "tolerance": 2e-11,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent FreeEOS exchange enthalpy",
+      "normalized_error": 7.646570707896342e-06,
+      "tolerance": 0.005,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent constant-pressure bulk enthalpy",
+      "normalized_error": 3.755472042775032e-12,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "composition finite-difference spacing",
+      "normalized_error": 1.6529050048026973e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "independent constant-pressure chemical derivative",
+      "normalized_error": 1.635349168711841e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    },
+    {
+      "name": "temperature finite-difference spacing",
+      "normalized_error": 4.911515927828556e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "control": 5,
+      "material": "helium3_peak_center",
+      "X": 0.55,
+      "Y3": 0.09,
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686
+    }
+  ],
+  "constant_pressure_solutions": 120,
+  "maximum_relative_pressure_residual": 1.7763568394002505e-15,
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_thermal_eos.py": "3c7a3366b6357a115c1fcc0c2bfc7f8ddc68c1b07c38472e631d6cd2ea6a1bd6",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_thermal_transport.py": "1b8d5e17c5da246e2148b968d732db25876d6031fc059117ce4246bf177ca74c",
+    "/private/tmp/ember-smooth-eos-active-build-run-v2/probe": "49b4f173b0535ffbd34264a62a16275bf91aa12429cf501e61f1473b142209cb",
+    "/private/tmp/ember-smooth-eos-refined-family-v1/freeeos300_gs98_z020.dat": "7d6bfa0b26264834307dad651852bc5ff693f91f3861b4934e582dee047fd7f5",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_two_compositions_v2.json": "4f78a3384f7a1ad45f0036bdce2f5ceafb0be3d97067bae7ce31cd8f9524aa0c",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_composition_responses_v1.json": "fdd051820bd7cc82a3e977938fdaa2faf45539306feba9ac01a27db8ddc8adb1",
+    "/private/tmp/ember-diffusion-eos-two-compositions-run-v1/direct_source.jsonl": "da6de71bfcecf61ac6526c86c53ab1ae0e43d914ee3a36644533c00802717e13",
+    "/Users/greglaughlin/Projects/ember/docs/results/smooth_eos_active_regression_v2.json": "608836bd19a2676b83cd976472bc80d604563e7eddcc60d6f155358705457137",
+    "/Users/greglaughlin/Projects/ember/docs/results/smooth_eos_refined_chemical_domain_v1.json": "29fd769ec28d935b08a2f8748fa35d1453a8ff2e89c0b5575fd79ea955ad48cc",
+    "/Users/greglaughlin/Projects/ember/docs/results/smooth_eos_refined_physical_profile_v1.json": "ff8ae511d7f38892e171e5f182fc34c5f75f3b068464a6ac94ebe20202da97c4",
+    "/private/tmp/ember-smooth-eos-refined-physical-run-v1/chemical/native.input": "e11ebea248e14877172d0a6776c4574f44cd74d96dd68f16c2cf8db2d7769dd7",
+    "/private/tmp/ember-smooth-eos-refined-physical-run-v1/chemical/native.output": "937b1fce47cf22c12e74e7ed7775c9f5e50439930cfd38470c78c9f9bd05d029",
+    "/private/tmp/ember-smooth-eos-refined-physical-run-v1/profile/physical.input": "ddeac32434a73315be9ecbbb2b41abbc5673e0e3fe115405f9ab8ce20a7a5006",
+    "/private/tmp/ember-smooth-eos-refined-physical-run-v1/profile/physical.output": "cc8fc11e3622b53d4cf717c43e81478798c9dabc946f1f415fdd5eb6f300ba1e"
+  },
+  "artifacts_sha256": {
+    "/tmp/ember-diffusion-thermal-eos-run-v1/calculations/new.input": "9d23ad0c34cb4b1f0060d49b7b30155e70b00c40c689e63b9615a9a4f4f30090",
+    "/tmp/ember-diffusion-thermal-eos-run-v1/calculations/new.output": "7f2c7482310bdc825793a35c1d239ff6cfa95794062864a921ac8b0656be0967",
+    "/tmp/ember-diffusion-thermal-eos-run-v1/calculations/native.stderr": "be3ee8a977a3a880fcaa5fc23eb1c66b37166ae08c01af13f7ce1cbbdb228c1d"
+  },
+  "limitations": [
+    "Six sampled physical controls, not full EOS-domain acceptance",
+    "Kinetic thermal coefficients are not supplied",
+    "No stellar velocity, flux or abundance evolution"
+  ]
+}

@@ -10,6 +10,7 @@ add_library(ember
   eos_helmholtz.cpp
   eos_composition.cpp
   eos_mixture.cpp
+  eos_smooth_mixture.cpp
   nuclear_pp.cpp
   losses.cpp
   convection.cpp

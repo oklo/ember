@@ -1,0 +1,61 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Prepare higher-gravity atmospheres along the LBA97 contraction and cooling path before the star reaches them. Start each pair from a completed canonical parent structure. Two column choices test the lower boundary. These pilots do not constitute complete composition/temperature coverage or accepted cooling atmospheres.",
+  "requests": [
+    {
+      "name": "x150-y000-t4800-g630-column200",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 4800,
+      "log_g": 6.3,
+      "specification": "data/atmosphere/sources/nongrey_contraction_column_pilots_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "initial_column_factor": 2.0,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    },
+    {
+      "name": "x150-y000-t4800-g630-column320",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 4800,
+      "log_g": 6.3,
+      "specification": "data/atmosphere/sources/nongrey_contraction_column_pilots_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "initial_column_factor": 3.2,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    },
+    {
+      "name": "x150-y000-t3800-g660-column200",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 3800,
+      "log_g": 6.6,
+      "specification": "data/atmosphere/sources/nongrey_contraction_column_pilots_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t4800-g630-column320/final",
+      "initial_column_factor": 2.0,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    },
+    {
+      "name": "x150-y000-t3800-g660-column320",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 3800,
+      "log_g": 6.6,
+      "specification": "data/atmosphere/sources/nongrey_contraction_column_pilots_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t4800-g630-column320/final",
+      "initial_column_factor": 3.2,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    }
+  ]
+}

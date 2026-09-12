@@ -1,0 +1,160 @@
+{
+  "scope": "Compare scattering quadrature with direct Cartesian two-body trajectories.\n\nReduced units: relative incoming speed 1, repulsive Yukawa acceleration\nexp(-r)*(1+r)*r_vector/(2*w^2*r^3). Infinite-impact initial conditions are\napproximated at a recorded finite separation, with two distances checked.\n",
+  "status": "pass",
+  "orbits": [
+    {
+      "w": 0.1,
+      "impact": 0.1,
+      "quadrature_angle": 3.066494620131309,
+      "orbit_angle": 3.066494620131349,
+      "relative_error": 1.3100631690576847e-14,
+      "distance_relative_change": 3.3306690738754696e-16,
+      "steps": 99
+    },
+    {
+      "w": 0.1,
+      "impact": 1.0,
+      "quadrature_angle": 2.397722419771262,
+      "orbit_angle": 2.397722419770414,
+      "relative_error": 3.5371705564557487e-13,
+      "distance_relative_change": 2.55351295663786e-15,
+      "steps": 101
+    },
+    {
+      "w": 0.1,
+      "impact": 3.0,
+      "quadrature_angle": 1.0833068812696527,
+      "orbit_angle": 1.0833068812681461,
+      "relative_error": 1.390665360645471e-12,
+      "distance_relative_change": 1.0115241977359801e-12,
+      "steps": 97
+    },
+    {
+      "w": 1.0,
+      "impact": 0.1,
+      "quadrature_angle": 2.567629761598791,
+      "orbit_angle": 2.5676297616001156,
+      "relative_error": 5.160316618457728e-13,
+      "distance_relative_change": 6.661338147750939e-15,
+      "steps": 117
+    },
+    {
+      "w": 1.0,
+      "impact": 0.5,
+      "quadrature_angle": 1.107284727644973,
+      "orbit_angle": 1.107284727644706,
+      "relative_error": 2.412514632510465e-13,
+      "distance_relative_change": 2.1316282072803006e-14,
+      "steps": 114
+    },
+    {
+      "w": 1.0,
+      "impact": 1.0,
+      "quadrature_angle": 0.4834566466513346,
+      "orbit_angle": 0.48345664665023763,
+      "relative_error": 2.2689627954264324e-12,
+      "distance_relative_change": 5.355715870791755e-13,
+      "steps": 108
+    },
+    {
+      "w": 1.0,
+      "impact": 3.0,
+      "quadrature_angle": 0.038862900639355935,
+      "orbit_angle": 0.03886290063508103,
+      "relative_error": 1.0999967603453342e-10,
+      "distance_relative_change": 5.120348589571222e-13,
+      "steps": 93
+    },
+    {
+      "w": 10.0,
+      "impact": 0.01,
+      "quadrature_angle": 0.9230795928023059,
+      "orbit_angle": 0.9230795928114308,
+      "relative_error": 9.885203766657469e-12,
+      "distance_relative_change": 9.547918011776346e-15,
+      "steps": 154
+    },
+    {
+      "w": 10.0,
+      "impact": 0.1,
+      "quadrature_angle": 0.09798402027717223,
+      "orbit_angle": 0.09798402027591134,
+      "relative_error": 1.2868373033825264e-11,
+      "distance_relative_change": 1.588951192843524e-12,
+      "steps": 129
+    },
+    {
+      "w": 10.0,
+      "impact": 1.0,
+      "quadrature_angle": 0.0060051078303002825,
+      "orbit_angle": 0.006005107829862824,
+      "relative_error": 7.28477278499895e-11,
+      "distance_relative_change": 9.984790771966345e-12,
+      "steps": 98
+    }
+  ],
+  "cross_sections": [
+    {
+      "w": 0.1,
+      "impact_integral": [
+        6.701442189617159,
+        6.531801194560477
+      ],
+      "turning_integral": [
+        6.701442189615768,
+        6.531801194560115
+      ],
+      "relative_difference": [
+        2.0761170560490427e-13,
+        5.5289106626332796e-14
+      ],
+      "source_fit": [
+        6.715891439966856,
+        6.547250905916254
+      ]
+    },
+    {
+      "w": 1.0,
+      "impact_integral": [
+        0.28025542433163386,
+        0.38059481308457854
+      ],
+      "turning_integral": [
+        0.2802554243315991,
+        0.38059481308454257
+      ],
+      "relative_difference": [
+        1.2390088954816747e-13,
+        9.459100169806334e-14
+      ],
+      "source_fit": [
+        0.3003101322740338,
+        0.4068798442720114
+      ]
+    },
+    {
+      "w": 10.0,
+      "impact_integral": [
+        0.0002437635186402356,
+        0.0004380907862390757
+      ],
+      "turning_integral": [
+        0.00024376351864160002,
+        0.0004380907862413579
+      ],
+      "relative_difference": [
+        -5.597300400950189e-12,
+        -5.2093884761461595e-12
+      ],
+      "source_fit": [
+        0.0002444319842058172,
+        0.000440010382829609
+      ]
+    }
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_yukawa_orbits.py": "2d88af356885134bdc57ea6110fca4c6af0a0bdee332f685e825370c66fe19f0",
+    "/Users/greglaughlin/Projects/ember/scripts/yukawa_scattering_control.py": "a27edc00abae8613363ee447c1437c65dd59629ad93e62ee1671e9f8aba4ca0f",
+    "/Users/greglaughlin/Projects/ember/scripts/ion_collision_integrals.py": "528f60777c01f0d2b6c5cec82717d3257a8c7f5d4cb5487c80116ca5118e1de3"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-09-12T12:04:56.348914+00:00",
+  "scope": "Test smooth hydrogen interpolation after removing analytic ion mixing.\n\nThis is an offline Y3=0 comparison at three fixed stellar temperatures and\ndensities. It reuses the 36 existing composition planes and the independent\nFreeEOS evaluations from the curvature diagnostic. It neither changes the\nproduction EOS nor validates interpolation in helium-3 or selective metals.\n",
+  "outcome": "completed_interpolation_pilot",
+  "comparisons": [
+    {
+      "case": "center",
+      "X": 0.0005,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "curvature_over_Rgas": 2002.6619730942132,
+      "source_curvature_over_Rgas": 2002.6619751469932,
+      "relative_curvature_difference": -1.0250257309607491e-09,
+      "relative_pressure_difference": 1.7584089739841602e-10,
+      "relative_energy_difference": 1.8686652225596845e-10,
+      "within_comparison_criteria": true
+    },
+    {
+      "case": "interior",
+      "X": 0.008875000000000001,
+      "T": 12427127.830041595,
+      "rho": 2484.1815247044497,
+      "curvature_over_Rgas": 114.00034740242127,
+      "source_curvature_over_Rgas": 114.00034693956087,
+      "relative_curvature_difference": 4.060166647334995e-09,
+      "relative_pressure_difference": 3.9167691312513853e-10,
+      "relative_energy_difference": 4.0849079674387667e-10,
+      "within_comparison_criteria": true
+    },
+    {
+      "case": "outer_nonconvective",
+      "X": 0.16249999999999998,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "curvature_over_Rgas": 6.903582964723678,
+      "source_curvature_over_Rgas": 6.90356608424875,
+      "relative_curvature_difference": 2.4451819136128705e-06,
+      "relative_pressure_difference": 5.6178726115518884e-09,
+      "relative_energy_difference": 5.19856047098699e-09,
+      "within_comparison_criteria": true
+    },
+    {
+      "case": "hydrogen_01625",
+      "X": 0.16249999999999998,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "curvature_over_Rgas": 8.63070703624404,
+      "source_curvature_over_Rgas": 8.630619107955209,
+      "relative_curvature_difference": 1.0187946858808417e-05,
+      "relative_pressure_difference": -1.5596934854755773e-09,
+      "relative_energy_difference": -2.6974257272271984e-09,
+      "within_comparison_criteria": true
+    },
+    {
+      "case": "hydrogen_065",
+      "X": 0.6499999999999999,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "curvature_over_Rgas": 4.153366794183954,
+      "source_curvature_over_Rgas": 4.153068577300977,
+      "relative_curvature_difference": 7.180639506110253e-05,
+      "relative_pressure_difference": -4.7272721959146224e-08,
+      "relative_energy_difference": -6.682029118909583e-08,
+      "within_comparison_criteria": true
+    }
+  ],
+  "comparison_criteria": {
+    "curvature": 0.005,
+    "P_and_E": 0.003
+  },
+  "all_comparisons_pass": true,
+  "accepted_for_stellar_evolution": false,
+  "new_stellar_models": 0,
+  "new_FreeEOS_source_queries": 0,
+  "existing_EOS_queries": 108,
+  "new_scheme": "Interpolate Phi=F/T minus Rgas times [X ln X+(Y4/4) ln(Y4/4)] with a C2 not-a-knot cubic spline; restore the analytic mixing term. No density, temperature or composition extrapolation.",
+  "remaining_work": "Verify full T/rho responses, both composition directions, boundaries and all source coverage; construct consistent chemical forces and thermal diffusion and couple abundance/energy fluxes. The pilot does not choose a metal-separation model.",
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_eos_spline.py": "457df2c57cd1e7fd0fbb29a7770369133ab95f4273dccaf2ecfd9821410dcba4",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_composition_curvature_v2.json": "56aabeb8e8ada63e0d83daea1fccf7afee7ca6eb422cf15025eace3039172008",
+    "/tmp/ember-diffusion-eos-curvature-run-v1/source/direct_source.json": "92486300a37ce83c3acaa7e63c2d8231678bb5c9246e7f4bdcc9ca490af46a97",
+    "/tmp/ember-diffusion-eos-curvature-run-v1/probe": "a0152689097d06d0a6a35f0e26a5527e03514aef7843a79141772009bccab6a8",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_z020.dat": "544db28d28b7382eca2646f1ae6d6980d2b1f9eccff3781a69c08626c6a5f321"
+  },
+  "output_sha256": {
+    "/tmp/ember-diffusion-eos-spline-run-v1/queries.txt": "c1f89ac2c109778f415f10e657b5b49ce5479a09d2a24a61eb79d21d89c0fd27",
+    "/tmp/ember-diffusion-eos-spline-run-v1/stdout.txt": "a20319f5107b61b6fe7cc7ee958ad54b38da2407ba7e77992ea2e962a210a3e8",
+    "/tmp/ember-diffusion-eos-spline-run-v1/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

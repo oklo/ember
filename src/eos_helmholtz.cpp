@@ -164,7 +164,8 @@ HelmholtzJet HelmholtzTableEos::material_jet(double T, double rho) const {
   return j;
 }
 
-HelmholtzJet HelmholtzTableEos::mixed_material_jet(double T,double rho,const std::array<WeightedTable,4>& planes) {
+HelmholtzJet HelmholtzTableEos::mixed_material_jet(double T,double rho,std::span<const WeightedTable> planes) {
+  if(planes.empty())throw std::invalid_argument("HelmholtzTableEos: empty material mixture");
   if(!positive(T) || !positive(rho))throw std::domain_error("HelmholtzTableEos: invalid state");
   const auto& reference=*planes[0].table;
   const double t=std::log(T),q=std::log(rho)-1.5*(t-6*ln10);

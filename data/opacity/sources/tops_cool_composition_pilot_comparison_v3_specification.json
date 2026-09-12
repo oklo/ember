@@ -1,0 +1,637 @@
+{
+  "scope": "Prepare a bounded composition-only opacity comparison near the envelope.\n\nHold density and native temperature fixed while testing a finer hydrogen grid.\nUse 993 photon boundaries from 1e-8 keV to 800 kT. All direct X=.1/.3/.7,\nZ=.02 controls remain withheld from the candidate X/Z interpolation. This\npilot does not construct or accept a stellar opacity family.\n\nRepair the pilot's source template, retaining all unsubmitted attempts.\n\nThe v1 template contained one temperature and failed local coordinate checks\nbefore any opacity submission. Use the existing full native source template\nat the same composition and explicitly verify its temperature list. Requested\nphysics, density coordinates and photon spacing are unchanged.\n",
+  "candidate_X": [
+    0.05,
+    0.15,
+    0.25,
+    0.275,
+    0.325,
+    0.4,
+    0.65,
+    0.75
+  ],
+  "candidate_Z": [
+    0.01,
+    0.03
+  ],
+  "control_X": [
+    0.1,
+    0.3,
+    0.7
+  ],
+  "control_Z": [
+    0.02
+  ],
+  "interpolation": "bilinear in log ratio over X and Z",
+  "relative_criterion": 0.005,
+  "reductions": [
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.05,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x050-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x050-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.15,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x150-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x150-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.25,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x250-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x250-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.4,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x400-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x400-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.65,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x650-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x650-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z010-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z010-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z010-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z010-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z010-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z010-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z010-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z010-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z030-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z030-t003000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z030-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z030-t005000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z030-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z030-t008000_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.75,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x750-z030-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x750-z030-t012500_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x100-z020-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x100-z020-t003000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x100-z020-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x100-z020-t005000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x100-z020-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x100-z020-t008000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x100-z020-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x100-z020-t012500_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x300-z020-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x300-z020-t003000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x300-z020-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x300-z020-t005000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x300-z020-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x300-z020-t008000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x300-z020-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x300-z020-t012500_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x700-z020-t003000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x700-z020-t003000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x700-z020-t005000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x700-z020-t005000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x700-z020-t008000_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x700-z020-t008000_reduction_v2.json"
+    },
+    {
+      "role": "control",
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_pilot_x700-z020-t012500_v2_specification.json",
+      "report": "docs/results/tops_cool_composition_pilot_x700-z020-t012500_reduction_v2.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z010-t003000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z010-t003000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z010-t005000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z010-t005000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z010-t008000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z010-t008000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z010-t012500_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z010-t012500_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z030-t003000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z030-t003000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z030-t005000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z030-t005000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z030-t008000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z030-t008000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.275,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x275-z030-t012500_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x275-z030-t012500_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.01,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z010-t003000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z010-t003000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.01,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z010-t005000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z010-t005000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.01,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z010-t008000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z010-t008000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.01,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z010-t012500_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z010-t012500_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.03,
+      "temperature_keV": 0.003,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z030-t003000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z030-t003000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.03,
+      "temperature_keV": 0.005,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z030-t005000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z030-t005000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.03,
+      "temperature_keV": 0.008,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z030-t008000_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z030-t008000_reduction_v1.json"
+    },
+    {
+      "role": "candidate",
+      "X": 0.325,
+      "Z": 0.03,
+      "temperature_keV": 0.0125,
+      "plan": "data/opacity/sources/tops_cool_composition_refinement_x325-z030-t012500_v1_specification.json",
+      "report": "docs/results/tops_cool_composition_refinement_x325-z030-t012500_reduction_v1.json"
+    }
+  ]
+}

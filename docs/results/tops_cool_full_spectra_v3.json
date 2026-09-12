@@ -1,0 +1,967 @@
+{
+  "scope": "Check cold frequency groups against full spectra at identical source states.\n\nReuse verified group quadrature, independently integrate full component spectra,\nand compare both the refractive ratio and the mean opacity. These checks do\nnot establish interpolation accuracy or bound-electron dielectric physics.\n",
+  "accepted_for_stellar_opacity": false,
+  "states": 24,
+  "limit_checks": {
+    "zero_temperature_relative_error": 7.742917418340767e-12,
+    "dilute_first_order_absolute_error": 1.9385605298793962e-07,
+    "nonrelativistic_index_absolute_error": 1.1102230246251565e-16,
+    "series_vs_logarithmic_relative_error": 1.7985612998927536e-14
+  },
+  "relative_comparison_criterion": 0.005,
+  "summaries": {
+    "component_relative_error": {
+      "maximum_absolute_difference": 0.005238368015291428,
+      "count_above_0p5_percent": 1
+    },
+    "refractive_ratio_relative_error": {
+      "maximum_absolute_difference": 0.005188326812014532,
+      "count_above_0p5_percent": 1
+    },
+    "native_grey_relative_error": {
+      "maximum_absolute_difference": 0.00011496513709907674,
+      "count_above_0p5_percent": 0
+    },
+    "normalized_group_relative_error": {
+      "maximum_absolute_difference": 0.005282889687484138,
+      "count_above_0p5_percent": 1
+    }
+  },
+  "records": [
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000",
+      "free_electron_density_cm3": 3.2029143745970176e+20,
+      "cutoff_u": 0.3322751286244737,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 32301.665487507347,
+          "uncut_mean": 31701.105664269813,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 32301.665487507347,
+          "uncut_mean": 31701.10566426981,
+          "relative_change": 1.1102230246251565e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 32301.665487507347,
+      "reference_uncut_rosseland_atomic_cm2_g": 31701.10566426981,
+      "reference_refractive_ratio": 1.0189444440707451,
+      "group_refractive_ratio": 1.0189448380396051,
+      "component_relative_error": 9.575496413560813e-07,
+      "refractive_ratio_relative_error": 3.8664410251243453e-07,
+      "native_grey_relative_error": -3.333141466055345e-06,
+      "normalized_group_relative_error": -2.9464986522897973e-06
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000",
+      "free_electron_density_cm3": 1.3276954623336248e+24,
+      "cutoff_u": 21.392308981119267,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 316632613194.7021,
+          "uncut_mean": 628157.8962576358,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 316632613193.27124,
+          "uncut_mean": 628157.8962576358,
+          "relative_change": 4.518940777131775e-12
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 316632613193.27124,
+      "reference_uncut_rosseland_atomic_cm2_g": 628157.8962576358,
+      "reference_refractive_ratio": 504065.3235112816,
+      "group_refractive_ratio": 504954.98891845404,
+      "component_relative_error": 0.0017620349491038745,
+      "refractive_ratio_relative_error": 0.0017649803818582388,
+      "native_grey_relative_error": 3.3490661770496644e-06,
+      "normalized_group_relative_error": 0.0017683353590716155
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 2.0375,
+      "full_spectrum_requested_density": 2.037468528039707,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500",
+      "free_electron_density_cm3": 1.2030377265470374e+23,
+      "cutoff_u": 5.151717976826362,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 2329649.64060359,
+          "uncut_mean": 413973.02551641496,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 2329649.6406035763,
+          "uncut_mean": 413973.02551641496,
+          "relative_change": 5.773159728050814e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 2329649.6406035763,
+      "reference_uncut_rosseland_atomic_cm2_g": 413973.02551641496,
+      "reference_refractive_ratio": 5.62753971154867,
+      "group_refractive_ratio": 5.628126102793059,
+      "component_relative_error": 0.00010063427713680184,
+      "refractive_ratio_relative_error": 0.00010420028546143101,
+      "native_grey_relative_error": -7.308486854151752e-06,
+      "normalized_group_relative_error": 9.689103706089774e-05
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101297000831593,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500",
+      "free_electron_density_cm3": 6.242375708715255e+24,
+      "cutoff_u": 37.10561481708063,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 3.200303706273939e+17,
+          "uncut_mean": 413462.4662308844,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 3.200303696895937e+17,
+          "uncut_mean": 413462.4662308844,
+          "relative_change": 2.9303475201913898e-09
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 3.200303696895937e+17,
+      "reference_uncut_rosseland_atomic_cm2_g": 413462.4662308844,
+      "reference_refractive_ratio": 774025203803.8281,
+      "group_refractive_ratio": 776543205511.5756,
+      "component_relative_error": 0.003311282576376584,
+      "refractive_ratio_relative_error": 0.0032531262488264545,
+      "native_grey_relative_error": 0.00011496513709907674,
+      "normalized_group_relative_error": 0.0033684653820305055
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000",
+      "free_electron_density_cm3": 7.996942666846744e+21,
+      "cutoff_u": 0.415069398402554,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 154399.21537858289,
+          "uncut_mean": 149776.18664242758,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 154399.21537858268,
+          "uncut_mean": 149776.18664242755,
+          "relative_change": 1.3322676295501878e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 154399.21537858268,
+      "reference_uncut_rosseland_atomic_cm2_g": 149776.18664242755,
+      "reference_refractive_ratio": 1.0308662467631924,
+      "group_refractive_ratio": 1.0308666607479962,
+      "component_relative_error": -8.219783330898345e-05,
+      "refractive_ratio_relative_error": 4.0158925096456244e-07,
+      "native_grey_relative_error": -0.00010807220286757069,
+      "normalized_group_relative_error": -0.00010767065701733358
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000",
+      "free_electron_density_cm3": 1.524435188540909e+24,
+      "cutoff_u": 5.730586436218916,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 714282.145228071,
+          "uncut_mean": 116804.45349155561,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 714282.1452280678,
+          "uncut_mean": 116804.4534915556,
+          "relative_change": 4.551914400963142e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 714282.1452280678,
+      "reference_uncut_rosseland_atomic_cm2_g": 116804.4534915556,
+      "reference_refractive_ratio": 6.1151961579932985,
+      "group_refractive_ratio": 6.116373873218157,
+      "component_relative_error": 0.00019240411433485427,
+      "refractive_ratio_relative_error": 0.00019258829879387207,
+      "native_grey_relative_error": -3.812775474287822e-05,
+      "normalized_group_relative_error": 0.00015445320109153116
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 0.1797,
+      "full_spectrum_requested_density": 0.1797,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000",
+      "free_electron_density_cm3": 5.485208165720251e+22,
+      "cutoff_u": 0.21739577743312768,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 1027.1156915554054,
+          "uncut_mean": 1024.8047160060207,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 1027.1156915554052,
+          "uncut_mean": 1024.8047160060207,
+          "relative_change": 2.220446049250313e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 1027.1156915554052,
+      "reference_uncut_rosseland_atomic_cm2_g": 1024.8047160060207,
+      "reference_refractive_ratio": 1.0022550399244756,
+      "group_refractive_ratio": 1.0022554006879818,
+      "component_relative_error": -5.902641527444352e-06,
+      "refractive_ratio_relative_error": 3.599518005881208e-07,
+      "native_grey_relative_error": -4.6018582341433856e-06,
+      "normalized_group_relative_error": -4.2419080900080175e-06
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000",
+      "free_electron_density_cm3": 7.271485606455211e+24,
+      "cutoff_u": 2.5028416902635064,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 9427.623461331008,
+          "uncut_mean": 7160.575055513735,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 9427.623461330997,
+          "uncut_mean": 7160.575055513733,
+          "relative_change": 1.1102230246251565e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 9427.623461330997,
+      "reference_uncut_rosseland_atomic_cm2_g": 7160.575055513733,
+      "reference_refractive_ratio": 1.3166014444708052,
+      "group_refractive_ratio": 1.316684230531827,
+      "component_relative_error": 6.269475225373355e-05,
+      "refractive_ratio_relative_error": 6.28786041283469e-05,
+      "native_grey_relative_error": 3.4835870128535618e-06,
+      "normalized_group_relative_error": 6.636241018420641e-05
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000",
+      "free_electron_density_cm3": 7.53517330263347e+20,
+      "cutoff_u": 0.5096497125230184,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 140116.3269399221,
+          "uncut_mean": 134697.10887121494,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 140116.3269399221,
+          "uncut_mean": 134697.10887121488,
+          "relative_change": 4.440892098500626e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 140116.3269399221,
+      "reference_uncut_rosseland_atomic_cm2_g": 134697.10887121488,
+      "reference_refractive_ratio": 1.040232623507076,
+      "group_refractive_ratio": 1.0402338789285805,
+      "component_relative_error": 2.26717404427923e-06,
+      "refractive_ratio_relative_error": 1.2068661146003024e-06,
+      "native_grey_relative_error": 2.1463926058729044e-05,
+      "normalized_group_relative_error": 2.2670818077275e-05
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000",
+      "free_electron_density_cm3": 2.0154068975749579e+24,
+      "cutoff_u": 26.356262951717362,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 31191367637362.848,
+          "uncut_mean": 684692.0967112638,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 31191367637337.46,
+          "uncut_mean": 684692.0967112638,
+          "relative_change": 8.139044993527023e-13
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 31191367637337.46,
+      "reference_uncut_rosseland_atomic_cm2_g": 684692.0967112638,
+      "reference_refractive_ratio": 45555320.10250577,
+      "group_refractive_ratio": 45660006.0439238,
+      "component_relative_error": 0.0022967142478897973,
+      "refractive_ratio_relative_error": 0.002297995957057708,
+      "native_grey_relative_error": -3.0622688268477916e-06,
+      "normalized_group_relative_error": 0.002294926651149387
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 2.0375,
+      "full_spectrum_requested_density": 2.0375,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500",
+      "free_electron_density_cm3": 4.7197685342139e+23,
+      "cutoff_u": 10.203936864768268,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 75763740.4119251,
+          "uncut_mean": 877670.0158110049,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 75763740.41192251,
+          "uncut_mean": 877670.0158110049,
+          "relative_change": 3.419486915845482e-14
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 75763740.41192251,
+      "reference_uncut_rosseland_atomic_cm2_g": 877670.0158110049,
+      "reference_refractive_ratio": 86.32371967488665,
+      "group_refractive_ratio": 86.37324567314914,
+      "component_relative_error": 0.0005720908010506953,
+      "refractive_ratio_relative_error": 0.0005737240986489756,
+      "native_grey_relative_error": -1.801474880380738e-08,
+      "normalized_group_relative_error": 0.0005737060735646615
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500",
+      "free_electron_density_cm3": 8.059678989763583e+24,
+      "cutoff_u": 42.16128270022339,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 3.5104684503276028e+19,
+          "uncut_mean": 577422.8922796396,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 3.5104684492004884e+19,
+          "uncut_mean": 577422.8922796396,
+          "relative_change": 3.2107239089640416e-10
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 3.5104684492004884e+19,
+      "reference_uncut_rosseland_atomic_cm2_g": 577422.8922796396,
+      "reference_refractive_ratio": 60795449853768.65,
+      "group_refractive_ratio": 61049463155598.836,
+      "component_relative_error": 0.004233010380640945,
+      "refractive_ratio_relative_error": 0.004178163044128658,
+      "native_grey_relative_error": 9.89010327161477e-05,
+      "normalized_group_relative_error": 0.0042774773014846446
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000",
+      "free_electron_density_cm3": 1.1275119688062484e+22,
+      "cutoff_u": 0.49285511568930823,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 172176.53977550686,
+          "uncut_mean": 167573.20156376134,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 172176.53977550677,
+          "uncut_mean": 167573.20156376137,
+          "relative_change": 5.551115123125783e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 172176.53977550677,
+      "reference_uncut_rosseland_atomic_cm2_g": 167573.20156376137,
+      "reference_refractive_ratio": 1.0274706108661047,
+      "group_refractive_ratio": 1.0274724515791998,
+      "component_relative_error": -1.877900706637181e-05,
+      "refractive_ratio_relative_error": 1.7914995091850017e-06,
+      "native_grey_relative_error": -1.910546394945367e-05,
+      "normalized_group_relative_error": -1.731399866755634e-05
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000",
+      "free_electron_density_cm3": 2.1883275700897965e+24,
+      "cutoff_u": 6.865870278754328,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 1427119.675725612,
+          "uncut_mean": 152092.90308948734,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 1427119.67572561,
+          "uncut_mean": 152092.90308948734,
+          "relative_change": 1.4432899320127035e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 1427119.67572561,
+      "reference_uncut_rosseland_atomic_cm2_g": 152092.90308948734,
+      "reference_refractive_ratio": 9.383210174415117,
+      "group_refractive_ratio": 9.38621778689499,
+      "component_relative_error": 0.0003204824898654923,
+      "refractive_ratio_relative_error": 0.00032053129195319663,
+      "native_grey_relative_error": -1.908760651136987e-05,
+      "normalized_group_relative_error": 0.00030143756726652704
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 0.1797,
+      "full_spectrum_requested_density": 0.1797,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000",
+      "free_electron_density_cm3": 6.578417176633843e+22,
+      "cutoff_u": 0.23807577094968543,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 997.5776153679273,
+          "uncut_mean": 994.8814977719212,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 997.577615367927,
+          "uncut_mean": 994.881497771921,
+          "relative_change": 2.220446049250313e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 997.577615367927,
+      "reference_uncut_rosseland_atomic_cm2_g": 994.881497771921,
+      "reference_refractive_ratio": 1.002709988679098,
+      "group_refractive_ratio": 1.0027107613343533,
+      "component_relative_error": -2.045004191875144e-06,
+      "refractive_ratio_relative_error": 7.705670275193199e-07,
+      "native_grey_relative_error": -1.5054777120493412e-06,
+      "normalized_group_relative_error": -7.34911844713082e-07
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000",
+      "free_electron_density_cm3": 8.749521265564075e+24,
+      "cutoff_u": 2.745413742520323,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 10319.002112869484,
+          "uncut_mean": 7400.318103681537,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 10319.002112869473,
+          "uncut_mean": 7400.318103681536,
+          "relative_change": 1.1102230246251565e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 10319.002112869473,
+      "reference_uncut_rosseland_atomic_cm2_g": 7400.318103681536,
+      "reference_refractive_ratio": 1.3943998039403118,
+      "group_refractive_ratio": 1.3945049058689538,
+      "component_relative_error": 7.460922660995628e-05,
+      "refractive_ratio_relative_error": 7.537431398429995e-05,
+      "native_grey_relative_error": -2.4463382900519193e-06,
+      "normalized_group_relative_error": 7.292779130319005e-05
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000",
+      "free_electron_density_cm3": 1.6085623020926853e+21,
+      "cutoff_u": 0.7446360973355145,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 494164.42869504157,
+          "uncut_mean": 458774.5749170143,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 494164.4286950415,
+          "uncut_mean": 458774.57491701434,
+          "relative_change": 2.220446049250313e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 494164.4286950415,
+      "reference_uncut_rosseland_atomic_cm2_g": 458774.57491701434,
+      "reference_refractive_ratio": 1.0771399630950096,
+      "group_refractive_ratio": 1.0771423089826861,
+      "component_relative_error": -2.4991225389126015e-06,
+      "refractive_ratio_relative_error": 2.177885657372869e-06,
+      "native_grey_relative_error": -9.972036953409535e-06,
+      "normalized_group_relative_error": -7.79417301399743e-06
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.002,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000",
+      "free_electron_density_cm3": 3.2545328608867693e+24,
+      "cutoff_u": 33.49172532294109,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 2.3181430256275956e+16,
+          "uncut_mean": 1056031.442776345,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 2.318143025567271e+16,
+          "uncut_mean": 1056031.4427763445,
+          "relative_change": 2.602273951879397e-11
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 2.318143025567271e+16,
+      "reference_uncut_rosseland_atomic_cm2_g": 1056031.4427763445,
+      "reference_refractive_ratio": 21951458372.042316,
+      "group_refractive_ratio": 22020014851.78827,
+      "component_relative_error": 0.003121891382370956,
+      "refractive_ratio_relative_error": 0.003123094538140858,
+      "native_grey_relative_error": -2.9774469841425955e-05,
+      "normalized_group_relative_error": 0.0030932270798154082
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 2.0375,
+      "full_spectrum_requested_density": 2.0375,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500",
+      "free_electron_density_cm3": 9.317636569974389e+23,
+      "cutoff_u": 14.336894188493144,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 1851439216.9074738,
+          "uncut_mean": 1130029.4339159606,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 1851439216.9067762,
+          "uncut_mean": 1130029.4339159606,
+          "relative_change": 3.7680969455777813e-13
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 1851439216.9067762,
+      "reference_uncut_rosseland_atomic_cm2_g": 1130029.4339159606,
+      "reference_refractive_ratio": 1638.3991083231078,
+      "group_refractive_ratio": 1640.1079890320357,
+      "component_relative_error": 0.00104238667318457,
+      "refractive_ratio_relative_error": 0.0010430185784688906,
+      "native_grey_relative_error": -2.6047034773823974e-05,
+      "normalized_group_relative_error": 0.00101694437615385
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.0025,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500",
+      "free_electron_density_cm3": 1.1425164334341254e+25,
+      "cutoff_u": 50.19608917358925,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 6.503077741222045e+22,
+          "uncut_mean": 885906.6585217986,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 6.503077740049183e+22,
+          "uncut_mean": 885906.6585217987,
+          "relative_change": 1.8035495319423944e-10
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 6.503077740049183e+22,
+      "reference_uncut_rosseland_atomic_cm2_g": 885906.6585217987,
+      "reference_refractive_ratio": 7.34059020495461e+16,
+      "group_refractive_ratio": 7.378675585930987e+16,
+      "component_relative_error": 0.005238368015291428,
+      "refractive_ratio_relative_error": 0.005188326812014532,
+      "native_grey_relative_error": 9.407478474132702e-05,
+      "normalized_group_relative_error": 0.005282889687484138
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 0.053367,
+      "full_spectrum_requested_density": 0.053367,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000",
+      "free_electron_density_cm3": 1.7311944170239273e+22,
+      "cutoff_u": 0.6107050956376173,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 123919.04344845802,
+          "uncut_mean": 121093.44536698605,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 123919.043448458,
+          "uncut_mean": 121093.44536698605,
+          "relative_change": 1.1102230246251565e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 123919.043448458,
+      "reference_uncut_rosseland_atomic_cm2_g": 121093.44536698605,
+      "reference_refractive_ratio": 1.023334029954377,
+      "group_refractive_ratio": 1.0233375923774781,
+      "component_relative_error": 1.1386723479667182e-06,
+      "refractive_ratio_relative_error": 3.481192843102221e-06,
+      "native_grey_relative_error": -2.8452134429035603e-05,
+      "normalized_group_relative_error": -2.4971040633148256e-05
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.008,
+      "density_atomic_g_cm3": 6.8606,
+      "full_spectrum_requested_density": 6.8606,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000",
+      "free_electron_density_cm3": 3.318427859224715e+24,
+      "cutoff_u": 8.454689750269852,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 4234861.592399512,
+          "uncut_mean": 212201.2011675479,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 4234861.592399508,
+          "uncut_mean": 212201.2011675479,
+          "relative_change": 1.1102230246251565e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 4234861.592399508,
+      "reference_uncut_rosseland_atomic_cm2_g": 212201.2011675479,
+      "reference_refractive_ratio": 19.956821964715385,
+      "group_refractive_ratio": 19.966731960890698,
+      "component_relative_error": 0.0004954830563019819,
+      "refractive_ratio_relative_error": 0.0004965718586273926,
+      "native_grey_relative_error": -5.660512481964197e-06,
+      "normalized_group_relative_error": 0.00049090853529421
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 0.1797,
+      "full_spectrum_requested_density": 0.1797,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000",
+      "free_electron_density_cm3": 8.862647326448037e+22,
+      "cutoff_u": 0.27633514015322935,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 779.8232810392892,
+          "uncut_mean": 776.8809781101615,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 779.8232810392889,
+          "uncut_mean": 776.8809781101614,
+          "relative_change": 4.440892098500626e-16
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 779.8232810392889,
+      "reference_uncut_rosseland_atomic_cm2_g": 776.8809781101614,
+      "reference_refractive_ratio": 1.0037873278044276,
+      "group_refractive_ratio": 1.0037884474726302,
+      "component_relative_error": -5.827924075552104e-07,
+      "refractive_ratio_relative_error": 1.115443651888981e-06,
+      "native_grey_relative_error": -1.2590218952945875e-06,
+      "normalized_group_relative_error": -1.435796476156881e-07
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 23.101,
+      "full_spectrum_requested_density": 23.101,
+      "spectral_points": 14900,
+      "full_spectrum_source": "/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000",
+      "group_source": "/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000",
+      "free_electron_density_cm3": 1.164137654277523e+25,
+      "cutoff_u": 3.166694979466095,
+      "full_quadrature_trials": [
+        {
+          "order": 8,
+          "transport_mean": 11719.97918082922,
+          "uncut_mean": 7553.710222378257,
+          "relative_change": null
+        },
+        {
+          "order": 16,
+          "transport_mean": 11719.979180829201,
+          "uncut_mean": 7553.710222378256,
+          "relative_change": 1.5543122344752192e-15
+        }
+      ],
+      "reference_rosseland_atomic_cm2_g": 11719.979180829201,
+      "reference_uncut_rosseland_atomic_cm2_g": 7553.710222378256,
+      "reference_refractive_ratio": 1.5515526589977147,
+      "group_refractive_ratio": 1.5517074498457448,
+      "component_relative_error": 9.676285804527396e-05,
+      "refractive_ratio_relative_error": 9.976512697296158e-05,
+      "native_grey_relative_error": -1.353292349737245e-06,
+      "normalized_group_relative_error": 9.841169961188889e-05
+    }
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_full_spectra_comparison_v3_specification.json": "0991067a9e25d354bb58cec9bd1c4fef7cc4cb868b0de80efd170e927cafb1e6",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_cool_full_spectra_v2.py": "6b0d21939e50d33b8322dbbf19d41596787d1e534eaa083127a1b63782221e9c",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_composition.py": "fa766698ab8cfba912173f05f89f8f944faca03ee83cfde1b465ee5271975635",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_factors.py": "774abc67b490b34957c168740cf3187f34d2820fe3b26dd7ecb0ab54919f9d1e",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_frequency_refinement_x010-z020_v1_specification.json": "587429bebbd500ef0e0acda0c9640e7a6296694efcc51b163d40fd5f7ee718fc",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_controls.py": "f6421c0e5120ab08fd21432a0fb337ec5aa89c711430b437845be680bd2d172f",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_groups.py": "a418fb2501b0d41a323152f27290e5d072c8ebb1e46ea9b60274c8cb7d5ca20d",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_plan.py": "fbcf8b1fe77668a955f9b8123112f0984a143cb1cb7ede285750f10a619d5486",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_group_plan.py": "e070dd4fd286a7cda2af6487d9c34eb13c12c81f4304d0526df82bfb2321447a",
+    "/private/tmp/ember-tops-ratio-hydrogen-controls-v1/x010-z020/seed/receipt.json": "6c593a16070be4659708115bc7fcfd91b0aa78f4fd4b2bbb242ec8ec0b1491fa",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000/receipt.json": "e4ffc1af1d58f1af9533ee9fec3c6481923525a5c7bc8d92328500d1e2cbc6b3",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000/request.json": "d44141480482f70222c16e8b6967245b3172cb1a5876177bb3872d7a5bc7f752",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000/source.txt": "073becdc11406c71e8f5887960bfd7359fbbc75d335c337fc0dd756ab3f7247c",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002000/recipe.json": "dc7c71dd4dad90417902dfc023c6c6f64814ce062625ae985575bfb2937f5c3f",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500/receipt.json": "af1b433a0c0bf53a5ba539031f8366c2da17d83f37eb296163ccef2152f2ddef",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500/request.json": "f06a3086c0639467e676f4ea877938be72469b9532a3b907d89b79de5071f363",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500/source.txt": "11a0c84eea582eb3b8e294ef7fd8b36ff827791e1809183c9fd2519d2f4adb15",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t002500/recipe.json": "05669c47730c7be6811fdccaea275598b449c10a9de311f7ab157597c51750b1",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000/receipt.json": "4ed8be7b6e6bf862f69a6bf638403a176edee9f919f85b78e43aa70dadb8bf6f",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000/request.json": "60cdac15aab43407f7a78b5133f79ae12c105b076b0870538d84e8a9d74d6c8e",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000/source.txt": "38174cc9b40b8245229d57250dc189d5c3ee20fbe1fcf0393fa558382b040ac0",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t008000/recipe.json": "921a9c7d7db66a625417a15b2a6927c088cb9fe7a7bb37ed59c247a21e90f547",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000/receipt.json": "9e8857c482d60b8a1e78635cd35fc3508009a50b066ab8e6d73d19b5ee7edbd0",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000/request.json": "ae432347e1655acf70aac88869cf29ae4c17270bc9f4a9171f1d52e335cf46d2",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000/source.txt": "a693e28ca97ea783fc16efc49d96601919718038b01935526ab18295ffbe2bfc",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x010-z020/t040000/recipe.json": "43b64f03efa695ef3dc9fe8cfa9bb51e46e47dadb86d130dbce350cdd6719c92",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_cool_frequency_refinement_x010-z020_reduction_v1.json": "bb086319685ac744fc2d317ef685b1d7ecc902c373f53343e1410bdf62ff3a85",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_frequency_refinement_x030-z020_v1_specification.json": "ea985041941b477d3825c45e9fcb31673a0fe46f208186eb9d21bfd497ddb29e",
+    "/private/tmp/ember-tops-ratio-hydrogen-controls-v1/x030-z020/seed/receipt.json": "39637d1c573c5a91331400578ca708edba44fda63c543f366af4400ed324b98b",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000/receipt.json": "c699da3c0d65273fcbc5882d4b701d89aa6848d3df5ce23d75b1f7943286f4ad",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000/request.json": "fb46a6c3f9d1f1104a162e425493ff4ff2a1c9147bde3bdc84493cb087eadf2f",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000/source.txt": "9d168054ecb32c3886d37721d73a79a01759e2cf06038a55c1e6310cd2c3988b",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000/recipe.json": "056f1cf16b11a12ee63caf817a8a14e127b88db4eb29c19bb2d2722f99604a41",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500/receipt.json": "20322045ccca942d4699c5095cdc37cb2a1c24d9766956cd9d513f4de1513a94",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500/request.json": "e78e01e9d358271cc0dad0d5fba8d586f4c8351905c5aab9e0caa9f487864632",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500/source.txt": "50877a856ce1e1b650be4d175db014d359ac47bf24d3dfd4c6e9a96e77165049",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500/recipe.json": "93286a9307db2c3149288ca3bb3f6dcf81a1f19b097e6260452d600499b85668",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000/receipt.json": "d4f65da5b998ba23bb64357fbb6ca706151ed12f89cd53f7f62271e92afe317b",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000/request.json": "d4f3cbb6c4a283319c09dc2c6819c2c863841d8309431fbbc8d58ba623ed50c2",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000/source.txt": "9f977db4b77f6dee5cb7819865c03e333016f13f79dbfb907354ccd9e9e34b8c",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000/recipe.json": "25f5aad3b1499203c13b858da394116853256dcf4eab28a7ad418970e5441362",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000/receipt.json": "d9f98e04c840de97784343d0dac6a3de0d9f274b21f31725c11e95af30ed38c3",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000/request.json": "caca783f2109d8444f09579f927094b75c6c93abb53f5f066acac9a38c8f80ad",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000/source.txt": "71f24245f94b73e8a919965349d8a637e835ecb25ebec0ec8dd5394c4b5f448c",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000/recipe.json": "d9b176439960194c179af7d73d8eaf66b11b514925d18d4cddc489b188ca0eda",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_cool_frequency_refinement_x030-z020_reduction_v1.json": "e13a2b2ad7861d853f802d59134b6911605a9382432d436df0dea57dccc05e4e",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_frequency_refinement_x070-z020_v1_specification.json": "6205a930edd8435f2278471bed4c3c3fba2d766ecdf39f6c57ecce0e8d5222b3",
+    "/private/tmp/ember-tops-ratio-hydrogen-controls-v1/x070-z020/seed/receipt.json": "ec47b28793864c7e6a6c46ed9e3254cad31a90e33838712f43407216e1c1475b",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000/receipt.json": "b23e9b1839326ed194d9d45d731dc97728f8c88e2e1dc9e8c36246b18b07fbe1",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000/request.json": "5a1d63abc56072cd0dd502abc34b081dc0a9984da3d69b22d8f7d20df36c074b",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000/source.txt": "c60cbd36dca3704dd36902feceba222a79b31c86370bb3514939e491cc57b7f7",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002000/recipe.json": "96d941dc5dac13e276f216ccd3030c770410306ed104cda5a22b6a952f25f754",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500/receipt.json": "939bb3e165c090a8543f7815f709790acbf52be501a7ff2bb5536b15c0d5b4ac",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500/request.json": "bd3924b1aebacf73bc117d6f593409c8f369574ae7a800b2ea5b44024e84407c",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500/source.txt": "8f683195dd241ca9a8c2cc096ed5ef43d9a9466c213e6223b3fb7f1853a2c8a0",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t002500/recipe.json": "7972736ec44a6f56b0562386c8e62cfa6b6fd69154eab9cc00a8e9ab38f1e359",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000/receipt.json": "d7d49ddcbea0737fb8030672e46802067ec610d134361da6ac084100b21ea0b4",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000/request.json": "25aa0186b3bd3f4765da7ae99caa4fb65bdc4bee2231ea42c5d8c0cc7d0fd424",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000/source.txt": "4af06fa940287a959a2fb6ca6680881bcc80e1f2e016197e9ece61334ecaabc8",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t008000/recipe.json": "ca2e76ef037ab1a57a3dc1b3d361df410e4cafe459646706f57a2fc5561f6727",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000/receipt.json": "819a114f9eac610828df1691a2c3248ad1ab8834a5f5bcd1a9477773eb070195",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000/request.json": "138759663613c8714fe3d28ecfa933c143a66ed0bfa3fa2d151550d3b03e19cc",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000/source.txt": "432d2a4f5cd460a5be91b8ff632935130ad710edb8be057d733d059f27789b48",
+    "/private/tmp/ember-tops-cool-frequency-refinement-v1/x070-z020/t040000/recipe.json": "42387c6561bdad2fdf0e326b8ffdd50bc84077098be102d18c1465aaebc7f8af",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_cool_frequency_refinement_x070-z020_reduction_v1.json": "2dbe6ba57137470680eb96451f32e70ebfd5ca0ce3f1194a56aa402bad9e09bd",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000/receipt.json": "c9ae47a0c1475fd8a667e47018217efa7cb8c12157219c278061a79b18d2e4cf",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000/request.json": "e133a2594c49ced174f484a09ce194c253d601e0d70c5030516b7706361b4966",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000/source.txt": "5b670f9a8275ae1c1d80ed705a66c7608109f387b19bb9040676564eda7138cf",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t002000/recipe.json": "5d56d14af5a121c1d448cb5e4f81627ce681e4ad3c91fa304688eaa409eaedd0",
+    "/private/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500/receipt.json": "e0f1520de5e4781fe1082199a6a4369914c75389be16836e78facaaf6be0fab5",
+    "/private/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500/request.json": "2ca2943bf6f486010f37ef07aa2458b13d8d2669250ae527c6df24e30d189de1",
+    "/private/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500/source.txt": "8cad0eec4c34fb606b2cd5f93d9a7cb1f2bf4060022292752f262b15ec4df001",
+    "/private/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500/recipe.json": "df7f5f5c97761b3ace792f2fc6576c2f6d06c087658801054deca5999205df22",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000/receipt.json": "dda8c957bd5537e65fa18149d9e14a90d17e7b304755ecf2d2ac105205e0e436",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000/request.json": "fc4c03f913899b6185f98dc378224e39bd0cfa37404d5aae1e8ffed87fdbc44f",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000/source.txt": "3d9cc94e8e324b2ae32e6e79b40ea33d563b4c096d51ce5ac72516b5e1d69aa8",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t008000/recipe.json": "d91403294414f114d605b94741cba85ad0aeadd2c61e27b412b4538ecb663a39",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000/receipt.json": "ef21e9f263576df313b56bc3c4823b16f542cc452affe8862a8818ca9724e552",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000/request.json": "f5c2b56771736f804f792c19524eb1a47766d47e5cb7e4c3516bca6a9aa573c1",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000/source.txt": "0449b9086312d15dd8f5649053d935812d81eff7d8d12d16ee3ef59d7ba28d38",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x010-z020/t040000/recipe.json": "9ad818e1a9822edbfe7f4ab3b1025f8731867c1360e8c972fecd4b7c535b6b49",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000/receipt.json": "92fe701be4cf54dc9f4448411361e4cc4b642c7564c9460a0358dc1679b176bf",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000/request.json": "bba8152eb9ce3afb0f462ef661faf44c2fc3aab2e5333456199110849992b57e",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000/source.txt": "892f4ffddffa25ab7f8f31340467b4dd7560014c527990b5528fe3ff6c5579d3",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002000/recipe.json": "8bce151d60397b7280f9d2694b166e19b286f4f64f76bae15e9cfa457b360bda",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500/receipt.json": "8dd6b8b972935a556d9faa2d70c1f6f73ec3879bf012a157d207a10e22a0931c",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500/request.json": "c47fb824cbe452b10ef019158125f7b59f492aab87589f91183e2a145208a8fb",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500/source.txt": "57505e033c004cf7a798dada3ef9b70dd93ca4ce54b8af0d91e1b92a9d260304",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t002500/recipe.json": "c98e7447f7b6a503cb6356ac6a580bc3c06b937ab8386dd642f8adb38bf3de13",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000/receipt.json": "49921411938460e0a8347d8e8b6f26ff79505e50bf23107ad3a65948f2146d78",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000/request.json": "471a6dfed4c3da62e88e9eaed6cc18df1bde5085e0905e24f5b79a7e4b0ce6cd",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000/source.txt": "f1ef4049e984b0fb1244b17af43c87591388c72da8033f5a5b295bbbed920a5c",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t008000/recipe.json": "6d3412bd325cfbb06b2858596c41f564726a54a8ff1497ef586ddd5474a239e8",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000/receipt.json": "f45d756ae897d6df2c62ad3d4cc479ec48523bdd17e163daf4279183529428c6",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000/request.json": "a512094b192dd699cfe3ce8ffec5d03649edd3e6b8cb926ed145e09fe0fe991e",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000/source.txt": "120090356a94c8857e53911e1d3cd07821a0e4db18edc8f3f23fe0de80a04896",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x030-z020/t040000/recipe.json": "d045b76d093b6b654591ed48d77bb4e7fd5f1f236abb55ee7852363b22ee0128",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000/receipt.json": "4c29236b13c8ea44b2ec9b0b7a5b2fc4abeb22aaa2f1e703dc73ddca48bc1b6f",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000/request.json": "2df481c29727e1c6ac9abc28158b85b919817942cc83cec6cda04a52d951abbb",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000/source.txt": "60d5341631fbe1cf3858c3769c8828ed57bd42b869ba0b8e5541e7692153e4b7",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002000/recipe.json": "8cf6a43cbff96618ed5bbdf6df021d7801dd2cbc01778395040c03846ece2547",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500/receipt.json": "284d0918a0b5a7615b5570bb4ec9a108b6976aee2fd3fb777ff0bd282821dad7",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500/request.json": "b597e03cf25e798766ea625c2b5ccf34d302e277c428e0a542abfa0c6cb97802",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500/source.txt": "743f14967870f8be450b498047c98d4d268b28174190a75cb6fa75b9d29a8814",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t002500/recipe.json": "e2161f3aece624f4f1e1ffbd4e099a89c4d6ab404ff82530437d757bf3392f8e",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000/receipt.json": "65eaf8beed5d499aa563d87620a24a75d48e062f40718b471af34c40ee8fa9f9",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000/request.json": "f3511fc7b045bc867eb897a8e2cf92cb9ad7006071633c636df0cfdda7c8b42e",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000/source.txt": "1187855f5379644c42ceec83f6c3d4250244da214a18af3a61876d997582b0b9",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t008000/recipe.json": "4b4c0232e541c32b518ae57622a8c9e120327516b0c14e44285af3a0ea193c93",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000/receipt.json": "b45226db6be5645a7259be47c8732007f77d1b8070706f080fd631b337f918d1",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000/request.json": "d62435086b0360adba6ee47ea281bb4d9d947fa5ca2dc13599dcc2dad3581547",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000/source.txt": "79c0f3d6400e34af0a3ce5f8eb3bc3d65c2ae0e91cb354b19be2912688c4e637",
+    "/private/tmp/ember-tops-cool-full-spectra-v1/x070-z020/t040000/recipe.json": "a873cbca2d52815b658e1327f32a9090902ad27b0d9dd8c9e1b953b248fbc73e"
+  },
+  "group_representation_check_passed": false
+}

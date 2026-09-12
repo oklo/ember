@@ -5,14 +5,21 @@ Ember evolves the structure, composition and thermal energy of an initially
 deep matching layer. Cooling requires this physical boundary as well as an
 emergent spectrum; a table of colors alone cannot supply it.
 
+The accepted warm gas table now has 300 sources and reaches log g = 6 at
+5400–6400 K for X = 0.15–0.2. Six independent comparisons agree within
+0.4860%; all 17 depth checks pass. All 48 added structures have EOS support
+and no equilibrium condensates. This supplies warm contraction coverage;
+the colder and composition-dependent physics described below remains needed.
+[Acceptance](results/nongrey_warm_gravity_acceptance_v1.json).
+
 ## Conditions to calculate in advance
 
-The checked model reaches 3.881 trillion years, effective temperature 5200 K,
-surface hydrogen X = 0.1730 and central hydrogen X = 0.001084. It retains
-0.006867 solar masses of hydrogen. These are different measures: central
+The checked model reaches 3.890 trillion years, effective temperature 5546 K,
+surface hydrogen X = 0.1730 and central hydrogen X = 0.0008157. It retains
+0.005952 solar masses of hydrogen. These are different measures: central
 exhaustion does not determine the composition of the atmosphere or remove
 the remaining nuclear fuel.
-[Checked endpoint](results/evolution_atmosphere_limit_3881gyr_v1.json).
+[Checked endpoint](results/evolution_density_limit_3890gyr_v1.json).
 
 LBA97 provides a useful estimate of the region that future atmospheres must
 cover. The values below are approximate readings from our
@@ -30,31 +37,32 @@ Ember's trajectory remains an independent result.
 | Cooler remnant | 2590 | 6.49 |
 | Cool end of the digitized curve | 1760 | 6.54 |
 
-The immediate calculation plan extends the temperature grid to 6400 K and
-starts higher-gravity trials before the star requires them. The warm grid
-brackets its measured surface composition with X = 0.15 and X = 0.2, and
-helium-3 mass fractions 0 and 0.12. Complete interpolation cells and independent
-temperature and lower-boundary comparisons are needed before a table is used.
-Each calculation reuses compatible wavelength opacities and a converged
-starting structure. Independent source models and their controls run in parallel.
-The 220-source table through 5600 K has passed its source, interpolation,
-lower-boundary, condensation and interior-EOS checks. Its two independent
-matching-state comparisons differ by at most 0.4169%. The stellar continuation
-using it reaches 3.890 trillion years and 5546 K before an interior opacity
-density limit. Its checkpoint and input checks pass; the full endpoint audit
-is pending. [Continuation checks](results/evolution_density_limit_3890gyr_initial_v1.json).
-[5600 K atmosphere acceptance](results/nongrey_t5600_acceptance_v1.json).
+The accepted atmosphere grid extends to 6400 K and log g = 5.4. The warm
+models bracket the measured surface composition with X = 0.15 and X = 0.2,
+and helium-3 mass fractions 0 and 0.12. Its 252 source structures pass
+interpolation, lower-boundary, condensation and interior-EOS checks; the
+largest independent matching-state difference is 0.4336%.
+[6400 K atmosphere acceptance](results/nongrey_t6400_acceptance_v1.json).
 
-The [warm plan](../data/atmosphere/sources/nongrey_forward_parallel_plan_specification.json)
-contains 34 source calculations, including controls and a complete composition
-slice at 6000 K and log g = 5.7. Two additional independent models at 5300 K
-and 5700 K test the intermediate temperature intervals. Separate
-[6000 K, log g = 6 trials](../data/atmosphere/sources/nongrey_high_gravity_column_pilot_plan_specification.json)
-and [contraction trials](../data/atmosphere/sources/nongrey_contraction_column_pilots_plan_specification.json)
-at 4800 K, log g = 6.3 and 3800 K, log g = 6.6 test numerical and material
-coverage ahead of the trajectory. These trials are not complete atmosphere
-grids. A longer-term gravity range through about 6.9 would provide margin
-around the inferred curve, subject to the actual stellar radius.
+A higher-gravity grid is being calculated at 5400–6400 K, log g = 5.7 and 6,
+with the same composition coverage. It retains five completed source models
+and calculates only 43 missing structures, together with nine independent
+lower-boundary comparisons. All four wavelength-opacity tables and the
+converged starting models are reused. Complete interpolation cells, direct
+intermediate models, EOS compatibility and lower-boundary comparisons remain
+requirements before these sources can supply the stellar boundary.
+[Source plan](../data/atmosphere/sources/nongrey_warm_gravity_v1_plan_specification.json),
+[source reuse checks](results/nongrey_warm_gravity_source_reuse_v1.json).
+
+Separate trials at 6000 K and log g = 6, 4800 K and log g = 6.3, and 3800 K
+and log g = 6.6 pass their local lower-boundary comparisons. They test the
+contraction and cooling region inferred from LBA97 but do not constitute a
+complete cooling grid or establish the validity of the gas prescription at
+every future atmosphere density. A gravity range through about 6.9 would
+provide margin around the inferred curve, subject to the calculated radius.
+[6000 K trial](results/nongrey_x150_y000_t6000_g600_column_v1.json),
+[4800 K trial](results/nongrey_x150_y000_t4800_g630_column_v1.json),
+[3800 K trial](results/nongrey_x150_y000_t3800_g660_column_v1.json).
 
 ## Physics at the turn and during cooling
 

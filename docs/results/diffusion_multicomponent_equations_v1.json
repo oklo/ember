@@ -1,0 +1,896 @@
+{
+  "scope": "Check the frozen transport solver with several ion species and heat flow.\n\nAll collision coefficients are synthetic numerical controls. This report\naccepts neither a collision prescription nor stellar diffusion velocities.\n",
+  "status": "pass",
+  "accepted_for_stellar_evolution": false,
+  "checks": [
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 1.256685178151105e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 3.992438695133508e-19,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 4.361044752627352e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 5.904977932898918e-18,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.7921175477543293e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 4.361044752627352e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 1.8895929385276538e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 7.168470191017317e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 1.1394719268837371e-17,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 7.012366972667015e-19,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 1.0437692062338273e-18,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 1.9002271407650803e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.2075749334810256e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 4.275511066721431e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 6.037874667405128e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 8.822894875831883e-17,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 8.046214390573325e-19,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 1.9961383432782302e-18,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 5.450820546339775e-17,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 1.8894511136864183e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.0751810029492055e-15,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 2.18032821853591e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 1.8894511136864183e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 3.5839366764973514e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 2.438531689030489e-17,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 2.4542123856627096e-18,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 6.958299653574256e-19,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 3.087647688668135e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 3.623104827950304e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 1.9000908853342368e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 2.4154032186335357e-16,
+      "tolerance": 1e-10,
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 1.7801684862711619e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 3.7978920766441016e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 6.749694526103615e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 4.067194883226597e-15,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 4.7682625654618856e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 4.226692721784502e-15,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 3.8146100523695085e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 3.4280429863969194e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 5.14847880945695e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 5.540419877987911e-19,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 1.6752798229503217e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 1.6752798229503217e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 3.4895131671844635e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 5.431953208723249e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 5.010440231563013e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 4.7452728631438324e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 2.372201400620029e-15,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 2.543002790868243e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 4.570750888629681e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 3.428728074845756e-15,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 2.543002790868243e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 2.2853754443148403e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 5.0389367071280797e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 1.1077331177926292e-18,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 8.376277395338567e-17,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.7445867266984372e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 1.6752554790677134e-16,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 5.740672311384715e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 4.252980414003665e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 3.955902924515591e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 1.7614967177786601e-15,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 1.2697586897501897e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 3.399138197588508e-15,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 1.2697586897501897e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 1.219331113432402e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 3.5209961462851495e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 6.96610032499032e-18,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 3.644722725154287e-18,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 4.463066943303853e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 3.447464227415056e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 3.2458668678573474e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 3.447464227415056e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 1.3595054613988e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 1.3467582864250162e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 1.2362038651414581e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 2.408259923894388e-15,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation heat flow",
+      "error": 5.555156787302041e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.2193358062450707e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 1.9541309096743033e-15,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate heat-flow contributions",
+      "error": 2.5395002456237903e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 2.4386716124901415e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical"
+    },
+    {
+      "name": "pair_equation_relative_residual",
+      "error": 2.7542014299830487e-17,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "baryon_flux_relative_residual",
+      "error": 6.966091315311089e-18,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "current_relative_residual",
+      "error": 1.8223612152823256e-18,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation velocity",
+      "error": 3.245859068396443e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "species permutation electric field",
+      "error": 1.723717111809559e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate physical-force contributions",
+      "error": 5.274520986144221e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    },
+    {
+      "name": "separate electric-field contributions",
+      "error": 3.447434223619118e-16,
+      "tolerance": 1e-10,
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed"
+    }
+  ],
+  "check_count": 96,
+  "cases": [
+    {
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 1.256685178151105e-16,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 3.992438695133508e-19,
+      "scaled_condition_number": 10.087614709782333
+    },
+    {
+      "ion_species": 3,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 1.1394719268837371e-17,
+      "baryon_flux_relative_residual": 7.012366972667015e-19,
+      "current_relative_residual": 1.0437692062338273e-18,
+      "scaled_condition_number": 6.793481115338389
+    },
+    {
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 8.822894875831883e-17,
+      "baryon_flux_relative_residual": 8.046214390573325e-19,
+      "current_relative_residual": 1.9961383432782302e-18,
+      "scaled_condition_number": 10.08880114541344
+    },
+    {
+      "ion_species": 3,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 2.438531689030489e-17,
+      "baryon_flux_relative_residual": 2.4542123856627096e-18,
+      "current_relative_residual": 6.958299653574256e-19,
+      "scaled_condition_number": 6.794006327350152
+    },
+    {
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 1.7801684862711619e-16,
+      "baryon_flux_relative_residual": 3.7978920766441016e-17,
+      "current_relative_residual": 6.749694526103615e-17,
+      "scaled_condition_number": 21.170008948222836
+    },
+    {
+      "ion_species": 5,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 5.14847880945695e-17,
+      "baryon_flux_relative_residual": 5.540419877987911e-19,
+      "current_relative_residual": 0.0,
+      "scaled_condition_number": 16.252955044107043
+    },
+    {
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 5.431953208723249e-17,
+      "baryon_flux_relative_residual": 5.010440231563013e-17,
+      "current_relative_residual": 4.7452728631438324e-17,
+      "scaled_condition_number": 21.17108910903578
+    },
+    {
+      "ion_species": 5,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 5.0389367071280797e-17,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 1.1077331177926292e-18,
+      "scaled_condition_number": 16.25339456871015
+    },
+    {
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 5.740672311384715e-17,
+      "baryon_flux_relative_residual": 4.252980414003665e-17,
+      "current_relative_residual": 3.955902924515591e-17,
+      "scaled_condition_number": 60.859299349179665
+    },
+    {
+      "ion_species": 11,
+      "trace_number_ratio": 0.0001,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 3.5209961462851495e-17,
+      "baryon_flux_relative_residual": 6.96610032499032e-18,
+      "current_relative_residual": 3.644722725154287e-18,
+      "scaled_condition_number": 51.10671547689231
+    },
+    {
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "classical",
+      "pair_equation_relative_residual": 1.3595054613988e-16,
+      "baryon_flux_relative_residual": 1.3467582864250162e-16,
+      "current_relative_residual": 1.2362038651414581e-16,
+      "scaled_condition_number": 60.86033377516553
+    },
+    {
+      "ion_species": 11,
+      "trace_number_ratio": 1e-16,
+      "heat_flow": "suppressed",
+      "pair_equation_relative_residual": 2.7542014299830487e-17,
+      "baryon_flux_relative_residual": 6.966091315311089e-18,
+      "current_relative_residual": 1.8223612152823256e-18,
+      "scaled_condition_number": 51.10722940744568
+    }
+  ],
+  "maximum_pair_equation_residual": 1.7801684862711619e-16,
+  "maximum_baryon_flux_residual": 1.3467582864250162e-16,
+  "maximum_current_residual": 1.2362038651414581e-16,
+  "maximum_scaled_condition_number": 60.86033377516553,
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_multicomponent.py": "0dbed0222c8c6c92536d4a55fa982dd2a3f4d1bbc6c701a8a8b0b031e0f20cba",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_burgers.py": "6a4dc64f5d307f82d800542fca8014942a0f0779c56aceb01b1246808971cefa",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_burgers.py": "b538e376d0dc76df4a765da9e068b35e93eee9179bb8be5c1a9589de5b37a577",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_burgers_equations_v1.json": "db069d223852300b2e1f9b540b5ff90ec893cb8accefb318b8c5c474dbf8cdce"
+  }
+}

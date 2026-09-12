@@ -1,0 +1,186 @@
+{
+  "scope": "Compare independently validated atmosphere solutions at different columns.\n\nThe final optical depths, not TAULAS or the seed trimming parameter, define\nthe tested lower boundaries. This local comparison does not bound all grid\ncells, spectral errors or the physical uncertainty of the source model.\n",
+  "coordinates": [
+    0.15,
+    0.0,
+    6000.0,
+    6.0
+  ],
+  "models": [
+    {
+      "work": "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200",
+      "state": {
+        "T": 10824.294284352449,
+        "Pgas": 4376790.533548135,
+        "source_density": 1.3377629149395632e-05,
+        "column_mass": 4.376822568001934,
+        "flux_error": 2.1376973109443753e-05,
+        "correction": 4.45e-07,
+        "effective_flux_error": 0.00020741036005889057,
+        "hydrostatic_error": 7.677377068304736e-06,
+        "chemical_density_error": 4.2721381987576024e-13,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.01484729563681,
+          106.94203280486768
+        ],
+        "optical_depth_range": [
+          9.806368763598118e-10,
+          279.7761012434569
+        ],
+        "column_mass_range": [
+          1.2240480000000001e-05,
+          5.789208
+        ],
+        "temperature_range": [
+          3660.464766904828,
+          11704.212713946563
+        ],
+        "density_range": [
+          1.1214325209927198e-10,
+          1.6225500941933247e-05
+        ]
+      },
+      "seed_bottom_tau": null,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "7d5c379b75a25e0f26700a18b32690b02b1732e473ddac29eed16eb183173bcc",
+      "relative_difference_from_deepest": {
+        "T": 4.352554932474106e-06,
+        "Pgas": 4.2877993815526594e-05,
+        "source_density": 3.9637396233027644e-05
+      }
+    },
+    {
+      "work": "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320",
+      "state": {
+        "T": 10824.247171222034,
+        "Pgas": 4376602.873597188,
+        "source_density": 1.3377098916025448e-05,
+        "column_mass": 4.376634907479778,
+        "flux_error": 2.6397284168533375e-05,
+        "correction": 4.41e-07,
+        "effective_flux_error": 0.000207436009882489,
+        "hydrostatic_error": 7.728284518782047e-06,
+        "chemical_density_error": 2.2426505097428162e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          92.96956898219243,
+          103.05030309739215
+        ],
+        "optical_depth_range": [
+          1.9300104811186444e-09,
+          1218.437108151445
+        ],
+        "column_mass_range": [
+          1.9584760000000003e-05,
+          9.262732
+        ],
+        "temperature_range": [
+          3693.947971224955,
+          13089.526226817512
+        ],
+        "density_range": [
+          1.778029067411441e-10,
+          2.2807429872946647e-05
+        ]
+      },
+      "seed_bottom_tau": null,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "66b7e7af3d160cb484baa7ffa97ccd70573776be53fe53c8d1f7dfab7e765fab",
+      "relative_difference_from_deepest": {
+        "T": 0.0,
+        "Pgas": 0.0,
+        "source_density": 0.0
+      }
+    }
+  ],
+  "relative_matching_state_tolerance": 0.0001,
+  "maximum_matching_state_relative_difference": 4.2877993815526594e-05,
+  "passed": true,
+  "input_files_sha256": {
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/provenance.json": "2daff556aa8ba202d80ac25dd6441d0023be23ae142bbc4b0ea6aec20ac2d939",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/validated.json": "7d5c379b75a25e0f26700a18b32690b02b1732e473ddac29eed16eb183173bcc",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/completed.json": "b82676e7a8d107e5f82e2843bb7fcfe47a7679763f0319bdf8e1918d0beb2852",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/run.log.gz": "69557ae0e47579552aab0b2d8d9cce53d223fab01c57103d57f6900d151251cf",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/fort.9.gz": "52ae82b30ca9d1878f01195144fc30c56bb5366522aed538d811557eb9b3516e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final/fort.8.gz": "451cc4c58dddb7d3a081b3327d595b93138d79a56b70a4d9d9ef1584942e1458",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/fort.7.gz": "b2d5ea0d78155350e4791116c6800c0912f5d11dbc0281d9b1e64cc43caacae7",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/fort.8.gz": "0934270b018c5c20e8cbf4febb05c8d56736357897ee8cad9232e4878b36bbc6",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/fort.9.gz": "d75fa3a9769435029e6032abfb09e4c729717b13bb232601322800beca409861",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/completed.json.gz": "34f6d6a9be86658a74c37d53582d96f924a22dfe1abfa682a60c2d140dce0a0e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/initializer/run.log.gz": "c15cf3d7e05b16f524569769ec40378d511403ac98cf27a8187576d3e16400ed",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/fort.7.gz": "f39286430ee60d73d6dd4d38d0ac6a000e3ee2297cb94f571b1bc7eb5cd0ac71",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/fort.8.gz": "4f75b28ca0ad5616072dc13ab5a273ea250c49f400ce1ad030710885e52fc5e2",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/fort.9.gz": "45f0278942e606a55f74e073753c38da60cfa498266baf1e6c4ea583c6dae4c5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/completed.json.gz": "ec5a71d6429e7e82076cf77a10b4ac3e991539e4b4e7095fe32ab4906d17025a",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/refined_initializer/run.log.gz": "5965035da99c85646b24ff31b5b20f733fe14a36647cd2baa7db147fefc660bf",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/provenance.json": "20855f88788e946d08005274dbb25e1c788b3836d05518a1782fd49c9733d0e2",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/validated.json": "66b7e7af3d160cb484baa7ffa97ccd70573776be53fe53c8d1f7dfab7e765fab",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/completed.json": "c297c9fae0e408780681d026817d84b54acbbf4e795b20d7c55612f7e0f15b5d",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/run.log.gz": "e3ce371c2ca52684af1972afaa5a7545e47263211c24b5213dcf2c60e927091b",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.9.gz": "a353597a0138e3e6b171c0eede3d00d57eb73764cae7c28f207956b91d9f6bad",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.8.gz": "1102e47c7ff10a1f963d9d1a1f1517d272d42e001a5f0b6044c88026c2570629",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.7.gz": "b72f0be762989a7c351faf1700dcf4f09b929cc6c9698978b7fd47450c516727",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.8.gz": "1ab1832599900d7f74e9c14ebc7e2627bb5d22517c4081db447bedc315f035f3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.9.gz": "f42e3c98ec953b23d1ecb7beca9e821441856166ad120186f5c07b3eb0b2de6d",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/completed.json.gz": "6a2b01e63b3f4ca5f852f615e42af94ac1fa0cdc9f8ecfa34bfa777063638d85",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/run.log.gz": "a83636a9292f7e17b1de0355aa496bcc359ffe9cf6f6780a54e7aecc70989581",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.7.gz": "d5fad5a8cdf995c3a86d41087e86db77539ce4977f8409fddb18a82425b73ebb",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.8.gz": "0c1521fec8259e489e8a6a8b500c554c13d4bb8441c1be310b55e4114d0e44c3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.9.gz": "04a84880904ec1fa85e82a43d5656aff94c7b756abd629ef12e0f2afe31c04a7",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/completed.json.gz": "6b2b09abf1785639a64599d1b39b19e3ac63caa12be5d0ad91f486ae52c73e0e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/run.log.gz": "faaa0d5d89ab14ea1db9792bfabfc9a73bd91edbef1bc9fd03b4f9d3a8bf1323"
+  },
+  "script_sha256": "21d03327582104aeb75173f535f59fcb2d6d9475e144f26d7feadf89e5bce061"
+}

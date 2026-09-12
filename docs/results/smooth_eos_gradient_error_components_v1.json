@@ -1,0 +1,133 @@
+{
+  "scope": "Identify which composition direction causes each failed native chemical-gradient comparison. Reuses every native and direct-source result; no new query or fitting.",
+  "created_utc": "2026-09-12T13:43:36.124329+00:00",
+  "accepted_for_evolution": false,
+  "cases": [
+    {
+      "material": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -0.00037191720219098556,
+        -1.7807024788041304e-07
+      ],
+      "dominant_direction": "hydrogen"
+    },
+    {
+      "material": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "gradient_errors_over_Rgas": [
+        -0.00036660192422033333,
+        -1.8267329338073068e-07
+      ],
+      "dominant_direction": "hydrogen"
+    },
+    {
+      "material": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "gradient_errors_over_Rgas": [
+        -0.0003539369434228945,
+        -1.743153226207994e-07
+      ],
+      "dominant_direction": "hydrogen"
+    },
+    {
+      "material": "low_temperature_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.1433772445789145e-06,
+        0.00027284372302105453
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "low_temperature_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.008196098302051e-06,
+        0.00024629377253937434
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "low_temperature_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -7.923107304463883e-06,
+        0.00022474023357155204
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "intermediate_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.3190573763542943e-06,
+        0.00030659740943583813
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "intermediate_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.0662187765196904e-06,
+        0.0002773220778262697
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "intermediate_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -4.608619398993596e-06,
+        0.0002527649458468062
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "hot_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.437726088544423e-06,
+        0.0003168112674583057
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "hot_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -2.1328209811599663e-06,
+        0.000285887743300961
+      ],
+      "dominant_direction": "helium3"
+    },
+    {
+      "material": "hot_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "gradient_errors_over_Rgas": [
+        -3.98581040172985e-06,
+        0.0002598722143538623
+      ],
+      "dominant_direction": "helium3"
+    }
+  ],
+  "new_source_queries": 0,
+  "new_runtime_queries": 0,
+  "inputs_sha256": {
+    "docs/results/smooth_eos_chemical_domain_v1.json": "f694f50bda2a742e58c90c71bf3473fd989181feab509fc342740ea35e878890",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/native.output": "c699ca2ba9c3bc8e88be0147b88b6c0c0ef4374670272e1ef3186604a17249f6"
+  }
+}

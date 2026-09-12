@@ -1,0 +1,3118 @@
+{
+  "scope": "Test extra H/He3 composition nodes before generating full source planes.\n\nAll 102 independent chemical targets and native replies are reused. Direct\npotential values at eight fixed material states isolate composition sampling\nfrom temperature/density interpolation. Every new source group is retained.\n",
+  "created_utc": "2026-09-12T14:09:40.170307+00:00",
+  "outcome": "refinement_pilot_passed",
+  "accepted_for_evolution": false,
+  "source_failures": [],
+  "source_groups": 152,
+  "source_states": 1084,
+  "criteria": {
+    "source_quadrature": 0.0001,
+    "source_spacing": 0.0001,
+    "normalized_Hessian": 0.005,
+    "gradient_over_Rgas": 0.0001
+  },
+  "method_summaries": {
+    "original": {
+      "passed": 90,
+      "maximum_gradient_error_over_Rgas": 0.00037191734449393905,
+      "maximum_normalized_Hessian_error": 0.0019515804484683034
+    },
+    "hydrogen_only": {
+      "passed": 93,
+      "maximum_gradient_error_over_Rgas": 0.00031681127021319217,
+      "maximum_normalized_Hessian_error": 0.0019515804484683034
+    },
+    "helium3_only": {
+      "passed": 99,
+      "maximum_gradient_error_over_Rgas": 0.0003718773864615524,
+      "maximum_normalized_Hessian_error": 0.0014987982547614298
+    },
+    "both": {
+      "passed": 102,
+      "maximum_gradient_error_over_Rgas": 2.2692677993305397e-05,
+      "maximum_normalized_Hessian_error": 0.0014987982547614298
+    }
+  },
+  "comparisons": [
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.806094980425254e-07,
+          "normalized_Hessian_error": 3.0125548267078e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.817997258746462e-09,
+          "normalized_Hessian_error": 3.5796514899315185e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.80610276573228e-07,
+          "normalized_Hessian_error": 3.012554007501967e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.821316408978824e-09,
+          "normalized_Hessian_error": 3.579614266157428e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.846798593462523e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.4990167304861185e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.805484428833484e-07,
+          "normalized_Hessian_error": 3.007698193144026e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.8850025144523762e-09,
+          "normalized_Hessian_error": 3.62815844965832e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.80550435807246e-07,
+          "normalized_Hessian_error": 3.0076960968632793e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.8935018330603417e-09,
+          "normalized_Hessian_error": 3.628063146070162e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.840131617833805e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.5739567330186646e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.804717654948273e-07,
+          "normalized_Hessian_error": 3.008283786633655e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.973624542535533e-09,
+          "normalized_Hessian_error": 3.622306735742401e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.804697725709297e-07,
+          "normalized_Hessian_error": 3.0082858850816773e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.9651237901693676e-09,
+          "normalized_Hessian_error": 3.622402118599937e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.869294259616197e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.5669955285993687e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.5918804521821724e-06,
+          "normalized_Hessian_error": 0.0004090173641113764,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.5918804478808978e-06,
+          "normalized_Hessian_error": 0.00040901736412304044,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.5918807088248903e-06,
+          "normalized_Hessian_error": 0.00040901736286890974,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.5918807102586484e-06,
+          "normalized_Hessian_error": 0.0004090173628656672,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.842794065188353e-10,
+      "original_direct_nodes_to_native_Hessian_error": 9.139011591256678e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.5918784764633732e-06,
+          "normalized_Hessian_error": 0.00040893804608206565,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.5918784649933077e-06,
+          "normalized_Hessian_error": 0.0004089380461217173,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.5918791345583868e-06,
+          "normalized_Hessian_error": 0.0004089380427587052,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.5918791345583868e-06,
+          "normalized_Hessian_error": 0.00040893804275801693,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.840915841946715e-10,
+      "original_direct_nodes_to_native_Hessian_error": 9.188163386531829e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.5918883607924022e-06,
+          "normalized_Hessian_error": 0.0004087220319048241,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.591888395202599e-06,
+          "normalized_Hessian_error": 0.00040872203181130954,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.5918877041311466e-06,
+          "normalized_Hessian_error": 0.00040872203505154054,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.5918877270712778e-06,
+          "normalized_Hessian_error": 0.00040872203499555814,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.843109491992293e-10,
+      "original_direct_nodes_to_native_Hessian_error": 9.193534676726484e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 7.910832067410855e-07,
+          "normalized_Hessian_error": 0.000572231305223292,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 7.910832067410855e-07,
+          "normalized_Hessian_error": 0.000572231305223292,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.91083094907946e-07,
+          "normalized_Hessian_error": 0.0005722313062010579,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.91083094907946e-07,
+          "normalized_Hessian_error": 0.0005722313062010579,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.5785104275684317e-10,
+      "original_direct_nodes_to_native_Hessian_error": 5.930232011800642e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 7.910792108569828e-07,
+          "normalized_Hessian_error": 0.000571920235310072,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 7.910792108569828e-07,
+          "normalized_Hessian_error": 0.000571920235310072,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.910789241053429e-07,
+          "normalized_Hessian_error": 0.0005719202379622445,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.910789241053429e-07,
+          "normalized_Hessian_error": 0.0005719202379622445,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.5807614279419988e-10,
+      "original_direct_nodes_to_native_Hessian_error": 5.918833265767668e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 7.910774143579586e-07,
+          "normalized_Hessian_error": 0.0005711755962044803,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 7.910774143579586e-07,
+          "normalized_Hessian_error": 0.0005711755962044803,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.910777025433567e-07,
+          "normalized_Hessian_error": 0.0005711755936667582,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.910777025433567e-07,
+          "normalized_Hessian_error": 0.0005711755936667582,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.5815786701158416e-10,
+      "original_direct_nodes_to_native_Hessian_error": 5.898686394401564e-10
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.55,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.036515398701287e-06,
+          "normalized_Hessian_error": 0.001142772359969201,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.036515398701287e-06,
+          "normalized_Hessian_error": 0.001142772359969201,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.0365154431477905e-06,
+          "normalized_Hessian_error": 0.0011427723598179068,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.0365154431477905e-06,
+          "normalized_Hessian_error": 0.0011427723598179068,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3284233163522137e-11,
+      "original_direct_nodes_to_native_Hessian_error": 6.373049773246643e-12
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.55,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.036512788544484e-06,
+          "normalized_Hessian_error": 0.0011368986296235199,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.036512788544484e-06,
+          "normalized_Hessian_error": 0.0011368986296235199,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.036512904678898e-06,
+          "normalized_Hessian_error": 0.0011368986295428988,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.036512904678898e-06,
+          "normalized_Hessian_error": 0.0011368986295428988,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3236202263831373e-11,
+      "original_direct_nodes_to_native_Hessian_error": 5.395755301612546e-12
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.55,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.036515392966254e-06,
+          "normalized_Hessian_error": 0.0011223272283079652,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.036515392966254e-06,
+          "normalized_Hessian_error": 0.0011223272283079652,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.03651527611496e-06,
+          "normalized_Hessian_error": 0.0011223272285721393,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.03651527611496e-06,
+          "normalized_Hessian_error": 0.0011223272285721393,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3280648768022825e-11,
+      "original_direct_nodes_to_native_Hessian_error": 4.4227306984602345e-12
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.725,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.3453356181598807e-05,
+          "normalized_Hessian_error": 0.00149879825606584,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.3453356181598807e-05,
+          "normalized_Hessian_error": 0.00149879825606584,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.345335619521951e-05,
+          "normalized_Hessian_error": 0.0014987982547614298,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.345335619521951e-05,
+          "normalized_Hessian_error": 0.0014987982547614298,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.2137943482842583e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.0906394635579837e-11
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.725,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.3453350123970415e-05,
+          "normalized_Hessian_error": 0.0014782808601994477,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.3453350123970415e-05,
+          "normalized_Hessian_error": 0.0014782808601994477,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.3453350158380611e-05,
+          "normalized_Hessian_error": 0.0014782808566124349,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.3453350158380611e-05,
+          "normalized_Hessian_error": 0.0014782808566124349,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.2094213857750992e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.140908536319734e-11
+    },
+    {
+      "material": 0,
+      "material_name": "cool_atmosphere",
+      "X": 0.725,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.3453363627105138e-05,
+          "normalized_Hessian_error": 0.0014271047503219719,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.3453363627105138e-05,
+          "normalized_Hessian_error": 0.0014271047503219719,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.3453363589827426e-05,
+          "normalized_Hessian_error": 0.001427104754853999,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.3453363589827426e-05,
+          "normalized_Hessian_error": 0.001427104754853999,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.2112135835247546e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.0487409464241617e-11
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.9869116438176644e-08,
+          "normalized_Hessian_error": 1.1061088286302034e-07,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.92065147833032e-10,
+          "normalized_Hessian_error": 2.4276963850046337e-08,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.987100899900028e-08,
+          "normalized_Hessian_error": 1.1060949656578511e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.953484541104006e-10,
+          "normalized_Hessian_error": 2.42783409823488e-08,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.0194020800039556e-11,
+      "original_direct_nodes_to_native_Hessian_error": 4.535649639797413e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.979851244938942e-08,
+          "normalized_Hessian_error": 1.1602816298503811e-07,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.588266646449929e-10,
+          "normalized_Hessian_error": 1.887545954273413e-08,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.980336141962089e-08,
+          "normalized_Hessian_error": 1.1602462365726519e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.6723135521177656e-10,
+          "normalized_Hessian_error": 1.887894190719778e-08,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.813982188497268e-12,
+      "original_direct_nodes_to_native_Hessian_error": 4.706982696393669e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.9919544581577344e-08,
+          "normalized_Hessian_error": 1.1353126460594613e-07,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.369142049224383e-10,
+          "normalized_Hessian_error": 2.1394840379095342e-08,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.991469274382948e-08,
+          "normalized_Hessian_error": 1.1353481448283081e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2850951435565461e-10,
+          "normalized_Hessian_error": 2.139131225126743e-08,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.626067175718034e-12,
+      "original_direct_nodes_to_native_Hessian_error": 7.14184645746678e-13
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1117577578150143e-08,
+          "normalized_Hessian_error": 2.1800453623724212e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1117577578150143e-08,
+          "normalized_Hessian_error": 2.180045362371924e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.111749298641636e-08,
+          "normalized_Hessian_error": 2.180046289512709e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.111749298641636e-08,
+          "normalized_Hessian_error": 2.1800462895047503e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.197466162615832e-13,
+      "original_direct_nodes_to_native_Hessian_error": 5.900281043335122e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1118543931176759e-08,
+          "normalized_Hessian_error": 2.1847700425657488e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1118543931176759e-08,
+          "normalized_Hessian_error": 2.1847700425471636e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.1118323132414e-08,
+          "normalized_Hessian_error": 2.1847724518231694e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.1118323132414e-08,
+          "normalized_Hessian_error": 2.1847724518231694e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.204542264999098e-13,
+      "original_direct_nodes_to_native_Hessian_error": 2.091458691032882e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1117405527166176e-08,
+          "normalized_Hessian_error": 2.1835255139305013e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1117405527166176e-08,
+          "normalized_Hessian_error": 2.183525513759792e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.1117624892170734e-08,
+          "normalized_Hessian_error": 2.1835231428786144e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.1117624892170734e-08,
+          "normalized_Hessian_error": 2.1835231428786144e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.5198300360154037e-13,
+      "original_direct_nodes_to_native_Hessian_error": 2.2033294501261904e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.500906789627816e-09,
+          "normalized_Hessian_error": 1.9842713380576412e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.500906789627816e-09,
+          "normalized_Hessian_error": 1.9842713380576412e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.500899620836818e-09,
+          "normalized_Hessian_error": 1.9842712991695743e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.500899620836818e-09,
+          "normalized_Hessian_error": 1.9842712991695743e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.2653379555643456e-13,
+      "original_direct_nodes_to_native_Hessian_error": 6.71478552414166e-13
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.50447828130333e-09,
+          "normalized_Hessian_error": 1.9825775409604444e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.50447828130333e-09,
+          "normalized_Hessian_error": 1.9825775409604444e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.504463943721333e-09,
+          "normalized_Hessian_error": 1.9825774450375842e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.504463943721333e-09,
+          "normalized_Hessian_error": 1.9825774450375842e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3800386115422875e-13,
+      "original_direct_nodes_to_native_Hessian_error": 2.2438150796571404e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.508542985799548e-09,
+          "normalized_Hessian_error": 1.978409740411667e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.508542985799548e-09,
+          "normalized_Hessian_error": 1.978409740411667e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.508555889623345e-09,
+          "normalized_Hessian_error": 1.9784098534439842e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.508555889623345e-09,
+          "normalized_Hessian_error": 1.9784098534439842e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.218694469765629e-13,
+      "original_direct_nodes_to_native_Hessian_error": 4.588244397709619e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.55,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1560092708913042e-08,
+          "normalized_Hessian_error": 2.077037806887127e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1560092708913042e-08,
+          "normalized_Hessian_error": 2.077037806887127e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.1559962236916867e-08,
+          "normalized_Hessian_error": 2.0770379186017202e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.1559962236916867e-08,
+          "normalized_Hessian_error": 2.0770379186017202e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.781583596080438e-13,
+      "original_direct_nodes_to_native_Hessian_error": 2.1291216203268792e-13
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.55,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1562008209867873e-08,
+          "normalized_Hessian_error": 2.0703596836652894e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1562008209867873e-08,
+          "normalized_Hessian_error": 2.0703596836652894e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.1561674144207338e-08,
+          "normalized_Hessian_error": 2.070359392710705e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.1561674144207338e-08,
+          "normalized_Hessian_error": 2.070359392710705e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.1936500455781323e-13,
+      "original_direct_nodes_to_native_Hessian_error": 8.950880571101712e-13
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.55,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.1560072636298246e-08,
+          "normalized_Hessian_error": 2.0508951918401078e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.1560072636298246e-08,
+          "normalized_Hessian_error": 2.0508951918401078e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.1560409569475181e-08,
+          "normalized_Hessian_error": 2.050894615085167e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.1560409569475181e-08,
+          "normalized_Hessian_error": 2.050894615085167e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.6596678047961976e-13,
+      "original_direct_nodes_to_native_Hessian_error": 2.2259405316475893e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.725,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.021453712447595e-08,
+          "normalized_Hessian_error": 2.547274108620591e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.021453712447595e-08,
+          "normalized_Hessian_error": 2.547274108620591e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.021450271427915e-08,
+          "normalized_Hessian_error": 2.547276084880125e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.021450271427915e-08,
+          "normalized_Hessian_error": 2.547276084880125e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.8388875797617315e-13,
+      "original_direct_nodes_to_native_Hessian_error": 5.0592274008098435e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.725,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.0225012161883135e-08,
+          "normalized_Hessian_error": 2.5218174443100114e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.0225012161883135e-08,
+          "normalized_Hessian_error": 2.5218174443100114e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.022492183511655e-08,
+          "normalized_Hessian_error": 2.5218227378614502e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.022492183511655e-08,
+          "normalized_Hessian_error": 2.5218227378614502e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.996508293116045e-13,
+      "original_direct_nodes_to_native_Hessian_error": 5.834834413118813e-12
+    },
+    {
+      "material": 1,
+      "material_name": "warm_dilute_atmosphere",
+      "X": 0.725,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.021815019513925e-08,
+          "normalized_Hessian_error": 2.453272235471036e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.021815019513925e-08,
+          "normalized_Hessian_error": 2.453272235471036e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.021824052190583e-08,
+          "normalized_Hessian_error": 2.45326728666602e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.021824052190583e-08,
+          "normalized_Hessian_error": 2.45326728666602e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.6954190711739487e-13,
+      "original_direct_nodes_to_native_Hessian_error": 5.185275943335595e-12
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00037191734449393905,
+          "normalized_Hessian_error": 0.0011414286217937672,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.9249118855781383e-06,
+          "normalized_Hessian_error": 9.696132295618982e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 0.0003718773864615524,
+          "normalized_Hessian_error": 0.0011414449126618139,
+          "passed": false
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.8859144625827135e-06,
+          "normalized_Hessian_error": 9.694232946168873e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.4230050132263375e-10,
+      "original_direct_nodes_to_native_Hessian_error": 3.3840903652187524e-10
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00036660205181193863,
+          "normalized_Hessian_error": 0.0011264639995898686,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.9822214432189417e-06,
+          "normalized_Hessian_error": 9.541589426146323e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 0.0003664997087121491,
+          "normalized_Hessian_error": 0.0011265055677438624,
+          "passed": false
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.8823387241154127e-06,
+          "normalized_Hessian_error": 9.536734374145518e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.2759300970986218e-10,
+      "original_direct_nodes_to_native_Hessian_error": 3.4637519532588817e-10
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00035393706363598377,
+          "normalized_Hessian_error": 0.0010918002394232308,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.774211448030911e-06,
+          "normalized_Hessian_error": 9.169600236850247e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 0.0003540394067357733,
+          "normalized_Hessian_error": 0.0010917584505191961,
+          "passed": false
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.8740941642669234e-06,
+          "normalized_Hessian_error": 9.174470930144197e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.2021202249768165e-10,
+      "original_direct_nodes_to_native_Hessian_error": 3.4085726356941824e-10
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.1553781524871768e-06,
+          "normalized_Hessian_error": 0.000576390847536421,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.1553780549916195e-06,
+          "normalized_Hessian_error": 0.0005763908496082752,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.1553778341928564e-06,
+          "normalized_Hessian_error": 0.0005763908467376912,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.155377742432332e-06,
+          "normalized_Hessian_error": 0.0005763908488492344,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.3606006875833386e-11,
+      "original_direct_nodes_to_native_Hessian_error": 5.960405180696323e-12
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.155077668311195e-06,
+          "normalized_Hessian_error": 0.0005762465302638286,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.155077565080605e-06,
+          "normalized_Hessian_error": 0.0005762465325728626,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.1550768539365375e-06,
+          "normalized_Hessian_error": 0.0005762465283288226,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.155076762176013e-06,
+          "normalized_Hessian_error": 0.0005762465307376291,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.441205056568958e-12,
+      "original_direct_nodes_to_native_Hessian_error": 2.2791496842607677e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.154334393722876e-06,
+          "normalized_Hessian_error": 0.0005758939762423773,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.154334336372548e-06,
+          "normalized_Hessian_error": 0.0005758939785667817,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.1543352080975336e-06,
+          "normalized_Hessian_error": 0.0005758939783151247,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.15433513927714e-06,
+          "normalized_Hessian_error": 0.0005758939805388823,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.336182268439155e-12,
+      "original_direct_nodes_to_native_Hessian_error": 6.170810436130627e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.74894770127253e-07,
+          "normalized_Hessian_error": 0.00038580695220431815,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.74894770127253e-07,
+          "normalized_Hessian_error": 0.00038580695220431815,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.748948532852284e-07,
+          "normalized_Hessian_error": 0.0003858069517230807,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 9.748948532852284e-07,
+          "normalized_Hessian_error": 0.0003858069517230807,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.194295236768008e-11,
+      "original_direct_nodes_to_native_Hessian_error": 7.955173115818171e-12
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.74848296288967e-07,
+          "normalized_Hessian_error": 0.00038566333446070843,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.74848296288967e-07,
+          "normalized_Hessian_error": 0.00038566333446070843,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.748485084851806e-07,
+          "normalized_Hessian_error": 0.00038566333315953664,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 9.748485084851806e-07,
+          "normalized_Hessian_error": 0.00038566333315953664,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.1967221253548545e-11,
+      "original_direct_nodes_to_native_Hessian_error": 3.624624365139901e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.747441022130767e-07,
+          "normalized_Hessian_error": 0.0003852930425355605,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.747441022130767e-07,
+          "normalized_Hessian_error": 0.0003852930425355605,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 9.747438871493468e-07,
+          "normalized_Hessian_error": 0.0003852930437959463,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 9.747438871493468e-07,
+          "normalized_Hessian_error": 0.0003852930437959463,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.1976540681846754e-11,
+      "original_direct_nodes_to_native_Hessian_error": 9.865338364067991e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.55,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.6749911639271261e-06,
+          "normalized_Hessian_error": 0.00029823273423297536,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6749911639271261e-06,
+          "normalized_Hessian_error": 0.00029823273423297536,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6749911753971919e-06,
+          "normalized_Hessian_error": 0.00029823273406790135,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6749911753971919e-06,
+          "normalized_Hessian_error": 0.00029823273406790135,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.4298363653803975e-11,
+      "original_direct_nodes_to_native_Hessian_error": 3.7008631705474e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.55,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.6749787848588298e-06,
+          "normalized_Hessian_error": 0.0002972133670393765,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6749787848588298e-06,
+          "normalized_Hessian_error": 0.0002972133670393765,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6749788135339937e-06,
+          "normalized_Hessian_error": 0.00029721336664433463,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6749788135339937e-06,
+          "normalized_Hessian_error": 0.00029721336664433463,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.8726315846598682e-11,
+      "original_direct_nodes_to_native_Hessian_error": 6.685501271878018e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.55,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.6749297790035632e-06,
+          "normalized_Hessian_error": 0.000294667883064964,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6749297790035632e-06,
+          "normalized_Hessian_error": 0.000294667883064964,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6749297531959156e-06,
+          "normalized_Hessian_error": 0.0002946678836976915,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6749297531959156e-06,
+          "normalized_Hessian_error": 0.0002946678836976915,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.859046725717481e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.9403314388008425e-10
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.725,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.344009365257258e-06,
+          "normalized_Hessian_error": 0.0003532710634261705,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.344009365257258e-06,
+          "normalized_Hessian_error": 0.0003532710634261705,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.344009335148335e-06,
+          "normalized_Hessian_error": 0.0003532710635778878,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.344009335148335e-06,
+          "normalized_Hessian_error": 0.0003532710635778878,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.0507401970206158e-11,
+      "original_direct_nodes_to_native_Hessian_error": 4.6799801869527734e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.725,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.343968680934582e-06,
+          "normalized_Hessian_error": 0.0003497111187452511,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.343968680934582e-06,
+          "normalized_Hessian_error": 0.0003497111187452511,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.343968599210364e-06,
+          "normalized_Hessian_error": 0.0003497111193969336,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.343968599210364e-06,
+          "normalized_Hessian_error": 0.0003497111193969336,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.11625244639533e-11,
+      "original_direct_nodes_to_native_Hessian_error": 3.263178544220182e-11
+    },
+    {
+      "material": 2,
+      "material_name": "hydrogen_ionization",
+      "X": 0.725,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.343849002270134e-06,
+          "normalized_Hessian_error": 0.0003407136478743259,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.343849002270134e-06,
+          "normalized_Hessian_error": 0.0003407136478743259,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.343849086861868e-06,
+          "normalized_Hessian_error": 0.0003407136473284588,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.343849086861868e-06,
+          "normalized_Hessian_error": 0.0003407136473284588,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.1137075255908194e-11,
+      "original_direct_nodes_to_native_Hessian_error": 7.862863622738405e-11
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.1038414105337194e-06,
+          "normalized_Hessian_error": 6.181887191852517e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.443341925937571e-08,
+          "normalized_Hessian_error": 7.626735285717891e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.0413704724847617e-06,
+          "normalized_Hessian_error": 6.186988593467936e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.715427589274048e-09,
+          "normalized_Hessian_error": 7.561675842266531e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.113933089673463e-11,
+      "original_direct_nodes_to_native_Hessian_error": 4.382302665475559e-12
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.1589259589696004e-06,
+          "normalized_Hessian_error": 6.062773836678544e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.5374957670038394e-07,
+          "normalized_Hessian_error": 7.395052297616273e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.998921342576378e-06,
+          "normalized_Hessian_error": 6.075848011610758e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.188002894452366e-09,
+          "normalized_Hessian_error": 7.260339321586122e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.368092074176898e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.9249375612083667e-11
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.7458133205308092e-06,
+          "normalized_Hessian_error": 5.807031506938561e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6325197835252409e-07,
+          "normalized_Hessian_error": 7.919403629013039e-07,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.9058179340565154e-06,
+          "normalized_Hessian_error": 5.79342750165757e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.314401625204197e-09,
+          "normalized_Hessian_error": 6.848536553216375e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.6749163289178916e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.4590965432983445e-11
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.549628592572119e-07,
+          "normalized_Hessian_error": 0.0001062477882609083,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.549628592572119e-07,
+          "normalized_Hessian_error": 0.0001062477884573223,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.546632410711827e-07,
+          "normalized_Hessian_error": 0.00010624708781618972,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.5466322386608433e-07,
+          "normalized_Hessian_error": 0.00010624708797791398,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 9.322208355357017e-09,
+      "original_direct_nodes_to_native_Hessian_error": 3.659729786613944e-08
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.726876620248646e-07,
+          "normalized_Hessian_error": 0.00010280385320053908,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.726876620248646e-07,
+          "normalized_Hessian_error": 0.00010280385328443572,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.7192026445483517e-07,
+          "normalized_Hessian_error": 0.0001028018945564032,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.7192021857457274e-07,
+          "normalized_Hessian_error": 0.0001028018945584999,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 9.374077425748442e-09,
+      "original_direct_nodes_to_native_Hessian_error": 3.667697316013687e-08
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.301131963664437e-07,
+          "normalized_Hessian_error": 9.439189909740125e-05,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.301131963664437e-07,
+          "normalized_Hessian_error": 9.439189906943581e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.308805910689567e-07,
+          "normalized_Hessian_error": 9.439677530810811e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.308806369492191e-07,
+          "normalized_Hessian_error": 9.439677537050236e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 8.84281696369721e-09,
+      "original_direct_nodes_to_native_Hessian_error": 3.4645317942925404e-08
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.7177291048012477e-07,
+          "normalized_Hessian_error": 0.00015370827927004585,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.7177291048012477e-07,
+          "normalized_Hessian_error": 0.00015370827927004585,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.7176534023683024e-07,
+          "normalized_Hessian_error": 0.00015370784154547564,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.7176534023683024e-07,
+          "normalized_Hessian_error": 0.00015370784154547564,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.0875916199828418e-10,
+      "original_direct_nodes_to_native_Hessian_error": 4.471961271596113e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.710734099634015e-07,
+          "normalized_Hessian_error": 0.0001533616247880921,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.710734099634015e-07,
+          "normalized_Hessian_error": 0.0001533616247880921,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.7105402411878305e-07,
+          "normalized_Hessian_error": 0.0001533598484081587,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.7105402411878305e-07,
+          "normalized_Hessian_error": 0.0001533598484081587,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.1031192212858556e-10,
+      "original_direct_nodes_to_native_Hessian_error": 4.4926016962335105e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.692804623582077e-07,
+          "normalized_Hessian_error": 0.00015250000184844825,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.692804623582077e-07,
+          "normalized_Hessian_error": 0.00015250000184844825,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.6929984533530977e-07,
+          "normalized_Hessian_error": 0.00015250798648452205,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.6929984533530977e-07,
+          "normalized_Hessian_error": 0.00015250798648452205,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.0429587272254254e-10,
+      "original_direct_nodes_to_native_Hessian_error": 4.248848787380821e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.55,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 6.672850567641879e-07,
+          "normalized_Hessian_error": 0.00015048940996615642,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 6.672850567641879e-07,
+          "normalized_Hessian_error": 0.00015048940996615642,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.669445664331592e-07,
+          "normalized_Hessian_error": 0.0001504894823708243,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.669445664331592e-07,
+          "normalized_Hessian_error": 0.0001504894823708243,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.873344120862792e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.082483769027476e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.55,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 6.674160936610935e-07,
+          "normalized_Hessian_error": 0.00014984375159463357,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 6.674160936610935e-07,
+          "normalized_Hessian_error": 0.00014984375159463357,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.665440073685948e-07,
+          "normalized_Hessian_error": 0.00014983617553701882,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.665440073685948e-07,
+          "normalized_Hessian_error": 0.00014983617553701882,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.767962893183058e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.0803513211441508e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.55,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 6.647155885855399e-07,
+          "normalized_Hessian_error": 0.0001481586077826866,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 6.647155885855399e-07,
+          "normalized_Hessian_error": 0.0001481586077826866,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.655876777455549e-07,
+          "normalized_Hessian_error": 0.0001482233477253624,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.655876777455549e-07,
+          "normalized_Hessian_error": 0.0001482233477253624,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.804810478915972e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.0792141554123417e-09
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.725,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.6856391355133297e-06,
+          "normalized_Hessian_error": 0.00015093415356246334,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6856391355133297e-06,
+          "normalized_Hessian_error": 0.00015093415356246334,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6853032862575934e-06,
+          "normalized_Hessian_error": 0.0001509342490022701,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6853032862575934e-06,
+          "normalized_Hessian_error": 0.0001509342490022701,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.7956817820806668e-09,
+      "original_direct_nodes_to_native_Hessian_error": 1.797629284884872e-08
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.725,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.685279464365105e-06,
+          "normalized_Hessian_error": 0.00014927185808076885,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.685279464365105e-06,
+          "normalized_Hessian_error": 0.00014927185808076885,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6844192624943239e-06,
+          "normalized_Hessian_error": 0.0001492913385486666,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6844192624943239e-06,
+          "normalized_Hessian_error": 0.0001492913385486666,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.798312728377161e-09,
+      "original_direct_nodes_to_native_Hessian_error": 1.7827735064858872e-08
+    },
+    {
+      "material": 3,
+      "material_name": "helium_ionization_dense_envelope",
+      "X": 0.725,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.6814626810355084e-06,
+          "normalized_Hessian_error": 0.00014535624234484156,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.6814626810355084e-06,
+          "normalized_Hessian_error": 0.00014535624234484156,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6823228843400477e-06,
+          "normalized_Hessian_error": 0.00014517090627744818,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6823228843400477e-06,
+          "normalized_Hessian_error": 0.00014517090627744818,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.806148216938654e-09,
+      "original_direct_nodes_to_native_Hessian_error": 1.7435606599735618e-08
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.7868176933879486e-06,
+          "normalized_Hessian_error": 2.5334903083736647e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.786818674078557e-06,
+          "normalized_Hessian_error": 2.533486248549302e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.0935544769596752e-08,
+          "normalized_Hessian_error": 2.9563337017855954e-08,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.0935728290646315e-08,
+          "normalized_Hessian_error": 2.9562466441357806e-08,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 6.288463463990646e-11,
+      "original_direct_nodes_to_native_Hessian_error": 2.872952724194934e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.666457262535662e-07,
+          "normalized_Hessian_error": 8.003236751278207e-06,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.655517458070454e-07,
+          "normalized_Hessian_error": 8.003236450899355e-06,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 8.373675150967681e-09,
+          "normalized_Hessian_error": 1.6384058345897804e-08,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 8.372574024670294e-09,
+          "normalized_Hessian_error": 1.639998776687022e-08,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.457529910675698e-10,
+      "original_direct_nodes_to_native_Hessian_error": 2.2182270322727835e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.564724203919963e-07,
+          "normalized_Hessian_error": 2.2632906622011755e-05,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.574830019915555e-07,
+          "normalized_Hessian_error": 2.263290669750591e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.3654915235542381e-08,
+          "normalized_Hessian_error": 2.34542996786702e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.3656002024257772e-08,
+          "normalized_Hessian_error": 2.345504052400665e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.7739670084782166e-10,
+      "original_direct_nodes_to_native_Hessian_error": 5.062474767927839e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.27600253666022e-07,
+          "normalized_Hessian_error": 2.14738687118825e-05,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.27600253666022e-07,
+          "normalized_Hessian_error": 2.14738687118825e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.684898096154044e-07,
+          "normalized_Hessian_error": 2.1396061595282504e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.684898096154044e-07,
+          "normalized_Hessian_error": 2.13960615952942e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3510766959078573e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.7487752623845606e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.46902017407427e-07,
+          "normalized_Hessian_error": 2.116692911903365e-05,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.46902017407427e-07,
+          "normalized_Hessian_error": 2.116692911903365e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6509083632903126e-07,
+          "normalized_Hessian_error": 2.1013143898528384e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6509083632903126e-07,
+          "normalized_Hessian_error": 2.1013143898733732e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.366733335448846e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.8134685084541692e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 1.4517646972666965e-07,
+          "normalized_Hessian_error": 1.9968920628745756e-05,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 1.4517646972666965e-07,
+          "normalized_Hessian_error": 1.9968920628745756e-05,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 1.6010769787274999e-07,
+          "normalized_Hessian_error": 2.0136494480299194e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 1.6010769787274999e-07,
+          "normalized_Hessian_error": 2.0136494478432835e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.333957623003149e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.8923784624703032e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.4954103504570636e-07,
+          "normalized_Hessian_error": 0.00010469556570887682,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.4954103504570636e-07,
+          "normalized_Hessian_error": 0.00010469556570887682,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.360582007104403e-08,
+          "normalized_Hessian_error": 0.00010465641389097237,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.360582007104403e-08,
+          "normalized_Hessian_error": 0.00010465641389097237,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.694769537087134e-11,
+      "original_direct_nodes_to_native_Hessian_error": 6.507117179151946e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 9.96458393088032e-08,
+          "normalized_Hessian_error": 0.00010343934480919797,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 9.96458393088032e-08,
+          "normalized_Hessian_error": 0.00010343934480919797,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.143031280172521e-08,
+          "normalized_Hessian_error": 0.00010335762394529987,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.143031280172521e-08,
+          "normalized_Hessian_error": 0.00010335762394529987,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.5431286067609228e-11,
+      "original_direct_nodes_to_native_Hessian_error": 6.490417599075229e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.3830737323491556e-08,
+          "normalized_Hessian_error": 0.00010023515128725995,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.3830737323491556e-08,
+          "normalized_Hessian_error": 0.00010023515128725995,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.715014312325234e-08,
+          "normalized_Hessian_error": 0.00010032535003893467,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.715014312325234e-08,
+          "normalized_Hessian_error": 0.00010032535003893467,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.627827872409634e-11,
+      "original_direct_nodes_to_native_Hessian_error": 6.467447373141221e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.55,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 8.41007055517205e-06,
+          "normalized_Hessian_error": 0.0008888637790965335,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 8.41007055517205e-06,
+          "normalized_Hessian_error": 0.0008888637790965335,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 8.410472899265573e-06,
+          "normalized_Hessian_error": 0.0008888624555780847,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 8.410472899265573e-06,
+          "normalized_Hessian_error": 0.0008888624555780847,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.0185274875021237e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.736944428254075e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.55,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 8.38553809785488e-06,
+          "normalized_Hessian_error": 0.0008836544149583628,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 8.38553809785488e-06,
+          "normalized_Hessian_error": 0.0008836544149583628,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 8.3865686058259e-06,
+          "normalized_Hessian_error": 0.0008836526376688834,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 8.3865686058259e-06,
+          "normalized_Hessian_error": 0.0008836526376688834,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.170275444025688e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.7365243743754465e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.55,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 8.330625333723942e-06,
+          "normalized_Hessian_error": 0.0008710658063944543,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 8.330625333723942e-06,
+          "normalized_Hessian_error": 0.0008710658063944543,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 8.329594828620439e-06,
+          "normalized_Hessian_error": 0.0008710662967436001,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 8.329594828620439e-06,
+          "normalized_Hessian_error": 0.0008710662967436001,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 6.858776631885967e-11,
+      "original_direct_nodes_to_native_Hessian_error": 4.5600628505245473e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.725,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.2692557124621646e-05,
+          "normalized_Hessian_error": 0.001483496448212378,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.2692557124621646e-05,
+          "normalized_Hessian_error": 0.001483496448212378,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.2692677993305397e-05,
+          "normalized_Hessian_error": 0.0014834968548456057,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2692677993305397e-05,
+          "normalized_Hessian_error": 0.0014834968548456057,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.2404840100059387e-10,
+      "original_direct_nodes_to_native_Hessian_error": 3.9489596006704244e-11
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.725,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.2631296063429524e-05,
+          "normalized_Hessian_error": 0.0014683549097705625,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.2631296063429524e-05,
+          "normalized_Hessian_error": 0.0014683549097705625,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.2631605643367523e-05,
+          "normalized_Hessian_error": 0.0014683548866656184,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2631605643367523e-05,
+          "normalized_Hessian_error": 0.0014683548866656184,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 6.175626693672346e-11,
+      "original_direct_nodes_to_native_Hessian_error": 2.1451121051967563e-10
+    },
+    {
+      "material": 4,
+      "material_name": "helium_ionization_dilute_envelope",
+      "X": 0.725,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 2.248624981765886e-05,
+          "normalized_Hessian_error": 0.0014305939295028332,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 2.248624981765886e-05,
+          "normalized_Hessian_error": 0.0014305939295028332,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.248594024632341e-05,
+          "normalized_Hessian_error": 0.001430596562946388,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.248594024632341e-05,
+          "normalized_Hessian_error": 0.001430596562946388,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 8.763667776039632e-11,
+      "original_direct_nodes_to_native_Hessian_error": 5.247884283615928e-10
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00027284426301972737,
+          "normalized_Hessian_error": 0.00023697460735179094,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00027284426859417924,
+          "normalized_Hessian_error": 0.00023697459795670565,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.595940188170507e-07,
+          "normalized_Hessian_error": 1.4699680246539386e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.595993409274881e-07,
+          "normalized_Hessian_error": 1.4699562345243148e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.783893422162534e-09,
+      "original_direct_nodes_to_native_Hessian_error": 3.8732288738323265e-10
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.5188645818306956e-05,
+          "normalized_Hessian_error": 0.0006334011314229829,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.518864049619652e-05,
+          "normalized_Hessian_error": 0.0006334010658076085,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.2952214441045564e-07,
+          "normalized_Hessian_error": 6.728396243179348e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.2951677641975586e-07,
+          "normalized_Hessian_error": 6.728623558537281e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 9.085869087472667e-11,
+      "original_direct_nodes_to_native_Hessian_error": 1.39215523104734e-09
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.405429674976252e-05,
+          "normalized_Hessian_error": 0.0013266365513198751,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.40542920240955e-05,
+          "normalized_Hessian_error": 0.0013266366691174313,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.048269700142403e-07,
+          "normalized_Hessian_error": 7.068137967323632e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.048317300914634e-07,
+          "normalized_Hessian_error": 7.068025311200007e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 4.882221951635485e-09,
+      "original_direct_nodes_to_native_Hessian_error": 2.7848034827524397e-09
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.0002462902061692404,
+          "normalized_Hessian_error": 0.0002175291363285109,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.0002462902061692404,
+          "normalized_Hessian_error": 0.00021752913632995427,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.5985132484058154e-07,
+          "normalized_Hessian_error": 1.9321968117261704e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.5985132484058154e-07,
+          "normalized_Hessian_error": 1.9321968195658046e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.3143163921314797e-08,
+      "original_direct_nodes_to_native_Hessian_error": 5.241260826160323e-08
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.076080244613694e-05,
+          "normalized_Hessian_error": 0.0006528937109464883,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.076080244613694e-05,
+          "normalized_Hessian_error": 0.0006528937110055848,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.6487686043632056e-07,
+          "normalized_Hessian_error": 2.144847215496226e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.6487686043632056e-07,
+          "normalized_Hessian_error": 2.144847215496226e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.451575799623883e-08,
+      "original_direct_nodes_to_native_Hessian_error": 1.3560412993396546e-08
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.98224932768418e-05,
+          "normalized_Hessian_error": 0.0016276835710269204,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.98224932768418e-05,
+          "normalized_Hessian_error": 0.0016276835708708872,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.879759505845285e-07,
+          "normalized_Hessian_error": 2.3160012045979796e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.879759505845285e-07,
+          "normalized_Hessian_error": 2.3160010890361697e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.116632105566617e-08,
+      "original_direct_nodes_to_native_Hessian_error": 2.6000397536511117e-08
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00022474040948504317,
+          "normalized_Hessian_error": 0.00019808234480043298,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00022474040948504317,
+          "normalized_Hessian_error": 0.00019808234480043298,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.505618009121747e-06,
+          "normalized_Hessian_error": 9.432252702475653e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.505618009121747e-06,
+          "normalized_Hessian_error": 9.432252702475653e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.781751304167467e-10,
+      "original_direct_nodes_to_native_Hessian_error": 2.1360065323028774e-09
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.7072258577713556e-05,
+          "normalized_Hessian_error": 0.0006011993093452341,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.7072258577713556e-05,
+          "normalized_Hessian_error": 0.0006011993093452341,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.416238687162595e-06,
+          "normalized_Hessian_error": 0.00010603356798262394,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.416238687162595e-06,
+          "normalized_Hessian_error": 0.00010603356798262394,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 5.277549232529058e-10,
+      "original_direct_nodes_to_native_Hessian_error": 2.065421482346453e-09
+    },
+    {
+      "material": 5,
+      "material_name": "low_temperature_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 3.6269029047512125e-05,
+          "normalized_Hessian_error": 0.0016257797875225055,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 3.6269029047512125e-05,
+          "normalized_Hessian_error": 0.0016257797875225055,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.257112213256506e-06,
+          "normalized_Hessian_error": 0.00012509822336131135,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.257112213256506e-06,
+          "normalized_Hessian_error": 0.00012509822336131135,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.2911852843436882e-10,
+      "original_direct_nodes_to_native_Hessian_error": 1.0671472179994116e-09
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.0003065974088908326,
+          "normalized_Hessian_error": 0.00026679134917797717,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00030659741198775026,
+          "normalized_Hessian_error": 0.0002667913463571894,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.306297121982096e-07,
+          "normalized_Hessian_error": 1.657568559048664e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.306273264245653e-07,
+          "normalized_Hessian_error": 1.657559491787158e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 8.831950510301499e-13,
+      "original_direct_nodes_to_native_Hessian_error": 1.810617625696529e-11
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.077996852654365e-05,
+          "normalized_Hessian_error": 0.0007183713518213121,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.077996614077e-05,
+          "normalized_Hessian_error": 0.0007183713314022158,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.840595664160471e-07,
+          "normalized_Hessian_error": 7.77339358470834e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.840563089174174e-07,
+          "normalized_Hessian_error": 7.773619469719182e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.6453809100035715e-11,
+      "original_direct_nodes_to_native_Hessian_error": 3.9416359928907775e-12
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.95006743480982e-05,
+          "normalized_Hessian_error": 0.0015207738705746256,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.950067347637322e-05,
+          "normalized_Hessian_error": 0.0015207739068240256,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.952345317389401e-07,
+          "normalized_Hessian_error": 8.123877719214797e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.952363210691734e-07,
+          "normalized_Hessian_error": 8.12387178847635e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.6276023083269906e-11,
+      "original_direct_nodes_to_native_Hessian_error": 2.4267083799864017e-11
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00027732207740730375,
+          "normalized_Hessian_error": 0.0002454744037674357,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00027732207740730375,
+          "normalized_Hessian_error": 0.0002454744037674357,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.307408566095859e-07,
+          "normalized_Hessian_error": 9.16102181435832e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.307408566095859e-07,
+          "normalized_Hessian_error": 9.16102181435832e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.283491654599288e-13,
+      "original_direct_nodes_to_native_Hessian_error": 6.968571997466996e-12
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.590269622794169e-05,
+          "normalized_Hessian_error": 0.000743974977231765,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.590269622794169e-05,
+          "normalized_Hessian_error": 0.000743974977231765,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.027505180923834e-07,
+          "normalized_Hessian_error": 1.0136057989363868e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.027505180923834e-07,
+          "normalized_Hessian_error": 1.0136057989363868e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.666790251487141e-12,
+      "original_direct_nodes_to_native_Hessian_error": 5.960714253118175e-12
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.4830784761134314e-05,
+          "normalized_Hessian_error": 0.0018717960537458403,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.4830784761134314e-05,
+          "normalized_Hessian_error": 0.0018717960537458403,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.691610175353875e-07,
+          "normalized_Hessian_error": 1.0182240416992226e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.691610175353875e-07,
+          "normalized_Hessian_error": 1.0182240416992226e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.3284233163522134e-12,
+      "original_direct_nodes_to_native_Hessian_error": 1.0282636617765457e-11
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00025276497036860166,
+          "normalized_Hessian_error": 0.0002238871813642727,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00025276497036860166,
+          "normalized_Hessian_error": 0.0002238871813642727,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 3.005059679594422e-06,
+          "normalized_Hessian_error": 4.840024565191542e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 3.005059679594422e-06,
+          "normalized_Hessian_error": 4.840024565191542e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.452156648988418e-11,
+      "original_direct_nodes_to_native_Hessian_error": 5.680842660505121e-11
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.17660375929121e-05,
+          "normalized_Hessian_error": 0.0006917165077817517,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.17660375929121e-05,
+          "normalized_Hessian_error": 0.0006917165077817517,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.9577972972388422e-06,
+          "normalized_Hessian_error": 5.4443306049225534e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.9577972972388422e-06,
+          "normalized_Hessian_error": 5.4443306049225534e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.3200104872815186e-11,
+      "original_direct_nodes_to_native_Hessian_error": 7.110150435412085e-11
+    },
+    {
+      "material": 6,
+      "material_name": "intermediate_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.085732400732661e-05,
+          "normalized_Hessian_error": 0.0018543167555986437,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.085732400732661e-05,
+          "normalized_Hessian_error": 0.0018543167555986437,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.9023030323247754e-06,
+          "normalized_Hessian_error": 6.320372663066415e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.9023030323247754e-06,
+          "normalized_Hessian_error": 6.320372663066415e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 7.33969497602848e-11,
+      "original_direct_nodes_to_native_Hessian_error": 7.064464504811036e-10
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00031681126805681986,
+          "normalized_Hessian_error": 0.00027686837552055605,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00031681127021319217,
+          "normalized_Hessian_error": 0.00027686837444699207,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 6.690306358659792e-07,
+          "normalized_Hessian_error": 1.7652686860980788e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 6.690321040343757e-07,
+          "normalized_Hessian_error": 1.7652666249219396e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.8082558414922488e-11,
+      "original_direct_nodes_to_native_Hessian_error": 2.6417023137312158e-11
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.2482110041149786e-05,
+          "normalized_Hessian_error": 0.0007579653450428055,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.248210829769982e-05,
+          "normalized_Hessian_error": 0.0007579653352274749,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.135231124655732e-07,
+          "normalized_Hessian_error": 8.441305296642074e-07,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.135212772550775e-07,
+          "normalized_Hessian_error": 8.441382645164156e-07,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.242208104241107e-11,
+      "original_direct_nodes_to_native_Hessian_error": 8.486691505285213e-11
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.0005,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 5.112496718406068e-05,
+          "normalized_Hessian_error": 0.0016438276058600536,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 5.112496626645543e-05,
+          "normalized_Hessian_error": 0.001643827627005655,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 8.436198478541258e-07,
+          "normalized_Hessian_error": 9.03243176077045e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 8.43620811339636e-07,
+          "normalized_Hessian_error": 9.03241513327158e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.249469583855084e-11,
+      "original_direct_nodes_to_native_Hessian_error": 9.226460847173914e-11
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00028588774354587106,
+          "normalized_Hessian_error": 0.0002533971368427403,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00028588774354587106,
+          "normalized_Hessian_error": 0.0002533971368427403,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 5.624219262124737e-07,
+          "normalized_Hessian_error": 7.086979877029465e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 5.624219262124737e-07,
+          "normalized_Hessian_error": 7.086979877029465e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 2.2653379555643456e-12,
+      "original_direct_nodes_to_native_Hessian_error": 5.959669932447448e-12
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.73311716968313e-05,
+          "normalized_Hessian_error": 0.0007710022610149471,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.73311716968313e-05,
+          "normalized_Hessian_error": 0.0007710022610149471,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 4.283791093608895e-07,
+          "normalized_Hessian_error": 7.757006635296574e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 4.283791093608895e-07,
+          "normalized_Hessian_error": 7.757006635296574e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 3.894087270451116e-12,
+      "original_direct_nodes_to_native_Hessian_error": 4.908753077194055e-12
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.08125,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.6193416028840626e-05,
+          "normalized_Hessian_error": 0.0019515804484683034,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.6193416028840626e-05,
+          "normalized_Hessian_error": 0.0019515804484683034,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 7.093766159801096e-07,
+          "normalized_Hessian_error": 8.7325413275011e-06,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 7.093766159801096e-07,
+          "normalized_Hessian_error": 8.7325413275011e-06,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.7549200364625059e-12,
+      "original_direct_nodes_to_native_Hessian_error": 1.205979920796706e-11
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.005,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 0.00025987221338377367,
+          "normalized_Hessian_error": 0.0002306023535647932,
+          "passed": false
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 0.00025987221338377367,
+          "normalized_Hessian_error": 0.0002306023535647932,
+          "passed": false
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.2886894377224678e-06,
+          "normalized_Hessian_error": 4.0989661541832616e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2886894377224678e-06,
+          "normalized_Hessian_error": 4.0989661541832616e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 9.692205430136062e-13,
+      "original_direct_nodes_to_native_Hessian_error": 1.7348445342186683e-12
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.03,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.2961924172735936e-05,
+          "normalized_Hessian_error": 0.0007155996606664603,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.2961924172735936e-05,
+          "normalized_Hessian_error": 0.0007155996606664603,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.2491057997469545e-06,
+          "normalized_Hessian_error": 4.541478733175395e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2491057997469545e-06,
+          "normalized_Hessian_error": 4.541478733175395e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.697569708473535e-12,
+      "original_direct_nodes_to_native_Hessian_error": 2.866233683476135e-12
+    },
+    {
+      "material": 7,
+      "material_name": "hot_dense_extension",
+      "X": 0.1625,
+      "Y3": 0.09,
+      "methods": {
+        "original": {
+          "gradient_error_over_Rgas": 4.199711915047613e-05,
+          "normalized_Hessian_error": 0.001916581280799539,
+          "passed": true
+        },
+        "hydrogen_only": {
+          "gradient_error_over_Rgas": 4.199711915047613e-05,
+          "normalized_Hessian_error": 0.001916581280799539,
+          "passed": true
+        },
+        "helium3_only": {
+          "gradient_error_over_Rgas": 2.2155144566716316e-06,
+          "normalized_Hessian_error": 5.1328629430282764e-05,
+          "passed": true
+        },
+        "both": {
+          "gradient_error_over_Rgas": 2.2155144566716316e-06,
+          "normalized_Hessian_error": 5.1328629430282764e-05,
+          "passed": true
+        }
+      },
+      "original_direct_nodes_to_native_gradient_over_Rgas": 1.8753557252393445e-12,
+      "original_direct_nodes_to_native_Hessian_error": 9.902858744952449e-12
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/pilot_smooth_eos_composition_refinement.py": "6bc64ae7ebf5e0b071ac273eae17354daefdf3594d6257c35ca5441905350655",
+    "docs/results/smooth_eos_chemical_domain_v1.json": "f694f50bda2a742e58c90c71bf3473fd989181feab509fc342740ea35e878890",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/native.output": "c699ca2ba9c3bc8e88be0147b88b6c0c0ef4374670272e1ef3186604a17249f6",
+    "/tmp/ember-smooth-eos-physical-family-v1/freeeos300_gs98_z020.dat": "d96b78c0198c4bbc1e941366240cef0ac422b17ed044d543f4b5321abaac66b3",
+    "scripts/composition_potential_v2.py": "1a57bdc625efc913fd5f86de0899cecb0f90a0744912b06d5cf53d31d9d45318",
+    "scripts/metal_eos_composition.py": "884eb8f15d3a927418649ec8d692038ffac78e3e2b55cb66189eedf58121737f",
+    "/tmp/ember-freeeos-precision-builder-check-v1/probe": "44c284b28594ca6d19c0d69a1402686f8dbb758746d220bced89927f0eb15a4f"
+  },
+  "artifacts_sha256": {
+    "/tmp/ember-smooth-eos-refinement-pilot-run-v1/calculations/source_groups.jsonl": "b81c935a07ceebef3c44b644ba61fe17c9082b156a695f7e82dfb8c8e2eb5584",
+    "/tmp/ember-smooth-eos-refinement-pilot-run-v1/calculations/specification.json": "6362e3261873bc5a8570e42d56f0906ec962522c216ee72bd0ce768ad8d80fe3"
+  },
+  "remaining_work": [
+    "Generate only demonstrated necessary full composition additions under a bounded allocation",
+    "Implement and verify four-He3-plane interpolation",
+    "Repeat failed physical comparisons with existing direct references",
+    "Broader EOS acceptance and diffusion coupling"
+  ]
+}

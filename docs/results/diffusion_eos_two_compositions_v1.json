@@ -1,0 +1,470 @@
+{
+  "created_utc": "2026-09-12T12:17:42.621635+00:00",
+  "scope": "Compare H/He3 free-energy derivatives with independent FreeEOS queries.\n\nUse existing Y3=0/.12 source planes and test adding a Y3=.06 plane at three\nfixed material coordinates. Independent targets at Y3=.03/.09 supply both\ndiagonal and mixed composition derivatives. No full source plane is generated\nand no production input is changed. All new direct evaluations are saved.\n",
+  "outcome": "completed_composition_derivative_pilot",
+  "accepted_for_evolution": false,
+  "material_coordinates": [
+    {
+      "name": "late_center",
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "X": 0.0005
+    },
+    {
+      "name": "late_outer_nonconvective",
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "X": 0.16249999999999998
+    },
+    {
+      "name": "helium3_peak_center",
+      "T": 5037622.821163507,
+      "rho": 276.85088705410686,
+      "X": 0.55
+    }
+  ],
+  "comparisons": [
+    {
+      "material": 0,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "late_center",
+      "source_gradient_over_Rgas": [
+        -9.068603345677051,
+        -0.8136774804739656
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2002.6620929686603,
+          0.9852939958655442
+        ],
+        [
+          0.9852939958655442,
+          11.611929946271202
+        ]
+      ],
+      "source_precision_error": 1.6698143820092682e-09,
+      "source_spacing_error": 1.6419835091793205e-09,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -9.068723818035531,
+            -0.8089201449311961
+          ],
+          "Hessian_over_Rgas": [
+            [
+              2002.662273014695,
+              0.9826365443256392
+            ],
+            [
+              0.9826365443256392,
+              11.374407582938387
+            ]
+          ],
+          "normalized_Hessian_error": 0.020455672564830205,
+          "maximum_gradient_error_over_Rgas": 0.00475733554276951,
+          "passes_0p5_percent_Hessian_criterion": false
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -9.068603933910346,
+            -0.8136816951227334
+          ],
+          "Hessian_over_Rgas": [
+            [
+              2002.6621067124183,
+              0.9853006359964439
+            ],
+            [
+              0.9853006359964439,
+              11.533125922656241
+            ]
+          ],
+          "normalized_Hessian_error": 0.006786754694476496,
+          "maximum_gradient_error_over_Rgas": 4.214648767719579e-06,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    },
+    {
+      "material": 0,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "late_center",
+      "source_gradient_over_Rgas": [
+        -9.00912510371219,
+        -0.4169531173424127
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2002.6643375749263,
+          0.9977264747375033
+        ],
+        [
+          0.9977264747375033,
+          4.22062149121735
+        ]
+      ],
+      "source_precision_error": 2.2704644938504174e-09,
+      "source_spacing_error": 5.030639818316365e-10,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -9.009244407899018,
+            -0.4263970429218805
+          ],
+          "Hessian_over_Rgas": [
+            [
+              2002.6645047345828,
+              1.0003968459666024
+            ],
+            [
+              1.0003968459666024,
+              3.9847604771719443
+            ]
+          ],
+          "normalized_Hessian_error": 0.05589023326042568,
+          "maximum_gradient_error_over_Rgas": 0.009443925579467863,
+          "passes_0p5_percent_Hessian_criterion": false
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -9.009124523773831,
+            -0.42163549273034334
+          ],
+          "Hessian_over_Rgas": [
+            [
+              2002.664338432306,
+              0.9977327542957977
+            ],
+            [
+              0.9977327542957977,
+              4.143478816889844
+            ]
+          ],
+          "normalized_Hessian_error": 0.018279717095656386,
+          "maximum_gradient_error_over_Rgas": 0.004682375387930635,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    },
+    {
+      "material": 1,
+      "X": 0.16249999999999998,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "late_outer_nonconvective",
+      "source_gradient_over_Rgas": [
+        -10.880062545977067,
+        -2.4843964053943264
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.911581382444105,
+          0.46127100107391483
+        ],
+        [
+          0.46127100107391483,
+          11.473368066312599
+        ]
+      ],
+      "source_precision_error": 9.833808579602827e-10,
+      "source_spacing_error": 6.230014233025679e-09,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -10.880115256178012,
+            -2.4854047489495037
+          ],
+          "Hessian_over_Rgas": [
+            [
+              6.911689011932368,
+              0.46010958730884377
+            ],
+            [
+              0.46010958730884377,
+              11.428571428571427
+            ]
+          ],
+          "normalized_Hessian_error": 0.003905719675845654,
+          "maximum_gradient_error_over_Rgas": 0.0010083435551774913,
+          "passes_0p5_percent_Hessian_criterion": true
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -10.880062843647286,
+            -2.4843982989133497
+          ],
+          "Hessian_over_Rgas": [
+            [
+              6.911598659871831,
+              0.4612743102138462
+            ],
+            [
+              0.4612743102138462,
+              11.395023094032856
+            ]
+          ],
+          "normalized_Hessian_error": 0.006846822486546381,
+          "maximum_gradient_error_over_Rgas": 1.893519023596647e-06,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    },
+    {
+      "material": 1,
+      "X": 0.16249999999999998,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "late_outer_nonconvective",
+      "source_gradient_over_Rgas": [
+        -10.85169183897958,
+        -2.095714646883008
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.930678288351567,
+          0.48512394022943184
+        ],
+        [
+          0.48512394022943184,
+          4.09139783484684
+        ]
+      ],
+      "source_precision_error": 9.36969399750286e-10,
+      "source_spacing_error": 6.579027946115936e-09,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -10.851743957073564,
+            -2.0993883098132655
+          ],
+          "Hessian_over_Rgas": [
+            [
+              6.930783560752567,
+              0.48629188153237507
+            ],
+            [
+              0.48629188153237507,
+              4.047346315387552
+            ]
+          ],
+          "normalized_Hessian_error": 0.010901529302952708,
+          "maximum_gradient_error_over_Rgas": 0.003673662930257315,
+          "passes_0p5_percent_Hessian_criterion": false
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -10.85169154454284,
+            -2.1003947598494195
+          ],
+          "Hessian_over_Rgas": [
+            [
+              6.93069320869203,
+              0.48512715862737266
+            ],
+            [
+              0.48512715862737266,
+              4.013797980849349
+            ]
+          ],
+          "normalized_Hessian_error": 0.019125413081903155,
+          "maximum_gradient_error_over_Rgas": 0.00468011296641121,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    },
+    {
+      "material": 2,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium3_peak_center",
+      "source_gradient_over_Rgas": [
+        -5.862078156266374,
+        -1.568386528037039
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.0058093015518916,
+          0.8088313499948779
+        ],
+        [
+          0.8088313499948779,
+          11.7903912935971
+        ]
+      ],
+      "source_precision_error": 3.349607543909975e-10,
+      "source_spacing_error": 8.554561908800493e-08,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -5.862108932452007,
+            -1.5691035079354676
+          ],
+          "Hessian_over_Rgas": [
+            [
+              3.0059845805740224,
+              0.8081350648890993
+            ],
+            [
+              0.8081350648890993,
+              11.736111111111109
+            ]
+          ],
+          "normalized_Hessian_error": 0.004660237722006936,
+          "maximum_gradient_error_over_Rgas": 0.0007169798984286985,
+          "passes_0p5_percent_Hessian_criterion": true
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -5.862077629256619,
+            -1.5683875033536552
+          ],
+          "Hessian_over_Rgas": [
+            [
+              3.005947001154816,
+              0.8088306914533117
+            ],
+            [
+              0.8088306914533117,
+              11.712244291716548
+            ]
+          ],
+          "normalized_Hessian_error": 0.006751791158791321,
+          "maximum_gradient_error_over_Rgas": 9.753166161998086e-07,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    },
+    {
+      "material": 2,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium3_peak_center",
+      "source_gradient_over_Rgas": [
+        -5.810460469549953,
+        -1.158306511325909
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.112153118721403,
+          0.9177333461435513
+        ],
+        [
+          0.9177333461435513,
+          4.49292530720529
+        ]
+      ],
+      "source_precision_error": 2.554979518279046e-10,
+      "source_spacing_error": 8.146335362767048e-08,
+      "methods": {
+        "two_planes": {
+          "gradient_over_Rgas": [
+            -5.810491096184218,
+            -1.162269679338321
+          ],
+          "Hessian_over_Rgas": [
+            [
+              3.1123285559506377,
+              0.9184291825361581
+            ],
+            [
+              0.9184291825361581,
+              4.438997821350762
+            ]
+          ],
+          "normalized_Hessian_error": 0.01286809555113332,
+          "maximum_gradient_error_over_Rgas": 0.003963168012411768,
+          "passes_0p5_percent_Hessian_criterion": false
+        },
+        "three_planes": {
+          "gradient_over_Rgas": [
+            -5.810459792988829,
+            -1.1629856839201334
+          ],
+          "Hessian_over_Rgas": [
+            [
+              3.112290976531432,
+              0.9177335559719457
+            ],
+            [
+              0.9177335559719457,
+              4.415131001956569
+            ]
+          ],
+          "normalized_Hessian_error": 0.01842183445270608,
+          "maximum_gradient_error_over_Rgas": 0.004679172594224267,
+          "passes_0p5_percent_Hessian_criterion": false
+        }
+      }
+    }
+  ],
+  "new_runtime_queries": 144,
+  "reused_runtime_queries": 72,
+  "new_direct_source_queries": 312,
+  "source_builds": [
+    {
+      "directory": "/tmp/ember-freeeos-precision-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-11,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "c6b74ef48629638b66bbfd92c3c88f1c0dfd1e87eb24638bb979ce1f1bff9991"
+        },
+        "probe_sha256": "44c284b28594ca6d19c0d69a1402686f8dbb758746d220bced89927f0eb15a4f",
+        "library": "/private/tmp/ember-freeeos-precision-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "8bc34713242b920d80cf2c034fbbef4ad845dcaf3741addad7efee107167f123",
+        "builder_sha256": "79033057a5a92e7b87418835954eece06de243b133a9ef9fba6eab43b8812e52"
+      },
+      "receipt_sha256": "d6cd5ffb4a1275bd5e9a82381467097690228f35e6df8b62389da0cad22121c3"
+    },
+    {
+      "directory": "/tmp/ember-freeeos-quadrature13-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-13,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "d259a700a0019cca30b351e2089ecbb94c181b2ad4e42cf687abcb9f18effae9"
+        },
+        "probe_sha256": "f0675c96bcef14785594ecc362f2599f2736325b754a18654cd2f4bf77805ab2",
+        "library": "/private/tmp/ember-freeeos-quadrature13-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "a3ab58bfdaf35a884c72035976a0f94520d59939d3591207f4aeb07fb4d239ae",
+        "builder_sha256": "053cf21f83a6a244c2caab1854c01a678b5eb5edff1de8e8631af925a33fecd5"
+      },
+      "receipt_sha256": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+    }
+  ],
+  "criterion": "Spectral norm of H_source^(-1/2) (H_candidate-H_source) H_source^(-1/2) below 0.005; source spacing and quadrature comparisons below 1e-4.",
+  "remaining_work": "Temperature/density and composition cross responses, source masks and boundaries, stored composition slopes and runtime cost; chemical forces, thermal diffusion and conservative stellar coupling.",
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_eos_two_compositions.py": "6a8c6d487dcc4e6f08094ec45c9f4cc6543ce73a7569be83ea029098f5cee776",
+    "/Users/greglaughlin/Projects/ember/scripts/composition_potential.py": "22b4020a55eb8e04e7ac47d9bd52935bd71233c40f1f787a1c9853ac30d0839b",
+    "/Users/greglaughlin/Projects/ember/scripts/metal_eos_composition.py": "884eb8f15d3a927418649ec8d692038ffac78e3e2b55cb66189eedf58121737f",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_composition_curvature_v2.json": "56aabeb8e8ada63e0d83daea1fccf7afee7ca6eb422cf15025eace3039172008",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_hydrogen_spline_v1.json": "c2e81d7eebf36bc9493239554e5c13a9784f08d9709b15a06c142cbf751d441d",
+    "/tmp/ember-diffusion-eos-spline-run-v1/stdout.txt": "a20319f5107b61b6fe7cc7ee958ad54b38da2407ba7e77992ea2e962a210a3e8",
+    "/tmp/ember-diffusion-eos-curvature-run-v1/probe": "a0152689097d06d0a6a35f0e26a5527e03514aef7843a79141772009bccab6a8",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_z020.dat": "544db28d28b7382eca2646f1ae6d6980d2b1f9eccff3781a69c08626c6a5f321",
+    "/Users/greglaughlin/Projects/ember/docs/reports/2026-09-11/evolution_latest.csv": "fcf2cd4251ea3f9e839e7f0c84e3ffd5a412d48373fa140175307c9f541bfd6e"
+  },
+  "output_sha256": {
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/runtime_input.txt": "c1aef6b6648fc3f404a515413969c09357e60037d19d82e10a4cc388d0af5d26",
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/runtime_stdout.txt": "231c2e421eaf9b0eb17eaa30e0f3c44a1925220f99cc3ed98aa7d9d24f3ca88f",
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/runtime_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-diffusion-eos-two-compositions-run-v1/direct_source.jsonl": "da6de71bfcecf61ac6526c86c53ab1ae0e43d914ee3a36644533c00802717e13"
+  }
+}

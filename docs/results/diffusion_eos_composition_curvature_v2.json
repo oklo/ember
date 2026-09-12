@@ -1,0 +1,447 @@
+{
+  "created_utc": "2026-09-12T11:59:59.846933+00:00",
+  "scope": "Reuse the composition experiment, removing known ideal mixing before differences.\n\nThe first experiment's central finite difference was too wide for the X ln X\nterm. Subtract that analytically known term, difference the remaining free\nenergy, and restore its exact curvature. No source evaluation is repeated.\nThe original failed comparison and all 70 direct evaluations are retained.\nThis diagnoses the selected EOS; it does not install a diffusion prescription.\n",
+  "outcome": "completed_diagnostic",
+  "selected_EOS_accepted_for_diffusion_forces": false,
+  "new_stellar_evolution": false,
+  "controls": [
+    {
+      "label": "center",
+      "zone": 0,
+      "saved_X": 0.0008157051212789522,
+      "X": 0.0005,
+      "Y3": 0.0,
+      "Z": 0.02,
+      "h": 0.000125,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "source_composition_interval": [
+        0.0,
+        0.001
+      ],
+      "source_original_differences": [
+        {
+          "coarse": 174242414227.9625,
+          "fine": 168287574355.12543,
+          "finer": 166946355575.56152,
+          "richardson": 166302627730.8464,
+          "richardson_fine": 166499282649.04022,
+          "slope": -757339349.6078849
+        },
+        {
+          "coarse": 174242414228.43933,
+          "fine": 168287574360.84747,
+          "finer": 166946355632.78198,
+          "richardson": 166302627738.31686,
+          "richardson_fine": 166499282723.42682,
+          "slope": -757339349.6080041
+        }
+      ],
+      "source_analytic_mixing_removed": [
+        {
+          "coarse": 166510581337.104,
+          "fine": 166510581320.1763,
+          "finer": 166510581242.92868,
+          "richardson": 166510581314.53372,
+          "richardson_fine": 166510581217.17947,
+          "slope": -216087071.0682273
+        },
+        {
+          "coarse": 166510581337.58087,
+          "fine": 166510581325.89835,
+          "finer": 166510581300.14914,
+          "richardson": 166510581322.00418,
+          "richardson_fine": 166510581291.56607,
+          "slope": -216087071.0683465
+        }
+      ],
+      "source_step_relative_change": 1.827997753167665e-10,
+      "source_quadrature_relative_change": 4.467379799422133e-10,
+      "table_curvature_over_Rgas": -2.4469473275294195e-07,
+      "source_curvature_over_Rgas": 2002.6619751469932,
+      "table_over_source_curvature": -1.2218474000585228e-10,
+      "ideal_ion_curvature_over_Rgas": 2000.255232261358,
+      "ideal_ion_only_relative_difference": -0.0012017718993533322,
+      "ideal_electron_curvature_over_Rgas": 2.2431837667079844,
+      "ideal_ions_electrons_relative_difference": -8.167085656840545e-05
+    },
+    {
+      "label": "interior",
+      "zone": 250,
+      "saved_X": 0.009384378638365182,
+      "X": 0.008875000000000001,
+      "Y3": 0.0,
+      "Z": 0.02,
+      "h": 0.00028125000000000025,
+      "T": 12427127.830041595,
+      "rho": 2484.1815247044497,
+      "source_composition_interval": [
+        0.00775,
+        0.010000000000000002
+      ],
+      "source_original_differences": [
+        {
+          "coarse": 9484798578.238766,
+          "fine": 9480084921.37766,
+          "finer": 9478908290.533356,
+          "richardson": 9478513702.42396,
+          "richardson_fine": 9478516080.25192,
+          "slope": -761666876.5448987
+        },
+        {
+          "coarse": 9484798578.238766,
+          "fine": 9480084917.610058,
+          "finer": 9478908282.998152,
+          "richardson": 9478513697.400488,
+          "richardson_fine": 9478516071.46085,
+          "slope": -761666876.5445808
+        }
+      ],
+      "source_analytic_mixing_removed": [
+        {
+          "coarse": 9478516233.586302,
+          "fine": 9478516230.101269,
+          "finer": 9478516238.766754,
+          "richardson": 9478516228.939592,
+          "richardson_fine": 9478516241.655249,
+          "slope": -460617998.3477588
+        },
+        {
+          "coarse": 9478516233.586302,
+          "fine": 9478516226.333668,
+          "finer": 9478516229.724508,
+          "richardson": 9478516223.916122,
+          "richardson_fine": 9478516230.85479,
+          "slope": -460617998.34744096
+        }
+      ],
+      "source_step_relative_change": 7.320415384981516e-10,
+      "source_quadrature_relative_change": 1.1394671872722029e-09,
+      "table_curvature_over_Rgas": 1.5104613132897629e-09,
+      "source_curvature_over_Rgas": 114.00034693956087,
+      "table_over_source_curvature": 1.324962031993252e-11,
+      "ideal_ion_curvature_over_Rgas": 112.93348972713875,
+      "ideal_ion_only_relative_difference": -0.00935836811959656,
+      "ideal_electron_curvature_over_Rgas": 1.0614043178513182,
+      "ideal_ions_electrons_relative_difference": -4.783226294657883e-05
+    },
+    {
+      "label": "outer_nonconvective",
+      "zone": 396,
+      "saved_X": 0.17303620321385277,
+      "X": 0.16249999999999998,
+      "Y3": 0.0,
+      "Z": 0.02,
+      "h": 0.003124999999999989,
+      "T": 3679484.452637375,
+      "rho": 13.843921602066386,
+      "source_composition_interval": [
+        0.15000000000000002,
+        0.17499999999999993
+      ],
+      "source_original_differences": [
+        {
+          "coarse": 574121065.0604289,
+          "fine": 574026068.4692423,
+          "finer": 574002332.421879,
+          "richardson": 573994402.9388468,
+          "richardson_fine": 573994420.4060913,
+          "slope": -905761199.4776376
+        },
+        {
+          "coarse": 574121065.0451701,
+          "fine": 574026068.4204142,
+          "finer": 574002332.2753947,
+          "richardson": 573994402.8788289,
+          "richardson_fine": 573994420.2270548,
+          "slope": -905761199.4776376
+        }
+      ],
+      "source_analytic_mixing_removed": [
+        {
+          "coarse": 573994593.92753,
+          "fine": 573994464.6886384,
+          "finer": 573994432.3522127,
+          "richardson": 573994421.609008,
+          "richardson_fine": 573994421.5734041,
+          "slope": -850038616.5361625
+        },
+        {
+          "coarse": 573994593.9122713,
+          "fine": 573994464.6398103,
+          "finer": 573994432.2057283,
+          "richardson": 573994421.54899,
+          "richardson_fine": 573994421.3943677,
+          "slope": -850038616.5361625
+        }
+      ],
+      "source_step_relative_change": 2.693794076691347e-10,
+      "source_quadrature_relative_change": 3.119131619655491e-10,
+      "table_curvature_over_Rgas": 0.0,
+      "source_curvature_over_Rgas": 6.90356608424875,
+      "table_over_source_curvature": 0.0,
+      "ideal_ion_curvature_over_Rgas": 6.4596565513996715,
+      "ideal_ion_only_relative_difference": -0.06430148236893196,
+      "ideal_electron_curvature_over_Rgas": 0.4516508454869665,
+      "ideal_ions_electrons_relative_difference": 0.001121349827526208
+    },
+    {
+      "label": "hydrogen_01625",
+      "zone": 0,
+      "saved_X": 0.0008157051212789522,
+      "X": 0.16249999999999998,
+      "Y3": 0.0,
+      "Z": 0.02,
+      "h": 0.003124999999999989,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "source_composition_interval": [
+        0.15000000000000002,
+        0.17499999999999993
+      ],
+      "source_original_differences": [
+        {
+          "coarse": 717716967.377477,
+          "fine": 717621427.3590139,
+          "finer": 717597555.6030325,
+          "richardson": 717589580.6861929,
+          "richardson_fine": 717589598.3510386,
+          "slope": -241159740.6476268
+        },
+        {
+          "coarse": 717716967.3698477,
+          "fine": 717621427.3437551,
+          "finer": 717597555.5419973,
+          "richardson": 717589580.6683909,
+          "richardson_fine": 717589598.2747446,
+          "slope": -241159740.64765063
+        }
+      ],
+      "source_analytic_mixing_removed": [
+        {
+          "coarse": 717590496.2449597,
+          "fine": 717589823.5906171,
+          "finer": 717589655.5394696,
+          "richardson": 717589599.3725028,
+          "richardson_fine": 717589599.5224204,
+          "slope": -185437157.7061612
+        },
+        {
+          "coarse": 717590496.2373303,
+          "fine": 717589823.5753583,
+          "finer": 717589655.4784344,
+          "richardson": 717589599.3547009,
+          "richardson_fine": 717589599.4461265,
+          "slope": -185437157.70618504
+        }
+      ],
+      "source_step_relative_change": 1.274064187484214e-10,
+      "source_quadrature_relative_change": 1.0631984181941334e-10,
+      "table_curvature_over_Rgas": 1.2234736637647187e-11,
+      "source_curvature_over_Rgas": 8.630619107955209,
+      "table_over_source_curvature": 1.4175966387359058e-12,
+      "ideal_ion_curvature_over_Rgas": 6.4596565513996715,
+      "ideal_ion_only_relative_difference": -0.2515419264134213,
+      "ideal_electron_curvature_over_Rgas": 2.121684177879809,
+      "ideal_ions_electrons_relative_difference": -0.005709715381867153
+    },
+    {
+      "label": "hydrogen_065",
+      "zone": 0,
+      "saved_X": 0.0008157051212789522,
+      "X": 0.6499999999999999,
+      "Y3": 0.0,
+      "Z": 0.02,
+      "h": 0.012499999999999956,
+      "T": 13186744.202361828,
+      "rho": 9993.256621756178,
+      "source_composition_interval": [
+        0.6000000000000001,
+        0.6999999999999997
+      ],
+      "source_original_differences": [
+        {
+          "coarse": 345399343.8809419,
+          "fine": 345328807.11498505,
+          "finer": 345311200.72326905,
+          "richardson": 345305294.8596661,
+          "richardson_fine": 345305331.9260304,
+          "slope": -26324938.715893123
+        },
+        {
+          "coarse": 345399343.880179,
+          "fine": 345328807.109263,
+          "finer": 345311200.7102991,
+          "richardson": 345305294.85229105,
+          "richardson_fine": 345305331.9106445,
+          "slope": -26324938.715924118
+        }
+      ],
+      "source_analytic_mixing_removed": [
+        {
+          "coarse": 345307398.712844,
+          "fine": 345305850.35983956,
+          "finer": 345305463.3759681,
+          "richardson": 345305334.2421714,
+          "richardson_fine": 345305334.3813443,
+          "slope": -104726537.75781192
+        },
+        {
+          "coarse": 345307398.7120811,
+          "fine": 345305850.3541175,
+          "finer": 345305463.3629981,
+          "richardson": 345305334.2347964,
+          "richardson_fine": 345305334.36595833,
+          "slope": -104726537.75784291
+        }
+      ],
+      "source_step_relative_change": 3.7984337897256637e-10,
+      "source_quadrature_relative_change": 4.455769087030603e-11,
+      "table_curvature_over_Rgas": -4.740960447088284e-11,
+      "source_curvature_over_Rgas": 4.153068577300977,
+      "table_over_source_curvature": -1.1415560226962035e-11,
+      "ideal_ion_curvature_over_Rgas": 2.296037296037296,
+      "ideal_ion_only_relative_difference": -0.4471467895843272,
+      "ideal_electron_curvature_over_Rgas": 1.8676400407680724,
+      "ideal_ions_electrons_relative_difference": 0.002554438797946812
+    }
+  ],
+  "reused_direct_source_queries": 70,
+  "new_direct_FreeEOS_queries": 0,
+  "electron_pressure_queries": 5,
+  "original_failure": {
+    "receipt": "/tmp/ember-diffusion-eos-curvature-run-v1/receipt.json",
+    "sha256": "6a31cabd0595da2f4daa8590ccbb150d4942bd9e705e8aad35243792f7fb0431",
+    "reason": "Central uncorrected finite-difference spacing failed the 1e-4 convergence criterion; no source evaluation failed. Criterion unchanged."
+  },
+  "criteria": {
+    "source_step_relative_change": 0.0001,
+    "source_quadrature_relative_change": 0.0001,
+    "maximum_absolute_table_over_source_curvature": 1e-05
+  },
+  "interpretation": "The selected composition interpolation lacks within-cell H1/He4 free-energy curvature. Restoring ideal ion mixing alone is inadequate at moderate/high X in dense matter. The ideal-ion-plus-electron comparison isolates a residual that still contains nonideal and ionization physics; it is not a complete correction or accepted physical model.",
+  "electron_comparison_assumptions": "Fully stripped GS98 including K, representative baryonic nuclei, ideal relativistic Fermi electrons. FreeEOS omits K and treats ionization and nonideal interactions; these source differences are not fitted away.",
+  "electron_probe_input": "9993.256621756178 13186744.202361828 0.00050000000000000001 0 0.97950000000000004 .02\n2484.1815247044497 12427127.830041595 0.0088750000000000009 0 0.97112500000000002 .02\n13.843921602066386 3679484.4526373749 0.16249999999999998 0 0.8175 .02\n9993.256621756178 13186744.202361828 0.16249999999999998 0 0.8175 .02\n9993.256621756178 13186744.202361828 0.64999999999999991 0 0.33000000000000007 .02\n",
+  "electron_probe_output": "3.0101496340149505e+27 1.5807062914850808e+19 2.4595968971017044e+19 2.4727461878120714e+18\n7.5454494255044184e+26 2.0557901305817999e+18 2.7722403784137068e+18 9.7462407972987648e+17\n4.8453369307104524e+24 2523049882071243.5 2584467077224342.5 2430814538273468\n3.4976140980337947e+27 1.9988857395887231e+19 3.1408517123053404e+19 2.6461354472281661e+18\n4.964521049942352e+27 3.4836258296455692e+19 5.5702001756354601e+19 3.0602317289119585e+18\n",
+  "source_builds": [
+    {
+      "directory": "/tmp/ember-freeeos-precision-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-11,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "c6b74ef48629638b66bbfd92c3c88f1c0dfd1e87eb24638bb979ce1f1bff9991"
+        },
+        "probe_sha256": "44c284b28594ca6d19c0d69a1402686f8dbb758746d220bced89927f0eb15a4f",
+        "library": "/private/tmp/ember-freeeos-precision-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "8bc34713242b920d80cf2c034fbbef4ad845dcaf3741addad7efee107167f123",
+        "builder_sha256": "79033057a5a92e7b87418835954eece06de243b133a9ef9fba6eab43b8812e52"
+      },
+      "receipt_sha256": "d6cd5ffb4a1275bd5e9a82381467097690228f35e6df8b62389da0cad22121c3"
+    },
+    {
+      "directory": "/tmp/ember-freeeos-quadrature13-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-13,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "d259a700a0019cca30b351e2089ecbb94c181b2ad4e42cf687abcb9f18effae9"
+        },
+        "probe_sha256": "f0675c96bcef14785594ecc362f2599f2736325b754a18654cd2f4bf77805ab2",
+        "library": "/private/tmp/ember-freeeos-quadrature13-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "a3ab58bfdaf35a884c72035976a0f94520d59939d3591207f4aeb07fb4d239ae",
+        "builder_sha256": "053cf21f83a6a244c2caab1854c01a678b5eb5edff1de8e8631af925a33fecd5"
+      },
+      "receipt_sha256": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+    }
+  ],
+  "EOS_inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_z020.dat": "544db28d28b7382eca2646f1ae6d6980d2b1f9eccff3781a69c08626c6a5f321",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x000_he3000_potential.dat": "89142ea63cbcf04cfd860e49c57b9ce692b11a076f0286620d65e5f82d917793",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x000_he3120_potential.dat": "1abe5764821ff04d73391061ad31fb8d84853dc072d8fe04af8ea9c35653e418",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x001_he3000_potential.dat": "1d6a84869451c114ff8bc8299dc278d1dc792a0f9059b495bacd0be64f7ce0d0",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x001_he3120_potential.dat": "7bb074f325290dbf22cd40a61d6c7b92a517063fabab1a9f260ce1e190ba5ffe",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x002p125_he3000_potential.dat": "f92395f59f2f2e1bf5630a2cd9d03ccc4d44936848c1db135147d0a8c4a26790",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x002p125_he3120_potential.dat": "a9666da7a137c7ba355b1164864259828ad7b4b09e13d6765df5fad776282522",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x003p25_he3000_potential.dat": "37726a96f8b37a65f41efb1554ef392093527b4d1835a226fe5530925fba6e6e",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x003p25_he3120_potential.dat": "17ec16831ace6be0e5a46ec4a46fd560f4b9e6d229cab8dce5c428ece9b4c662",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x004p375_he3000_potential.dat": "037aad60fad43933282d7a1d7c4bef92c595566044bc114882a47d690f41d0f8",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x004p375_he3120_potential.dat": "e4d13ff9753fd3afdd0bac3f6d14135326169d93951f769dcf71795ff512d476",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x005p5_he3000_potential.dat": "1165aa1850e33a5d295de7472d87a5ef37fd430c523359bafd2375b7d0f06ae6",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x005p5_he3120_potential.dat": "02f49cfdfc633bd1492929c31b8428042de9b636d866e844e4c2d319ad9b0103",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x007p75_he3000_potential.dat": "65b78584771f81e678f671f199c442479f42d366c6f3ba51af3ca2ccee94a391",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x007p75_he3120_potential.dat": "c29dc24816fa6c5b495b315ea627f5c13b1f025eb791bb4e8617d7f0de8f36de",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x010_he3000_potential.dat": "ea4598b126037ff4652eded23538da2f484b3fd05a4077bc2274093fccd5fc7c",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x010_he3120_potential.dat": "bcfb15df08c5ba6adc0117bf0f9c6987b701588145c702ec41adac01b1bfa054",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x011p875_he3000_potential.dat": "39f964198ba0f719f368c8f6a31de733a0a0c789eaf05b87471f2c70709df065",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x011p875_he3120_potential.dat": "2281a4361c1eb8e3fcd8bc3c175e9763a442ce856efa3d7c7517774b31447a19",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x013p75_he3000_potential.dat": "bcce1ea5612b861c7dbffb54eeafcb9d489d925b02e8e29310fed8fead5b594d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x013p75_he3120_potential.dat": "0c5705c68b51cee7bbea83e077fec2abe3b45c4d235e221398b453b914393e57",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x017p5_he3000_potential.dat": "bb421aaea5a75e859dee8b8af23b0a6544550653ebef67571bdf1eef332d6e4e",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x017p5_he3120_potential.dat": "51d99587100b518334b64be7fa238d1bdb47e99f7a702e7b8297d272dac5ba75",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x021p25_he3000_potential.dat": "7e22e0ee5b9745e26c808f569c131787446935ab0ef45aa665a68f800f98996d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x021p25_he3120_potential.dat": "d343ac2462fb2eb8c4e682c964a4175e65b99c78bfb680ceb47efdbb5baafe1d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x025_he3000_potential.dat": "2b870d7b0c9df9df6fa5d6bcc29bc2853eb6c996e5db114fa7339edf058ecccf",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x025_he3120_potential.dat": "4a7cfdf6be3d313417e91e3fcc2f766e8383d535cada9220bd1eb38133b76a05",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x031p25_he3000_potential.dat": "f72f62deed06923ac68e8a5cc5de7514ca31dd11e2b1ec3b81c82562de1f01ec",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x031p25_he3120_potential.dat": "359cb033b65d38a586396f25d5ff7a8ec8d13d3868038bac4027e3cd7f096fec",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x037p5_he3000_potential.dat": "069c9f7130fee6cf19adb6886c8e7d698188ded94151a5da899872173e5a7704",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x037p5_he3120_potential.dat": "f64f13713ebb63aedb2a0f86bf31fc2d4b7a0452ffecfc2ceb8ce15eeb815f43",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x043p75_he3000_potential.dat": "0c8c6a42106d890738245c8259d5b616f1a82272d9e374c68bf0b9b626e0d14b",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x043p75_he3120_potential.dat": "20aa9bdaa35df2effb1cedeeae06d9a681523485a1e674e6728bfee20866baa4",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x050_he3000_potential.dat": "9df4785e7e6b58b183e2a65c1e953efca0ebc66c85ac3c1ef49a12063c40ab92",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x050_he3120_potential.dat": "ba8e741d5959debd481f9e3709299255b395ae6494a0eb39739b646ade3ab1f7",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x062p5_he3000_potential.dat": "c34b7f5c0b572826e8c6466e55a68341f134ab5be8e41bf37249d4929cd3be57",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x062p5_he3120_potential.dat": "a2eedc98615c167ab3c0b16251eac3ac3ac311f457e773d79562404a4f18af36",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x075_he3000_potential.dat": "537a2dda2d970de011c9c09aeb7ef42c12cb18a9c9030b55a0bca173753b7297",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x075_he3120_potential.dat": "70fd942ce14365f443a4c62e7ce51b954891c8d1df85e22ca88c0107d29370f7",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x087p5_he3000_potential.dat": "7f7049c3b89e5f0350ad5eec4531860a63d1eeecd4b451a5b450690a5e30a8a0",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x087p5_he3120_potential.dat": "86176a3823dd32e8fb7a470ce51c37dd87f2e404a2eeeb29493e50eb7a9cf383",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x100_he3000_potential.dat": "84f8e2294360f904eb276d5786fec198da9a1567124382d63557fa4ecf4db130",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x100_he3120_potential.dat": "2b1a7c5dd0af50738808aec5758dc196f0e774f365839c46d16b5d98bcdec9a2",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x125_he3000_potential.dat": "46d0abba7038a4b9802a20f5d27568b90b734f55dc04d8eebe8b9bfbf597498c",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x125_he3120_potential.dat": "9163ac2afcab24e99db471c0ab872c8add215c41ee8b8f8dde6cac214561b626",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x150_he3000_potential.dat": "2859c500179e9101ff306e4a4bc0a4d44c119afacd63cb07ab8edadc48376b8d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x150_he3120_potential.dat": "1dd9162069b26d34c7a1c0d8ae2b1142aa7dc186ae918211947c9fd07d97211a",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x175_he3000_potential.dat": "d3f417999f05d8458e275d371c046e7b2d859309b02208fbbc1ed458616156bd",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x175_he3120_potential.dat": "d8d1ba4cd7dd1a3f88d22e0e13d600e676a21189ebee79266c3a0ba21dfc5376",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x200_he3000_potential.dat": "dd05d30064a570452a4e46405fa32f5f91039ec8b3f449862812e23e36dc27bb",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x200_he3120_potential.dat": "cb328d60ac7e6d631fe69813cb8606ede35663353be7d6009d667e5141d4f261",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x225_he3000_potential.dat": "0d8c14efe9607ce854ed5d0eab42604ef00ae09bd05c4f5c0657210c159e4cfe",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x225_he3120_potential.dat": "4dcd26890d9e3b29b4785bc7522aaeccafb44e9c81bc210c7d48c80b9979f402",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x250_he3000_potential.dat": "4610750f6d89ccfc03ec33c69304cb2e3633d20c23049248762634126b9e4146",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x250_he3120_potential.dat": "1591bf0036f66ead7ae45295f5f55e18b6255db635e5ac27dc1d5c974ca7c95f",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x275_he3000_potential.dat": "d7aa2003d560073be680d7c6713994ff89a41026e0802f2c51d408310e2ec19d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x275_he3120_potential.dat": "84fbd680b718c3bda299b21ff3500e7443d678260d04556ee04a76990a283c03",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x300_he3000_potential.dat": "a3eead9e508e77a111bb95d2981294fe8033ba6966fdfeb60f59541a66714c51",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x300_he3120_potential.dat": "dcaafac7294614b91b79eda5d230d413cfde727dc34e1b55f873dc5c1a138e78",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x350_he3000_potential.dat": "76675722fd18232144671270c5eae38fb50867d5430dae82110b15461e4228fd",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x350_he3120_potential.dat": "c89d34db4239438f1b65b2d281f86149f93d3833f90fce469a5c079fabd00aaa",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x400_he3000_potential.dat": "bf68ae5e3bf02095be1579f8d530a361b966c3d7e8c3257406c6c38ad6b94f00",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x400_he3120_potential.dat": "a296426fde1cad674be6df0f5a564085d3d483af30dc514a8f68678c03d6c470",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x450_he3000_potential.dat": "43670d8383223f04722dfb0e2a2e343164d7ae5a7afa84af86184104e3642368",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x450_he3120_potential.dat": "f9d43be1e47fdb17b49c179bd00c48d272b70e26413e7fd4bbadf794d79d29c6",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x500_he3000_potential.dat": "ecb21caa55bf762a32048b3e86e4e38768cb7f05765797efc9be426e8ad4cef1",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x500_he3120_potential.dat": "25d35502a8d251fd2f6697de12a2143c78076b0882c697dd6480b4da077f88c5",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x600_he3000_potential.dat": "fc1416e37c450eed46f437ace717802a26ec1933adad78eac0fa6de96735e030",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x600_he3120_potential.dat": "a217aaab1385499c6af199e8b868d6fa23ee3f9d774fd249ddd3f493b9003f2a",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x700_he3000_potential.dat": "30e406547288b509e7a2740ecf5fe4b8d8f22fb739fc1c6541ba58e6e8896965",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x700_he3120_potential.dat": "0e218d1f99ab522016f958cfcc422c1d8e17ae459cf9e0ab5388a8619902ecd3",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x750_he3000_potential.dat": "a2ce6a4352f3e14bf01dadd120092ae348354050c21fb960457e5c77e2d8ce5d",
+    "/Users/greglaughlin/Projects/ember/data/eos/numerical_electron_base_v1/freeeos300_gs98_x750_he3120_potential.dat": "108ea233071e2424560d2253272ada3c7ef5e7ca2a5431cc421b6b1159f9e70a"
+  },
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/analyze_diffusion_eos_curvature_v2.py": "6c90df5c9d47fb52af7e419dbccc6e5b3eae52f72ca7e428d83314cea3a5a644",
+    "/tmp/ember-diffusion-eos-curvature-run-v1/source/direct_source.json": "92486300a37ce83c3acaa7e63c2d8231678bb5c9246e7f4bdcc9ca490af46a97",
+    "/tmp/ember-diffusion-eos-curvature-run-v1/source/ember_stdout.txt": "e8997067b8c201ef531ef77e8469af9f8d4ae25c560a9f988f1bc60c52e9720c",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_eos_curvature.py": "34c9bcdc6107bcbde82d71791c7ba00b57a24dcd098a1468ca17f05c777e352d",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_eos_potential_probe.cpp": "b6d20a04a075e4ff5cb7e41c8fd20997fa6420cb479deb52ff32c7e525402628",
+    "/Users/greglaughlin/Projects/ember/src/eos_mixture.cpp": "93b5428dde6b6e6e8cea288775b9ed1b73cd2381aff01805d708b9da69b67330",
+    "/tmp/ember-ion-collision-integrals-run-v1/electron_probe": "16bd3c4638880291a336a97a72726bad057b5800bebd8447430a11487c03246f",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_electron_probe.cpp": "53059d59210cfbddf4112b5f1153570aabdd7a56c4fd07841a69b162e4bf350b"
+  }
+}

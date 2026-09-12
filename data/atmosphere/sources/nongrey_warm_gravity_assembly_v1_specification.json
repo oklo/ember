@@ -1,0 +1,705 @@
+{
+  "scope": "Assemble 48 completed warm contraction sources at logg=5.7 and6.0 alongside the 252 accepted sources through6400 K. Select the deeper member of completed repair pairs; retain all original low-gravity values and all independent heldouts. Final lower-boundary, runtime interpolation, EOS and condensation checks precede acceptance.",
+  "previous_acceptance": "docs/results/nongrey_t6400_acceptance_v1.json",
+  "previous_acceptance_sha256": "4e1317c644d592261879f4849364253682a3c4c76f673d036aba0fea734ceda8",
+  "previous_assembly_specification": "data/atmosphere/sources/nongrey_t6400_assembly_specification.json",
+  "previous_assembly_sha256": "d9b6fef06d5c158270d34af009cf852538e922ea05c2ff32c2f019b4eff22d93",
+  "continuations": [
+    "/private/tmp/ember-nongrey-x020-cool-short-initialization-v1/x020-y000-t3000-g490-conref10",
+    "/private/tmp/ember-nongrey-x020-cool-retry-v1/x020-y000-t3000-g515",
+    "/private/tmp/ember-nongrey-x020-cool-retry-v1/x020-y000-t3000-g540",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y000-t3200-g490",
+    "/private/tmp/ember-nongrey-hydrogen-poor-warm-v1/pilot-x020-y000-t3200-g515-refined",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y000-t3200-g540",
+    "/private/tmp/ember-nongrey-x020-warm-low-gravity-v1/x020-y000-t3400-g490-seedtau1000",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y000-t3400-g515",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y000-t3400-g540",
+    "/private/tmp/ember-nongrey-x020-cool-short-y120-v1/x020-y120-t3000-g490-conref10",
+    "/private/tmp/ember-nongrey-x020-cool-retry-v1/x020-y120-t3000-g515",
+    "/private/tmp/ember-nongrey-x020-cool-retry-v1/x020-y120-t3000-g540",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y120-t3200-g490",
+    "/private/tmp/ember-nongrey-hydrogen-poor-warm-v1/pilot-x020-y120-t3200-g515-refined",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y120-t3200-g540",
+    "/private/tmp/ember-nongrey-x020-warm-low-gravity-v1/x020-y120-t3400-g490-seedtau1000",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y120-t3400-g515",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x020-y120-t3400-g540",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y000-t3400-g490",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y000-t3400-g515",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y000-t3400-g540",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y120-t3400-g490",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y120-t3400-g515",
+    "/private/tmp/ember-nongrey-warm-extension-shallow-v1/x030-y120-t3400-g540",
+    "/private/tmp/ember-nongrey-x010-fine-initialization-v1/x010-y000-t3200-g490",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y000-t3200-g515",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y000-t3200-g540",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y000-t3400-g490",
+    "/private/tmp/ember-nongrey-x010-lower-boundary-v2/x010-y000-t3400-g515-seedtau800",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y000-t3400-g540",
+    "/private/tmp/ember-nongrey-x010-fine-initialization-v1/x010-y120-t3200-g490",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y120-t3200-g515",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y120-t3200-g540",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y120-t3400-g490",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y120-t3400-g515",
+    "/private/tmp/ember-nongrey-x010-warm-fine-v1/x010-y120-t3400-g540",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y000-t3200-g490",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y000-t3200-g515",
+    "/private/tmp/ember-nongrey-x015-high-gravity-retry-v1/x015-y000-t3200-g540",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y000-t3400-g490",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y000-t3400-g515",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y000-t3400-g540",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y120-t3200-g490",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y120-t3200-g515",
+    "/private/tmp/ember-nongrey-x015-high-gravity-retry-v1/x015-y120-t3200-g540",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y120-t3400-g490",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y120-t3400-g515",
+    "/private/tmp/ember-nongrey-x015-refined-warm-v1/x015-y120-t3400-g540",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y000-t3600-g490",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y000-t3600-g515",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y000-t3600-g540",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y120-t3600-g490",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y120-t3600-g515",
+    "/private/tmp/ember-nongrey-t3600-v1/x020-y120-t3600-g540",
+    "/private/tmp/ember-nongrey-t3600-v1/x015-y000-t3600-g490",
+    "/private/tmp/ember-nongrey-t3600-v1/x015-y000-t3600-g515",
+    "/private/tmp/ember-nongrey-t3600-retry-v1/x015-y000-t3600-g540",
+    "/private/tmp/ember-nongrey-t3600-v1/x015-y120-t3600-g490",
+    "/private/tmp/ember-nongrey-t3600-v1/x015-y120-t3600-g515",
+    "/private/tmp/ember-nongrey-t3600-retry-v1/x015-y120-t3600-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x150-y000-t3800-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-v1/x150-y000-t3800-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v1/x150-y000-t3800-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x150-y120-t3800-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-v1/x150-y120-t3800-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x150-y120-t3800-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y000-t3800-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y000-t3800-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y000-t3800-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y120-t3800-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y120-t3800-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y120-t3800-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x150-y000-t4000-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-shallow-v1/x150-y000-t4000-g515-depth300",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x150-y000-t4000-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x150-y120-t4000-g490",
+    "/private/tmp/ember-nongrey-t3800-t4000-shallow-v1/x150-y120-t4000-g515-depth300",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x150-y120-t4000-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y000-t4000-g490",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y000-t4000-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y000-t4000-g540",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y120-t4000-g490",
+    "/private/tmp/ember-nongrey-13k-t3800-t4000-v1/x200-y120-t4000-g515",
+    "/private/tmp/ember-nongrey-t3800-t4000-v2/x200-y120-t4000-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v1/x150-y000-t4200-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y000-t4200-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v1/x150-y120-t4200-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y120-t4200-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v1/x200-y000-t4200-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x200-y000-t4200-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v3/x200-y120-t4200-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x200-y120-t4200-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y000-t4400-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y000-t4400-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y120-t4400-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x150-y120-t4400-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x200-y000-t4400-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x200-y000-t4400-g540",
+    "/private/tmp/ember-nongrey-t4200-t4400-v3/x200-y120-t4400-g515",
+    "/private/tmp/ember-nongrey-t4200-t4400-v2/x200-y120-t4400-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t4600-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t4600-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t4600-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t4600-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t4600-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t4600-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t4600-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t4600-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t4800-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t4800-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t4800-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t4800-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t4800-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t4800-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t4800-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t4800-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t5000-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y000-t5000-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t5000-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x150-y120-t5000-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t5000-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y000-t5000-g540",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t5000-g515",
+    "/private/tmp/ember-nongrey-t4600-t5000-v1/x200-y120-t5000-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5200-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5200-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5200-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5200-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5200-g515",
+    "/tmp/ember-nongrey-t5200-depth400-v1/x200-y000-t5200-g540-400-deep",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5200-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5200-g540",
+    "/tmp/ember-nongrey-t5400-depth400-v1/x150-y000-t5400-g515-400-deep",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5400-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5400-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5400-g540",
+    "/tmp/ember-nongrey-t5400-depth400-v1/x200-y000-t5400-g515-400-deep",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5400-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5400-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5400-g540",
+    "/tmp/ember-nongrey-t5600-depth400-v1/x150-y000-t5600-g515-400-deep",
+    "/tmp/ember-nongrey-t5600-depth400-v1/x150-y000-t5600-g540-400-deep",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5600-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5600-g540",
+    "/tmp/ember-nongrey-t5600-depth400-v1/x200-y000-t5600-g515-400-deep",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5600-g540",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5600-g515",
+    "/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5600-g540",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t5800-g515-400-deep",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g515",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5800-g540",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t5800-g540",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g515",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g515",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5800-g540",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t5800-g540",
+    "/private/tmp/ember-nongrey-t6000-depth500-v2/x150-y000-t6000-g515-500-deep",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g515",
+    "/private/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x150-y120-t6000-g540",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g515-400-deep",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g515",
+    "/private/tmp/ember-nongrey-forward-depth-controls-v2/x200-y000-t6000-g540-400-deep",
+    "/private/tmp/ember-nongrey-t5200-t6000-v1/x200-y120-t6000-g540",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6200-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6200-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6200-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6200-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6400-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6400-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g515-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6400-g540-400-deep",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6400-g540-400-deep",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y000-t5400-g570-seed320",
+    "/private/tmp/ember-nongrey-warm-g600-cold-depth-v1/x150-y000-t5400-g600-tau800",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y000-t5600-g570-seed320-tau800",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5600-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5800-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5800-g600",
+    "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep",
+    "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6200-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6200-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6400-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6400-g600",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5400-g570-seed320",
+    "/private/tmp/ember-nongrey-warm-g600-cold-depth-v1/x150-y120-t5400-g600-tau800",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5600-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5800-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5800-g600",
+    "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6000-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6200-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6200-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6400-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6400-g600",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x200-y000-t5400-g570-seed320",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5600-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5600-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5800-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5800-g600",
+    "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6000-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6200-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6200-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6400-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6400-g600",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x200-y120-t5400-g570-seed320",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5400-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5600-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5600-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5800-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5800-g600",
+    "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6000-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6200-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6200-g600",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6400-g570",
+    "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6400-g600"
+  ],
+  "new_sources": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5400,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y000-t5400-g570-seed320"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5400,
+        6.0
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-g600-cold-depth-v1/x150-y000-t5400-g600-tau800"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5600,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y000-t5600-g570-seed320-tau800"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5600,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5600-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5800,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5800-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        5800,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t5800-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6200,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6200-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6200,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6200-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6400,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6400-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y000-t6400-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5400,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5400-g570-seed320"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5400,
+        6.0
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-g600-cold-depth-v1/x150-y120-t5400-g600-tau800"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5600,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5600,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5600-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5800,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5800-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        5800,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t5800-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6000-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6200,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6200-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6200,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6200-g600"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6400,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6400-g570"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x150-y120-t6400-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5400,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x200-y000-t5400-g570-seed320"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5600,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5600-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5600,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5600-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5800,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5800-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        5800,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5800-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6000-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6200,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6200-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6200,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6200-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6400,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6400-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t6400-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5400,
+        5.7
+      ],
+      "work": "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x200-y120-t5400-g570-seed320"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5400-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5600,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5600-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5600,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5600-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5800,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5800-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        5800,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t5800-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6000-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6200,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6200-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6200,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6200-g600"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6400,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6400-g570"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6400,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-warm-gravity-v1/x200-y120-t6400-g600"
+    }
+  ],
+  "completed_repair_depth_checks": [
+    {
+      "report": "docs/results/nongrey_x150_y000_t5400_g570_column_v1.json",
+      "sha256": "01b5ec833379cb20434c211580ef19c35ebbeae987e2350006a2521cb93a3a70"
+    },
+    {
+      "report": "docs/results/nongrey_x150_y120_t5400_g570_column_v1.json",
+      "sha256": "31d4d8036fb53f132db45aede86f846b29134a9b693156bb8876bd3eb4a5c56b"
+    },
+    {
+      "report": "docs/results/nongrey_x150_y000_t5600_g570_column_v1.json",
+      "sha256": "0986e5dec61da0f413a1381718c5637f8ed7f4d6f81692902c15b4850fd3531c"
+    },
+    {
+      "report": "docs/results/nongrey_x150_y120_t5600_g570_column_v1.json",
+      "sha256": "5d66d213b55ffd9082608da7d13077f8a4441699d194b6cf5e183b4afc71aeae"
+    },
+    {
+      "report": "docs/results/nongrey_x200_y000_t5400_g570_column_v1.json",
+      "sha256": "e7fcb765ec8ef38ea64f62b7bdf38d3b8f1c8cf5f3f8e3925b54e7e4628631f6"
+    },
+    {
+      "report": "docs/results/nongrey_x200_y120_t5400_g570_column_v1.json",
+      "sha256": "9335d1cc30ca4e96b4a24fb5afd615b462a34ac74692c3eaf793cd22a8962546"
+    },
+    {
+      "report": "docs/results/nongrey_x150_y000_t5400_g600_column_v2.json",
+      "sha256": "ddda071564cdb9365e711c8995027b2e924d4fd3a82c3b1487c73f04b1c7031f"
+    },
+    {
+      "report": "docs/results/nongrey_x150_y120_t5400_g600_column_v2.json",
+      "sha256": "dec93a911a0ed064a81b586f139f39d5fcaa1711940ae5319c93cfdf9f49d133"
+    }
+  ]
+}

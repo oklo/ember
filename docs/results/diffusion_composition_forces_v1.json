@@ -1,0 +1,5824 @@
+{
+  "scope": "Independent analytic-mixture and Burgers checks of composition forces.\n\nIdeal classical ions and an analytic classical-plus-polytropic electron free\nenergy provide a thermodynamically consistent test EOS. Collision matrices\nare synthetic. Finite differences of chemical potentials at fixed pressure\ntest the nonthermal force convention, independently of its analytic Hessian.\nNo stellar diffusion velocity or accepted thermal closure is claimed.\n",
+  "created_utc": "2026-09-12T17:14:58.724428+00:00",
+  "outcome": "passed",
+  "accepted_for_stellar_evolution": false,
+  "cases": [
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.3756308880439032
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.000067862918395
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 1.0000000067860613
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 3.10673369557998
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.064425958571842
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0,
+      "scaled_condition_number": 2.0644257956730616
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "scaled_condition_number": 2.0644257956730616
+    }
+  ],
+  "checks": [
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.7871608641571262e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.3510090993835343e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.7020181987670686e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.6104679461108788e-12,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 0.0,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.7871608641571262e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.3510090993835343e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.7020181987670686e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.7983676939948556e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 5.427001770582553e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.2737478580901734e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.1509928508065335e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.4821628882592194e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.964325776518439e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.482162888259219e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.2633866713202255e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 1.0542315664420117e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.2737478580901734e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.1509928508065335e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.3740145436476636e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 1.1694472172775704e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.482162888259219e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.9702518882479556e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 5.845643761861954e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.622289689384481e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.8877343395234428e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 4.719335848808607e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.1337166867448657e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.6854278022348214e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.622289689384481e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.4278230159716546e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 3.6396061354046793e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.7525871299574896e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.087230924102634e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.660010775923365e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.828777689776617e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.216990681271521e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.256017241477383e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.1280086207386914e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 2.128008620738692e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 9.775326648124467e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.4217836497571226e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.660010775923365e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.828777689776617e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.216990681271521e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.4512745564374473e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 3.7788260422234364e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 2.128008620738692e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.0376147984373942e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.458282849202996e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.731526536485217e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.8396842927274516e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.679368585454903e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.731526536485217e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.679368585454904e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.5190528781823555e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 6.068169428415845e-25,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.171635810864264e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.0700279867117593e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.0700279867117593e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.2136338856831695e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.821215077971941e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 3.0230608791246556e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.6160697531786003e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.1151520739191014e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.3717173579730337e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.92531509267149e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.0948275923859917e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 4.1368201360613537e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.5365370798284575e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.723409394686202e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.574469798228734e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.5365370798284575e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.6015482005169254e-24,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 4.916451616633029e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.042459805896824e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 8.074188463751516e-33,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.580175491420122e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.679368488302463e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.519052732453694e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.042459805896824e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 8.074188463751516e-33,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.580175491420122e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.679368488302463e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.519052732453694e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.617994699046218e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 8.241043421901088e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 8.241043421901088e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.617994699046218e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.9106074918208328e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 7.955423246786173e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.204065781239122e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.434471480275501e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.3717173289995583e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.3717173289995583e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.204065781239122e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.434471480275501e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 6.230710788543656e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.068410044164407e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.3820377786301502e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.77973467700108e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.723409301594983e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 4.723409301594983e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.3820377786301502e-32,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.77973467700108e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 6.448684695606351e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.3743403657448134e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.2478185505790625e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.7332392200414916e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.7332392200414916e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.7568184564901141e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.6594441062484967e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.144318055302633e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.1960230706126433e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.495637101158126e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.270455369470341e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.270455369470341e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 3.513636912980229e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.989939237464754e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.065614855757272e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.5232957272738625e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.4974387338328515e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.868070012112559e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.9472280048450237e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.4604210036337676e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 3.353314956669494e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 3.543078023766786e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.5232957272738625e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.4974387338328515e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.4420352472955205e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.8689542816628583e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.4604210036337676e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.184329228805839e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.581311480315728e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.0002781705755284e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 8.950584853972663e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 8.950584853972663e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 1.278654979138953e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.761566166692204e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 3.0419506607056765e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.1966374478473817e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 2.000556341151057e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.1801970652751648e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.8727521680891306e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 9.559846330329646e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 6.393274895694763e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.2714044916444328e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.555326547383686e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.668392000399531e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 2.2957951904020464e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.4564094509722584e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.301552800359577e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.301552800359577e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 4.402070400479437e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.2657234378155621e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.759592490054593e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 7.336784000799063e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 3.443692785603071e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.912818901944518e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.0652210736521e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 1.8056562886764763e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 6.969944800759111e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 8.783441817466136e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 8.085456405672102e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 2.1603615631661466e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.5824706745915603e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.4774148423837303e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.7161222635755954e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 5.4009039079153666e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.5824706745915586e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.9548296847674615e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.264506540065428e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 6.094896310383581e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.494689694442795e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.397875877777118e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 6.094896310383581e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.2764404705250317e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 1.2413389233964163e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.383421653735836e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 8.313589539319068e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649422956796097e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.766843307471672e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 5.24352763821884e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.383421653735836e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 8.313589539319068e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649422956796097e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.362650555956998e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.3967800519150254e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.775838770152352e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 3.8729503235322425e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.5824712373871119e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 6.662013048365646e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.220671016121882e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.775838770152352e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 3.8729503235322425e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.5824712373871119e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.4488696601139874e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 6.555268814315541e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.080180764440745e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649428593992014e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.0967684801531783e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.0967684801531783e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.080180764440745e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649428593992014e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.0967684801531783e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.0967684801531783e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.2189792444848385e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649428593992073e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.7957516938276577e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.747344808642286e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.2189792444848385e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649428593992073e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.105761769557173e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 1.7501931142929581e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 2.4940768331616727e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.582471429699606e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.813474573033659e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.813474573033659e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 2.4940768331616727e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.582471429699606e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.0879515902861215e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 4.136820088328815e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 9.682375708535523e-18,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.1649428593992137e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.2206709761374147e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.2206709761374147e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.7758387201717696e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.936475141707105e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.798708133201509e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 6.555268755351814e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.3146696363734055e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 5.306553494612067e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.9776035636480896e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 7.955207127296179e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 9.281074981845536e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.1154293319377807e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.754248846590176e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.3146696363734055e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 5.306553494612067e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.9776035636480896e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 7.955207127296179e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 9.281074981845536e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.5852508175294467e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 4.739561599988016e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.850807363267983e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.3024460252628867e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 7.134606551098495e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.620968835921582e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 4.620968835921582e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 4.2358880995947815e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.6737114559943857e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 2.3804146694093685e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.850807363267983e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.3024460252628867e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.783651637774624e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.513773875335024e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.0875529641064454e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 5.006049572248378e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 1.7901962014368629e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 5.452441316963598e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.8603483897047204e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.9356078730839854e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.6315205185283497e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.6315205185283497e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 5.720696779409441e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 6.878806917969798e-11,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 1.1464673748523637e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.8603483897047204e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.9356078730839854e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 8.991154988129881e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.764206449536104e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 5.720696779409441e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.009095809597294e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 6.188567728282628e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.504630265996886e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.432082146032707e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.4018521063987568e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.682222527678508e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 5.256945398995329e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 5.865513599050113e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 7.720561614024931e-10,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.504630265996886e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.432082146032707e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 9.297803020642023e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 2.205605908847137e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "reference-ion invariance",
+      "error": 5.256945398995329e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent chemical-potential force",
+      "error": 2.304279697451363e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "chemical-potential finite-difference spacing",
+      "error": 5.486182737431146e-09,
+      "tolerance": 2e-06,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 1.9738349410008386e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.5268242244075608e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.1581359056013413e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.1581359056013413e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 1.9738349410008386e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.5268242244075608e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.5790679528006706e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.1581359056013413e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.389640119580678e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.735136286993629e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 7.646848382658172e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.8484627799434666e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 1.8635839736074574e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 8.553987005196577e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 3.310710185453994e-15,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 2.985723489342114e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 9.263660222132728e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 9.263660222132728e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 2.985723489342114e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 8.058765108029594e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 5.894851126098563e-17,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.4457473011494107e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.8918634727789768e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.0469941108994524e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.760938056827577e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 1.760938056827577e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.4457473011494107e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.046994110899452e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.0726619900120928e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 1.448694343794427e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 5.921504758318735e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 7.501806996979679e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.158135871103325e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.158135871103325e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 5.921504758318735e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 7.501806996979679e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 3.1581358711033253e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 3.1581358711033253e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.0,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.3896401029434184e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.848462784758976e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.7271684209051985e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 4.779280205886835e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 4.779280205886835e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 2.3896401029434184e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.848462784758976e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 3.7271684209051985e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 5.132392166045015e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 6.207581489117894e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 1.9299292155665905e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 1.4928617609822537e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.5291245295739053e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.4703093959252323e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.4703093959252323e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 1.9299292155665905e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 1.4928617609822537e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 2.5291245295739053e-16,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.0073456381726835e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 7.073821269644798e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.668620970294662e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 2.1522576359061996e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "isothermal or classical chemical-force equivalence",
+      "error": 2.3479174209885817e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryon flux",
+      "error": 3.668620970294662e-17,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "electric current",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive dissipation balance",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "nonnegative dissipation",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "projected explicit Burgers forces",
+      "error": 1.5017267891962598e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "thermal-convention transformation",
+      "error": 3.8631848800610334e-16,
+      "tolerance": 1e-08,
+      "passed": true,
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "stationary metal basis",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "stationary metal baryon constraints",
+      "error": 2.244936263028809e-18,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "stationary metal charge constraints",
+      "error": 2.6020852139652106e-18,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "stationary metal velocity",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "zero-electron-drag determined limit",
+      "error": 5.881146340252363e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "invalid input guards",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    }
+  ],
+  "guard_count": 8,
+  "check_count": 510,
+  "thermal_convention_differences": [
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 18665.120169651374,
+      "relative_velocity_difference": 0.07296657166917338
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 59973.173004125885,
+      "relative_velocity_difference": 0.24363138071000634
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 77018.18006845636,
+      "relative_velocity_difference": 0.31801283965961147
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 22864.77186485153,
+      "relative_velocity_difference": 0.0726380658469371
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 70353.1444430729,
+      "relative_velocity_difference": 0.24295496155352328
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 88795.23096984657,
+      "relative_velocity_difference": 0.31736969169655027
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 22864.772207823,
+      "relative_velocity_difference": 0.07263806583361734
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 70353.14525484,
+      "relative_velocity_difference": 0.24295496153862198
+    },
+    {
+      "ions": 2,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 88795.23187504074,
+      "relative_velocity_difference": 0.3173696916940073
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 19020.756954951095,
+      "relative_velocity_difference": 0.08751615399059448
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 60887.65331802171,
+      "relative_velocity_difference": 0.28734817513486477
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 78072.26638804795,
+      "relative_velocity_difference": 0.37237535818264433
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 22864.771905200992,
+      "relative_velocity_difference": 0.08687138048707944
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 70353.14453857494,
+      "relative_velocity_difference": 0.28534961815236054
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.999999999999986,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 88795.2310763401,
+      "relative_velocity_difference": 0.3698507877418509
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 22864.772207823058,
+      "relative_velocity_difference": 0.08687138045387599
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 70353.14525484,
+      "relative_velocity_difference": 0.2853496180459011
+    },
+    {
+      "ions": 3,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 51.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 88795.2318750408,
+      "relative_velocity_difference": 0.36985078760530354
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 34854.002457838506,
+      "relative_velocity_difference": 0.10509450434834171
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 6.0,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 105288.19387429609,
+      "relative_velocity_difference": 0.34512967163867225
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 0.15,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 131953.90137463945,
+      "relative_velocity_difference": 0.44729054166970744
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 43954.05944109033,
+      "relative_velocity_difference": 0.10509673244254149
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 5.999999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 123429.0308362534,
+      "relative_velocity_difference": 0.3475501382723758
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-08,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 150672.72772929183,
+      "relative_velocity_difference": 0.45177186257755375
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 1.5,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 43954.06021011423,
+      "relative_velocity_difference": 0.10509673267618215
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 6.000000000000001,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 123429.03226134984,
+      "relative_velocity_difference": 0.3475501393732814
+    },
+    {
+      "ions": 5,
+      "trace_fraction": 1e-16,
+      "electron_compressibility": 50.99999999999999,
+      "temperature_logarithmic_gradient": -2e-10,
+      "maximum_force_difference_cm_s2": 150672.72916161284,
+      "relative_velocity_difference": 0.45177186419202015
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_composition_forces.py": "4779e4a3d53341cae598517f3c2aa6d771049b032d9ddd43b05930f96b3e9fa9",
+    "scripts/diffusion_composition_forces.py": "bd6abcf120216eeea78a60242896a5d5d23589f1be0af69c893b78382906056d",
+    "scripts/diffusion_burgers.py": "6a4dc64f5d307f82d800542fca8014942a0f0779c56aceb01b1246808971cefa"
+  },
+  "references": [
+    "https://doi.org/10.1093/mnras/stw751",
+    "https://arxiv.org/abs/1710.08424"
+  ],
+  "remaining_work": [
+    "Physical EOS family acceptance and actual chemical forces",
+    "Thermal transport in the matching force convention",
+    "Active-species EOS derivatives and conservative evolution coupling"
+  ]
+}

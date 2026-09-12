@@ -1,0 +1,270 @@
+# Ember handoff — 12 September 2026, 08:53 UTC
+
+## Start here
+
+The user-authorized active goal is the complete life of an initially
+0.1-solar-mass star through hydrogen exhaustion, helium-remnant cooling past
+100 K and disappearance under explicit nucleon-decay scenarios. Stable
+baryons and environmental alternatives remain separate cases. The active goal
+tool still says 100 K; do not recreate or complete it. This turn made real
+progress and is not blocked. Continue the science, not repeated paper polishing.
+
+Read docs/COLD_REMNANT.md, docs/PROJECT_STATUS.md and docs/PLASMA_OPACITY.md.
+The previous detailed handoff is preserved in
+[the archive](docs/handoffs/2026-09-12-before-warm-gravity-acceptance.md).
+Its job statuses are superseded here. Search it for older source details.
+
+The latest user request was notification when the paper is updated. This has
+been fulfilled: the 16-page PDF remains ready and was linked again this turn.
+`docs/reports/2026-09-11/ember_status_and_future.pdf`, SHA256
+`70bde2f09051dd055b98b51b7642e1521daf14602b86647236bb8c9c1162fe56`.
+It contains LBA97 comparisons and the conditional lifetime timeline, pages13–16.
+The actual computed track still ends at **3.890 Tyr**. No stellar integration
+occurred this turn. New source diagnostics are not new evolutionary models.
+
+## Jobs and ownership
+
+At the final inspection, **no stellar, atmosphere, opacity-source, CPU-audit,
+or Fable SPH job is active**. All primary reservations are released. Inspect
+actual processes and receipts before launching work. No tool session remains
+live from this turn. Fable has not acknowledged P036; its STATUS remains
+03:32 UTC and acknowledges P001–P035. P046 in PRIMARY_NOTES records this update.
+Do not edit Fable-owned STATUS, findings, questions or sealed results.
+
+The main atmosphere monitor PID32369 failed on a temporary-file stat race at
+08:17 UTC; its four-worker child plan32370 continued. A replacement monitor
+PID40792 attached to the existing plan and retained its original time/disk
+limits. The plan finished **44 validated, eight rejected sources**, with all
+52 outcomes recorded. Original exit status is unavailable; never claim exit0.
+Original receipt remains interrupted; the completed recovery receipt is
+`/tmp/ember-nongrey-warm-gravity-monitor-recovery-v1/receipt.json` and the
+original reservation records recovery. Source acceptance below independently
+checks each selected source; it does not rely on the missing plan exit status.
+Future atmosphere launchers copied this monitor with the stat race guarded.
+
+## New accepted atmosphere: use for the next changed-physics trajectory
+
+**COMPLETE and installed:**
+- `data/atmosphere/nongrey_gs98_z020_exhaustion_t6400_g600_v1.dat`
+- SHA256 `88ee0d061b07c41e51ae8cabd73253ab5e99174c8a71024407598a24138f0345`
+- `docs/results/nongrey_warm_gravity_acceptance_v1.json`
+- Frozen acceptance helper `scripts/accept_nongrey_warm_gravity_v1.py`.
+- Candidate `/tmp/ember-nongrey-warm-gravity-candidate-v1.dat` and matching
+  `.manifest.json`; identical installed bytes.
+- Assembly specification
+  `data/atmosphere/sources/nongrey_warm_gravity_assembly_v1_specification.json`.
+
+300 sources total; 48 new at X=.15/.2, X3=0/.12, Teff5400..6400 K by200 K,
+logg5.7/6.0. All252 old values and468 old missing-state flags remain exact.
+Six independent X=.175,X3=.005,Teff5500/5900/6300,logg5.55/5.85 atmospheres
+agree within **0.4860%**. All300 source states have EOS support. All17 depth
+comparisons pass (max **0.009372%**); all48 new condensation profiles have
+zero equilibrium condensates. Four wavelength-opacity tables were reused.
+Existing cold/other-composition missing cells remain explicit; this is warm
+gas contraction coverage, not a cold white-dwarf atmosphere.
+
+Key checks:
+- `docs/results/nongrey_warm_gravity_interpolation_v1.json`
+- `docs/results/nongrey_warm_gravity_retained_v1.json`
+- `docs/results/nongrey_warm_gravity_condensation_g{570,600}_v1.json`
+- Depth-report list and all input hashes are in the acceptance report.
+
+Source roots: main `/tmp/ember-nongrey-warm-gravity-v1`; six repaired pairs
+`/tmp/ember-nongrey-warm-depth-repairs-v1`; intermediate5600 K columns and
+missing5900K heldout `/tmp/ember-nongrey-warm-controls-repairs-v2`.
+Two deeper X=.15,5400K,logg6 controls completed under
+`/tmp/ember-nongrey-warm-g600-cold-depth-v1`: both pass against original nodes.
+Last6400K,logg5.7 control completed under
+`/tmp/ember-nongrey-warm-g570-t6400-depth-v1`: seedtau110 versus original;
+`docs/results/nongrey_x150_y000_t6400_g570_warm_column_v2.json` passes.
+The earlier two6400K depths spanned less than1.5, explicitly failed in
+`/tmp/ember-warm-columns-cold-spectra-audit-run-v1/x150_y000_t6400_g570.log`.
+Every rejected source is retained. No more atmosphere source jobs are needed
+for acceptance of this table; do not restart the completed queues.
+
+## Cold opacity: density and frequency errors are now separated
+
+The corrected hot family remains `/tmp/ember-refractive-hot-family-refined-v1`:
+54 planes,3.298e5 values,1490 hot combined comparisons max0.2871%,141 full
+spectra max0.2632%; full runtime checks pass. It is **not selected** because
+the cooler opacity and temperature transition are still inconsistent.
+`docs/results/tops_refractive_hot_family_refined_{assembly,runtime}_v1.json`.
+`docs/results/tops_refractive_temperature_blend_v2.json` remains a real failure:
+six/30 transition points, max1.194%. Do not move the transition or tolerance.
+
+Completed cold density work:
+1. Original X=.1/.3/.7,Z=.02 native uncut grey assemblies:
+   `/tmp/ember-cool-grey-base-pilot-v1/x{010,030,070}-z020.dat`,
+   `docs/results/tops_cool_grey_base_x{010,030,070}-z020_v1.json`.
+2. Fixed-composition cold ratio pilot:14 nativeT=.002.. .02keV,26rho,
+   364 states/plane. Plans `tops_cool_density_pilot_x*-z020_v2_specification.json`
+   are cold-only. Original48-request batch had two allocation failures;
+   only those two were retried successfully. The v1 hot/cold plans are NOT
+   suitable for this density-only reduction. All originals remain.
+3. New density refinement source:129 requests,2940 new states,all complete
+   in97.51s; `/tmp/ember-tops-cool-density-refinement-run-v1/receipt.json`.
+   Sources `/tmp/ember-tops-cool-density-refinement-v1`;
+   plans `tops_cool_density_refinement_x*-z020_v1_specification.json`.
+   Adds0.05-dex dense spacing and four dilute points; preserves48 old requests.
+4. Reductions `/tmp/ember-cool-density-refined-reduced-v1/x*-z020` contain
+   factor/normalized_transport/group_transport tables:96rho x14T =1344/plane.
+   `docs/results/tops_cool_density_refinement_x*-z020_reduction_v1.json`.
+   Reuses all364 old integrals/plane with frozen reduce_tops_group_factors.py.
+5. Group-accompanying uncut means also refine the grey grid; no second grey
+   source queue. Frozen `scripts/assemble_tops_cool_grey_refinement.py` gives
+   `/tmp/ember-cool-grey-refined-pilot-v1/x*-z020.dat`,129rho x14T =1806/plane.
+   All882 original logs/plane exact,924 new means/plane; overlap max1.110e-15.
+   `docs/results/tops_cool_grey_refined_x*-z020_v1.json`.
+
+Fixed-composition comparison:
+- `docs/results/tops_cool_interpolation_components_v1.json` (coarse density):
+  grey max3.391%,density-only ratio12.90%,product14.56% on420 cold controls.
+- `..._v2.json` (refined density): grey **0.6886%**,ratio **4.654%**,
+  product **4.560%**,22 product failures at0.5%. All420 controls retained;
+  no new reference coordinate was added as a node. These analyses are not passes.
+- At rho<=.1, refined product max0.4269%; rho<=1 max0.6830%.
+- Original joint X/Z/density interpolation still max51.44%; do not label the
+  difference between the coarse joint and fine-density result as composition
+  error alone. V2 deliberately names this `coarse_joint_ratio_relative_change`.
+- A verified10Gyr profile has baryonicrho0.1554 at30000K and1.415 at100000K;
+  the3.890Tyr profile has0.0005345 and0.02650 respectively. Current dilute
+  envelope success alone cannot validate a fresh trajectory. Early profile is
+  not the exact initial structure. Its pinned benchmark output is
+  `/tmp/ember-hermite-value-benchmark-v1/run-1.json`.
+
+## Independent cold full spectra and successful frequency prescription
+
+**24 full-spectrum comparisons at X=.1/.3/.7,Z=.02**:
+T=.002keV,rho=.053367/6.8606; T=.0025,rho2.0375/23.101;
+T=.008,rho=.053367/6.8606; T=.04,rho=.1797/23.101.
+Machine coordinates above are intentionally exact source labels.
+Source12requests completed in18.31s,2workers,150MB bound:
+`/tmp/ember-tops-cool-full-spectra-run-v1/receipt.json`;
+sources `/tmp/ember-tops-cool-full-spectra-v1`.
+Preflight checked145 existing full spectra to avoid duplication:
+`docs/results/tops_cool_full_spectra_preflight_v1.json`.
+
+One request's rounded density changed a printed electron count by3.266e-5.
+The original full/group mixtures were exact; rho2.0375 was a rounded version
+of the original requested2.037468528039707. Only that pair was recomputed at
+its original group-request densities (other endpoint23.101297000831593):
+`/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500`.
+All originals are retained. Comparison planv2 preserves22 original spectra
+plus these two replacements; exact electron-count agreement remains required.
+The frozen original audit stopped explicitly; v2 handles printed coordinate
+precision but does NOT loosen electron matching or accuracy criteria.
+
+Completed comparisons (all use unchanged0.5% criterion):
+- `docs/results/tops_cool_full_spectra_v2.json`:513 boundaries,1e-8..200keV;
+  six failures, normalized mean max **1.705%**.
+- `..._v3.json`:993 boundaries,same range; one failure,max **0.5283%**.
+- `..._v4.json`:993 boundaries,1e-8keV..800*kT; **all24 pass**,max **0.3678%**.
+  Both independent full and group integrals end at700*kT, unchanged.
+  Full/native uncut grey discrepancy max0.01150%. Normalization alone is not
+  an accuracy proof; strict native-grey recovery diagnostics are retained.
+- Frozen comparison helper `scripts/audit_tops_cool_full_spectra_v2.py`.
+- v4 source/comparison specification:
+  `data/opacity/sources/tops_cool_full_spectra_comparison_v4_specification.json`.
+- Scaled sources `/tmp/ember-tops-cool-frequency-scaled-v1`;12plans
+  `tops_cool_frequency_scaled_x*-z020-t*_v1_specification.json` and12
+  `docs/results/tops_cool_frequency_scaled_*_reduction_v1.json` reports.
+- These sparse controls do not form opacity tables. Frozen
+  `scripts/reduce_tops_group_controls.py` integrates scalar controls.
+  Initial attempt to use the table-producing reducer correctly rejected the
+  nonrectangular control set; all three logs and empty output dirs preserved.
+- Both preceding frequency source batches and every reduction are terminal.
+  No source jobs remain to poll or rerun.
+
+Source fetch safety: new frozen `prepare_tops_form_lease_v3.py` and
+`fetch_tops_form_plan_v3.py` add full-spectrum requests to grey/groups.
+Same global serialized identifier allocator. Complete old sources may be
+reused only after hash/scientific checks; malformed or incomplete claims stay
+reserved and are skipped. v2 first fixed incomplete-group allocation failures;
+`docs/results/tops_form_lease_incomplete_source_controls_v2.json` passes.
+Full-spectrum preflight verifies v3 eligibility, including completed spectra.
+All older fetchers and pinned source scripts remain unchanged.
+
+## Next scientific work — do this before another large source queue
+
+No corrected cooler opacity family is assembled or selected. The successful
+frequency prescription must still be combined with adequate density and
+composition interpolation and actual C++ checks, including the joins.
+Preserve the independently verified hot family and all original grey sources.
+Do not refetch grey means already accompanying new frequency requests.
+
+Before expanding all54 compositions, assess which remaining cold errors matter
+on the early and evolving structures and in total heat transport. At dense
+cold points, the ratio grows exponentially with plasma cutoff (e.g. cutoff
+near37 atT=.0025keV,rho23.101). Demanding arbitrarily accurate radiative opacity
+where radiation carries no heat can waste work, but negligible radiation has
+not yet been proved in these cold states. The existing hot dense transport
+bounds in docs/PLASMA_OPACITY.md may help. The current HotConduction switch
+starts at3e5K and finishes at1e6K (`include/ember/conduction_table.hpp`);
+blindly applying a fully ionized conductive table to cold partly ionized
+material is not a valid fix. Any restricted domain needs explicit physical
+scope, source checks and runtime guards across early AND evolved profiles;
+do not pass by merely masking current failures. New refined interpolation
+nodes require independent checks; source full-spectrum controls remain controls.
+
+## Stellar state and planned changed-physics run
+
+Actual endpoint:3.890Tyr,Teff5546K,Tc13.19MK,rhoc9993g/cm3,
+Xc0.0008157,Xs0.1730,R0.1126Rsun,L0.01080Lsun,Hmass0.005952Msun.
+9169 structures,9168 accepted steps,384 rejected;135.5CPUmin,109.0elapsedmin.
+Center conduction fraction91.29%,convective mass2.565%.
+Snapshot `/tmp/ember-numerical-eos-t5600-512-4000gyr-v1`;
+output `out/evolution-cold-remnant-numerical-eos-t5600-512-4000gyr-v1`;
+`docs/results/evolution_density_limit_3890gyr_v1.json`;
+profile `docs/reports/2026-09-11/evolution_latest_profile.csv`.
+Native opacity density limit1e4 maps to baryonic9993g/cm3.
+
+Selected old opacity `data/opacity/hydrogen_exhaustion_hot_v1`;
+oldEOS `data/eos/numerical_electron_base_v1/freeeos300_gs98_z020.dat`.
+Accepted futureEOS:
+`data/eos/numerical_electron_hot_dense_exhaustion_v1/freeeos300_gs98_z020.dat`;
+`docs/results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json`.
+630200 added states,2688 source checks,672 identity points; old masks/values
+exact, hot dense support X<.2 only, cold dense extension is not provided.
+Use the NEW300-model atmosphere above for the next changed-physics run.
+
+Optimized evolution executable
+`/tmp/ember-hermite-value-benchmark-v1/ember-evolve-after`, SHA256
+`de860a2f24204464d9b5b575fcffd05edebcaba05533b8f45d210ddc1e8234c1`.
+13-step10Gyr ABBA check is byte-identical,CPU26.78vs42.57s.
+After opacity acceptance, use a FRESH snapshot/output, not an exact restart:
+`scripts/run_evolution_snapshot.py EXE NEW_SNAPSHOT NEW_OUT -- 512 4e12 1e8 2.5 sfii-svh wd nongrey:NEW_ATMO metal:NEW_EOS ledoux-diffusive --opacity-directory NEW_FAMILY --thermal-neutrinos plasma-hrw --step-workers 2 --checkpoint NEW_CHECKPOINT`.
+Read the driver before launch. Preserve all existing checkpoint/input identities.
+
+Diffusion groundwork: docs/DIFFUSION.md and
+`docs/results/diffusion_material_regime_3890gyr_v1.json`.
+Center T/TF=.1506,GammaHe=.9365,TpHe4.387MK. HotT>=2MKcovers99.18%mass and
+all97.43%nonconvective mass;34.60%totalmass nonconvective withT/TF<.3.
+No diffusion coefficient, velocity or settling time computed. Need interacting
+ions, degenerate-electron electric field and conservative energy/composition
+transport. Grain coupling, dense WD atmosphere and eventual solid/liquid He
+thermodynamics remain separate requirements; no accepted grain atmosphere.
+
+## Fable, publication and workspace
+
+Fable P036 remains pending: ion plasma-temperature dimensional correction,
+factor500.1, affects thermal response and reheating claims; does not require
+rerunning orbital-energy SPH. Correct Tp=7.832e6*(Z/A)*sqrt(rho/1e6) K.
+At rho6780g/cm3 helium Tp322500K,not644.7K. No uncorrected quantitative
+encounter-heating claim has been adopted in the paper. See prior archive
+and docs/DIFFUSION.md; Fable owns its corrected sealed batch.
+
+GitHub publication of the prior exact payload was rejected twice by automatic
+approval review. Do not retry that same action or ask for confirmation again;
+science is unblocked. HEAD48e062ed006c0ea56779e522194b4c3b775254bf,
+branchcodex/atmosphere5000-density-checks; remote and PR1 remain stale.
+Prepared PR body `/tmp/ember-paper6400-pr-body.md`. No Git metadata was changed.
+
+Preserve unrelated dirty .DS_Store, EOS scripts/tests, src/interp.cpp,
+tests/test_opacity.cpp, run_evolution_snapshot.py, helium coexistence files,
+and all Fable files. Frozen scientific helper/report sources must not be
+edited after use: use new versions and retain failed outputs.
+Use actual process checks and exclusive resource reservations before batches.
+The user prefers plain language and at most four significant figures in prose.
+Paper: no figure titles, faint F77 overlays, LBA97 as the main comparison,
+no research-history narration. Do not rebuild the unchanged track merely to
+produce another paper status update.

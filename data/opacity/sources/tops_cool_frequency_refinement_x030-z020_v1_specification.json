@@ -1,0 +1,55 @@
+{
+  "baseline": "/tmp/ember-tops-ratio-hydrogen-controls-v1/x030-z020/seed",
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 200.0,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "scope": "Independent frequency-spacing refinement at the same 24 full-spectrum control conditions. Increase photon boundaries from 513 to 993 without changing the physical frequency range or source mixtures. No table interpolation or stellar input acceptance.",
+  "photon_boundaries": 993,
+  "requests": [
+    {
+      "temperatures_keV": [
+        0.002
+      ],
+      "densities_g_cm3": [
+        0.053367,
+        6.8606
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002000"
+    },
+    {
+      "temperatures_keV": [
+        0.0025
+      ],
+      "densities_g_cm3": [
+        2.0375,
+        23.101
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t002500"
+    },
+    {
+      "temperatures_keV": [
+        0.008
+      ],
+      "densities_g_cm3": [
+        0.053367,
+        6.8606
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t008000"
+    },
+    {
+      "temperatures_keV": [
+        0.04
+      ],
+      "densities_g_cm3": [
+        0.1797,
+        23.101
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-frequency-refinement-v1/x030-z020/t040000"
+    }
+  ]
+}

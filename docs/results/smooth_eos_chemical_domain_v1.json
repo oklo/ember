@@ -1,0 +1,3080 @@
+{
+  "scope": "Independent chemical-derivative checks in ionized, neutral and dense matter.\n\nTwo source quadratures and two composition spacings test the direct reference.\nThe known ideal source mixing is subtracted before finite differences, and\nthe full isotope mixing derivatives are restored analytically. New source\nstates are grouped by composition and saved immediately for later reuse.\n",
+  "created_utc": "2026-09-12T13:38:28.649041+00:00",
+  "outcome": "failed",
+  "accepted_for_evolution": false,
+  "source_groups": 510,
+  "source_states": 3468,
+  "source_failures": [],
+  "materials": [
+    {
+      "name": "cool_atmosphere",
+      "T": 4157.0,
+      "rho": 7.2e-05,
+      "dense": false
+    },
+    {
+      "name": "warm_dilute_atmosphere",
+      "T": 7500.0,
+      "rho": 2.3e-06,
+      "dense": false
+    },
+    {
+      "name": "hydrogen_ionization",
+      "T": 15000.0,
+      "rho": 2.1e-05,
+      "dense": false
+    },
+    {
+      "name": "helium_ionization_dense_envelope",
+      "T": 27183.0,
+      "rho": 0.037,
+      "dense": false
+    },
+    {
+      "name": "helium_ionization_dilute_envelope",
+      "T": 27183.0,
+      "rho": 3.7e-05,
+      "dense": false
+    },
+    {
+      "name": "low_temperature_dense_extension",
+      "T": 1123000.0,
+      "rho": 10365.007827247957,
+      "dense": true
+    },
+    {
+      "name": "intermediate_dense_extension",
+      "T": 7913000.0,
+      "rho": 193870.50813468645,
+      "dense": true
+    },
+    {
+      "name": "hot_dense_extension",
+      "T": 20710000.0,
+      "rho": 820861.9941714394,
+      "dense": true
+    }
+  ],
+  "comparisons": [
+    {
+      "material": 0,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.661869976263374,
+        -2.9749202126929726
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1988.9011547908,
+          0.256559938255033
+        ],
+        [
+          0.256559938255033,
+          66.92321053337164
+        ]
+      ],
+      "source_quadrature_error": 1.5075057022928718e-09,
+      "source_spacing_error": 7.104240458560366e-10,
+      "native_Hessian_error": 3.0124049250752645e-06,
+      "native_gradient_error_over_Rgas": 9.803248181831793e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.655372277581893,
+        -2.3711697574178485
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1988.9079106697852,
+          0.2633145486506596
+        ],
+        [
+          0.2633145486506596,
+          11.374409652687829
+        ]
+      ],
+      "source_quadrature_error": 3.875035772363387e-10,
+      "source_spacing_error": 1.6923936742464245e-09,
+      "native_Hessian_error": 3.0075407974737642e-06,
+      "native_gradient_error_over_Rgas": 9.802644297215651e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.639052188229652,
+        -1.9886465313468698
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1988.9256495606369,
+          0.2810748388215571
+        ],
+        [
+          0.2810748388215571,
+          3.9847625434564695
+        ]
+      ],
+      "source_quadrature_error": 1.8949337068512675e-09,
+      "source_spacing_error": 1.6301439885983845e-09,
+      "native_Hessian_error": 3.008127096770808e-06,
+      "native_gradient_error_over_Rgas": 9.801848375026237e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -7.007712584104179,
+        -2.9532945905321424
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.255875852524756,
+          0.27973031844403834
+        ],
+        [
+          0.27973031844403834,
+          66.9463889843882
+        ]
+      ],
+      "source_quadrature_error": 1.3412159896355132e-08,
+      "source_spacing_error": 6.469140470962603e-07,
+      "native_Hessian_error": 0.00040901645021067517,
+      "native_gradient_error_over_Rgas": 1.5912961727756537e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -7.000619658801172,
+        -2.348948708141173
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.26392457630306,
+          0.2877798275532671
+        ],
+        [
+          0.2877798275532671,
+          11.398882969334487
+        ]
+      ],
+      "source_quadrature_error": 8.24260124308582e-09,
+      "source_spacing_error": 6.482116769616011e-07,
+      "native_Hessian_error": 0.00040893712726621716,
+      "native_gradient_error_over_Rgas": 1.5912943848791786e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -6.98272766859065,
+        -1.9648531000721352
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.285271735768461,
+          0.3091290471265634
+        ],
+        [
+          0.3091290471265634,
+          4.012824779313896
+        ]
+      ],
+      "source_quadrature_error": 1.497570590363387e-09,
+      "source_spacing_error": 6.468873159702806e-07,
+      "native_Hessian_error": 0.000408721112556274,
+      "native_gradient_error_over_Rgas": 1.591304049843203e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -6.499032232378262,
+        -2.9294663112116406
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          4.43946869378548,
+          0.30770060180379544
+        ],
+        [
+          0.30770060180379544,
+          66.97436101419542
+        ]
+      ],
+      "source_quadrature_error": 4.704278919900823e-10,
+      "source_spacing_error": 1.0848231630134374e-06,
+      "native_Hessian_error": 0.0005722307122005563,
+      "native_gradient_error_over_Rgas": 7.909253556983287e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -6.491218889262849,
+        -2.3243999672174147
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          4.449236321144562,
+          0.3174686067620243
+        ],
+        [
+          0.3174686067620243,
+          11.428573479084612
+        ]
+      ],
+      "source_quadrature_error": 3.382428208996873e-10,
+      "source_spacing_error": 1.0825077926234829e-06,
+      "native_Hessian_error": 0.0005719196434282931,
+      "native_gradient_error_over_Rgas": 7.909211347141887e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -6.471406048975766,
+        -1.9383834039810408
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          4.475417787125362,
+          0.3436509031457513
+        ],
+        [
+          0.3436509031457513,
+          4.047348392783703
+        ]
+      ],
+      "source_quadrature_error": 1.3754559601178607e-09,
+      "source_spacing_error": 1.0815604900405453e-06,
+      "native_Hessian_error": 0.0005711750063363864,
+      "native_gradient_error_over_Rgas": 7.909192564909471e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.55,
+      "Y3": 0.005,
+      "hx": 0.006249999999999999,
+      "hy": 0.00125,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.567199494560722,
+        -2.767456966866944
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1.674221283561606,
+          0.58824133992805
+        ],
+        [
+          0.58824133992805,
+          67.2549040333487
+        ]
+      ],
+      "source_quadrature_error": 7.032799484672793e-10,
+      "source_spacing_error": 1.8882339376256522e-06,
+      "native_Hessian_error": 0.0011427723536000592,
+      "native_gradient_error_over_Rgas": 5.036492114468123e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.5520431879088585,
+        -2.1550476032666532
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1.710985926838812,
+          0.6250060476207616
+        ],
+        [
+          0.6250060476207616,
+          11.73611317357228
+        ]
+      ],
+      "source_quadrature_error": 1.0189045502482554e-09,
+      "source_spacing_error": 1.878747519262258e-06,
+      "native_Hessian_error": 0.001136898624228885,
+      "native_gradient_error_over_Rgas": 5.03648955234222e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.511413092645971,
+        -1.7482136505176362
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1.8212798871838616,
+          0.7353001664243854
+        ],
+        [
+          0.7353001664243854,
+          4.4389998753288635
+        ]
+      ],
+      "source_quadrature_error": 2.1980259835816474e-09,
+      "source_spacing_error": 1.8542015868031202e-06,
+      "native_Hessian_error": 0.0011223272240824663,
+      "native_gradient_error_over_Rgas": 5.036492112317485e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.725,
+      "Y3": 0.005,
+      "hx": 0.0031250000000000028,
+      "hy": 0.00125,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.271252862875564,
+        -2.6347988800145643
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1.8070789196931432,
+          1.0000056787224236
+        ],
+        [
+          1.0000056787224236,
+          67.6666687716531
+        ]
+      ],
+      "source_quadrature_error": 1.8180596352163929e-09,
+      "source_spacing_error": 2.056990460846852e-07,
+      "native_Hessian_error": 0.0014987982451635734,
+      "native_gradient_error_over_Rgas": 1.3453334042938446e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.725,
+      "Y3": 0.03,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.244912591955732,
+        -2.011205542940616
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          1.9181899841164995,
+          1.1111167912405293
+        ],
+        [
+          1.1111167912405293,
+          12.222224301291089
+        ]
+      ],
+      "source_quadrature_error": 2.1055576415129197e-09,
+      "source_spacing_error": 2.0208009333340915e-07,
+      "native_Hessian_error": 0.0014782808487961,
+      "native_gradient_error_over_Rgas": 1.3453328029756556e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 0,
+      "X": 0.725,
+      "Y3": 0.09,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "cool_atmosphere",
+      "source_gradient_over_Rgas": [
+        -5.167373519034232,
+        -1.5674625904694124
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.322230282448779,
+          1.5151571941721604
+        ],
+        [
+          1.5151571941721604,
+          5.218857296251369
+        ]
+      ],
+      "source_quadrature_error": 5.0871435182596255e-09,
+      "source_spacing_error": 1.9534723895668433e-07,
+      "native_Hessian_error": 0.001427104739879264,
+      "native_gradient_error_over_Rgas": 1.3453341515686183e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -17.693864996992055,
+        -3.3356696144335363
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2000.3634682759396,
+          0.2565423317043403
+        ],
+        [
+          0.2565423317043403,
+          66.92320852412202
+        ]
+      ],
+      "source_quadrature_error": 2.3554541693173526e-09,
+      "source_spacing_error": 1.9582563961182845e-09,
+      "native_Hessian_error": 1.1060635624511629e-07,
+      "native_gradient_error_over_Rgas": 3.987931045897668e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -17.6873677352914,
+        -2.7319192091998348
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2000.3702337591928,
+          0.263297078306996
+        ],
+        [
+          0.263297078306996,
+          11.374407652535401
+        ]
+      ],
+      "source_quadrature_error": 7.760677348216964e-10,
+      "source_spacing_error": 9.48911600218336e-10,
+      "native_Hessian_error": 1.1602350818913333e-07,
+      "native_gradient_error_over_Rgas": 3.980632643157792e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -17.67104869435286,
+        -2.3493961032307182
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2000.387989044592,
+          0.2810573030029357
+        ],
+        [
+          0.2810573030029357,
+          3.984760532789814
+        ]
+      ],
+      "source_quadrature_error": 3.0117781427511805e-09,
+      "source_spacing_error": 1.2949232632248744e-09,
+      "native_Hessian_error": 1.1353068752485998e-07,
+      "native_gradient_error_over_Rgas": 3.9925170648753066e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -12.579228931466616,
+        -3.314044961195887
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          12.596437121388698,
+          0.279720854508207
+        ],
+        [
+          0.279720854508207,
+          66.94638700740768
+        ]
+      ],
+      "source_quadrature_error": 1.0126333109101813e-09,
+      "source_spacing_error": 2.8907236658779217e-09,
+      "native_Hessian_error": 2.180039482494647e-06,
+      "native_gradient_error_over_Rgas": 1.1118297324766406e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -12.572136242643175,
+        -2.709699128852888
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          12.604486562024691,
+          0.2877703661255568
+        ],
+        [
+          0.2877703661255568,
+          11.398880964761304
+        ]
+      ],
+      "source_quadrature_error": 2.9947213572991552e-09,
+      "source_spacing_error": 4.227553753439712e-09,
+      "native_Hessian_error": 2.1847681648558547e-06,
+      "native_gradient_error_over_Rgas": 1.1119064385403257e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -12.554244819981745,
+        -2.3256036409091303
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          12.625835792977824,
+          0.30911958761053077
+        ],
+        [
+          0.30911958761053077,
+          4.012822771873196
+        ]
+      ],
+      "source_quadrature_error": 3.2089688749722423e-09,
+      "source_spacing_error": 3.876153626931086e-09,
+      "native_Hessian_error": 2.1835233121759603e-06,
+      "native_gradient_error_over_Rgas": 1.1117528830371353e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.861821308125224,
+        -3.290217368998172
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.464556745031448,
+          0.30769288615065593
+        ],
+        [
+          0.30769288615065593,
+          66.97435901779228
+        ]
+      ],
+      "source_quadrature_error": 1.0594311820717417e-09,
+      "source_spacing_error": 4.0881455916427445e-09,
+      "native_Hessian_error": 1.984271295274578e-06,
+      "native_gradient_error_over_Rgas": 4.500967007472205e-09,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.854008157710203,
+        -2.685151075070711
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.474324760867888,
+          0.31746089570455777
+        ],
+        [
+          0.31746089570455777,
+          11.428571485682795
+        ]
+      ],
+      "source_quadrature_error": 2.261874418010262e-09,
+      "source_spacing_error": 3.870952470432343e-09,
+      "native_Hessian_error": 1.9825792921811445e-06,
+      "native_gradient_error_over_Rgas": 4.504241711200375e-09,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -11.834195779907326,
+        -2.2991346319615285
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.500507070556127,
+          0.3436431932161746
+        ],
+        [
+          0.3436431932161746,
+          4.047346386358583
+        ]
+      ],
+      "source_quadrature_error": 1.4071682628347785e-09,
+      "source_spacing_error": 3.3027499307263588e-09,
+      "native_Hessian_error": 1.9784129849502914e-06,
+      "native_gradient_error_over_Rgas": 4.5084211163525715e-09,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.55,
+      "Y3": 0.005,
+      "hx": 0.006249999999999999,
+      "hy": 0.00125,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -10.48044276689728,
+        -3.1282104575056215
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.4056861527673004,
+          0.5882358731265586
+        ],
+        [
+          0.5882358731265586,
+          67.25490199504158
+        ]
+      ],
+      "source_quadrature_error": 2.2530161925806497e-10,
+      "source_spacing_error": 3.4379461002412564e-09,
+      "native_Hessian_error": 2.0770377397994873e-06,
+      "native_gradient_error_over_Rgas": 1.156000524966286e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -10.4652865969244,
+        -2.5158011439809607
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.442450856655392,
+          0.6250005790662617
+        ],
+        [
+          0.6250005790662617,
+          11.73611116702768
+        ]
+      ],
+      "source_quadrature_error": 9.677398778373041e-10,
+      "source_spacing_error": 3.6313031949452302e-09,
+      "native_Hessian_error": 2.070359930903818e-06,
+      "native_gradient_error_over_Rgas": 1.1561943690748886e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -10.424656829698469,
+        -2.1089673114129015
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.552744976357886,
+          0.7352946978029768
+        ],
+        [
+          0.7352946978029768,
+          4.4389978879010386
+        ]
+      ],
+      "source_quadrature_error": 1.4007421639487298e-09,
+      "source_spacing_error": 3.4108581562669157e-09,
+      "native_Hessian_error": 2.050894533261169e-06,
+      "native_gradient_error_over_Rgas": 1.1560065467507247e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.725,
+      "Y3": 0.005,
+      "hx": 0.0031250000000000028,
+      "hy": 0.00125,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -10.071688876477973,
+        -2.9955532931286797
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.3782841232093754,
+          1.0000005846368902
+        ],
+        [
+          1.0000005846368902,
+          67.66666672233471
+        ]
+      ],
+      "source_quadrature_error": 7.416267833799e-10,
+      "source_spacing_error": 1.3589006202278338e-10,
+      "native_Hessian_error": 2.547279138996119e-06,
+      "native_gradient_error_over_Rgas": 3.0214452532742167e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.725,
+      "Y3": 0.03,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -10.045348733060306,
+        -2.3719600061419985
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.489395236375923,
+          1.1111116903494238
+        ],
+        [
+          1.1111116903494238,
+          12.222222302512678
+        ]
+      ],
+      "source_quadrature_error": 7.161152399998572e-09,
+      "source_spacing_error": 2.555972559129318e-10,
+      "native_Hessian_error": 2.521823249030206e-06,
+      "native_gradient_error_over_Rgas": 3.0224814303251574e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 1,
+      "X": 0.725,
+      "Y3": 0.09,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "warm_dilute_atmosphere",
+      "source_gradient_over_Rgas": [
+        -9.967809966144557,
+        -1.9282171738899867
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.8934356346415306,
+          1.5151520935869234
+        ],
+        [
+          1.5151520935869234,
+          5.218855296278161
+        ]
+      ],
+      "source_quadrature_error": 2.632471733741125e-09,
+      "source_spacing_error": 6.951896127066076e-10,
+      "native_Hessian_error": 2.453277075843371e-06,
+      "native_gradient_error_over_Rgas": 3.021808854353666e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -20.21787452634726,
+        -3.238304455253747
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2196.509581422323,
+          0.32748759164730656
+        ],
+        [
+          0.32748759164730656,
+          66.92323473597473
+        ]
+      ],
+      "source_quadrature_error": 1.5728409630722897e-09,
+      "source_spacing_error": 2.9594105115364647e-07,
+      "native_Hessian_error": 0.0011414282833947507,
+      "native_gradient_error_over_Rgas": 0.00037191720219343776,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 2,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -20.209608755086702,
+        -2.6345533979557425
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2195.7303859558056,
+          0.3338335150987185
+        ],
+        [
+          0.3338335150987185,
+          11.374433642330025
+        ]
+      ],
+      "source_quadrature_error": 1.0812852542662442e-08,
+      "source_spacing_error": 2.9069633064666027e-07,
+      "native_Hessian_error": 0.0011264636532345284,
+      "native_gradient_error_over_Rgas": 0.0003666019242189289,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 2,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -20.189086514144154,
+        -2.2520287464361486
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2193.892948667812,
+          0.35063192700234314
+        ],
+        [
+          0.35063192700234314,
+          3.9847860697558093
+        ]
+      ],
+      "source_quadrature_error": 2.526378492796762e-09,
+      "source_spacing_error": 2.814675392482184e-07,
+      "native_Hessian_error": 0.0010917998985991856,
+      "native_gradient_error_over_Rgas": 0.0003539369434239613,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 2,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -13.784023057904662,
+        -3.2164140238194108
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          14.62366695225409,
+          0.2799238046865944
+        ],
+        [
+          0.2799238046865944,
+          66.94638755062999
+        ]
+      ],
+      "source_quadrature_error": 1.8592025340261828e-09,
+      "source_spacing_error": 9.374036944747181e-07,
+      "native_Hessian_error": 0.0005763908430159491,
+      "native_gradient_error_over_Rgas": 3.15537192997659e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -13.776925295621618,
+        -2.6120681778300687
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          14.631618729545325,
+          0.28797329620838924
+        ],
+        [
+          0.28797329620838924,
+          11.398881525958158
+        ]
+      ],
+      "source_quadrature_error": 2.3553552154000857e-09,
+      "source_spacing_error": 9.383187486555867e-07,
+      "native_Hessian_error": 0.0005762465274648605,
+      "native_gradient_error_over_Rgas": 3.1550736222455556e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -13.759021697873091,
+        -2.227972657136287
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          14.652733478736582,
+          0.3093224989589227
+        ],
+        [
+          0.3093224989589227,
+          4.012823314311715
+        ]
+      ],
+      "source_quadrature_error": 1.3302671814811157e-09,
+      "source_spacing_error": 9.401261308253285e-07,
+      "native_Hessian_error": 0.0005758939742347201,
+      "native_gradient_error_over_Rgas": 3.154330539780835e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -12.968712068812595,
+        -3.192576882430778
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          7.202094431634415,
+          0.30776384028231235
+        ],
+        [
+          0.30776384028231235,
+          66.97435955428548
+        ]
+      ],
+      "source_quadrature_error": 8.67195997891967e-10,
+      "source_spacing_error": 7.139786677913842e-07,
+      "native_Hessian_error": 0.00038580695023669736,
+      "native_gradient_error_over_Rgas": 9.748908502323348e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -12.960897144695688,
+        -2.587510575258307
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          7.211846516864974,
+          0.3175318430306419
+        ],
+        [
+          0.3175318430306419,
+          11.428572003508465
+        ]
+      ],
+      "source_quadrature_error": 1.140945558586548e-09,
+      "source_spacing_error": 7.147391084626603e-07,
+      "native_Hessian_error": 0.00038566333238360226,
+      "native_gradient_error_over_Rgas": 9.748462402797087e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -12.941080510222545,
+        -2.201494100399625
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          7.2379907244512305,
+          0.3437141329720154
+        ],
+        [
+          0.3437141329720154,
+          4.047346911950443
+        ]
+      ],
+      "source_quadrature_error": 6.760834323831483e-10,
+      "source_spacing_error": 7.126787391781148e-07,
+      "native_Hessian_error": 0.0003852930382656474,
+      "native_gradient_error_over_Rgas": 9.747421695070235e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.55,
+      "Y3": 0.005,
+      "hx": 0.006249999999999999,
+      "hy": 0.00125,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -11.47612328468134,
+        -3.030558460342198
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.5284162657019102,
+          0.5882511773750976
+        ],
+        [
+          0.5882511773750976,
+          67.25490250186553
+        ]
+      ],
+      "source_quadrature_error": 6.628533297308903e-10,
+      "source_spacing_error": 4.795913579555733e-07,
+      "native_Hessian_error": 0.0002982327163544708,
+      "native_gradient_error_over_Rgas": 1.6749809440986785e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -11.460966732105572,
+        -2.418149133843507
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.5651802805173993,
+          0.6250158864518637
+        ],
+        [
+          0.6250158864518637,
+          11.736111697040293
+        ]
+      ],
+      "source_quadrature_error": 1.6579414247789782e-09,
+      "source_spacing_error": 4.781427858917614e-07,
+      "native_Hessian_error": 0.0002972133548458473,
+      "native_gradient_error_over_Rgas": 1.6749761539125332e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -11.42033604664415,
+        -2.0113152701526196
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.675472745080252,
+          0.7353100008203954
+        ],
+        [
+          0.7353100008203954,
+          4.438998405726709
+        ]
+      ],
+      "source_quadrature_error": 6.554037712441363e-10,
+      "source_spacing_error": 4.7378987044375645e-07,
+      "native_Hessian_error": 0.00029466791404444644,
+      "native_gradient_error_over_Rgas": 1.674927170997398e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.725,
+      "Y3": 0.005,
+      "hx": 0.0031250000000000028,
+      "hy": 0.00125,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -11.049876419712856,
+        -2.8978989514595694
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.460122949782746,
+          1.0000124673801547
+        ],
+        [
+          1.0000124673801547,
+          67.6666672502636
+        ]
+      ],
+      "source_quadrature_error": 2.9945673566673726e-09,
+      "source_spacing_error": 4.783620153933e-08,
+      "native_Hessian_error": 0.0003532711100011841,
+      "native_gradient_error_over_Rgas": 4.344010447744698e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.725,
+      "Y3": 0.03,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -11.023535979154424,
+        -2.274305651544404
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.5712337207681784,
+          1.111123574293222
+        ],
+        [
+          1.111123574293222,
+          12.222222793813822
+        ]
+      ],
+      "source_quadrature_error": 1.5313992432120482e-09,
+      "source_spacing_error": 4.711023541161659e-08,
+      "native_Hessian_error": 0.000349711132520103,
+      "native_gradient_error_over_Rgas": 4.343969016434001e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 2,
+      "X": 0.725,
+      "Y3": 0.09,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "hydrogen_ionization",
+      "source_gradient_over_Rgas": [
+        -10.94599649912665,
+        -1.8305627882393398
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.9752733003830887,
+          1.5151639833804549
+        ],
+        [
+          1.5151639833804549,
+          5.218855805501281
+        ]
+      ],
+      "source_quadrature_error": 4.0403554346792495e-09,
+      "source_spacing_error": 4.6011924307068056e-08,
+      "native_Hessian_error": 0.0003407136571355357,
+      "native_gradient_error_over_Rgas": 4.343849137043406e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -14.801576374750464,
+        -2.687316383002137
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2008.7402810776891,
+          0.31126379865474274
+        ],
+        [
+          0.31126379865474274,
+          66.92503931925414
+        ]
+      ],
+      "source_quadrature_error": 1.083112791591778e-08,
+      "source_spacing_error": 5.43317452138378e-09,
+      "native_Hessian_error": 6.181891321783753e-06,
+      "native_gradient_error_over_Rgas": 2.1038625498646164e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -14.793716116271256,
+        -2.0835201750602246
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2008.6666469067334,
+          0.3176166632163512
+        ],
+        [
+          0.3176166632163512,
+          11.376241047893167
+        ]
+      ],
+      "source_quadrature_error": 4.098173997423952e-09,
+      "source_spacing_error": 2.5247225500137047e-09,
+      "native_Hessian_error": 6.062793012691268e-06,
+      "native_gradient_error_over_Rgas": 2.1589396398903423e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -14.774166145578647,
+        -1.700886879627402
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2008.4967220050214,
+          0.33444252776614536
+        ],
+        [
+          0.33444252776614536,
+          3.9866001999436054
+        ]
+      ],
+      "source_quadrature_error": 6.416326769000268e-09,
+      "source_spacing_error": 1.2672999515569305e-09,
+      "native_Hessian_error": 5.807045418874166e-06,
+      "native_gradient_error_over_Rgas": 1.7458300696940984e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -9.513098654902763,
+        -2.6638178927777307
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          13.126116426963048,
+          0.2951928398794976
+        ],
+        [
+          0.2951928398794976,
+          66.94810649748204
+        ]
+      ],
+      "source_quadrature_error": 1.2412816151088477e-08,
+      "source_spacing_error": 2.805612763029436e-07,
+      "native_Hessian_error": 0.00010628438476384505,
+      "native_gradient_error_over_Rgas": 2.642850676125689e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -9.505618921165487,
+        -2.0594290116385516
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          13.132858071738859,
+          0.30326198093889567
+        ],
+        [
+          0.30326198093889567,
+          11.400605373885616
+        ]
+      ],
+      "source_quadrature_error": 2.97560720252166e-09,
+      "source_spacing_error": 2.7734596612462624e-07,
+      "native_Hessian_error": 0.00010284052980039424,
+      "native_gradient_error_over_Rgas": 2.8206173945061304e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -9.486796585217537,
+        -1.6752297079034588
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          13.151083690253412,
+          0.3246584715965041
+        ],
+        [
+          0.3246584715965041,
+          4.014558896116279
+        ]
+      ],
+      "source_quadrature_error": 2.4192135156138425e-09,
+      "source_spacing_error": 2.7812068631902766e-07,
+      "native_Hessian_error": 9.442638998524106e-05,
+      "native_gradient_error_over_Rgas": 3.389560133301409e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -8.77551766215406,
+        -2.6388499177359397
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.542849502029761,
+          0.32078100582361035
+        ],
+        [
+          0.32078100582361035,
+          66.97615113051052
+        ]
+      ],
+      "source_quadrature_error": 1.527546278926715e-09,
+      "source_spacing_error": 2.880014243480923e-07,
+      "native_Hessian_error": 0.0001537038073151343,
+      "native_gradient_error_over_Rgas": 3.7188166964212306e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -8.767377010449119,
+        -2.0337387595544256
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.552218922185529,
+          0.3305728894932093
+        ],
+        [
+          0.3305728894932093,
+          11.43036850856645
+        ]
+      ],
+      "source_quadrature_error": 1.1976215456078936e-09,
+      "source_spacing_error": 2.8883144937512595e-07,
+      "native_Hessian_error": 0.00015335713218790395,
+      "native_gradient_error_over_Rgas": 3.711837218855301e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -8.746776194079334,
+        -1.647614138096123
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          6.577446249114003,
+          0.35681249030554607
+        ],
+        [
+          0.35681249030554607,
+          4.049155286196466
+        ]
+      ],
+      "source_quadrature_error": 2.806866999798738e-09,
+      "source_spacing_error": 2.864459807150685e-07,
+      "native_Hessian_error": 0.0001524957534145726,
+      "native_gradient_error_over_Rgas": 3.6938475679717207e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.55,
+      "Y3": 0.005,
+      "hx": 0.006249999999999999,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -7.427973980618178,
+        -2.472345659462754
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.27096579266562,
+          0.5989986793543997
+        ],
+        [
+          0.5989986793543997,
+          67.25703255085618
+        ]
+      ],
+      "source_quadrature_error": 4.813974075939436e-10,
+      "source_spacing_error": 2.3820152619108717e-07,
+      "native_Hessian_error": 0.0001504883275059018,
+      "native_gradient_error_over_Rgas": 6.673337902053965e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -7.412548517645458,
+        -1.8598830270130338
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.3076545062985865,
+          0.6357812068645567
+        ],
+        [
+          0.6357812068645567,
+          11.738246193090069
+        ]
+      ],
+      "source_quadrature_error": 9.431536305126814e-10,
+      "source_spacing_error": 2.3714931861218583e-07,
+      "native_Hessian_error": 0.00014984267137019204,
+      "native_gradient_error_over_Rgas": 6.674637732900253e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -7.371270633534632,
+        -1.4529207693781865
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.417763880156501,
+          0.7461179292482573
+        ],
+        [
+          0.7461179292482573,
+          4.44114371147695
+        ]
+      ],
+      "source_quadrature_error": 1.2183444999569572e-09,
+      "source_spacing_error": 2.3372050248610265e-07,
+      "native_Hessian_error": 0.0001481575287680782,
+      "native_gradient_error_over_Rgas": 6.64763636690329e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.725,
+      "Y3": 0.005,
+      "hx": 0.0031250000000000028,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -7.042625403283044,
+        -2.3378485619391927
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.2474496875453833,
+          1.010278546558006
+        ],
+        [
+          1.010278546558006,
+          67.66890858030133
+        ]
+      ],
+      "source_quadrature_error": 1.0135142670984051e-08,
+      "source_spacing_error": 1.749332579272487e-08,
+      "native_Hessian_error": 0.00015091617727147768,
+      "native_gradient_error_over_Rgas": 1.6874348172954103e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.725,
+      "Y3": 0.03,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -7.016028135141979,
+        -1.7141991782595123
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.358496222346231,
+          1.1214036910305645
+        ],
+        [
+          1.1214036910305645,
+          12.224468276249477
+        ]
+      ],
+      "source_quadrature_error": 4.063637151185736e-09,
+      "source_spacing_error": 1.8719276520195903e-08,
+      "native_Hessian_error": 0.00014925403034629785,
+      "native_gradient_error_over_Rgas": 1.6870777770934822e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 3,
+      "X": 0.725,
+      "Y3": 0.09,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dense_envelope",
+      "source_gradient_over_Rgas": [
+        -6.9378708416293735,
+        -1.2703212831837616
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2.7623796707675474,
+          1.5254776083468657
+        ],
+        [
+          1.5254776083468657,
+          5.2211114138542225
+        ]
+      ],
+      "source_quadrature_error": 8.325018982786917e-09,
+      "source_spacing_error": 1.850192582349461e-08,
+      "native_Hessian_error": 0.0001453388067798916,
+      "native_gradient_error_over_Rgas": 1.683268829252447e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -22.3335330487399,
+        -3.3056660088344283
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2004.7536585177584,
+          0.42649124415874934
+        ],
+        [
+          0.42649124415874934,
+          66.92963132086507
+        ]
+      ],
+      "source_quadrature_error": 1.9879966790449855e-08,
+      "source_spacing_error": 1.7397574026457279e-09,
+      "native_Hessian_error": 2.533473881366561e-06,
+      "native_gradient_error_over_Rgas": 2.7867548087533084e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -22.322806469841158,
+        -2.7017560150946096
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2004.7333555638058,
+          0.4316980188099874
+        ],
+        [
+          0.4316980188099874,
+          11.380752205814963
+        ]
+      ],
+      "source_quadrature_error": 1.2063378777548993e-08,
+      "source_spacing_error": 8.70327085986703e-10,
+      "native_Hessian_error": 8.003147314529774e-06,
+      "native_gradient_error_over_Rgas": 5.664999703949823e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -22.29649231250399,
+        -2.3188577223397813
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2004.6876996162066,
+          0.4458517609615497
+        ],
+        [
+          0.4458517609615497,
+          3.9909236975559144
+        ]
+      ],
+      "source_quadrature_error": 5.868793732072948e-09,
+      "source_spacing_error": 8.438182822869644e-10,
+      "native_Hessian_error": 2.2633162531614627e-05,
+      "native_gradient_error_over_Rgas": 5.560950236911484e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -16.901737400489342,
+        -3.273316263746382
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          16.03481683310457,
+          0.3816568629352517
+        ],
+        [
+          0.3816568629352517,
+          66.94940159895266
+        ]
+      ],
+      "source_quadrature_error": 1.431364996288055e-08,
+      "source_spacing_error": 2.9193084211465976e-08,
+      "native_Hessian_error": 2.147369404907886e-05,
+      "native_gradient_error_over_Rgas": 9.275704236097976e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -16.8921046621669,
+        -2.668895389536737
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          16.02727988365934,
+          0.3890397719236393
+        ],
+        [
+          0.3890397719236393,
+          11.401869803808195
+        ]
+      ],
+      "source_quadrature_error": 6.869527023220059e-09,
+      "source_spacing_error": 3.087511996924212e-08,
+      "native_Hessian_error": 2.116674778048435e-05,
+      "native_gradient_error_over_Rgas": 3.4713869074097186e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -16.868184271332275,
+        -2.284622393280779
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          16.01191746480512,
+          0.40882381849987787
+        ],
+        [
+          0.40882381849987787,
+          4.015751261468645
+        ]
+      ],
+      "source_quadrature_error": 2.6281393390321444e-09,
+      "source_spacing_error": 3.321064492803532e-08,
+      "native_Hessian_error": 1.9968731501348626e-05,
+      "native_gradient_error_over_Rgas": 1.451526589458073e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -15.939905288894021,
+        -3.2429232416371234
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.083371842619046,
+          0.3711246432866193
+        ],
+        [
+          0.3711246432866193,
+          66.97589420195872
+        ]
+      ],
+      "source_quadrature_error": 5.436683350522455e-10,
+      "source_spacing_error": 2.010291860599124e-07,
+      "native_Hessian_error": 0.00010469621620174901,
+      "native_gradient_error_over_Rgas": 3.4949408735033546e-07,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -15.930510020977778,
+        -2.637818682255761
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.084467164771414,
+          0.38059900334782054
+        ],
+        [
+          0.38059900334782054,
+          11.43009753979651
+        ]
+      ],
+      "source_quadrature_error": 2.0744247294568233e-09,
+      "source_spacing_error": 1.99981366437775e-07,
+      "native_Hessian_error": 0.00010343999260651315,
+      "native_gradient_error_over_Rgas": 9.962960629846592e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -15.906930244758714,
+        -2.25171132382345
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          9.09012077716413,
+          0.4060876086118818
+        ],
+        [
+          0.4060876086118818,
+          4.048850921912356
+        ]
+      ],
+      "source_quadrature_error": 1.2429952767545914e-09,
+      "source_spacing_error": 1.95626685028579e-07,
+      "native_Hessian_error": 0.00010023579662560461,
+      "native_gradient_error_over_Rgas": 3.3804459403207006e-08,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.55,
+      "Y3": 0.005,
+      "hx": 0.006249999999999999,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.9455490983937,
+        -3.0694007705484045
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.3632392678903473,
+          0.6017616295737364
+        ],
+        [
+          0.6017616295737364,
+          67.25509394643642
+        ]
+      ],
+      "source_quadrature_error": 1.1204117610913094e-09,
+      "source_spacing_error": 1.4851469365183094e-06,
+      "native_Hessian_error": 0.0008888636057708772,
+      "native_gradient_error_over_Rgas": 8.410092531817736e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.55,
+      "Y3": 0.03,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.930055006696703,
+        -2.456986662945232
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.399039858956572,
+          0.6385085697582364
+        ],
+        [
+          0.6385085697582364,
+          11.736302784270837
+        ]
+      ],
+      "source_quadrature_error": 1.0148412414097227e-09,
+      "source_spacing_error": 1.4703106676790748e-06,
+      "native_Hessian_error": 0.0008836542429342827,
+      "native_gradient_error_over_Rgas": 8.385558199144842e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.55,
+      "Y3": 0.09,
+      "hx": 0.006249999999999999,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.888616034606494,
+        -2.050141356086887
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.507029607391245,
+          0.7487602479522989
+        ],
+        [
+          0.7487602479522989,
+          4.4391887472835085
+        ]
+      ],
+      "source_quadrature_error": 2.6784093032317014e-09,
+      "source_spacing_error": 1.4341383401375602e-06,
+      "native_Hessian_error": 0.0008710656296384066,
+      "native_gradient_error_over_Rgas": 8.330648342675531e-06,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.725,
+      "Y3": 0.005,
+      "hx": 0.0031250000000000028,
+      "hy": 0.00125,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.393700609939074,
+        -2.934848978079552
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.0781520158871567,
+          1.0086719096943813
+        ],
+        [
+          1.0086719096943813,
+          67.6667751068079
+        ]
+      ],
+      "source_quadrature_error": 6.578174700484007e-09,
+      "source_spacing_error": 2.0294473391981722e-07,
+      "native_Hessian_error": 0.0014834964722822896,
+      "native_gradient_error_over_Rgas": 2.2692529487498587e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.725,
+      "Y3": 0.03,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.367143780963325,
+        -2.3112529840328917
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.1887722365752715,
+          1.1197752077638492
+        ],
+        [
+          1.1197752077638492,
+          12.22233047837405
+        ]
+      ],
+      "source_quadrature_error": 2.877765878179083e-09,
+      "source_spacing_error": 1.9918840495370894e-07,
+      "native_Hessian_error": 0.0014683549271502275,
+      "native_gradient_error_over_Rgas": 2.2631265458426993e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 4,
+      "X": 0.725,
+      "Y3": 0.09,
+      "hx": 0.0031250000000000028,
+      "hy": 0.002,
+      "material_name": "helium_ionization_dilute_envelope",
+      "source_gradient_over_Rgas": [
+        -13.289085763766263,
+        -1.8675036667885951
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          3.591637843292074,
+          1.5237969339112003
+        ],
+        [
+          1.5237969339112003,
+          5.218963263527713
+        ]
+      ],
+      "source_quadrature_error": 8.859748456029294e-09,
+      "source_spacing_error": 1.8952370211522872e-07,
+      "native_Hessian_error": 0.001430593910814884,
+      "native_gradient_error_over_Rgas": 2.2486219743146864e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        27.554078710196993,
+        9.958252983481152
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2030.65631355316,
+          8.75936854843264
+        ],
+        [
+          8.75936854843264,
+          69.71279618071476
+        ]
+      ],
+      "source_quadrature_error": 7.493943151451499e-09,
+      "source_spacing_error": 2.828614401470434e-09,
+      "native_Hessian_error": 0.00023697435637260806,
+      "native_gradient_error_over_Rgas": 0.0002728437230219428,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 5,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        27.772850619526057,
+        10.631648259750746
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2030.5651056511924,
+          8.742484506755142
+        ],
+        [
+          8.742484506755142,
+          14.156423483191551
+        ]
+      ],
+      "source_quadrature_error": 9.647366436576743e-09,
+      "source_spacing_error": 1.1970628958132089e-08,
+      "native_Hessian_error": 0.0006333999038618769,
+      "native_gradient_error_over_Rgas": 4.5188736676997834e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        28.29624291132858,
+        11.180554642877206
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2030.351941416166,
+          8.704551044631094
+        ],
+        [
+          8.704551044631094,
+          6.748929699714406
+        ]
+      ],
+      "source_quadrature_error": 1.910296654206846e-08,
+      "source_spacing_error": 2.833756894142238e-09,
+      "native_Hessian_error": 0.0013266391169553696,
+      "native_gradient_error_over_Rgas": 4.405330960007322e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.03431586842024,
+        10.654794260482678
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          40.97706039861159,
+          8.505521508528998
+        ],
+        [
+          8.505521508528998,
+          69.66438590217884
+        ]
+      ],
+      "source_quadrature_error": 1.070209677585345e-08,
+      "source_spacing_error": 2.982907335259743e-08,
+      "native_Hessian_error": 0.00021752902112039682,
+      "native_gradient_error_over_Rgas": 0.00024629377253809786,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 5,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.24679492094764,
+        11.32700460161624
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          40.91007299555081,
+          8.49291170998848
+        ],
+        [
+          8.49291170998848,
+          14.110053513462018
+        ]
+      ],
+      "source_quadrature_error": 4.415508384228938e-09,
+      "source_spacing_error": 2.6191861093069127e-08,
+      "native_Hessian_error": 0.0006528942739838497,
+      "native_gradient_error_over_Rgas": 4.07577147016105e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.755525628619814,
+        11.873285049935753
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          40.7541258871604,
+          8.465473543908203
+        ],
+        [
+          8.465473543908203,
+          6.707878084956722
+        ]
+      ],
+      "source_quadrature_error": 1.8201609839190134e-08,
+      "source_spacing_error": 2.4931738434130088e-08,
+      "native_Hessian_error": 0.0016276820764318408,
+      "native_gradient_error_over_Rgas": 3.9820554329639125e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        37.99796585787378,
+        11.337628609812112
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.44733741401057,
+          8.310317990795365
+        ],
+        [
+          8.310317990795365,
+          69.62831261540951
+        ]
+      ],
+      "source_quadrature_error": 2.9475496671963195e-09,
+      "source_spacing_error": 7.520512866933746e-08,
+      "native_Hessian_error": 0.0001980823378367973,
+      "native_gradient_error_over_Rgas": 0.0002247402335715146,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 5,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        38.20561114345166,
+        12.008965833329016
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.394441506993125,
+          8.30143527871937
+        ],
+        [
+          8.30143527871937,
+          14.076301723182821
+        ]
+      ],
+      "source_quadrature_error": 5.5891414508732406e-09,
+      "source_spacing_error": 7.577070204978682e-08,
+      "native_Hessian_error": 0.0006011991934212114,
+      "native_gradient_error_over_Rgas": 3.707238024500062e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 5,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "low_temperature_dense_extension",
+      "source_gradient_over_Rgas": [
+        38.7031350294388,
+        12.553403353788259
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.27241241848561,
+          8.283546202599522
+        ],
+        [
+          8.283546202599522,
+          6.680372418658589
+        ]
+      ],
+      "source_quadrature_error": 1.363360467834486e-08,
+      "source_spacing_error": 7.272401960719644e-08,
+      "native_Hessian_error": 0.0016257802393559169,
+      "native_gradient_error_over_Rgas": 3.62690205897725e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        27.94198141408869,
+        10.221793509521573
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2025.9696608997538,
+          8.276521244360323
+        ],
+        [
+          8.276521244360323,
+          69.57934107740734
+        ]
+      ],
+      "source_quadrature_error": 2.939721815568405e-09,
+      "source_spacing_error": 2.6778079873454527e-09,
+      "native_Hessian_error": 0.00026679134930810333,
+      "native_gradient_error_over_Rgas": 0.0003065974094356607,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 6,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        28.148654242022456,
+        10.891840677362483
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2025.889513689096,
+          8.257409326726172
+        ],
+        [
+          8.257409326726172,
+          14.022031352899937
+        ]
+      ],
+      "source_quadrature_error": 3.2257161117049905e-08,
+      "source_spacing_error": 9.594893925829969e-09,
+      "native_Hessian_error": 0.0007183713526077149,
+      "native_gradient_error_over_Rgas": 5.077996841040923e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        28.642783629385207,
+        11.43261702859046
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2025.7029110673102,
+          8.214217262006287
+        ],
+        [
+          8.214217262006287,
+          6.612330238217512
+        ]
+      ],
+      "source_quadrature_error": 2.20137338071118e-08,
+      "source_spacing_error": 4.956440934569022e-09,
+      "native_Hessian_error": 0.00152077386847536,
+      "native_gradient_error_over_Rgas": 4.950067509508622e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.08091227407384,
+        10.880284357659356
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          37.12542844203085,
+          8.040441189862563
+        ],
+        [
+          8.040441189862563,
+          69.52315152204272
+        ]
+      ],
+      "source_quadrature_error": 2.2209738206148807e-09,
+      "source_spacing_error": 1.293687638296471e-08,
+      "native_Hessian_error": 0.00024547440319215255,
+      "native_gradient_error_over_Rgas": 0.0002773220778259611,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 6,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.281733085419,
+        11.548953026227458
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          37.05952398973422,
+          8.025338273310062
+        ],
+        [
+          8.025338273310062,
+          13.967956285597747
+        ]
+      ],
+      "source_quadrature_error": 1.9440790818586622e-09,
+      "source_spacing_error": 1.2086592673228272e-08,
+      "native_Hessian_error": 0.0007439749751242962,
+      "native_gradient_error_over_Rgas": 4.590269609460218e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.76223290933353,
+        12.086646509751363
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          36.90632557290438,
+          7.9920464832815945
+        ],
+        [
+          7.9920464832815945,
+          6.563752134403224
+        ]
+      ],
+      "source_quadrature_error": 1.5523629323619414e-08,
+      "source_spacing_error": 1.3422069374201883e-08,
+      "native_Hessian_error": 0.0018717960489670117,
+      "native_gradient_error_over_Rgas": 4.4830784884437516e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        37.75267525883727,
+        11.525269242389273
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          30.073180725044136,
+          7.841642836728846
+        ],
+        [
+          7.841642836728846,
+          69.4791375064131
+        ]
+      ],
+      "source_quadrature_error": 3.365356846908677e-09,
+      "source_spacing_error": 3.8205945949804564e-08,
+      "native_Hessian_error": 0.00022388717953966033,
+      "native_gradient_error_over_Rgas": 0.00025276494584703513,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 6,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        37.94857415289414,
+        12.1928673497758
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          30.017533596909846,
+          7.830402866203322
+        ],
+        [
+          7.830402866203322,
+          13.926348834496064
+        ]
+      ],
+      "source_quadrature_error": 4.067306116201367e-09,
+      "source_spacing_error": 3.892088686384637e-08,
+      "native_Hessian_error": 0.0006917164366802488,
+      "native_gradient_error_over_Rgas": 4.176603772481786e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 6,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "intermediate_dense_extension",
+      "source_gradient_over_Rgas": [
+        38.41766846387419,
+        12.728252362022376
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          29.889116498312806,
+          7.806947337426694
+        ],
+        [
+          7.806947337426694,
+          6.528582049597997
+        ]
+      ],
+      "source_quadrature_error": 2.74985743547681e-09,
+      "source_spacing_error": 3.772530777024785e-08,
+      "native_Hessian_error": 0.0018543173897653123,
+      "native_gradient_error_over_Rgas": 4.085726588993799e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.0005,
+      "Y3": 0.005,
+      "hx": 6.25e-05,
+      "hy": 0.00125,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        25.881974427936637,
+        9.575673304034686
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2022.5591211304115,
+          7.365028146740437
+        ],
+        [
+          7.365028146740437,
+          69.28233824893789
+        ]
+      ],
+      "source_quadrature_error": 3.539435547543584e-09,
+      "source_spacing_error": 3.0700379718991353e-09,
+      "native_Hessian_error": 0.00027686837521331316,
+      "native_gradient_error_over_Rgas": 0.0003168112674575089,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 7,
+      "X": 0.0005,
+      "Y3": 0.03,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        26.065850922792016,
+        10.23829180986429
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2022.4804934740441,
+          7.345198676331241
+        ],
+        [
+          7.345198676331241,
+          13.72474208363889
+        ]
+      ],
+      "source_quadrature_error": 2.7409003145229164e-08,
+      "source_spacing_error": 6.917355874849209e-09,
+      "native_Hessian_error": 0.0007579653434566407,
+      "native_gradient_error_over_Rgas": 5.248211042683074e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.0005,
+      "Y3": 0.09,
+      "hx": 6.25e-05,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        26.505197242284172,
+        10.761210696014748
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          2022.2974898223874,
+          7.300338808634787
+        ],
+        [
+          7.300338808634787,
+          6.3143759216492805
+        ]
+      ],
+      "source_quadrature_error": 9.018184606687434e-09,
+      "source_spacing_error": 4.856993638187311e-09,
+      "native_Hessian_error": 0.0016438276078244495,
+      "native_gradient_error_over_Rgas": 5.1124966893007764e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.08125,
+      "Y3": 0.005,
+      "hx": 0.0007812499999999998,
+      "hy": 0.00125,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        32.753252045914444,
+        10.160649780869685
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.88875281408722,
+          7.130142809381449
+        ],
+        [
+          7.130142809381449,
+          69.22385044907007
+        ]
+      ],
+      "source_quadrature_error": 6.638992432545216e-09,
+      "source_spacing_error": 7.1458018329172625e-09,
+      "native_Hessian_error": 0.0002533971372498544,
+      "native_gradient_error_over_Rgas": 0.00028588774330213216,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 7,
+      "X": 0.08125,
+      "Y3": 0.03,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        32.931306979454746,
+        10.821832909853113
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.82245660278287,
+          7.114368649755547
+        ],
+        [
+          7.114368649755547,
+          13.668414957371663
+        ]
+      ],
+      "source_quadrature_error": 1.5055311476304663e-08,
+      "source_spacing_error": 9.991075221632097e-09,
+      "native_Hessian_error": 0.0007710022620669088,
+      "native_gradient_error_over_Rgas": 4.73311718545447e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.08125,
+      "Y3": 0.09,
+      "hx": 0.0007812499999999998,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        33.35710154658786,
+        11.341537046589728
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          33.66843147794697,
+          7.079520197480462
+        ],
+        [
+          7.079520197480462,
+          6.263652974830212
+        ]
+      ],
+      "source_quadrature_error": 4.833991872860336e-09,
+      "source_spacing_error": 1.4646547109650655e-08,
+      "native_Hessian_error": 0.0019515804581683983,
+      "native_gradient_error_over_Rgas": 4.6193415833849515e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.1625,
+      "Y3": 0.005,
+      "hx": 0.0015624999999999997,
+      "hy": 0.00125,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.1663760973664,
+        10.731584661891182
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          26.934781548590873,
+          6.928853134998587
+        ],
+        [
+          6.928853134998587,
+          69.17780034569783
+        ]
+      ],
+      "source_quadrature_error": 4.166101291449629e-09,
+      "source_spacing_error": 3.469823816598023e-08,
+      "native_Hessian_error": 0.0002306023534513673,
+      "native_gradient_error_over_Rgas": 0.000259872214354428,
+      "source_reference_passes": true,
+      "native_comparison_passes": false,
+      "passed": false
+    },
+    {
+      "material": 7,
+      "X": 0.1625,
+      "Y3": 0.03,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.33944815046689,
+        11.391646842326526
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          26.87814555305538,
+          6.917047208175174
+        ],
+        [
+          6.917047208175174,
+          13.624812136141918
+        ]
+      ],
+      "source_quadrature_error": 6.358613220651153e-09,
+      "source_spacing_error": 3.530825454457081e-08,
+      "native_Hessian_error": 0.0007155996605456843,
+      "native_gradient_error_over_Rgas": 4.296192362934158e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    },
+    {
+      "material": 7,
+      "X": 0.1625,
+      "Y3": 0.09,
+      "hx": 0.0015624999999999997,
+      "hy": 0.002,
+      "material_name": "hot_dense_extension",
+      "source_gradient_over_Rgas": [
+        35.7537014211331,
+        11.908925646287525
+      ],
+      "source_Hessian_over_Rgas": [
+        [
+          26.747491802482273,
+          6.892278925420515
+        ],
+        [
+          6.892278925420515,
+          6.2265820781618695
+        ]
+      ],
+      "source_quadrature_error": 7.051163994048067e-09,
+      "source_spacing_error": 3.505058788455402e-08,
+      "native_Hessian_error": 0.001916581273221276,
+      "native_gradient_error_over_Rgas": 4.199711948024051e-05,
+      "source_reference_passes": true,
+      "native_comparison_passes": true,
+      "passed": true
+    }
+  ],
+  "criteria": {
+    "source_quadrature": 0.0001,
+    "source_spacing": 0.0001,
+    "normalized_Hessian": 0.005,
+    "gradient_over_Rgas": 0.0001
+  },
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_smooth_eos_chemical_domain.py": "301eca12dbd50151d7aedac5063fbf7c9a38b254854fda10fbe2d73e4268d658",
+    "/private/tmp/ember-smooth-eos-build-run-v1/probe": "2579014a0104c98f88d5762efa525f8e583136cb9ee91c72bc6fadd8b609e6bb",
+    "/private/tmp/ember-smooth-eos-physical-family-v1/freeeos300_gs98_z020.dat": "d96b78c0198c4bbc1e941366240cef0ac422b17ed044d543f4b5321abaac66b3",
+    "/Users/greglaughlin/Projects/ember/scripts/composition_potential_v2.py": "1a57bdc625efc913fd5f86de0899cecb0f90a0744912b06d5cf53d31d9d45318",
+    "/Users/greglaughlin/Projects/ember/scripts/metal_eos_composition.py": "884eb8f15d3a927418649ec8d692038ffac78e3e2b55cb66189eedf58121737f"
+  },
+  "source_builds": [
+    {
+      "directory": "/tmp/ember-freeeos-precision-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-11,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "c6b74ef48629638b66bbfd92c3c88f1c0dfd1e87eb24638bb979ce1f1bff9991"
+        },
+        "probe_sha256": "44c284b28594ca6d19c0d69a1402686f8dbb758746d220bced89927f0eb15a4f",
+        "library": "/private/tmp/ember-freeeos-precision-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "8bc34713242b920d80cf2c034fbbef4ad845dcaf3741addad7efee107167f123",
+        "builder_sha256": "79033057a5a92e7b87418835954eece06de243b133a9ef9fba6eab43b8812e52"
+      },
+      "receipt_sha256": "d6cd5ffb4a1275bd5e9a82381467097690228f35e6df8b62389da0cad22121c3"
+    },
+    {
+      "directory": "/tmp/ember-freeeos-quadrature13-builder-check-v1",
+      "receipt": {
+        "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+        "electron_quadrature_error": 1e-13,
+        "precision_patch": {
+          "file": "src/fermi_dirac_direct.f90",
+          "original_sha256": "287bab261c2343e0a1ad6ea547cc94296b4d256174d5067b43b4bb7cfbcd5d17",
+          "modified_sha256": "d259a700a0019cca30b351e2089ecbb94c181b2ad4e42cf687abcb9f18effae9"
+        },
+        "probe_sha256": "f0675c96bcef14785594ecc362f2599f2736325b754a18654cd2f4bf77805ab2",
+        "library": "/private/tmp/ember-freeeos-quadrature13-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+        "library_sha256": "a3ab58bfdaf35a884c72035976a0f94520d59939d3591207f4aeb07fb4d239ae",
+        "builder_sha256": "053cf21f83a6a244c2caab1854c01a678b5eb5edff1de8e8631af925a33fecd5"
+      },
+      "receipt_sha256": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+    }
+  ],
+  "artifacts_sha256": {
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/source_groups.jsonl": "6359dc41a4fc6fdda6497b409d0262c6d23d8390227be8c73d0a9cf823919f2d",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/specification.json": "a665dc517a991d6e7b3212916761a2012da479bcbffdcce5edca4caddce00fd7",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/native.input": "e11ebea248e14877172d0a6776c4574f44cd74d96dd68f16c2cf8db2d7769dd7",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/native.output": "c699ca2ba9c3bc8e88be0147b88b6c0c0ef4374670272e1ef3186604a17249f6",
+    "/tmp/ember-smooth-eos-chemical-domain-run-v1/calculations/native.stderr": "0e094b0913028bdc9095520ac0fe14fe093c6156534d8e7a5985f91eb7a6053e"
+  },
+  "remaining_work": [
+    "Resolve any failed numerical reference or composition interpolation controls",
+    "Composition-boundary and source-mask physics",
+    "Consistent diffusion forces and evolution coupling"
+  ]
+}

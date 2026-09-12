@@ -1,0 +1,55 @@
+{
+  "scope": "Refine the two failed 5400 K lower-boundary comparisons to 400 depth points with unchanged source physics, matching depth and frequencies. Each coordinate has two independent final bottom columns.",
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "requests": [
+    {
+      "name": "x150-y000-t5400-g515-400-deep",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5400_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5400-g515/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x150-y000-t5400-g515-400-depth150",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5400_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5400-g515/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    },
+    {
+      "name": "x200-y000-t5400-g515-400-deep",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5400_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5400-g515/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x200-y000-t5400-g515-400-depth150",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5400,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5400_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5400-g515/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "scope": "Re-evaluate only first-law-flagged isotherms at tighter source precision.\n\nThe original input and returned data are preserved. A correction is only a\ncandidate: all source flags, first-law identities and precision changes must\npass, and any later import must record both original and actual identities.\nThis does not modify the running collector or select an EOS for evolution.\n",
+  "created_utc": "2026-09-12T17:37:36.994273+00:00",
+  "outcome": "precision_correction_candidates_passed",
+  "accepted_for_evolution": false,
+  "specification": "data/eos/sources/smooth_composition_precision_v1_specification.json",
+  "specification_sha256": "f928ec342a429ac9cb6ad24ce39d223dff9f774d6be05dc3bb48145d1f36d93f",
+  "source": {
+    "probe": "/tmp/ember-freeeos-quadrature13-builder-check-v1/probe",
+    "probe_sha256": "f0675c96bcef14785594ecc362f2599f2736325b754a18654cd2f4bf77805ab2",
+    "library": "/private/tmp/ember-freeeos-quadrature13-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+    "library_sha256": "a3ab58bfdaf35a884c72035976a0f94520d59939d3591207f4aeb07fb4d239ae",
+    "relative_electron_integral_target": 1e-13,
+    "source_options": [
+      3,
+      223,
+      -2
+    ],
+    "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+    "build_receipt": "/tmp/ember-freeeos-quadrature13-builder-check-v1/build_receipt.json",
+    "build_receipt_sha256": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+  },
+  "corrections": [
+    {
+      "task_id": 7399,
+      "original_source_file": "/tmp/ember-smooth-composition-source-run-v2/isotherms/request-07399.json.gz",
+      "original_source_sha256": "821acf88b22631e56ec880301929d050e2a83e3a71361f549e992b4f33a55a6f",
+      "returncode": 0,
+      "passed": true,
+      "states": 561,
+      "source_file": "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07399.json.gz",
+      "source_sha256": "55a64a29d3b6ad35a23cf5755c4ec61a2400c7b5d641a27035b2f9c1566e909d",
+      "new_source_info_flags": [],
+      "new_first_law_failures": [],
+      "maximum_first_law_defect": 2.3159252293680765e-13,
+      "maximum_relative_changes": {
+        "P": 1.1353598903583964e-12,
+        "E": 2.7966513302957663e-12,
+        "S": 8.153782675045778e-12,
+        "chiRho": 1.396485257838256e-12,
+        "chiT": 3.3823568945656746e-12,
+        "E_lnrho": 5.571573853352815e-10,
+        "E_lnT": 6.755197547884981e-06,
+        "S_lnrho": 6.4610898143469264e-06,
+        "S_lnT": 6.528942489954346e-06
+      }
+    },
+    {
+      "task_id": 7637,
+      "original_source_file": "/tmp/ember-smooth-composition-source-run-v2/isotherms/request-07637.json.gz",
+      "original_source_sha256": "e39513c0c0ed04328594fe912da9208dca5fb3894f61460d09bdad8368e9a22e",
+      "returncode": 0,
+      "passed": true,
+      "states": 561,
+      "source_file": "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07637.json.gz",
+      "source_sha256": "e73181480d55a8b5720162cf1c3dbde22dc478daa39906e6a8ec65683a01557e",
+      "new_source_info_flags": [],
+      "new_first_law_failures": [],
+      "maximum_first_law_defect": 1.0680345496894006e-13,
+      "maximum_relative_changes": {
+        "P": 1.7574711090368315e-11,
+        "E": 1.875237692646907e-07,
+        "S": 6.877575853028898e-08,
+        "chiRho": 1.991685705209183e-11,
+        "chiT": 4.609346238027001e-11,
+        "E_lnrho": 7.099502698744598e-11,
+        "E_lnT": 2.7495330930322413e-07,
+        "S_lnrho": 2.154627470611837e-07,
+        "S_lnT": 2.2364835413052355e-07
+      }
+    }
+  ],
+  "criteria": {
+    "first_law": 1e-07,
+    "maximum_relative_source_change": 1e-05
+  },
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/check_smooth_eos_source_precision.py": "e30184e2184c725362ad36ff93eaf0760a63fa66d37762256229461e402b6aa4",
+    "data/eos/sources/smooth_composition_precision_v1_specification.json": "f928ec342a429ac9cb6ad24ce39d223dff9f774d6be05dc3bb48145d1f36d93f",
+    "/tmp/ember-freeeos-quadrature13-builder-check-v1/build_receipt.json": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+  },
+  "artifacts_sha256": {
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07637.input": "033f0aac53c75da9eb98654d3c9fede16ad3a349e3877e5a3199a4ce765f91da",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07637.stdout": "ed388da3c54ce9429f60ffd96f90624235aa1d2caf29909164337e45859917d6",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07399.json.gz": "55a64a29d3b6ad35a23cf5755c4ec61a2400c7b5d641a27035b2f9c1566e909d",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07399.input": "052240196750f1c94a7d5b0f1036613fd6f2a80e6c366f3c703df0e57534279a",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07637.json.gz": "e73181480d55a8b5720162cf1c3dbde22dc478daa39906e6a8ec65683a01557e",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07637.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07399.stdout": "744b34b36d7f789cd3fc5b24979603cac07eebd20b4b909a86e9f8556e20caf4",
+    "/tmp/ember-smooth-eos-source-precision-run-v1/sources/request-07399.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "remaining_work": [
+    "Explicit source-identity-preserving import of any accepted corrections",
+    "Physical and thermodynamic comparisons of the complete EOS family"
+  ]
+}

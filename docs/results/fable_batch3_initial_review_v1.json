@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-09-12T03:51:27.182789+00:00",
+  "batch": "docs/research/fable/results/fable-batch-3/READY.json",
+  "ready_sha256": "b58c6d5b3a73b1f232c507aa3a2ba7e87ba6f0b121eeb511474e3b0364bac74a",
+  "files_checked": 60,
+  "source_files_checked": 17,
+  "file_hashes_match": true,
+  "mismatches": [],
+  "scientific_status": "provisional encounter-transfer results; thermal interpretation requires correction",
+  "scope": "File integrity and interpretation review. No result adopted into Ember or the paper.",
+  "review_points": [
+    "Ion plasma temperature in thermal_response.py is incorrect. Independent SI/cgs calculation gives 322500 K, not 644.7 K, at the same helium density; separate review JSON records full precision.",
+    "The 100 K interior example must not be identified with Teff=100 K or an age of 1e14 years without a supported envelope/cooling relation.",
+    "Reheating thresholds and event rates using that thermal reservoir need recomputation.",
+    "The q=2 control has only about 50 percent energy-transfer precision and unresolved prompt heat.",
+    "The unequal-pair 2 percent final budget closure is not an independent 2 percent accuracy proof in the presence of larger intermediate energy excursions and no unequal-pair resolution/viscosity/orientation control.",
+    "The stripping branch stopped on dt_min; final remnant state remains unestablished.",
+    "Small shear modulus compared with pressure is not by itself a rigorous bound on fractional tidal energy transfer or eventual retained heat."
+  ]
+}

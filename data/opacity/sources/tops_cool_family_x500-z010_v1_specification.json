@@ -1,0 +1,202 @@
+{
+  "scope": "Prepare complete cold/transition source grids with explicit source reuse.\n\nCover the original cold atomic density range through 251.2 g/cm3, retaining\nindependent controls. Use separate fine grey and plasma-ratio composition\ngrids. Group-accompanying grey means replace duplicate grey requests. This\nsource specification does not accept its eventual interpolation tables.\n",
+  "X": 0.5,
+  "Z": 0.01,
+  "temperatures_keV": [
+    0.002,
+    0.0025,
+    0.003,
+    0.0035,
+    0.004,
+    0.005,
+    0.006,
+    0.007,
+    0.008,
+    0.009,
+    0.01,
+    0.0125,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.04,
+    0.05,
+    0.06
+  ],
+  "densities_atomic_g_cm3_requested": [
+    1e-10,
+    1e-06,
+    0.0001,
+    0.00025118864315095795,
+    0.000630957344480193,
+    0.001584893192461114,
+    0.003981071705534973,
+    0.01,
+    0.011220184543019636,
+    0.012589254117941675,
+    0.014125375446227547,
+    0.01584893192461114,
+    0.01778279410038923,
+    0.0199526231496888,
+    0.0223872113856834,
+    0.025118864315095808,
+    0.02818382931264455,
+    0.03162277660168379,
+    0.03548133892335755,
+    0.039810717055349734,
+    0.04466835921509633,
+    0.05011872336272725,
+    0.05623413251903491,
+    0.06309573444801933,
+    0.0707945784384138,
+    0.07943282347242818,
+    0.08912509381337459,
+    0.10000000000000002,
+    0.11220184543019636,
+    0.12589254117941676,
+    0.14125375446227548,
+    0.15848931924611143,
+    0.17782794100389238,
+    0.19952623149688797,
+    0.223872113856834,
+    0.25118864315095807,
+    0.2818382931264455,
+    0.3162277660168381,
+    0.35481338923357547,
+    0.3981071705534973,
+    0.44668359215096326,
+    0.5011872336272725,
+    0.5623413251903494,
+    0.6309573444801934,
+    0.707945784384138,
+    0.7943282347242817,
+    0.8912509381337459,
+    1.0000000000000004,
+    1.1220184543019636,
+    1.2589254117941682,
+    1.4125375446227548,
+    1.5848931924611134,
+    1.7782794100389236,
+    1.9952623149688797,
+    2.238721138568341,
+    2.511886431509581,
+    2.8183829312644564,
+    3.162277660168381,
+    3.548133892335755,
+    3.9810717055349754,
+    4.466835921509633,
+    5.011872336272727,
+    5.623413251903494,
+    6.309573444801933,
+    7.079457843841384,
+    7.943282347242818,
+    8.912509381337463,
+    10.000000000000005,
+    11.220184543019636,
+    12.589254117941682,
+    14.125375446227547,
+    15.848931924611149,
+    17.782794100389236,
+    19.952623149688797,
+    22.38721138568341,
+    25.11886431509581,
+    28.183829312644566,
+    31.62277660168381,
+    35.48133892335755,
+    39.810717055349755,
+    44.668359215096324,
+    50.11872336272727,
+    56.23413251903494,
+    63.09573444801933,
+    70.79457843841384,
+    79.43282347242817,
+    89.12509381337463,
+    100.0,
+    112.2018454301963,
+    125.89254117941661,
+    141.25375446227554,
+    158.48931924611142,
+    177.82794100389228,
+    199.52623149688787,
+    223.87211385683378,
+    251.18864315095823
+  ],
+  "temperature_plans": [
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t002000_v1_specification.json",
+      "sha256": "eefb674c587dd430a54228bb6ef42086303bd3afa37929b268a68f284681c3aa"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t002500_v1_specification.json",
+      "sha256": "70032f2e2e809b654270933ccba39b0eb74c6af51b4e1313bbd88a41dec9f4cc"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t003000_v1_specification.json",
+      "sha256": "a23ecb6829944c2ef0c907d28f9b5c01a67578eb01bf682cc0d8fabaa97e5817"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t003500_v1_specification.json",
+      "sha256": "790a8837d140803f8e46b7815b69877b2528b67c61928a6d440311aaa80ae7f3"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t004000_v1_specification.json",
+      "sha256": "7b949554630767b4219caab59ac106bd2ba59e4c6be34def773a62314d1fa7c2"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t005000_v1_specification.json",
+      "sha256": "aa2ac70b0a97c725dbafd2b2cc98d4e0fd4101c3f920e2d225ce4a7d3b002450"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t006000_v1_specification.json",
+      "sha256": "a750704b8583d6dda1de74ae37ffc3702b1ee8997f39f376465f962d70bc3d2d"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t007000_v1_specification.json",
+      "sha256": "5fcbc2a3cf4340d2121e57f5f3b834ea19e04a343dbe3fd7944b19d855cdd1c6"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t008000_v1_specification.json",
+      "sha256": "a7ed044a398194c3ff6109b4744567aee36fbccc44d4d5cf365a772b671e4238"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t009000_v1_specification.json",
+      "sha256": "85cb5c51ad58dc99e287592cd63ac5ec3c45e2f69aa4897f28d53101c69fc807"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t010000_v1_specification.json",
+      "sha256": "3cfa3491dbf7284313ca9b95999d057c5a930af44532619320ddcc0afeead87e"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t012500_v1_specification.json",
+      "sha256": "b7a2e213ef0e4c2c736e4d13d3a09775d27fae9bf9cbd2be73f5d2909dd534a2"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t015000_v1_specification.json",
+      "sha256": "17d48d7dc635bf1275eef36357d2505813fc7cb75f95c7a6a1950d9b91d642f8"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t020000_v1_specification.json",
+      "sha256": "7a442abc508683b3121b84c7809aefdf0456a44202f98dc1dd3e1b42b4626ffb"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t025000_v1_specification.json",
+      "sha256": "b374f5c94b0d7f623db7081ef7f56fa2cc0704b63139d4623bcf68683ae2c035"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t030000_v1_specification.json",
+      "sha256": "7c7de31a499cf922af5f10f536c1fa728c3794d7b3c9812a2b820943048ec390"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t040000_v1_specification.json",
+      "sha256": "85228cefc96c11dabfbe3703ca7a302236c030edab1ea71488bac9ee7a885dfe"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t050000_v1_specification.json",
+      "sha256": "c7b880d9b073df8aaacb5a27075fb09f1673aeab6f6f37c9d759e3b0e044a759"
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_t060000_v1_specification.json",
+      "sha256": "c7d5a1615e595cb990f43ee33fbcff91454bb235e919db447ee0fbc0ff6b9d96"
+    }
+  ]
+}

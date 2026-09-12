@@ -1,0 +1,186 @@
+{
+  "scope": "Compare independently validated atmosphere solutions at different columns.\n\nThe final optical depths, not TAULAS or the seed trimming parameter, define\nthe tested lower boundaries. This local comparison does not bound all grid\ncells, spectral errors or the physical uncertainty of the source model.\n",
+  "coordinates": [
+    0.2,
+    0.0,
+    5400.0,
+    6.0
+  ],
+  "models": [
+    {
+      "work": "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower",
+      "state": {
+        "T": 10139.476273531434,
+        "Pgas": 5178903.681132367,
+        "source_density": 1.5386842039075878e-05,
+        "column_mass": 5.17892819933867,
+        "flux_error": 2.3769285752761604e-05,
+        "correction": 4.48e-07,
+        "effective_flux_error": 0.00020718266578012567,
+        "hydrostatic_error": 4.8424515396439105e-06,
+        "chemical_density_error": 3.3306690738754696e-15,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.8230124938442,
+          105.7922317664189
+        ],
+        "optical_depth_range": [
+          1.2328916151097782e-09,
+          129.70990513717678
+        ],
+        "column_mass_range": [
+          1.9584760000000003e-05,
+          5.539233000000001
+        ],
+        "temperature_range": [
+          3332.987766914457,
+          10358.214232971413
+        ],
+        "density_range": [
+          1.7841028876399946e-10,
+          1.608898777035778e-05
+        ]
+      },
+      "seed_bottom_tau": 240.0,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "143b4c232e021dc410b9464ee44e1a1f347421fadc732dba3d9a74f10f688ad3",
+      "relative_difference_from_deepest": {
+        "T": 2.863379702233715e-07,
+        "Pgas": 9.157632748113542e-06,
+        "source_density": 8.768852256313409e-06
+      }
+    },
+    {
+      "work": "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600",
+      "state": {
+        "T": 10139.47337021521,
+        "Pgas": 5178856.255068728,
+        "source_density": 1.538670711531447e-05,
+        "column_mass": 5.178880773257428,
+        "flux_error": 2.4052502968441303e-05,
+        "correction": 4.22e-07,
+        "effective_flux_error": 0.00020724261049853698,
+        "hydrostatic_error": 5.030667783900711e-06,
+        "chemical_density_error": 3.3306690738754696e-15,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          91.8348675464679,
+          100.67480498810642
+        ],
+        "optical_depth_range": [
+          1.232901839717205e-09,
+          228.95611266125636
+        ],
+        "column_mass_range": [
+          1.9584760000000003e-05,
+          6.437311
+        ],
+        "temperature_range": [
+          3332.991081461966,
+          10836.01339994469
+        ],
+        "density_range": [
+          1.7841011125744942e-10,
+          1.7814264037606164e-05
+        ]
+      },
+      "seed_bottom_tau": 400.0,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "e9c8a302768b67b172ebdd68e14dc565e19acdcd38152048264e75d3395ff914",
+      "relative_difference_from_deepest": {
+        "T": 0.0,
+        "Pgas": 0.0,
+        "source_density": 0.0
+      }
+    }
+  ],
+  "relative_matching_state_tolerance": 0.0001,
+  "maximum_matching_state_relative_difference": 9.157632748113542e-06,
+  "passed": true,
+  "input_files_sha256": {
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/provenance.json": "49c140eb845cb5b782b5954b6b34b4db065d663bd650db37f6699bf4d7e31da9",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/validated.json": "e9c8a302768b67b172ebdd68e14dc565e19acdcd38152048264e75d3395ff914",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/completed.json": "3c24d3f06fe72559d989e243e2abd8ffb5b4f8951d2b8fb821d2ecc3262952e2",
+    "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/run.log.gz": "c6e599727548c201e83372fedefe6342d760bc07c2f2e5fc8be38d72813517f1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/fort.9.gz": "b6c29a708ba8fa0b99263e8ce66c48dfbc5beb075083357e372ddc1d3b3c395d",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/final/fort.8.gz": "6b04eda8715277305c29699dd9bde0dd57803fedf78ea57280b2c6dbc221d809",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/fort.7.gz": "8c07cfacb8b1a07e7480faa7de4e2efc22b0d6e6f476268daf48991627f9d9db",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/fort.8.gz": "340e62d5ee42f305ad965a89a63b42cabc3c0d468052acce29ed15e5a76521c9",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/fort.9.gz": "589c8b839bd0dfa4ced7386e715e2e93b1d49486cb32a7f2d232f21023fa16f2",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/completed.json.gz": "da2e38d93a23434de5be5a9a8d98e2de8231dbda09026d3e86667aabf8462ad5",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/initializer/run.log.gz": "d52c0e7641224f88808a7f323260c9dde6b616c945fed0010627fa1664d68330",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/fort.7.gz": "55fbb413abd52d503d861bfd65cdf411ede07293b487a9f9c71b8d2975c4bf94",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/fort.8.gz": "4f9c145cde2ef2c43809ec39c8fb855b946131904ea4759792a4162ac57bc9c9",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/fort.9.gz": "7e94e6f663df6f5d47f4919d6c0d4e4bf8ad96525fafddacd6b21a81306140e5",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/completed.json.gz": "f99d1f5a03e59b867ab60095ae03612e8c71e42e7e624d42b487c47315db8bec",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600/refined_initializer/run.log.gz": "6b98254e9270d24cda7fb7e00d74cbe9ea3e70fcbbcbc4c5baa17b7653bf1691",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/provenance.json": "50a8eaa9b8c5fe19fc119101573b62311552e4b4437965a510effb2c773437a2",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/validated.json": "143b4c232e021dc410b9464ee44e1a1f347421fadc732dba3d9a74f10f688ad3",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/completed.json": "7fcf31dbe504f430679e59c9de44fad27844e6ea42c7cd85ef108bc627bd5628",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/run.log.gz": "344e2a31df6efe66898900d7e90394002f89c5ff54ea2ebbd36b18d160fef43e",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/fort.9.gz": "01be14b5272967fa17f8a09835ed76664cf7baf906bc337754cf1dd725b765fc",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/final/fort.8.gz": "99c2c2a97b798705035f313f313f487fa6bcc556b6fbe081a1f1d2bb9c5ba25d",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/fort.7.gz": "839a1bf216faeb117f6291fd7ce6a60e591e453e58f3d182241318c758318d1d",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/fort.8.gz": "ff0a5d9c5a083122f0d38c9413e7cb5d0d876f03e12baa5f420d192ac3355f69",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/fort.9.gz": "e386e68b532ae6d7367aaa022c9b56103c1af28542854d2d8eb978b46e097e54",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/completed.json.gz": "b9bb5327593d5df1a4d881470b552736371a7403fd58201da77064a88727a2a1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/initializer/run.log.gz": "06366d8f642e48d79f37888aea519111225d47d4910f35d5215f479d5879eb16",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/fort.5.gz": "4b61dc49b6cd592677354d1a7d3ac46c4c89fa8e15b3e5c4798ce6c16aa1f44a",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/fort.7.gz": "c6625f9971a45956870a8e71c028179b0fb1876a2f5b8632a5dc63461b40b008",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/fort.8.gz": "2299b0fc3836e30fd37bb01b349f9757356fcf0a7e8542d366744eff0845b73c",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/fort.9.gz": "4e25f4f2b6624449c9213894acfff6e16732564fbd5b5186a1675bc8a45e2263",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/completed.json.gz": "c51644166a4576c52a2c5ec9774f2a77b2f9bce7d947da2d5e81baf6459e0b32",
+    "/private/tmp/ember-nongrey-warm-gravity-v1/x200-y000-t5400-g600-shallower/refined_initializer/run.log.gz": "dee726ff7564a9c8ed0b1257cbce10cfafaa5e8729a0022e250ceac8041d29de"
+  },
+  "script_sha256": "21d03327582104aeb75173f535f59fcb2d6d9475e144f26d7feadf89e5bce061"
+}

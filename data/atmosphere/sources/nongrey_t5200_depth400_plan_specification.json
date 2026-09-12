@@ -1,0 +1,32 @@
+{
+  "scope": "Resolve the 5200 K boundary comparison with 400 depth points, retaining the same source physics, frequencies, opacity and matching optical depth. Start directly from the validated 300-point structure and solve the original atmosphere equations.",
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "requests": [
+    {
+      "name": "x200-y000-t5200-g540-400-deep",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5200,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_t5200_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5200-g540/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x200-y000-t5200-g540-400-depth150",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5200,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_t5200_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5200-g540/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    }
+  ]
+}

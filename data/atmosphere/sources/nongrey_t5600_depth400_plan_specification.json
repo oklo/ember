@@ -1,0 +1,78 @@
+{
+  "scope": "Refine the three completed, failed 5600 K lower-boundary comparisons to 400 depth points, using unchanged physical inputs and two final bottom columns at each coordinate. The separate X=.2, log g=5.4 comparison remains pending.",
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "requests": [
+    {
+      "name": "x150-y000-t5600-g515-400-deep",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5600-g515/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x150-y000-t5600-g515-400-depth150",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5600-g515/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    },
+    {
+      "name": "x150-y000-t5600-g540-400-deep",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5600-g540/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x150-y000-t5600-g540-400-depth150",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.4,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x150_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x150-y000-t5600-g540/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    },
+    {
+      "name": "x200-y000-t5600-g515-400-deep",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5600-g515/final",
+      "convective_iterations": 0
+    },
+    {
+      "name": "x200-y000-t5600-g515-400-depth150",
+      "XH": 0.2,
+      "X3": 0,
+      "teff_K": 5600,
+      "log_g": 5.15,
+      "specification": "data/atmosphere/sources/nongrey_t5600_x200_depth400_specification.json",
+      "opacity": "/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t5200-t6000-v1/x200-y000-t5600-g515/final",
+      "convective_iterations": 0,
+      "initial_bottom_tau": 150
+    }
+  ]
+}

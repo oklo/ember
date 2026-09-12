@@ -1,0 +1,61 @@
+{
+  "scope": "Review the sealed Fable correction without changing or rerunning its survey.",
+  "outcome": "correction_partly_accepted_with_new_inversion_defect",
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/docs/research/fable/results/fable-batch-3-thermal-correction-v1/READY.json": "35981f5260d4fb576fec511c16d1c258323fc463ca24c3144b3b139bbd08dba1",
+    "/Users/greglaughlin/Projects/ember/docs/research/fable/sph/fable_common.py": "874c58cebfbe8ca6b3cde300c7109c8d2689efb1975a5987af4f3b1bed6f29c8",
+    "/Users/greglaughlin/Projects/ember/scripts/review_fable_thermal_correction.py": "4ac902393d7cc940b742d47c69faab240de1425cc5dc05d86059e51b207a4857",
+    "/Users/greglaughlin/Projects/ember/docs/research/fable/results/fable-batch-3-thermal-correction-v1/thermal_response_he010_v2.json": "d32c23ae8dbe369d93b229316464f029d1409dda09e2c4daf412f5105c6655e0",
+    "/Users/greglaughlin/Projects/ember/docs/research/fable/results/fable-batch-3-thermal-correction-v1/encounter_rates_v2.json": "23e5cb1010938a9d5c6fb7ecce9dbca4023b497999a5d2cc77fa886c6ba81515",
+    "/Users/greglaughlin/Projects/ember/docs/research/fable/results/fable-batch-3-thermal-correction-v1/thermal_response_v2.py": "1617cf50f33c9d7db208b03d4c3866ab4a8aba073b1e67dec7a02949cc6351cc"
+  },
+  "accepted_under_stated_uniform_density_model": {
+    "plasma_temperature_K": 322515.8910193174,
+    "total_energy_100K_J": 3.0023490488911612e+29,
+    "ion_energy_100K_J": 7.902292168786673e+26,
+    "electron_energy_100K_J": 2.9944467567223746e+29,
+    "ion_fraction_100K": 0.0026320364621512534,
+    "relative_energy_difference": 1.1102230246251565e-16
+  },
+  "melting_model": {
+    "classical_melting_temperature_K": 62000.45784157514,
+    "plasma_to_melting_temperature_ratio": 5.201830796853415,
+    "solid_energy_at_melting_J": 2.932336956095854e+37,
+    "latent_heat_total_J": 1.9732352212265422e+37,
+    "inversion_gap_cases": [
+      {
+        "liquid_fraction_required_at_fixed_density": 0.1,
+        "target_energy_J": 3.129660478218508e+37,
+        "returned_temperature_K": 62000.457841519456,
+        "returned_energy_J": 2.932336956090504e+37,
+        "energy_residual_over_latent_heat": -0.10000000000271118,
+        "relative_energy_residual": -0.06304949802105249
+      },
+      {
+        "liquid_fraction_required_at_fixed_density": 0.5,
+        "target_energy_J": 3.9189545667091253e+37,
+        "returned_temperature_K": 62000.45784154386,
+        "returned_energy_J": 2.9323369560928483e+37,
+        "energy_residual_over_latent_heat": -0.5000000000015233,
+        "relative_energy_residual": -0.2517553071417136
+      },
+      {
+        "liquid_fraction_required_at_fixed_density": 0.9,
+        "target_energy_J": 4.708248655199742e+37,
+        "returned_temperature_K": 62000.45784241974,
+        "returned_energy_J": 4.905572177375075e+37,
+        "energy_residual_over_latent_heat": 0.10000000002669641,
+        "relative_energy_residual": 0.04191017438244483
+      }
+    ]
+  },
+  "review_decisions": [
+    "Accept the corrected plasma temperature and low-temperature energy as conditional analytic benchmarks, not a cooled Ember structure.",
+    "Require a phase-fraction state for energies between solid and liquid energies at melting; a root finder across an energy jump silently violates energy conservation.",
+    "Classical Gamma=175 melting and constant liquid ionic heat capacity need quantum and liquid-correlation comparisons before assigning helium melting or pulse temperatures.",
+    "Keep effective temperature, interior temperature and cooling age separate; retain the conditional conversion of mode energy to heat.",
+    "No sealed SPH orbit needs rerunning for this correction."
+  ],
+  "primary_reference": "https://arxiv.org/abs/1910.06771",
+  "accepted_for_stellar_evolution": false
+}

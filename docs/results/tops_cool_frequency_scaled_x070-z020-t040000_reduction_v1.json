@@ -1,0 +1,74 @@
+{
+  "scope": "Integrate independent group controls without constructing an opacity table.\n\nControl coordinates need not form an interpolation grid. Preserve every source\nand quadrature result, including failed native-grey recovery diagnostics.\n",
+  "accepted_for_stellar_opacity": false,
+  "X": 0.7,
+  "Z": 0.02,
+  "states": 2,
+  "photon_boundaries": 993,
+  "maximum_uncut_recovery_relative_error": 1.8584655738784761e-06,
+  "uncut_recovery_check_passed": true,
+  "records": [
+    {
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 0.1797,
+      "rosseland_atomic_cm2_g": 779.8221157602221,
+      "uncut_recombined_rosseland": 776.8791754895789,
+      "uncut_source_rosseland": 776.88,
+      "uncut_recovery_relative_error": -1.0613098819778344e-06,
+      "quadrature_relative_change": 0.0,
+      "uncut_quadrature_relative_change": 2.220446049250313e-16,
+      "quadrature_order": 32,
+      "quadrature_trials": [
+        {
+          "order": 32,
+          "transport_relative_change": 0.0,
+          "uncut_relative_change": 2.220446049250313e-16
+        }
+      ],
+      "free_electron_density_cm3": 8.862647326448037e+22,
+      "cutoff_u": 0.27633514015322935,
+      "source": "/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000",
+      "refractive_ratio": 1.0037881569792222,
+      "native_uncut_times_ratio_atomic_cm2_g": 779.8229433940181
+    },
+    {
+      "temperature_keV": 0.04,
+      "density_atomic_g_cm3": 23.101,
+      "rosseland_atomic_cm2_g": 11720.994247999266,
+      "uncut_recombined_rosseland": 7553.714038291405,
+      "uncut_source_rosseland": 7553.7,
+      "uncut_recovery_relative_error": 1.8584655738784761e-06,
+      "quadrature_relative_change": 1.5054624213917123e-12,
+      "uncut_quadrature_relative_change": 0.0,
+      "quadrature_order": 32,
+      "quadrature_trials": [
+        {
+          "order": 32,
+          "transport_relative_change": 1.5054624213917123e-12,
+          "uncut_relative_change": 0.0
+        }
+      ],
+      "free_electron_density_cm3": 1.164137654277523e+25,
+      "cutoff_u": 3.166694979466095,
+      "source": "/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000",
+      "refractive_ratio": 1.5516862550770414,
+      "native_uncut_times_ratio_atomic_cm2_g": 11720.972464975448
+    }
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_frequency_scaled_x070-z020-t040000_v1_specification.json": "68559cd260567ee2d596c26413a406e15752264142c721c1584a4b7d6ab40264",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_controls.py": "f6421c0e5120ab08fd21432a0fb337ec5aa89c711430b437845be680bd2d172f",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_groups.py": "a418fb2501b0d41a323152f27290e5d072c8ebb1e46ea9b60274c8cb7d5ca20d",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_factors.py": "774abc67b490b34957c168740cf3187f34d2820fe3b26dd7ecb0ab54919f9d1e",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_plan.py": "fbcf8b1fe77668a955f9b8123112f0984a143cb1cb7ede285750f10a619d5486",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_group_plan.py": "e070dd4fd286a7cda2af6487d9c34eb13c12c81f4304d0526df82bfb2321447a",
+    "/private/tmp/ember-tops-ratio-hydrogen-controls-v1/x070-z020/seed/receipt.json": "ec47b28793864c7e6a6c46ed9e3254cad31a90e33838712f43407216e1c1475b",
+    "/private/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000/receipt.json": "3fdaac19b17711d2aebf3620b679f792329dfba1e89eda9c306ed90363635a3b",
+    "/private/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000/request.json": "9ad48ab251008811a21a93341b9765def8fd2bf9eea9f00d9c1293924ed4930d",
+    "/private/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000/source.txt": "322a414589c3311489fe4c2953c4bd661d0379ef51c0aa1af49c5ea0c8fe0619",
+    "/private/tmp/ember-tops-cool-frequency-scaled-v1/x070-z020-t040000/recipe.json": "cdac0f9ac4548e43a75436ac9faa1cc2f945678bf5c981338846a88c09f4da9e"
+  }
+}

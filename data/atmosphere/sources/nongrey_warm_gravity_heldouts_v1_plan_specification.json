@@ -1,0 +1,87 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Six independent held-out atmospheres between grid composition, temperature and gravity nodes. Reuse verified wavelength opacity and source structures; never insert these points into the interpolation grid.",
+  "requests": [
+    {
+      "name": "x175-y005-t6300-g555-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 6300,
+      "log_g": 5.55,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    },
+    {
+      "name": "x175-y005-t6300-g585-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 6300,
+      "log_g": 5.85,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    },
+    {
+      "name": "x175-y005-t5900-g555-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 5900,
+      "log_g": 5.55,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    },
+    {
+      "name": "x175-y005-t5900-g585-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 5900,
+      "log_g": 5.85,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    },
+    {
+      "name": "x175-y005-t5500-g555-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 5500,
+      "log_g": 5.55,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    },
+    {
+      "name": "x175-y005-t5500-g585-heldout",
+      "XH": 0.175,
+      "X3": 0.005,
+      "teff_K": 5500,
+      "log_g": 5.85,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_heldouts_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x0175-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "validation_role": "interpolation_control_excluded_from_grid"
+    }
+  ]
+}

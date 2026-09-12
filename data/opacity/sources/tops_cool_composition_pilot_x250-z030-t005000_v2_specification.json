@@ -1,0 +1,23 @@
+{
+  "scope": "Prepare a bounded composition-only opacity comparison near the envelope.\n\nHold density and native temperature fixed while testing a finer hydrogen grid.\nUse 993 photon boundaries from 1e-8 keV to 800 kT. All direct X=.1/.3/.7,\nZ=.02 controls remain withheld from the candidate X/Z interpolation. This\npilot does not construct or accept a stellar opacity family.\n\nRepair the pilot's source template, retaining all unsubmitted attempts.\n\nThe v1 template contained one temperature and failed local coordinate checks\nbefore any opacity submission. Use the existing full native source template\nat the same composition and explicitly verify its temperature list. Requested\nphysics, density coordinates and photon spacing are unchanged.\n",
+  "baseline": "/tmp/ember-tops-cool-composition-pilot-v2/seed-x250-z030",
+  "role": "candidate",
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 4.0,
+  "photon_boundaries": 993,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "requests": [
+    {
+      "temperatures_keV": [
+        0.005
+      ],
+      "densities_g_cm3": [
+        0.1797,
+        0.60509
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-composition-pilot-v2/x250-z030-t005000"
+    }
+  ]
+}

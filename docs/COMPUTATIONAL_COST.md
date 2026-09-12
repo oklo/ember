@@ -1,24 +1,41 @@
 # What is consuming the computation time?
 
-## Latest completed attempt
+## Current stellar calculation and reusable source work
 
-The fresh 512-point calculation with 156 fixed atmosphere models and 72 EOS
-composition tables reaches **3.818 trillion years**, ending at the **4000 K**
-atmosphere limit. It uses **41.19 CPU minutes** and **25.09 awake elapsed minutes**,
-with 7147 accepted steps and 269 rejected attempts. Both nuclear optimizations
-are installed. The UTC interval is 30.17 minutes, including suspension.
-[History, checks and timing](results/evolution_atmosphere_limit_3818gyr_v1.json).
+The plotted 512-point track reaches **3.890 trillion years** and the interior
+opacity density limit, using **135.5 CPU minutes** and **109.0 awake elapsed
+minutes**. It has 9168 accepted steps and 384 rejected attempts and uses fixed
+220-model atmosphere and 72-table EOS inputs. Other source calculations shared
+the machine. [Endpoint and timing](results/evolution_density_limit_3890gyr_v1.json).
+These are partial hydrogen-burning timings; shell burning and full remnant
+cooling have not been timed.
 
-The track plotted in the working paper uses the 144-model atmosphere through
-3800 K and reaches **3.795 trillion years**, using **47.27 CPU minutes** and
-**29.23 awake elapsed minutes**. It has 6835 accepted steps and 284 rejected
-attempts. Differences in physical tables, numerical step selection and
-concurrent load prevent assigning the timing difference to one cause.
-[Plotted history](reports/2026-09-10/evolution_latest_provenance.json).
+Separate source preparation of 44 additional EOS composition planes returned
+about **6.427 million states**. Across two bounded allocations it used
+**10.94 CPU hours** over **83.09 awake elapsed minutes**, averaging **7.901
+CPUs while awake**. Their combined UTC intervals span **244.7 minutes**;
+the **161.6-minute** difference from awake time is host suspension. The macOS
+power log records repeated sleep periods and brief background wakes, including
+entries labelled “Dark Wake Thermal Emergency.” These system labels are not
+direct temperature measurements. No thermal or sleep protection was bypassed.
+[Source timing and power-log evidence](results/smooth_composition_source_time_accounting_v1.json).
 
-Atmosphere generation is excluded from stellar CPU time. These measurements
-cover partial hydrogen-burning trajectories; the cost of shell burning and
-remnant cooling remains unmeasured.
+That source cost is separate from evolution. All 108 completed composition
+planes were reused, and physical comparisons reused their independent source
+values. Only three flagged isotherms were recalculated at tighter precision.
+The resulting 152-plane family occupies **2.193 GB** of additional retained
+raw/potential data. Loading its smooth runtime representation takes **46.58
+CPU seconds**, with **4.149 GB** standalone peak memory. A short alternating
+comparison gives **0.3561 microseconds** per repeated smooth evaluation,
+compared with **0.1469 microseconds** for linear interpolation of the same
+tables. It includes thermal responses, not diffusion forces or full stellar
+steps. [Query and memory measurement](results/smooth_eos_refined_runtime_cost_v1.json).
+
+Atmosphere generation is likewise reusable work: ordinary stellar steps
+interpolate the accepted boundary tables. Extending a source domain or changing
+its physical treatment requires additional preparation. Source preparation,
+awake stellar integration and periods of computer suspension must be accounted
+for separately.
 
 ## Completed comparison with identical physical inputs
 

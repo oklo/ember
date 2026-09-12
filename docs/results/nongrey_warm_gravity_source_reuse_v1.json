@@ -1,0 +1,848 @@
+{
+  "scope": "Read-only preflight of completed source seeds and reusable wavelength opacities; no new atmosphere has been calculated or accepted.",
+  "checked_utc": "2026-09-12T06:50:09.393299+00:00",
+  "existing_requested_source_inventory": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column200",
+      "validation_sha256": "7d5c379b75a25e0f26700a18b32690b02b1732e473ddac29eed16eb183173bcc"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320",
+      "validation_sha256": "66b7e7af3d160cb484baa7ffa97ccd70573776be53fe53c8d1f7dfab7e765fab"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-t6000-high-gravity-deep-pilot-v1/x150-y000-t6000-g570",
+      "validation_sha256": "480dda1682d7377b723dd383416b458ccafbeab26412373e0ddf71258cd1a2e5"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep",
+      "validation_sha256": "dd39ab487f32dc4ec3abae6162ccd66a14bc63cdd097459a4fe1cfc68b0f47b3"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep",
+      "validation_sha256": "ef3788c073aa3e3bc2ba40341ae5b12bbc9ce23f553598e667f2132b1b2eddaf"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-depth600",
+      "validation_sha256": "f03531a0164b1a3153c9770552e64d3055a2222dbe495ccd81117db3db16b9bc"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep",
+      "validation_sha256": "70ddbcf70a56f5cea05c56b5e7731a8845ba85e227a1917140d0900e3716f898"
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-depth600",
+      "validation_sha256": "d4919008a408b0680aab3c6a2a3796f2837fc7f0db2f09b17550e5f11cc20476"
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep",
+      "validation_sha256": "3fffdf97a9b23bbed38ff2c230633af73356d7fa858482c03bae213209afcc7f"
+    }
+  ],
+  "retained_source_nodes": [
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10732.970259930878,
+        "Pgas": 2807107.7757684654,
+        "source_density": 8.634596570560322e-06,
+        "column_mass": 5.600978631545105,
+        "flux_error": 1.5038695787117362e-05,
+        "correction": 5.15e-07,
+        "effective_flux_error": 0.00020748046957708155,
+        "hydrostatic_error": 1.1516290168156473e-05,
+        "chemical_density_error": 1.7541523789077473e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.50519770681015,
+          107.41782949245993
+        ],
+        "optical_depth_range": [
+          7.746245876106391e-10,
+          201.58162038759843
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3640.279251799983,
+          11295.88117602865
+        ],
+        "density_range": [
+          5.638243419382657e-11,
+          9.759755974815046e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10730.162309688483,
+        "Pgas": 2832254.5256136567,
+        "source_density": 8.480562717566468e-06,
+        "column_mass": 5.6511529149831,
+        "flux_error": 1.4826716491223024e-05,
+        "correction": 7.92e-07,
+        "effective_flux_error": 0.0002075095393773152,
+        "hydrostatic_error": 1.1397054028083886e-05,
+        "chemical_density_error": 1.7985612998927536e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          94.96864774700134,
+          103.61959029596316
+        ],
+        "optical_depth_range": [
+          7.686593711068095e-10,
+          195.33722236281469
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3639.0188274077955,
+          11268.17394664446
+        ],
+        "density_range": [
+          5.4872066520741464e-11,
+          9.525234268717172e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.0,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10614.74711788293,
+        "Pgas": 2466210.125534523,
+        "source_density": 6.937535803100299e-06,
+        "column_mass": 4.920795631304544,
+        "flux_error": 1.016512603380093e-05,
+        "correction": 4.8e-07,
+        "effective_flux_error": 0.00020741378003541477,
+        "hydrostatic_error": 1.2572863184234784e-05,
+        "chemical_density_error": 2.042810365310288e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.6240118933388,
+          107.69148456899046
+        ],
+        "optical_depth_range": [
+          8.423251353637588e-10,
+          320.76601384327614
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3674.4235360523517,
+          11532.929685759316
+        ],
+        "density_range": [
+          5.057107509997457e-11,
+          8.599473302956493e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.2,
+        0.12,
+        6000.0,
+        5.7
+      ],
+      "work": "/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep",
+      "matching_state": {
+        "T": 10611.87257511672,
+        "Pgas": 2486728.1438151533,
+        "source_density": 6.827017651190507e-06,
+        "column_mass": 4.961734383419629,
+        "flux_error": 1.0221976857627268e-05,
+        "correction": 4.57e-07,
+        "effective_flux_error": 0.00020742232997661425,
+        "hydrostatic_error": 1.2469342152598983e-05,
+        "chemical_density_error": 1.6542323066914832e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          95.34766666198549,
+          104.16377266856034
+        ],
+        "optical_depth_range": [
+          8.360017324726066e-10,
+          312.4790082910942
+        ],
+        "column_mass_range": [
+          1.2211479999999993e-05,
+          6.70351
+        ],
+        "temperature_range": [
+          3673.421933482987,
+          11510.334523625399
+        ],
+        "density_range": [
+          4.933943756153879e-11,
+          8.410779319720685e-06
+        ]
+      }
+    },
+    {
+      "coordinates": [
+        0.15,
+        0.0,
+        6000.0,
+        6.0
+      ],
+      "work": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320",
+      "matching_state": {
+        "T": 10824.247171222034,
+        "Pgas": 4376602.873597188,
+        "source_density": 1.3377098916025448e-05,
+        "column_mass": 4.376634907479778,
+        "flux_error": 2.6397284168533375e-05,
+        "correction": 4.41e-07,
+        "effective_flux_error": 0.000207436009882489,
+        "hydrostatic_error": 7.728284518782047e-06,
+        "chemical_density_error": 2.2426505097428162e-14,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          92.96956898219243,
+          103.05030309739215
+        ],
+        "optical_depth_range": [
+          1.9300104811186444e-09,
+          1218.437108151445
+        ],
+        "column_mass_range": [
+          1.9584760000000003e-05,
+          9.262732
+        ],
+        "temperature_range": [
+          3693.947971224955,
+          13089.526226817512
+        ],
+        "density_range": [
+          1.778029067411441e-10,
+          2.2807429872946647e-05
+        ]
+      }
+    }
+  ],
+  "new_source_nodes": 43,
+  "independent_lower_boundary_models": 9,
+  "new_source_requests": 52,
+  "trial_temperature_preflight": [
+    {
+      "name": "x150-y000-t6400-g570",
+      "trial_temperature_range_K": [
+        3882.9642666666664,
+        12048.938666666665
+      ]
+    },
+    {
+      "name": "x150-y120-t6400-g570",
+      "trial_temperature_range_K": [
+        3881.6202666666663,
+        12019.381333333333
+      ]
+    },
+    {
+      "name": "x200-y000-t6400-g570",
+      "trial_temperature_range_K": [
+        3919.3856,
+        12301.792
+      ]
+    },
+    {
+      "name": "x200-y120-t6400-g570",
+      "trial_temperature_range_K": [
+        3918.3168,
+        12277.685333333333
+      ]
+    },
+    {
+      "name": "x150-y000-t6200-g570",
+      "trial_temperature_range_K": [
+        3761.6216333333336,
+        11672.409333333333
+      ]
+    },
+    {
+      "name": "x150-y120-t6200-g570",
+      "trial_temperature_range_K": [
+        3760.3196333333335,
+        11643.775666666668
+      ]
+    },
+    {
+      "name": "x200-y000-t6200-g570",
+      "trial_temperature_range_K": [
+        3796.9048000000003,
+        11917.361
+      ]
+    },
+    {
+      "name": "x200-y120-t6200-g570",
+      "trial_temperature_range_K": [
+        3795.8694000000005,
+        11894.007666666668
+      ]
+    },
+    {
+      "name": "x150-y000-t5800-g570",
+      "trial_temperature_range_K": [
+        3518.936366666667,
+        10919.350666666665
+      ]
+    },
+    {
+      "name": "x150-y120-t5800-g570",
+      "trial_temperature_range_K": [
+        3517.7183666666665,
+        10892.564333333334
+      ]
+    },
+    {
+      "name": "x200-y000-t5800-g570",
+      "trial_temperature_range_K": [
+        3551.9432,
+        11148.499
+      ]
+    },
+    {
+      "name": "x200-y120-t5800-g570",
+      "trial_temperature_range_K": [
+        3550.9746,
+        11126.652333333333
+      ]
+    },
+    {
+      "name": "x150-y000-t5600-g570",
+      "trial_temperature_range_K": [
+        3397.5937333333336,
+        10542.821333333333
+      ]
+    },
+    {
+      "name": "x150-y120-t5600-g570",
+      "trial_temperature_range_K": [
+        3396.417733333333,
+        10516.958666666667
+      ]
+    },
+    {
+      "name": "x200-y000-t5600-g570",
+      "trial_temperature_range_K": [
+        3429.4624,
+        10764.068000000001
+      ]
+    },
+    {
+      "name": "x200-y120-t5600-g570",
+      "trial_temperature_range_K": [
+        3428.5272,
+        10742.974666666667
+      ]
+    },
+    {
+      "name": "x150-y000-t5400-g570",
+      "trial_temperature_range_K": [
+        3276.2511,
+        10166.292
+      ]
+    },
+    {
+      "name": "x150-y120-t5400-g570",
+      "trial_temperature_range_K": [
+        3275.1171,
+        10141.353000000001
+      ]
+    },
+    {
+      "name": "x200-y000-t5400-g570",
+      "trial_temperature_range_K": [
+        3306.9816,
+        10379.637
+      ]
+    },
+    {
+      "name": "x200-y120-t5400-g570",
+      "trial_temperature_range_K": [
+        3306.0798,
+        10359.297
+      ]
+    },
+    {
+      "name": "x150-y000-t6400-g600",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12826.395960097863
+      ]
+    },
+    {
+      "name": "x150-y120-t6400-g600",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12826.395960097863
+      ]
+    },
+    {
+      "name": "x200-y000-t6400-g600",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12826.395960097863
+      ]
+    },
+    {
+      "name": "x200-y120-t6400-g600",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12826.395960097863
+      ]
+    },
+    {
+      "name": "x150-y000-t6200-g600",
+      "trial_temperature_range_K": [
+        3817.0795999999978,
+        12425.571086344806
+      ]
+    },
+    {
+      "name": "x150-y120-t6200-g600",
+      "trial_temperature_range_K": [
+        3817.0795999999978,
+        12425.571086344806
+      ]
+    },
+    {
+      "name": "x200-y000-t6200-g600",
+      "trial_temperature_range_K": [
+        3817.0795999999978,
+        12425.571086344806
+      ]
+    },
+    {
+      "name": "x200-y120-t6200-g600",
+      "trial_temperature_range_K": [
+        3817.0795999999978,
+        12425.571086344806
+      ]
+    },
+    {
+      "name": "x150-y120-t6000-g600",
+      "trial_temperature_range_K": [
+        3693.9479999999976,
+        12024.746212591746
+      ]
+    },
+    {
+      "name": "x200-y000-t6000-g600",
+      "trial_temperature_range_K": [
+        3693.9479999999976,
+        12024.746212591746
+      ]
+    },
+    {
+      "name": "x200-y120-t6000-g600",
+      "trial_temperature_range_K": [
+        3693.9479999999976,
+        12024.746212591746
+      ]
+    },
+    {
+      "name": "x150-y000-t5800-g600",
+      "trial_temperature_range_K": [
+        3570.816399999998,
+        11623.921338838689
+      ]
+    },
+    {
+      "name": "x150-y120-t5800-g600",
+      "trial_temperature_range_K": [
+        3570.816399999998,
+        11623.921338838689
+      ]
+    },
+    {
+      "name": "x200-y000-t5800-g600",
+      "trial_temperature_range_K": [
+        3570.816399999998,
+        11623.921338838689
+      ]
+    },
+    {
+      "name": "x200-y120-t5800-g600",
+      "trial_temperature_range_K": [
+        3570.816399999998,
+        11623.921338838689
+      ]
+    },
+    {
+      "name": "x150-y000-t5600-g600",
+      "trial_temperature_range_K": [
+        3447.6847999999977,
+        11223.09646508563
+      ]
+    },
+    {
+      "name": "x150-y120-t5600-g600",
+      "trial_temperature_range_K": [
+        3447.6847999999977,
+        11223.09646508563
+      ]
+    },
+    {
+      "name": "x200-y000-t5600-g600",
+      "trial_temperature_range_K": [
+        3447.6847999999977,
+        11223.09646508563
+      ]
+    },
+    {
+      "name": "x200-y120-t5600-g600",
+      "trial_temperature_range_K": [
+        3447.6847999999977,
+        11223.09646508563
+      ]
+    },
+    {
+      "name": "x150-y000-t5400-g600",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10822.271591332572
+      ]
+    },
+    {
+      "name": "x150-y120-t5400-g600",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10822.271591332572
+      ]
+    },
+    {
+      "name": "x200-y000-t5400-g600",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10822.271591332572
+      ]
+    },
+    {
+      "name": "x200-y120-t5400-g600",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10822.271591332572
+      ]
+    },
+    {
+      "name": "x150-y000-t5400-g570-shallower",
+      "trial_temperature_range_K": [
+        3276.251099999999,
+        9950.51949679335
+      ]
+    },
+    {
+      "name": "x150-y000-t5400-g600-shallower",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10412.206944078074
+      ]
+    },
+    {
+      "name": "x150-y000-t6400-g570-shallower",
+      "trial_temperature_range_K": [
+        3882.964266666665,
+        11793.20829249582
+      ]
+    },
+    {
+      "name": "x150-y000-t6400-g600-shallower",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12340.393415203644
+      ]
+    },
+    {
+      "name": "x200-y000-t5400-g570-shallower",
+      "trial_temperature_range_K": [
+        3306.9816000000023,
+        9835.681851429797
+      ]
+    },
+    {
+      "name": "x200-y000-t5400-g600-shallower",
+      "trial_temperature_range_K": [
+        3324.553199999998,
+        10412.206944078074
+      ]
+    },
+    {
+      "name": "x200-y000-t6400-g570-shallower",
+      "trial_temperature_range_K": [
+        3919.385600000003,
+        11657.10441650939
+      ]
+    },
+    {
+      "name": "x200-y000-t6400-g600-shallower",
+      "trial_temperature_range_K": [
+        3940.2111999999975,
+        12340.393415203644
+      ]
+    },
+    {
+      "name": "x200-y000-t6000-g600-shallower",
+      "trial_temperature_range_K": [
+        3693.9479999999976,
+        11569.118826753416
+      ]
+    }
+  ],
+  "input_sha256": {
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/provenance.json": "f24f1c44d655dbf2c4a3dedce877b9d4b5b1f38b471ab70561c05d2e384e7e20",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/validated.json": "70ddbcf70a56f5cea05c56b5e7731a8845ba85e227a1917140d0900e3716f898",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/completed.json": "231e381a2f21b7bf41fcba5a8796dc1ecc9be5e8c85f1f6dce1017223522c8b3",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/run.log.gz": "a680edce821ff229787ec952dd1b279fea5deecbb0211b03f1414bfdf485c42b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/fort.9.gz": "9442cfce22dbe6698600ef2e9e76079ef4ded0d38c2a669194f4a5cd67a53a07",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/fort.5.gz": "8c34085245b7f851a44898c511b51c515d336620022cc3b2486b0bc6bb3a5e5a",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/final/fort.8.gz": "6edbcb25dd00a356dc6611c0e748ea153fc3f572aa3b888f8e445fbb28258798",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/fort.5.gz": "8c34085245b7f851a44898c511b51c515d336620022cc3b2486b0bc6bb3a5e5a",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/fort.7.gz": "281ecbbdc090e8f927a3fa0e575b38fcdd48e9d3b5100f735ef8bfc08d033836",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/fort.8.gz": "916699513dc423099ac95918a7c3051388620b62118c9ceafad67ade68cf5d35",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/fort.9.gz": "0aa8879fd9ec5a0abc41e5a1e16a31aa929810c1facf7ad7a5e42aa72c27bdcf",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/completed.json.gz": "1a52c1062a3fbd3ec8a3044ff4067a15b02e263e1a5a4a186124dfeeb89259f7",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/initializer/run.log.gz": "7ad1b06082c81c76d47c1b10319b313f66a25de38dd851d8c8931d839704a479",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/fort.5.gz": "8c34085245b7f851a44898c511b51c515d336620022cc3b2486b0bc6bb3a5e5a",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/fort.7.gz": "58e4db33da0dd8c0654075d24b0c6e96607c3291283f5aa130306b7cc88659ac",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/fort.8.gz": "47fc6c58f21fbebb8159fcb7404141dfc929a870b5ab0024d9534f3181564b15",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/fort.9.gz": "c3c680aa362fdfbc83cc2ee88641f58e8c81ab87949bf878545daa54756516a1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/completed.json.gz": "a6be02e36f7679605790ad2fd5dcfad83a9735fdaa9df352917e2397592a36da",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y000-t6000-g570-400-deep/refined_initializer/run.log.gz": "91308312d26461ef38b0312c01722fc8640e8b895dc6fbe79c58065b7ccd71d3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/provenance.json": "d847a249a3ecccd20e52899682a0393ee9feaae2187262031b0097a1a74f21c0",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/validated.json": "3fffdf97a9b23bbed38ff2c230633af73356d7fa858482c03bae213209afcc7f",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/completed.json": "18a865ed1f444dd7c35e19ba5ec78b8a3a0e37b52ad73b1845dcf4f3ec365e29",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/run.log.gz": "76a1b5c5154f3463049c89617173b4559fd4ba07ea1ea9da78772576e3222bd4",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/fort.9.gz": "a5aa77f1f2344fbf8d3adc0b0ac6a25a36995627e22288f147a32b0407f6ff37",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/fort.5.gz": "87b60c62f6240a4a87a2df877d6503ec8638dadd3f51b17cd089031f9a234669",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/final/fort.8.gz": "2d5736de770028c6c7e32f2c48aa0f854df2f68d256709a4271fc60142e65260",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/fort.5.gz": "87b60c62f6240a4a87a2df877d6503ec8638dadd3f51b17cd089031f9a234669",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/fort.7.gz": "d05908e76de739f903d7ad3b045202509881e0c9334c3ec0b79d36ff1a3fcea3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/fort.8.gz": "916699513dc423099ac95918a7c3051388620b62118c9ceafad67ade68cf5d35",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/fort.9.gz": "6da335108851b3e0ab8e0119bab5084e37d32cb86f82c18b388d614ad1640440",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/completed.json.gz": "55913d0b47addfe3658bd318ff5f19374b641bec6eee739d2dc20ea525631d12",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/initializer/run.log.gz": "afc6a87a8d46e49d1969b35383abd5db3fb8c0bc647a47e52ebca808b223c6f2",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/fort.5.gz": "87b60c62f6240a4a87a2df877d6503ec8638dadd3f51b17cd089031f9a234669",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/fort.7.gz": "665b3abd25f14c307d85b81a56531b1da2e6d854456a0e9171c243a3ac0bcd92",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/fort.8.gz": "7c31d3ee6364179a161aa232ca932df3923fb694a2ddcd94e515ef2ab9271f63",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/fort.9.gz": "b4a1942f97a4bb3e509c76782ae79289eae2d7d841c3e048911dde2828799c17",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/completed.json.gz": "c9eef3518fd964c951fe396861c1966cdaa6cebc3abc82b2c34c4323f65ca369",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x150-y120-t6000-g570-400-deep/refined_initializer/run.log.gz": "901d3996ee0a03b3f696e2376f9f916d97ccbae998e1894c45a45a746c863eca",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/provenance.json": "b4e351bcf8f3e77f878c6faa652454df270bf43c8650d7bb1d32005c2949e389",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/validated.json": "dd39ab487f32dc4ec3abae6162ccd66a14bc63cdd097459a4fe1cfc68b0f47b3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/completed.json": "cded6db62bcd1fc2b182e8aca4b123e2ccecfab26ab26f6c7e651735e8801935",
+    "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-000/opacity/fort.63": "5951a1674667f936bf8832d41a3ba396a20fee24a592fb5821b3b833d6490952",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/run.log.gz": "48282c547b51466fef1ae9b9373114ea7168a3c1e6ad1a14ae4ca1d8ad3411ab",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/fort.9.gz": "29ada6a56647191e597ecc83cf772c09f52c0fb500c63f511abb239cf27d65e6",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/fort.5.gz": "9865de3d2c1dc8975e80d12d6bd363ac177025f77dea30efb93a922fd95ae13b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/final/fort.8.gz": "7eeb95ff2e40f36f46fd2c1fb1deeb777b33c4c2fa999b97372900c2063e8a85",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/fort.5.gz": "9865de3d2c1dc8975e80d12d6bd363ac177025f77dea30efb93a922fd95ae13b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/fort.7.gz": "5d608f257edce67f36f762b7c79f7e5e682d014e8e1cb8c7da6651d9c3eecf34",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/fort.8.gz": "916699513dc423099ac95918a7c3051388620b62118c9ceafad67ade68cf5d35",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/fort.9.gz": "8958d7e6f973241af5df192576eec296b26b2ecbefd0050e3787537d1d406882",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/completed.json.gz": "c175ef8a8f06dd055e7296a7bb540c173b5a9d1b14fe5e2b0d207e71de4de7c3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/initializer/run.log.gz": "92fc3e39c89632c7c3f97be97a5f2205b16093f8e042ef0cf130b5d570353653",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/fort.5.gz": "9865de3d2c1dc8975e80d12d6bd363ac177025f77dea30efb93a922fd95ae13b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/fort.7.gz": "7d01e7318ac43230edb9c826dc8a0e665f3515205d3655259a8fbbcf29454c6f",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/fort.8.gz": "509a728d8fe11cecf52875a185f21c386c3602a3c170854f53bacd5bb5aa0cd9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/fort.9.gz": "6b316da8b9d39c498f8f5722d66839f628190ea017962cbcb3ddbb9dd04e08a9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/opacity.sha256.gz": "f96b0c785b2d81c6dcf591c6a3c7492f26c128726b31e2e07aa6fca922055cfe",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/completed.json.gz": "09e4b0224842aa10884c9e7055cfcad2f0aa8bfe903387ebc34ea3c06d934d3a",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y000-t6000-g570-400-deep/refined_initializer/run.log.gz": "0e5f630abf9b91e6a798729751159c9f6bb3fbda968d73a90b304f24dd480dbf",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/provenance.json": "d761714ad6212467e970fd21a6680b581601c4fec2bb9e979e083bdeea7613c7",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/validated.json": "ef3788c073aa3e3bc2ba40341ae5b12bbc9ce23f553598e667f2132b1b2eddaf",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/completed.json": "1ec8f4a3c3b53699460c27f566b32a52db2fe165538607fa1f997506fa3cdb0a",
+    "/private/tmp/ember-nongrey-x020-opacity-13k-v1/plane-001/opacity/fort.63": "1da6810bebfda1aa730de858c221ef0f246a4ed3a3afc35fd235cb3b565a3ba4",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/run.log.gz": "a5cacc6d629be08d15fe3f79dd2e978e2f858e5c8796b22f787771f877109a64",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/fort.9.gz": "0df4dbceadd1565a4b787566f13764f36f30ac911c093c7b9bdefbb4412a170c",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/fort.5.gz": "a9e46345b144ec5b84378c59578a8f79d966ed6b2f053e5e40eca034346578c9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/final/fort.8.gz": "e0eb360fe9c793d805082290e041f6fa87f5b2c03e4844b32359ab74397c5702",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/fort.5.gz": "a9e46345b144ec5b84378c59578a8f79d966ed6b2f053e5e40eca034346578c9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/fort.7.gz": "a57de44f365b58d60ffd57e6ac77c179558b6a286b1629e43065d74fb7285151",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/fort.8.gz": "916699513dc423099ac95918a7c3051388620b62118c9ceafad67ade68cf5d35",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/fort.9.gz": "9c4423565bd01820b2edd643116c8222aed0e28ef161702b67c161471c0a7cad",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/completed.json.gz": "007ce6d8bb6aaa064e7be2efdc43d9e55374c93bfebf937aaee4a83b66f7f0d5",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/initializer/run.log.gz": "9a9ee77da9675d3b70d7f7dd9d6fb01f7ed4e6c447453881bf06fa437fdf3f79",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/fort.5.gz": "a9e46345b144ec5b84378c59578a8f79d966ed6b2f053e5e40eca034346578c9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/fort.7.gz": "19509671bb5c834be82a8142443ab86daff9fe81480b934a7bf40c372c7f0b22",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/fort.8.gz": "676758a189d78cee5c15b04d5ea6cabe6e5e2c41c6eb4801836c12ae75c71300",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/fort.9.gz": "7aae76f5bdc00a96db2e49a40a7e117e2cfe0c5b2c1ea44f6fdbd734b1153cf9",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/ember-masses.dat.gz": "d42aefa1813a67c9226e158e2517f4eea6650ef00f6697f2b617bdf4c6e51eda",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/opacity.sha256.gz": "933a29c2d83bdcb5320c3dc67aeb8660690fc52b3c9c979039a64043cfd56a4b",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/completed.json.gz": "0a64c27f3847fb687fbbca2813a41c2cef606fbb6d745b271bf89a5302e83217",
+    "/private/tmp/ember-nongrey-forward-parallel-v1/x200-y120-t6000-g570-400-deep/refined_initializer/run.log.gz": "7d003efd1426e450d8bfdf95233d2ff8b9364edccd75e6b39650734dbf8b59fb",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/provenance.json": "20855f88788e946d08005274dbb25e1c788b3836d05518a1782fd49c9733d0e2",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/validated.json": "66b7e7af3d160cb484baa7ffa97ccd70573776be53fe53c8d1f7dfab7e765fab",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/completed.json": "c297c9fae0e408780681d026817d84b54acbbf4e795b20d7c55612f7e0f15b5d",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/run.log.gz": "e3ce371c2ca52684af1972afaa5a7545e47263211c24b5213dcf2c60e927091b",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.9.gz": "a353597a0138e3e6b171c0eede3d00d57eb73764cae7c28f207956b91d9f6bad",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final/fort.8.gz": "1102e47c7ff10a1f963d9d1a1f1517d272d42e001a5f0b6044c88026c2570629",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.7.gz": "b72f0be762989a7c351faf1700dcf4f09b929cc6c9698978b7fd47450c516727",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.8.gz": "1ab1832599900d7f74e9c14ebc7e2627bb5d22517c4081db447bedc315f035f3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.9.gz": "f42e3c98ec953b23d1ecb7beca9e821441856166ad120186f5c07b3eb0b2de6d",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/completed.json.gz": "6a2b01e63b3f4ca5f852f615e42af94ac1fa0cdc9f8ecfa34bfa777063638d85",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/initializer/run.log.gz": "a83636a9292f7e17b1de0355aa496bcc359ffe9cf6f6780a54e7aecc70989581",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.5.gz": "1007b66c0193858b712606ad3080fd869eea2a7472e48bd87e8124556888ced5",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.7.gz": "d5fad5a8cdf995c3a86d41087e86db77539ce4977f8409fddb18a82425b73ebb",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.8.gz": "0c1521fec8259e489e8a6a8b500c554c13d4bb8441c1be310b55e4114d0e44c3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.9.gz": "04a84880904ec1fa85e82a43d5656aff94c7b756abd629ef12e0f2afe31c04a7",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/completed.json.gz": "6b2b09abf1785639a64599d1b39b19e3ac63caa12be5d0ad91f486ae52c73e0e",
+    "/private/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/refined_initializer/run.log.gz": "faaa0d5d89ab14ea1db9792bfabfc9a73bd91edbef1bc9fd03b4f9d3a8bf1323",
+    "/Users/greglaughlin/Projects/ember/data/atmosphere/sources/nongrey_warm_gravity_v1_plan_specification.json": "2a6c261ad1fecf9c0a54a6148f9df687c1840531363d797309b99ff3a0d02476",
+    "/Users/greglaughlin/Projects/ember/data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json": "b08502aff35692f11701c5a8e11b492c898a74b2f3b94ad4123a0b765cddb7ba",
+    "/private/tmp/ember-prepare-nongrey-warm-gravity-v1.py": "8393f358855c36257c628e686490bff75d14a2e2e5291a8e9cb1e7835fbb2348",
+    "/Users/greglaughlin/Projects/ember/scripts/run_nongrey_plan.py": "76f93dc62f033f32e1f3001171b22ebef1b826c0b1ccee8e212b224a90284818",
+    "/Users/greglaughlin/Projects/ember/scripts/run_nongrey_continuation.py": "87900da78e807bdf41a8754530a2f8a7baa5298746ea17fb5d54c3957e77f2bd",
+    "/Users/greglaughlin/Projects/ember/scripts/assemble_nongrey_grid.py": "ba0919410e7ad6934659f4a0b27570b49d989f71331f6a87fc388b291a6fd614",
+    "/Users/greglaughlin/Projects/ember/scripts/generate_nongrey_grid.py": "4020f969139b57f7479aa8bd1cbd5ed8c5b5e174bbbd88afdf8106808beee5e1",
+    "/Users/greglaughlin/Projects/ember/scripts/import_nongrey_grid.py": "5cfacbc1e33accd40e49311813a40a470fb44c3bf3406a78cb9fab67f10293e4",
+    "/private/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json": "e05ec1dadcf08a179d62c486f08369a177ce00e7a30387ac33c219cdaa04aff5",
+    "/private/tmp/ember-nongrey-conref-indexed-fine-v1/source.json": "5170b689bcfcf528fa0bc3204ec9e44161591080fae2f3b883668dd56fe11f7e"
+  }
+}

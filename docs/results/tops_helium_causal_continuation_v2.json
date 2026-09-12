@@ -1,0 +1,878 @@
+{
+  "scope": "Test a causal, sum-conserving low-frequency continuation of pure-He spectra.\n\nThe join-frequency variation is a physical-model sensitivity, not numerical\nconvergence. The continued absorption replaces the low-frequency source;\nit never multiplies an already corrected spectrum by a second damping factor.\nThese calculations are diagnostics and do not select an opacity table.\n",
+  "accepted_for_stellar_opacity": false,
+  "analytic_controls": {
+    "real_scaled_absolute": 1.8526189669021418e-06,
+    "imaginary_relative": 2.1851088536362084e-06,
+    "collision_relative": 6.513290857768084e-07,
+    "sum_relative": 0.0,
+    "independent_transform_scaled_absolute": 2.9363397067983484e-08
+  },
+  "records": [
+    {
+      "temperature_keV": 1.125,
+      "density_atomic": 10000.0,
+      "density_baryonic": 9993.499228751696,
+      "free_electron_density": 3.0091129530645925e+27,
+      "plasma_u": 1.8106062724957384,
+      "conductive_opacity_baryonic": 0.9419322737754139,
+      "thermal_conductivity_cgs": 71484536277968.8,
+      "Wiedemann_Franz_collision_u": 0.022134785841376643,
+      "measured_conductivity_sum_fraction": 0.12134731370176859,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 0.9053031362478692,
+          "collision_u": 0.034960463291634276,
+          "collision_over_Wiedemann_Franz": 1.5794353531210834,
+          "conductivity_sum_relative_error": 4.440892098500626e-16,
+          "high_frequency_tail_weight_fraction": 6.66961702081031e-10,
+          "rosseland_atomic": 11.86742148428475,
+          "classical_component_rosseland_atomic": 11.863279034232626,
+          "combined_relative_change_from_classical": 2.566157672956315e-05,
+          "combined_opacity_baryonic": 0.8727092637575303,
+          "frequency_integration_relative_change": 5.4256143200426266e-06,
+          "spectral_transform_refinement_relative_change": -2.8957245712391e-08,
+          "lowest_frequency_scattering_relative_effect": -1.7608137170554983e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 1.0753461368948418e-06,
+          "calculations": [
+            {
+              "rosseland": 11.86735744022813,
+              "classical_component_rosseland": 11.863214649607185,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.0737518142276777e-06,
+              "lowest_frequency_scattering_relative_effect": -1.765254609153999e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.8674218279326,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.0753462075980636e-06,
+              "lowest_frequency_scattering_relative_effect": -1.7630341631047486e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.86742148428475,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.0753461368948418e-06,
+              "lowest_frequency_scattering_relative_effect": -1.7608137170554983e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 1.3579547043718039,
+          "collision_u": 0.030844552101088614,
+          "collision_over_Wiedemann_Franz": 1.3934877130561965,
+          "conductivity_sum_relative_error": -1.1102230246251565e-16,
+          "high_frequency_tail_weight_fraction": 6.66961702081031e-10,
+          "rosseland_atomic": 11.867180460591333,
+          "classical_component_rosseland_atomic": 11.863279034232626,
+          "combined_relative_change_from_classical": 2.4168942182711817e-05,
+          "combined_opacity_baryonic": 0.8727079611549607,
+          "frequency_integration_relative_change": 5.425526700575389e-06,
+          "spectral_transform_refinement_relative_change": -2.8911162797129464e-08,
+          "lowest_frequency_scattering_relative_effect": -1.7530421558831222e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 9.633440111799295e-07,
+          "calculations": [
+            {
+              "rosseland": 11.867116418328344,
+              "classical_component_rosseland": 11.863214649607185,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.615814499156682e-07,
+              "lowest_frequency_scattering_relative_effect": -1.758593271006248e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.86718080368533,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.633440720405601e-07,
+              "lowest_frequency_scattering_relative_effect": -1.7530421558831222e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.867180460591333,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.633440111799295e-07,
+              "lowest_frequency_scattering_relative_effect": -1.7530421558831222e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 1.8106062724957384,
+          "collision_u": 0.02783192441352489,
+          "collision_over_Wiedemann_Franz": 1.2573839481879496,
+          "conductivity_sum_relative_error": -8.43769498715119e-15,
+          "high_frequency_tail_weight_fraction": 6.66961702081031e-10,
+          "rosseland_atomic": 11.86691040898459,
+          "classical_component_rosseland_atomic": 11.863279034232626,
+          "combined_relative_change_from_classical": 2.2496474069377825e-05,
+          "combined_opacity_baryonic": 0.8727065016139989,
+          "frequency_integration_relative_change": 5.425426544025669e-06,
+          "spectral_transform_refinement_relative_change": -2.8885843050829862e-08,
+          "lowest_frequency_scattering_relative_effect": -1.7463808177353712e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 8.698896791352958e-07,
+          "calculations": [
+            {
+              "rosseland": 11.866846369067027,
+              "classical_component_rosseland": 11.863214649607185,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.808360252812499e-07,
+              "lowest_frequency_scattering_relative_effect": -1.7508217098338719e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.86691075177031,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.698897275623158e-07,
+              "lowest_frequency_scattering_relative_effect": -1.7463808177353712e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 11.86691040898459,
+              "classical_component_rosseland": 11.863279034232626,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.698896791352958e-07,
+              "lowest_frequency_scattering_relative_effect": -1.7463808177353712e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic": 20000.0,
+      "density_baryonic": 19986.998457503392,
+      "free_electron_density": 6.018225906129185e+27,
+      "plasma_u": 2.560583946681269,
+      "conductive_opacity_baryonic": 0.25610750615918754,
+      "thermal_conductivity_cgs": 131455717182759.92,
+      "Wiedemann_Franz_collision_u": 0.024073428457784457,
+      "measured_conductivity_sum_fraction": 0.1302318312434419,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 1.2802919733406346,
+          "collision_u": 0.03735859019066225,
+          "collision_over_Wiedemann_Franz": 1.5518599794032186,
+          "conductivity_sum_relative_error": 2.220446049250313e-16,
+          "high_frequency_tail_weight_fraction": 1.2708241470707417e-09,
+          "rosseland_atomic": 17.682187019099757,
+          "classical_component_rosseland_atomic": 17.669920586463554,
+          "combined_relative_change_from_classical": 9.90481689733258e-06,
+          "combined_opacity_baryonic": 0.2524533670351592,
+          "frequency_integration_relative_change": 1.147128152467758e-06,
+          "spectral_transform_refinement_relative_change": -2.425901424185639e-08,
+          "lowest_frequency_scattering_relative_effect": -6.936673457857978e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 4.7773495035745235e-06,
+          "calculations": [
+            {
+              "rosseland": 17.68216716434044,
+              "classical_component_rosseland": 17.66990041515707,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.76302933130532e-06,
+              "lowest_frequency_scattering_relative_effect": -6.958877918350481e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.682187448052193,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.77734969335461e-06,
+              "lowest_frequency_scattering_relative_effect": -6.936673457857978e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.682187019099757,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.7773495035745235e-06,
+              "lowest_frequency_scattering_relative_effect": -6.936673457857978e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 1.9204379600109518,
+          "collision_u": 0.03303712086475046,
+          "collision_over_Wiedemann_Franz": 1.3723479778829542,
+          "conductivity_sum_relative_error": 4.440892098500626e-16,
+          "high_frequency_tail_weight_fraction": 1.2708241470707417e-09,
+          "rosseland_atomic": 17.681305559633007,
+          "classical_component_rosseland_atomic": 17.669920586463554,
+          "combined_relative_change_from_classical": 9.193513667682396e-06,
+          "combined_opacity_baryonic": 0.2524531874660425,
+          "frequency_integration_relative_change": 1.1470804905933107e-06,
+          "spectral_transform_refinement_relative_change": -2.420095468469441e-08,
+          "lowest_frequency_scattering_relative_effect": -6.906697436193099e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 4.186837675433589e-06,
+          "calculations": [
+            {
+              "rosseland": 17.68128570567961,
+              "classical_component_rosseland": 17.66990041515707,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.26585431208708e-06,
+              "lowest_frequency_scattering_relative_effect": -6.928901896685602e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.681305987537492,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.186837836220992e-06,
+              "lowest_frequency_scattering_relative_effect": -6.906697436193099e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.681305559633007,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 4.186837675433589e-06,
+              "lowest_frequency_scattering_relative_effect": -6.906697436193099e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 2.560583946681269,
+          "collision_u": 0.02987302333390202,
+          "collision_over_Wiedemann_Franz": 1.2409127094750056,
+          "conductivity_sum_relative_error": -1.1102230246251565e-16,
+          "high_frequency_tail_weight_fraction": 1.2708241470707417e-09,
+          "rosseland_atomic": 17.68030587795461,
+          "classical_component_rosseland_atomic": 17.669920586463554,
+          "combined_relative_change_from_classical": 8.38672514191785e-06,
+          "combined_opacity_baryonic": 0.25245298379158004,
+          "frequency_integration_relative_change": 1.147027799408562e-06,
+          "spectral_transform_refinement_relative_change": -2.416640654256952e-08,
+          "lowest_frequency_scattering_relative_effect": -6.88116230662672e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 3.819211906760563e-06,
+          "calculations": [
+            {
+              "rosseland": 17.680286025444506,
+              "classical_component_rosseland": 17.66990041515707,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.9105380198833216e-06,
+              "lowest_frequency_scattering_relative_effect": -6.898925875020723e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.68030630522408,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.81921205187088e-06,
+              "lowest_frequency_scattering_relative_effect": -6.877831637552845e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.68030587795461,
+              "classical_component_rosseland": 17.669920586463554,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.819211906760563e-06,
+              "lowest_frequency_scattering_relative_effect": -6.88116230662672e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic": 50000.0,
+      "density_baryonic": 49967.49614375848,
+      "free_electron_density": 1.5045564765322964e+28,
+      "plasma_u": 4.04863870578798,
+      "conductive_opacity_baryonic": 0.04175184456354861,
+      "thermal_conductivity_cgs": 322541878089255.5,
+      "Wiedemann_Franz_collision_u": 0.024528518759432197,
+      "measured_conductivity_sum_fraction": 0.14008769223791856,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 2.02431935289399,
+          "collision_u": 0.03948619732642269,
+          "collision_over_Wiedemann_Franz": 1.6098076575145275,
+          "conductivity_sum_relative_error": 2.220446049250313e-16,
+          "high_frequency_tail_weight_fraction": 2.9846204066772944e-09,
+          "rosseland_atomic": 35.505789405218145,
+          "classical_component_rosseland_atomic": 35.45689045868947,
+          "combined_relative_change_from_classical": 1.6187615206053607e-06,
+          "combined_opacity_baryonic": 0.04170283738701338,
+          "frequency_integration_relative_change": 3.7126300758139053e-06,
+          "spectral_transform_refinement_relative_change": -1.883626088439172e-08,
+          "lowest_frequency_scattering_relative_effect": -4.791944618887101e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 3.846214256294198e-05,
+          "calculations": [
+            {
+              "rosseland": 35.50565825463977,
+              "classical_component_rosseland": 35.45675892853696,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.8605336994546194e-05,
+              "lowest_frequency_scattering_relative_effect": -4.80693262971954e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.50579007401447,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.846214348598351e-05,
+              "lowest_frequency_scattering_relative_effect": -4.791833596584638e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.505789405218145,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.846214256294198e-05,
+              "lowest_frequency_scattering_relative_effect": -4.791944618887101e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 3.0364790293409847,
+          "collision_u": 0.03507909845543999,
+          "collision_over_Wiedemann_Franz": 1.4301352152359657,
+          "conductivity_sum_relative_error": 2.220446049250313e-16,
+          "high_frequency_tail_weight_fraction": 2.9846204066772944e-09,
+          "rosseland_atomic": 35.50137877549405,
+          "classical_component_rosseland_atomic": 35.45689045868947,
+          "combined_relative_change_from_classical": 1.4729338178032236e-06,
+          "combined_opacity_baryonic": 0.04170283130559424,
+          "frequency_integration_relative_change": 3.7127510479351145e-06,
+          "spectral_transform_refinement_relative_change": -1.8773172794084303e-08,
+          "lowest_frequency_scattering_relative_effect": -4.7725157159561604e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 3.407513757688137e-05,
+          "calculations": [
+            {
+              "rosseland": 35.50124763467322,
+              "classical_component_rosseland": 35.45675892853696,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.45239552177723e-05,
+              "lowest_frequency_scattering_relative_effect": -4.7875037267886e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.50137944196758,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.4075138343572995e-05,
+              "lowest_frequency_scattering_relative_effect": -4.7725157159561604e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.50137877549405,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.407513757688137e-05,
+              "lowest_frequency_scattering_relative_effect": -4.7725157159561604e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 4.04863870578798,
+          "collision_u": 0.03193819736023918,
+          "collision_over_Wiedemann_Franz": 1.302084225854758,
+          "conductivity_sum_relative_error": -2.220446049250313e-16,
+          "high_frequency_tail_weight_fraction": 2.9846204066772944e-09,
+          "rosseland_atomic": 35.496307069983885,
+          "classical_component_rosseland_atomic": 35.45689045868947,
+          "combined_relative_change_from_classical": 1.3052043663641655e-06,
+          "combined_opacity_baryonic": 0.04170282431081153,
+          "frequency_integration_relative_change": 3.712625260998692e-06,
+          "spectral_transform_refinement_relative_change": -1.8730243134257307e-08,
+          "lowest_frequency_scattering_relative_effect": -4.755418281376933e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 3.1139483271556326e-05,
+          "calculations": [
+            {
+              "rosseland": 35.496175950838854,
+              "classical_component_rosseland": 35.45675892853696,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.1040136403953536e-05,
+              "lowest_frequency_scattering_relative_effect": -4.77029526990691e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.49630773483836,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.113948399767319e-05,
+              "lowest_frequency_scattering_relative_effect": -4.755418281376933e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 35.496307069983885,
+              "classical_component_rosseland": 35.45689045868947,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.1139483271556326e-05,
+              "lowest_frequency_scattering_relative_effect": -4.755418281376933e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic": 10000.0,
+      "density_baryonic": 9993.499228751696,
+      "free_electron_density": 3.0091129530645925e+27,
+      "plasma_u": 1.4814051320419677,
+      "conductive_opacity_baryonic": 1.3711597877958857,
+      "thermal_conductivity_cgs": 89659072274475.3,
+      "Wiedemann_Franz_collision_u": 0.01764790624465804,
+      "measured_conductivity_sum_fraction": 0.1078958863059541,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 0.7407025660209838,
+          "collision_u": 0.02782097020764491,
+          "collision_over_Wiedemann_Franz": 1.5764459433291824,
+          "conductivity_sum_relative_error": -3.3306690738754696e-16,
+          "high_frequency_tail_weight_fraction": 6.305838307862778e-10,
+          "rosseland_atomic": 6.687677892704872,
+          "classical_component_rosseland_atomic": 6.686431052769725,
+          "combined_relative_change_from_classical": 3.171010022118281e-05,
+          "combined_opacity_baryonic": 1.1379915719266862,
+          "frequency_integration_relative_change": 1.8506764416503785e-06,
+          "spectral_transform_refinement_relative_change": -3.055746533586756e-08,
+          "lowest_frequency_scattering_relative_effect": -7.605027718682322e-14,
+          "inverse_rosseland_fraction_negative_epsilon1": 3.218831791958218e-07,
+          "calculations": [
+            {
+              "rosseland": 6.687665720357965,
+              "classical_component_rosseland": 6.686418673596392,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.27651602739526e-07,
+              "lowest_frequency_scattering_relative_effect": -7.627232179174825e-14,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687678097063364,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.2188320245063025e-07,
+              "lowest_frequency_scattering_relative_effect": -7.593925488436071e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687677892704872,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 3.218831791958218e-07,
+              "lowest_frequency_scattering_relative_effect": -7.605027718682322e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 1.1110538490314759,
+          "collision_u": 0.024610770535996036,
+          "collision_over_Wiedemann_Franz": 1.39454336366081,
+          "conductivity_sum_relative_error": 4.440892098500626e-16,
+          "high_frequency_tail_weight_fraction": 6.305838307862778e-10,
+          "rosseland_atomic": 6.687614850536051,
+          "classical_component_rosseland_atomic": 6.686431052769725,
+          "combined_relative_change_from_classical": 3.0107023717196313e-05,
+          "combined_opacity_baryonic": 1.1379897476969822,
+          "frequency_integration_relative_change": 1.850678196024802e-06,
+          "spectral_transform_refinement_relative_change": -3.0525493910360524e-08,
+          "lowest_frequency_scattering_relative_effect": -7.560618797697316e-14,
+          "inverse_rosseland_fraction_negative_epsilon1": 2.8867335261512066e-07,
+          "calculations": [
+            {
+              "rosseland": 6.687602678078344,
+              "classical_component_rosseland": 6.686418673596392,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.9501443553677197e-07,
+              "lowest_frequency_scattering_relative_effect": -7.582823258189819e-14,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687615054678804,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.8867337090483416e-07,
+              "lowest_frequency_scattering_relative_effect": -7.560618797697316e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687614850536051,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.8867335261512066e-07,
+              "lowest_frequency_scattering_relative_effect": -7.560618797697316e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 1.4814051320419677,
+          "collision_u": 0.0222353534264108,
+          "collision_over_Wiedemann_Franz": 1.2599428577053646,
+          "conductivity_sum_relative_error": -4.107825191113079e-15,
+          "high_frequency_tail_weight_fraction": 6.305838307862778e-10,
+          "rosseland_atomic": 6.687544289523086,
+          "classical_component_rosseland_atomic": 6.686431052769725,
+          "combined_relative_change_from_classical": 2.831272349568259e-05,
+          "combined_opacity_baryonic": 1.1379877058631993,
+          "frequency_integration_relative_change": 1.850679584247672e-06,
+          "spectral_transform_refinement_relative_change": -3.050842189988856e-08,
+          "lowest_frequency_scattering_relative_effect": -7.527312106958561e-14,
+          "inverse_rosseland_fraction_negative_epsilon1": 2.6431712439571e-07,
+          "calculations": [
+            {
+              "rosseland": 6.687532117070357,
+              "classical_component_rosseland": 6.686418673596392,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.7165169941261934e-07,
+              "lowest_frequency_scattering_relative_effect": -7.549516567451064e-14,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687544493549515,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.643171435888996e-07,
+              "lowest_frequency_scattering_relative_effect": -7.527312106958561e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 6.687544289523086,
+              "classical_component_rosseland": 6.686431052769725,
+              "inverse_rosseland_fraction_negative_epsilon1": 2.6431712439571e-07,
+              "lowest_frequency_scattering_relative_effect": -7.527312106958561e-14,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic": 20000.0,
+      "density_baryonic": 19986.998457503392,
+      "free_electron_density": 6.018225906129185e+27,
+      "plasma_u": 2.0950232291028565,
+      "conductive_opacity_baryonic": 0.38014986264562495,
+      "thermal_conductivity_cgs": 161695329387041.1,
+      "Wiedemann_Franz_collision_u": 0.0195713123870821,
+      "measured_conductivity_sum_fraction": 0.11753670949763789,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 1.0475116145514283,
+          "collision_u": 0.03089281115296892,
+          "collision_over_Wiedemann_Franz": 1.5784741739322241,
+          "conductivity_sum_relative_error": -1.1102230246251565e-16,
+          "high_frequency_tail_weight_fraction": 1.1921019340176313e-09,
+          "rosseland_atomic": 9.728378944505348,
+          "classical_component_rosseland_atomic": 9.724372095647643,
+          "combined_relative_change_from_classical": 1.5485900976885958e-05,
+          "combined_opacity_baryonic": 0.3658625705575089,
+          "frequency_integration_relative_change": -3.254682570452694e-06,
+          "spectral_transform_refinement_relative_change": -2.654216013642241e-08,
+          "lowest_frequency_scattering_relative_effect": -3.005373727660299e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 1.4516126966963508e-06,
+          "calculations": [
+            {
+              "rosseland": 9.728410865606829,
+              "classical_component_rosseland": 9.724403754614771,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.4829486118517787e-06,
+              "lowest_frequency_scattering_relative_effect": -3.015365734881925e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.728379202717546,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.451612769940157e-06,
+              "lowest_frequency_scattering_relative_effect": -3.0042635046356736e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.728378944505348,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.4516126966963508e-06,
+              "lowest_frequency_scattering_relative_effect": -3.005373727660299e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 1.5712674218271423,
+          "collision_u": 0.02724146822139887,
+          "collision_over_Wiedemann_Franz": 1.3919080990899415,
+          "conductivity_sum_relative_error": -5.551115123125783e-16,
+          "high_frequency_tail_weight_fraction": 1.1921019340176313e-09,
+          "rosseland_atomic": 9.72811953423656,
+          "classical_component_rosseland_atomic": 9.724372095647643,
+          "combined_relative_change_from_classical": 1.4483688878685896e-05,
+          "combined_opacity_baryonic": 0.36586220389129254,
+          "frequency_integration_relative_change": -3.254553752163325e-06,
+          "spectral_transform_refinement_relative_change": -2.649750174832377e-08,
+          "lowest_frequency_scattering_relative_effect": -2.986499936241671e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 1.2959160974665072e-06,
+          "calculations": [
+            {
+              "rosseland": 9.728151452799244,
+              "classical_component_rosseland": 9.724403754614771,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.3305449297290504e-06,
+              "lowest_frequency_scattering_relative_effect": -2.9964919434632975e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.728119792007432,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.2959161634400237e-06,
+              "lowest_frequency_scattering_relative_effect": -2.986499936241671e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.72811953423656,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.2959160974665072e-06,
+              "lowest_frequency_scattering_relative_effect": -2.986499936241671e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 2.0950232291028565,
+          "collision_u": 0.024614471858994853,
+          "collision_over_Wiedemann_Franz": 1.2576812107521953,
+          "conductivity_sum_relative_error": -7.771561172376096e-16,
+          "high_frequency_tail_weight_fraction": 1.1921019340176313e-09,
+          "rosseland_atomic": 9.727833268012812,
+          "classical_component_rosseland_atomic": 9.724372095647643,
+          "combined_relative_change_from_classical": 1.337766110776073e-05,
+          "combined_opacity_baryonic": 0.3658617992433955,
+          "frequency_integration_relative_change": -3.2544433568038045e-06,
+          "spectral_transform_refinement_relative_change": -2.6472327774307303e-08,
+          "lowest_frequency_scattering_relative_effect": -2.9753977059954195e-13,
+          "inverse_rosseland_fraction_negative_epsilon1": 1.1856967116726193e-06,
+          "calculations": [
+            {
+              "rosseland": 9.727865184317436,
+              "classical_component_rosseland": 9.724403754614771,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.1615953864435046e-06,
+              "lowest_frequency_scattering_relative_effect": -2.9831692671677956e-13,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.72783352553121,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.1856967771825909e-06,
+              "lowest_frequency_scattering_relative_effect": -2.9753977059954195e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 9.727833268012812,
+              "classical_component_rosseland": 9.724372095647643,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.1856967116726193e-06,
+              "lowest_frequency_scattering_relative_effect": -2.9753977059954195e-13,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic": 50000.0,
+      "density_baryonic": 49967.49614375848,
+      "free_electron_density": 1.5045564765322964e+28,
+      "plasma_u": 3.312522577462892,
+      "conductive_opacity_baryonic": 0.06586721763327713,
+      "thermal_conductivity_cgs": 373287103755650.1,
+      "Wiedemann_Franz_collision_u": 0.021194074019212746,
+      "measured_conductivity_sum_fraction": 0.12834598500085442,
+      "variants": [
+        {
+          "join_over_plasma": 0.5,
+          "join_u": 1.656261288731446,
+          "collision_u": 0.0336756804563688,
+          "collision_over_Wiedemann_Franz": 1.5889196397937129,
+          "conductivity_sum_relative_error": -1.1102230246251565e-16,
+          "high_frequency_tail_weight_fraction": 2.7709344744978723e-09,
+          "rosseland_atomic": 17.44269584364493,
+          "classical_component_rosseland_atomic": 17.42656095512486,
+          "combined_relative_change_from_classical": 3.480901534347325e-06,
+          "combined_opacity_baryonic": 0.06561958562638229,
+          "frequency_integration_relative_change": 1.6955004167318322e-06,
+          "spectral_transform_refinement_relative_change": -2.0593595384532648e-08,
+          "lowest_frequency_scattering_relative_effect": -1.8958168368499173e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 1.0886237154034936e-05,
+          "calculations": [
+            {
+              "rosseland": 17.442666628804222,
+              "classical_component_rosseland": 17.426531421541068,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.109682976954004e-05,
+              "lowest_frequency_scattering_relative_effect": -1.901812041182893e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.44269620285276,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.088623744725912e-05,
+              "lowest_frequency_scattering_relative_effect": -1.8955947922449923e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.44269584364493,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 1.0886237154034936e-05,
+              "lowest_frequency_scattering_relative_effect": -1.8958168368499173e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 0.75,
+          "join_u": 2.484391933097169,
+          "collision_u": 0.029789064261780088,
+          "collision_over_Wiedemann_Franz": 1.4055374268663898,
+          "conductivity_sum_relative_error": -4.440892098500626e-16,
+          "high_frequency_tail_weight_fraction": 2.7709344744978723e-09,
+          "rosseland_atomic": 17.441383993940846,
+          "classical_component_rosseland_atomic": 17.42656095512486,
+          "combined_relative_change_from_classical": 3.1981258994395745e-06,
+          "combined_opacity_baryonic": 0.06561956707082689,
+          "frequency_integration_relative_change": 1.6952348560472785e-06,
+          "spectral_transform_refinement_relative_change": -2.0540253165002298e-08,
+          "lowest_frequency_scattering_relative_effect": -1.886490963443066e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 9.698213040244814e-06,
+          "calculations": [
+            {
+              "rosseland": 17.44135478499873,
+              "classical_component_rosseland": 17.426531421541068,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.598269088118568e-06,
+              "lowest_frequency_scattering_relative_effect": -1.8923751454735793e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.441384352191296,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.698213299270671e-06,
+              "lowest_frequency_scattering_relative_effect": -1.8866019857455285e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.441383993940846,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 9.698213040244814e-06,
+              "lowest_frequency_scattering_relative_effect": -1.886490963443066e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        },
+        {
+          "join_over_plasma": 1.0,
+          "join_u": 3.312522577462892,
+          "collision_u": 0.027051889203331604,
+          "collision_over_Wiedemann_Franz": 1.2763892953666511,
+          "conductivity_sum_relative_error": 2.220446049250313e-16,
+          "high_frequency_tail_weight_fraction": 2.7709344744978723e-09,
+          "rosseland_atomic": 17.439926695027886,
+          "classical_component_rosseland_atomic": 17.42656095512486,
+          "combined_relative_change_from_classical": 2.8839482846265696e-06,
+          "combined_opacity_baryonic": 0.06561954645469376,
+          "frequency_integration_relative_change": 1.6946024861130837e-06,
+          "spectral_transform_refinement_relative_change": -2.050644953843772e-08,
+          "lowest_frequency_scattering_relative_effect": -1.87871940227069e-12,
+          "inverse_rosseland_fraction_negative_epsilon1": 8.869381142686403e-06,
+          "calculations": [
+            {
+              "rosseland": 17.43989749896521,
+              "classical_component_rosseland": 17.426531421541068,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.754603896528829e-06,
+              "lowest_frequency_scattering_relative_effect": -1.884381539696278e-12,
+              "integration_intervals": 256,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.43992705265887,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.869381395740025e-06,
+              "lowest_frequency_scattering_relative_effect": -1.878497357665765e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 1
+            },
+            {
+              "rosseland": 17.439926695027886,
+              "classical_component_rosseland": 17.42656095512486,
+              "inverse_rosseland_fraction_negative_epsilon1": 8.869381142686403e-06,
+              "lowest_frequency_scattering_relative_effect": -1.87871940227069e-12,
+              "integration_intervals": 512,
+              "spectral_refinement": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "maximum_numerical_relative_change": 5.4256143200426266e-06,
+  "numerical_relative_criterion": 0.0001,
+  "numerical_checks_passed": true,
+  "assumptions": [
+    "Nonrelativistic conductivity sum, fully ionized pure helium.",
+    "Positive index-one absorption is proportional to optical conductivity; its low-frequency part is replaced, not damped twice.",
+    "A continuous Drude low-frequency part, retained high-frequency absorption, and a power-three far tail define one causal response.",
+    "Join-frequency variation is physical approximation sensitivity, not an error bound.",
+    "Rosseland integration uses n_real^3/(kappa_abs+n_real*kappa_scatter) with full thermal normalization; deeply damped modes require a separate transport-validity assessment.",
+    "Wiedemann-Franz uses the degenerate Lorenz number as a diagnostic only; finite-temperature and electron-electron corrections are not inferred from thermal conductivity alone.",
+    "Atomic-mass opacities/densities are converted explicitly for comparison with baryonic conduction."
+  ],
+  "references": [
+    "https://doi.org/10.1016/j.hedp.2017.02.008",
+    "https://doi.org/10.1016/j.hedp.2010.01.004"
+  ],
+  "input_sha256": {
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-on/receipt.json": "260ebe20ab368e6780cc34f677acbc393718ce690d6af71a3dbb2f2bd34d3403",
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-on/request.json": "c1d59054bf1dc91d303b8d5cf60ad7521541bfc21952611ebebc0fd5098a43c8",
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-on/source.txt": "5b9a3c8dc9bbb4ecc5fd65bbe0d635ad4fd1b1bf29594b81a34dab844ac1c5aa",
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-off/receipt.json": "2971ea7fc82a944d5df9a317ae646df11a0aa0abfb5dc63c255c74e2e6e7fc0b",
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-off/request.json": "35178b2b7dec543bb024f886c52fe46fa561b286ccdf2aa498390a154f041e9f",
+    "/private/tmp/ember-tops-helium-spectra-v1/cutoff-off/source.txt": "2abaf6e9fe2a6b4f5538e7cf3cfc3c6bc4119bb330d71440daf2e20bfb82a66b",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_causal_helium.py": "6225430c4afd075ce19e9528b93fffd76645877fe3e5e7c954b1e9600a5dcce5",
+    "/private/tmp/ember-conduction-composition-probe-v1": "6b08d87e1f54661bd48b108a06934d704de37d2f613ce0057d6dc8afed09ae32",
+    "/Users/greglaughlin/Projects/ember/data/conduction/condtab21wd_metals.dat": "6bcab3766cbfe74400aca70da1befe91b6b008ec6f1af4bd2380ac04e9e9e31a",
+    "/Users/greglaughlin/Projects/ember/scripts/conduction_composition_probe.cpp": "0e5c2bf630b2c5d58b8151a7091339a43a268e9309744f8363f1ea4a406ecfa9",
+    "/Users/greglaughlin/Projects/ember/scripts/causal_conductivity.py": "2e6fc35e47e8826629823d46dcfbf16d2e852173596bd247ea8b18ccea134877",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_conductivity_weight.py": "50f59741811af3001d7f29447034cb597c25cb9142430ada1e48b7785d15cf32"
+  }
+}

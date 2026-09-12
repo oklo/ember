@@ -1,0 +1,36 @@
+{
+  "scope": "Check the additional first-law-flagged X=.6 isotherm at tighter electron integration precision; preserve every original row.",
+  "created_utc": "2026-09-12T18:49:14.705416+00:00",
+  "tasks": [
+    {
+      "task_id": 12851,
+      "original_source_file": "/tmp/ember-smooth-composition-source-run-v2/isotherms/request-12851.json.gz",
+      "original_source_sha256": "d3413c49c4c9126897e01377b67d0dcf01eb1cc0f6b2b57dc20e1e21c686f487",
+      "original_first_law_failures": [
+        {
+          "density_index": 425,
+          "maximum_absolute_defect": 4.287128068103385e-07
+        }
+      ]
+    }
+  ],
+  "source": {
+    "probe": "/tmp/ember-freeeos-quadrature13-builder-check-v1/probe",
+    "probe_sha256": "f0675c96bcef14785594ecc362f2599f2736325b754a18654cd2f4bf77805ab2",
+    "library": "/private/tmp/ember-freeeos-quadrature13-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+    "library_sha256": "a3ab58bfdaf35a884c72035976a0f94520d59939d3591207f4aeb07fb4d239ae",
+    "relative_electron_integral_target": 1e-13,
+    "source_options": [
+      3,
+      223,
+      -2
+    ],
+    "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+    "build_receipt": "/tmp/ember-freeeos-quadrature13-builder-check-v1/build_receipt.json",
+    "build_receipt_sha256": "2b2ff4185d519b419b42a083c44e45f3e68c7ccfac96d79ac85be7618f596a1c"
+  },
+  "criteria": {
+    "first_law": 1e-07,
+    "maximum_relative_source_change": 1e-05
+  }
+}

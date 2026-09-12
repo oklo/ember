@@ -1,0 +1,129 @@
+{
+  "scope": "Measured CPU use and awake versus UTC duration of the two refined-EOS source allocations; filtered macOS sleep events provide independent evidence of suspension. System reason labels are not direct temperature measurements.",
+  "created_utc": "2026-09-12T18:58:41.635682+00:00",
+  "allocations": [
+    {
+      "receipt": "/tmp/ember-smooth-composition-source-run-v1/receipt.json",
+      "receipt_sha256": "501357f8cc94f6f78e501a4e65897363bb2ce2a21701f0dbf36a9a26be8deb18",
+      "start_utc": "2026-09-12T14:14:50.636498+00:00",
+      "end_utc": "2026-09-12T15:44:50.655431+00:00",
+      "cpu_seconds": 17947.28566900005,
+      "awake_elapsed_seconds": 2270.063883041963,
+      "utc_interval_seconds": 5400.018933,
+      "new_isotherms": 5762,
+      "reused_isotherms": 0
+    },
+    {
+      "receipt": "/tmp/ember-smooth-composition-source-run-v2/receipt.json",
+      "receipt_sha256": "fc024b0da50dd0efe9c35b83259c1913fa9fc4cc3603460199e3503197aa1328",
+      "start_utc": "2026-09-12T16:16:45.871011+00:00",
+      "end_utc": "2026-09-12T18:51:26.474270+00:00",
+      "cpu_seconds": 21443.49281700008,
+      "awake_elapsed_seconds": 2715.5967623330653,
+      "utc_interval_seconds": 9280.603259,
+      "new_isotherms": 7834,
+      "reused_isotherms": 5762
+    }
+  ],
+  "total_cpu_seconds": 39390.77848600013,
+  "total_awake_elapsed_seconds": 4985.660645375028,
+  "total_allocation_utc_seconds": 14680.622191999999,
+  "utc_minus_awake_seconds": 9694.96154662497,
+  "mean_used_cpu_cores_while_awake": 7.90081421256402,
+  "recorded_sleep_events": [
+    {
+      "utc": "2026-09-12T14:27:50+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T14:32:42+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T14:56:49+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T15:07:35+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T15:18:36+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T15:19:46+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T15:20:41+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T15:41:59+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v1/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T16:24:35+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T16:30:59+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T16:55:12+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T17:17:28+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T17:28:49+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T17:41:50+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T17:52:24+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T17:57:50+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T18:20:50+00:00",
+      "reason": "Dark Wake Thermal Emergency",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    },
+    {
+      "utc": "2026-09-12T18:31:00+00:00",
+      "reason": "Maintenance Sleep",
+      "allocation": "/tmp/ember-smooth-composition-source-run-v2/receipt.json"
+    }
+  ],
+  "power_events_file": "/tmp/ember-source-time-accounting-v1/power_events.txt",
+  "power_events_sha256": "562fc7c6a96d35b5e19d74b1f4239330d7fa20683800edffe13b004ffca61918",
+  "decision": "Separate suspension from computation timing. Do not bypass macOS thermal or sleep protection.",
+  "accepted_for_evolution": false
+}

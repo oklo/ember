@@ -1,0 +1,296 @@
+{
+  "scope": "Measure finite-temperature electron dispersion in existing TOPS controls.\n\nUse Braaten & Segel (1993), equations 1, 4, 11 and 18, for collisionless free\nelectrons. Keep the atomic absorption and the scattering prescription fixed.\nThese comparisons do not include collision damping or bound-electron\ndispersion and do not accept a production opacity table.\n",
+  "accepted_for_stellar_opacity": false,
+  "reference": "https://arxiv.org/abs/hep-ph/9302213",
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_classical_cutoff_v1.json": "bb33cbc27e48df2526001f73ce947719256a139beca9261f3fc6a99290705a60",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_refractive_conventions_v1.json": "0b216f2c692d304e9ecacb77d6a3f241e99a444a8beb6e2a8680e6c5450c7c76",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_means_v1.json": "0f3d95d038625616f37ec5cee4ec14f401dfc340f8666703967a278c31eafa9e",
+    "/private/tmp/ember-plasma-conduction-probe-v1": "4cb8e7015fb3c88f623aec33442d234ec158869e3c724fada94a887a180e637a",
+    "/Users/greglaughlin/Projects/ember/data/conduction/condtab21wd_metals.dat": "6bcab3766cbfe74400aca70da1befe91b6b008ec6f1af4bd2380ac04e9e9e31a",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_classical_cutoff.py": "6f3494e0dd606994c40e728021c61209e6b6e252ea62c87e304edab7cd926d39",
+    "/Users/greglaughlin/Projects/ember/scripts/benchmark_conduction_profile.cpp": "f7f0ca4fc541ebfe751de4a3b1c80e56e493bc8b329c0fb626bea3080905f28d",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/receipt.json": "561bfc83f69470be9531bcf5cae922837a4345c13e8cbb3551c849d0f8973085",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/request.json": "834569dbccd6dbfb262a533ab20752df8a1be30a2484db8071fbd53b62b1cd9c",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/source.txt": "bcc21feddb3897e1a95dab2efd368a497a431d1af94bb479e0d4a0d38e950838",
+    "/private/tmp/ember-tops-contraction-spectra-v2/tops_contraction_classical_cutoff_v1.conduction.txt": "31327835cc476b0d7eda8569ab40795357d0b5657b39a7e711c82552ea598375",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_refractive_conventions.py": "15e1438ad4dba0c0bd8a59c0871cea8eb3fdf1beca60adfc9d5b4f9908fb1996"
+  },
+  "limit_checks": {
+    "zero_temperature_relative_error": 7.742917418340767e-12,
+    "dilute_first_order_absolute_error": 1.9385605298793962e-07,
+    "nonrelativistic_index_absolute_error": 1.1102230246251565e-16,
+    "series_vs_logarithmic_relative_error": 1.7985612998927536e-14
+  },
+  "records": [
+    {
+      "temperature_keV": 1.125,
+      "density": 10000.0,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 6.570359478259517,
+        "fermi_momentum_over_mc": 0.172422484956331,
+        "plasma_frequency_squared_ratio": 0.9842107681212489,
+        "vstar_squared": 0.03128715675650056,
+        "density_inversion_relative_error": 8.881784197001252e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9854586815383721
+      },
+      "classical_cutoff_u": 1.8098202026476864,
+      "finite_temperature_cutoff_u": 1.7954755190545124,
+      "radiative_opacities": {
+        "classical": 13.730645948226652,
+        "finite_temperature_frequency": 13.699543875470637,
+        "transverse_dispersion": 13.70977160201307
+      },
+      "combined_opacities": {
+        "classical": 0.9482318640203508,
+        "finite_temperature_frequency": 0.948083218008766,
+        "transverse_dispersion": 0.948132168620265
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.0022651572892702365,
+          "combined": -0.00015676124925234625
+        },
+        "transverse_dispersion": {
+          "radiative": -0.0015202741584257051,
+          "combined": -0.0001051382091961095
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 0.0,
+        "finite_temperature_frequency": 4.440892098500626e-16,
+        "transverse_dispersion": 2.220446049250313e-16
+      }
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 20000.0,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 10.513330912075022,
+        "fermi_momentum_over_mc": 0.2172601253193259,
+        "plasma_frequency_squared_ratio": 0.9764114777135469,
+        "vstar_squared": 0.04657846145503245,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9772029657900596
+      },
+      "classical_cutoff_u": 2.5598506070441163,
+      "finite_temperature_cutoff_u": 2.5294788856346697,
+      "radiative_opacities": {
+        "classical": 20.199741183513012,
+        "finite_temperature_frequency": 20.061174385953894,
+        "transverse_dispersion": 20.10118547515985
+      },
+      "combined_opacities": {
+        "classical": 0.2720693983922157,
+        "finite_temperature_frequency": 0.2720440893323699,
+        "transverse_dispersion": 0.2720514326558881
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.006859830346351958,
+          "combined": -9.302427981749961e-05
+        },
+        "transverse_dispersion": {
+          "radiative": -0.0048790579769212306,
+          "combined": -6.603365330237754e-05
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 4.440892098500626e-16,
+        "finite_temperature_frequency": 2.220446049250313e-16,
+        "transverse_dispersion": 4.440892098500626e-16
+      }
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 50000.0,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 19.29106859852254,
+        "fermi_momentum_over_mc": 0.29489156293036556,
+        "plasma_frequency_squared_ratio": 0.9587474696633641,
+        "vstar_squared": 0.08076327275069134,
+        "density_inversion_relative_error": 1.1746159600534156e-13,
+        "zero_temperature_frequency_squared_ratio": 0.9591643138344242
+      },
+      "classical_cutoff_u": 4.047977621351407,
+      "finite_temperature_cutoff_u": 3.9636036373618038,
+      "radiative_opacities": {
+        "classical": 39.960276296816225,
+        "finite_temperature_frequency": 38.8325386439355,
+        "transverse_dispersion": 39.082430893250006
+      },
+      "combined_opacities": {
+        "classical": 0.044857051354381776,
+        "finite_temperature_frequency": 0.04485558907248967,
+        "transverse_dispersion": 0.04485592036511695
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.028221467852327486,
+          "combined": -3.2598707404019045e-05
+        },
+        "transverse_dispersion": {
+          "radiative": -0.02196795129857898,
+          "combined": -2.5213187908601498e-05
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 1.3322676295501878e-15,
+        "finite_temperature_frequency": 0.0,
+        "transverse_dispersion": 4.440892098500626e-16
+      }
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 10000.0,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 5.319584349624435,
+        "fermi_momentum_over_mc": 0.1724309807673798,
+        "plasma_frequency_squared_ratio": 0.9836353347762266,
+        "vstar_squared": 0.03240031794600318,
+        "density_inversion_relative_error": 1.8207657603852567e-14,
+        "zero_temperature_frequency_squared_ratio": 0.9854572796166112
+      },
+      "classical_cutoff_u": 1.4808714281993052,
+      "finite_temperature_cutoff_u": 1.468704463211291,
+      "radiative_opacities": {
+        "classical": 7.824337614956922,
+        "finite_temperature_frequency": 7.812255580744722,
+        "transverse_dispersion": 7.816429212621296
+      },
+      "combined_opacities": {
+        "classical": 1.2489491667720727,
+        "finite_temperature_frequency": 1.2486409201241198,
+        "transverse_dispersion": 1.2487474917253059
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.0015441606442319067,
+          "combined": -0.0002468047989091504
+        },
+        "transverse_dispersion": {
+          "radiative": -0.0010107440047715244,
+          "combined": -0.0001614757847094861
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 2.220446049250313e-16,
+        "finite_temperature_frequency": 2.220446049250313e-16,
+        "transverse_dispersion": 2.220446049250313e-16
+      }
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 20000.0,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 8.567757712775967,
+        "fermi_momentum_over_mc": 0.21726369275049057,
+        "plasma_frequency_squared_ratio": 0.9760293141579519,
+        "vstar_squared": 0.04730473081413394,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9772022425324025
+      },
+      "classical_cutoff_u": 2.094474810088812,
+      "finite_temperature_cutoff_u": 2.069219546748796,
+      "radiative_opacities": {
+        "classical": 11.191955233761853,
+        "finite_temperature_frequency": 11.139551445921041,
+        "transverse_dispersion": 11.155910936220945
+      },
+      "combined_opacities": {
+        "classical": 0.3961388238415362,
+        "finite_temperature_frequency": 0.39607287433964844,
+        "transverse_dispersion": 0.39609352670843506
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.00468227282420941,
+          "combined": -0.00016648078380254727
+        },
+        "transverse_dispersion": {
+          "radiative": -0.0032205541201751897,
+          "combined": -0.0001143466138003868
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 2.220446049250313e-16,
+        "finite_temperature_frequency": 2.220446049250313e-16,
+        "transverse_dispersion": 2.220446049250313e-16
+      }
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 50000.0,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 15.764486987348631,
+        "fermi_momentum_over_mc": 0.29489156293036556,
+        "plasma_frequency_squared_ratio": 0.9585429397823931,
+        "vstar_squared": 0.08113599326028875,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9591643138344242
+      },
+      "classical_cutoff_u": 3.311981690196606,
+      "finite_temperature_cutoff_u": 3.242602502545112,
+      "radiative_opacities": {
+        "classical": 19.805363787190903,
+        "finite_temperature_frequency": 19.421433486436186,
+        "transverse_dispersion": 19.517836864797147
+      },
+      "combined_opacities": {
+        "classical": 0.07049558690995428,
+        "finite_temperature_frequency": 0.07049062691097759,
+        "transverse_dispersion": 0.07049189062795412
+      },
+      "relative_to_classical": {
+        "classical": {
+          "radiative": 0.0,
+          "combined": 0.0
+        },
+        "finite_temperature_frequency": {
+          "radiative": -0.019385167820195393,
+          "combined": -7.035899967788861e-05
+        },
+        "transverse_dispersion": {
+          "radiative": -0.014517628935435845,
+          "combined": -5.243281405509226e-05
+        }
+      },
+      "quadrature_relative_errors": {
+        "classical": 4.440892098500626e-16,
+        "finite_temperature_frequency": 3.552713678800501e-15,
+        "transverse_dispersion": 3.552713678800501e-15
+      }
+    }
+  ]
+}

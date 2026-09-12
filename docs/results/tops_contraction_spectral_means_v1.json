@@ -1,0 +1,307 @@
+{
+  "scope": "Compare TOPS grey means with direct integration of the returned spectra.\n\nThis is an averaging diagnostic, not a replacement opacity table. The cutoff\nis inferred from the reported Rosseland mean; the Planck mean is then an\nindependent check of that inference. Rosseland integrals use total opacity;\nPlanck integrals use absorption. Both use log-linear interpolation between\npositive spectral samples.\n",
+  "input_sha256": {
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/receipt.json": "561bfc83f69470be9531bcf5cae922837a4345c13e8cbb3551c849d0f8973085",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/request.json": "834569dbccd6dbfb262a533ab20752df8a1be30a2484db8071fbd53b62b1cd9c",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/source.txt": "bcc21feddb3897e1a95dab2efd368a497a431d1af94bb479e0d4a0d38e950838",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860"
+  },
+  "states": [
+    {
+      "temperature_keV": 1.125,
+      "density": 10000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 11.136,
+        "planck": 42.485,
+        "free_electrons_per_ion": 2.0294
+      },
+      "reported_off": {
+        "rosseland": 11.881,
+        "planck": 136.44,
+        "free_electrons_per_ion": 2.0294
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 1.8103836948968008,
+          "uncut_rosseland": 11.880854381981026,
+          "uncut_planck": 136.43624308879433,
+          "conditional_rosseland": 11.135999999999836,
+          "conditional_planck": 42.474950188113,
+          "rosseland_weight_fraction_above_cutoff": 0.9350104773246044,
+          "planck_weight_fraction_above_cutoff": 0.8541276854644337,
+          "full_normalization_step_cutoff_rosseland": 11.91002696768048,
+          "diagnostic_collisionless_refractive_rosseland": 13.734771939692765
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 1.8103836948968008,
+          "uncut_rosseland": 11.880854381981026,
+          "uncut_planck": 136.43624308879433,
+          "conditional_rosseland": 11.135999999999836,
+          "conditional_planck": 42.47495018811299,
+          "rosseland_weight_fraction_above_cutoff": 0.9350104773246044,
+          "planck_weight_fraction_above_cutoff": 0.854127685464434,
+          "full_normalization_step_cutoff_rosseland": 11.91002696768048,
+          "diagnostic_collisionless_refractive_rosseland": 13.734771939692756
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": -1.225637732304996e-05,
+        "uncut_planck": -2.753526242793569e-05,
+        "independently_predicted_cutoff_planck": -0.00023654965015906804
+      },
+      "quadrature_relative_difference": 6.661338147750939e-16
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 20000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 12.814,
+        "planck": 33.33,
+        "free_electrons_per_ion": 2.03
+      },
+      "reported_off": {
+        "rosseland": 15.02,
+        "planck": 158.63,
+        "free_electrons_per_ion": 2.03
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 2.5600133263273266,
+          "uncut_rosseland": 15.019703148596102,
+          "uncut_planck": 158.62828628161853,
+          "conditional_rosseland": 12.813999999999968,
+          "conditional_planck": 33.33023017168925,
+          "rosseland_weight_fraction_above_cutoff": 0.8415490150959968,
+          "planck_weight_fraction_above_cutoff": 0.7030195217871141,
+          "full_normalization_step_cutoff_rosseland": 15.226682902763848,
+          "diagnostic_collisionless_refractive_rosseland": 20.204951485946573
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 2.5600133263273266,
+          "uncut_rosseland": 15.019703148596102,
+          "uncut_planck": 158.6282862816186,
+          "conditional_rosseland": 12.813999999999968,
+          "conditional_planck": 33.33023017168925,
+          "rosseland_weight_fraction_above_cutoff": 0.8415490150959968,
+          "planck_weight_fraction_above_cutoff": 0.7030195217871142,
+          "full_normalization_step_cutoff_rosseland": 15.226682902763848,
+          "diagnostic_collisionless_refractive_rosseland": 20.204951485946527
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": -1.9763741937239843e-05,
+        "uncut_planck": -1.080324264879362e-05,
+        "independently_predicted_cutoff_planck": 6.90584126172844e-06
+      },
+      "quadrature_relative_difference": 2.3314683517128287e-15
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 50000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 12.372,
+        "planck": 20.807,
+        "free_electrons_per_ion": 2.0305
+      },
+      "reported_off": {
+        "rosseland": 19.305,
+        "planck": 185.59,
+        "free_electrons_per_ion": 2.0305
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 4.048609599243926,
+          "uncut_rosseland": 19.30469230579432,
+          "uncut_planck": 185.5874520133875,
+          "conditional_rosseland": 12.371999999999996,
+          "conditional_planck": 20.80806325646591,
+          "rosseland_weight_fraction_above_cutoff": 0.5777523189673491,
+          "planck_weight_fraction_above_cutoff": 0.39409408045321237,
+          "full_normalization_step_cutoff_rosseland": 21.414020496037477,
+          "diagnostic_collisionless_refractive_rosseland": 39.979027748100116
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 4.048609599243925,
+          "uncut_rosseland": 19.304692305794315,
+          "uncut_planck": 185.5874520133875,
+          "conditional_rosseland": 12.372,
+          "conditional_planck": 20.80806325646593,
+          "rosseland_weight_fraction_above_cutoff": 0.5777523189673496,
+          "planck_weight_fraction_above_cutoff": 0.39409408045321276,
+          "full_normalization_step_cutoff_rosseland": 21.41402049603747,
+          "diagnostic_collisionless_refractive_rosseland": 39.97902774810007
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": -1.5938575793073007e-05,
+        "uncut_planck": -1.3729115860283692e-05,
+        "independently_predicted_cutoff_planck": 5.110090190463268e-05
+      },
+      "quadrature_relative_difference": 1.1102230246251565e-15
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 10000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 6.8551,
+        "planck": 32.249,
+        "free_electrons_per_ion": 2.0297
+      },
+      "reported_off": {
+        "rosseland": 7.1157,
+        "planck": 86.549,
+        "free_electrons_per_ion": 2.0297
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 1.4812713818939638,
+          "uncut_rosseland": 7.115698059389663,
+          "uncut_planck": 86.54917929343847,
+          "conditional_rosseland": 6.855100000000001,
+          "conditional_planck": 32.24873056419693,
+          "rosseland_weight_fraction_above_cutoff": 0.9625324151889626,
+          "planck_weight_fraction_above_cutoff": 0.9079969975585629,
+          "full_normalization_step_cutoff_rosseland": 7.121941964577079,
+          "diagnostic_collisionless_refractive_rosseland": 7.826866961728612
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 1.481271381893963,
+          "uncut_rosseland": 7.115698059389662,
+          "uncut_planck": 86.54917929343848,
+          "conditional_rosseland": 6.855100000000001,
+          "conditional_planck": 32.248730564196954,
+          "rosseland_weight_fraction_above_cutoff": 0.9625324151889627,
+          "planck_weight_fraction_above_cutoff": 0.9079969975585631,
+          "full_normalization_step_cutoff_rosseland": 7.121941964577078,
+          "diagnostic_collisionless_refractive_rosseland": 7.826866961728607
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": -2.7272233771302723e-07,
+        "uncut_planck": 2.071583016238776e-06,
+        "independently_predicted_cutoff_planck": -8.354857609527144e-06
+      },
+      "quadrature_relative_difference": 6.661338147750939e-16
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 20000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 8.35,
+        "planck": 27.119,
+        "free_electrons_per_ion": 2.0301
+      },
+      "reported_off": {
+        "rosseland": 9.1864,
+        "planck": 104.08,
+        "free_electrons_per_ion": 2.0301
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 2.095023147874411,
+          "uncut_rosseland": 9.186403907789272,
+          "uncut_planck": 104.08391206282062,
+          "conditional_rosseland": 8.35,
+          "conditional_planck": 27.11853781637147,
+          "rosseland_weight_fraction_above_cutoff": 0.9043258774869177,
+          "planck_weight_fraction_above_cutoff": 0.8002466955750777,
+          "full_normalization_step_cutoff_rosseland": 9.233397172271887,
+          "diagnostic_collisionless_refractive_rosseland": 11.196233245634735
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 2.0950231478744126,
+          "uncut_rosseland": 9.186403907789272,
+          "uncut_planck": 104.08391206282066,
+          "conditional_rosseland": 8.35,
+          "conditional_planck": 27.118537816371436,
+          "rosseland_weight_fraction_above_cutoff": 0.9043258774869177,
+          "planck_weight_fraction_above_cutoff": 0.8002466955750774,
+          "full_normalization_step_cutoff_rosseland": 9.233397172271887,
+          "diagnostic_collisionless_refractive_rosseland": 11.196233245634723
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": 4.253885386162892e-07,
+        "uncut_planck": 3.7587075525147284e-05,
+        "independently_predicted_cutoff_planck": -1.7042797616606542e-05
+      },
+      "quadrature_relative_difference": 1.3322676295501878e-15
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 50000.0,
+      "spectral_points": 14900,
+      "spectra_identical": true,
+      "reported_on": {
+        "rosseland": 9.0914,
+        "planck": 18.531,
+        "free_electrons_per_ion": 2.0305
+      },
+      "reported_off": {
+        "rosseland": 12.171,
+        "planck": 126.06,
+        "free_electrons_per_ion": 2.0305
+      },
+      "calculations": [
+        {
+          "quadrature_order": 8,
+          "inferred_cutoff_u": 3.3124827908928522,
+          "uncut_rosseland": 12.171332026840613,
+          "uncut_planck": 126.05716597237566,
+          "conditional_rosseland": 9.0914,
+          "conditional_planck": 18.530770577050284,
+          "rosseland_weight_fraction_above_cutoff": 0.7149694122106949,
+          "planck_weight_fraction_above_cutoff": 0.539755712560792,
+          "full_normalization_step_cutoff_rosseland": 12.71578873827521,
+          "diagnostic_collisionless_refractive_rosseland": 19.814369244981332
+        },
+        {
+          "quadrature_order": 16,
+          "inferred_cutoff_u": 3.3124827908928536,
+          "uncut_rosseland": 12.171332026840613,
+          "uncut_planck": 126.05716597237567,
+          "conditional_rosseland": 9.0914,
+          "conditional_planck": 18.530770577050266,
+          "rosseland_weight_fraction_above_cutoff": 0.7149694122106948,
+          "planck_weight_fraction_above_cutoff": 0.5397557125607918,
+          "full_normalization_step_cutoff_rosseland": 12.715788738275212,
+          "diagnostic_collisionless_refractive_rosseland": 19.81436924498132
+        }
+      ],
+      "relative_differences": {
+        "uncut_rosseland": 2.7280161088993893e-05,
+        "uncut_planck": -2.2481577219846116e-05,
+        "independently_predicted_cutoff_planck": -1.2380494832098243e-05
+      },
+      "quadrature_relative_difference": 9.992007221626409e-16
+    }
+  ],
+  "accepted_for_stellar_opacity": false,
+  "interpretation": "A full-normalization step cutoff is a diagnostic of the averaging convention, not a complete refractive-index transport prescription.",
+  "refractive_diagnostic": "Also integrates n(u)^3=[1-(u_cut/u)^2]^(3/2) above the inferred cutoff. This collisionless free-electron expression is a separate sensitivity diagnostic, not a selected dielectric model.",
+  "frequency_limits": "Integrals use the provided spectrum from its first frequency through the first node above u=700. No missing spectral opacity is invented.",
+  "reference": "Colgan et al. 2016, equation 1 and section 2.8; https://www.osti.gov/servlets/purl/1335616"
+}

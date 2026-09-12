@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-09-12T04:30:10.382491+00:00",
+  "scope": "Source request procedure controls; no opacity-family or stellar acceptance.",
+  "accepted_for_stellar_opacity": false,
+  "failed_concurrent_official_form_controls": [
+    {
+      "directory": "/tmp/ember-tops-form-small-grey-v1/base-row",
+      "userid": "afp",
+      "requested_temperatures_keV": [
+        0.05
+      ],
+      "requested_density_count": 71,
+      "returned_dimensions": [
+        1,
+        1
+      ],
+      "source_sha256": "d4f97162bf6b48b1e36e906199bc4f25f271ac782639a89c3a2f20873b8a5264"
+    },
+    {
+      "directory": "/tmp/ember-tops-form-small-grey-v1/hot-dense",
+      "userid": "afp",
+      "requested_temperatures_keV": [
+        1.0,
+        1.125,
+        1.25,
+        1.375,
+        1.5,
+        1.625
+      ],
+      "requested_density_count": 12,
+      "returned_dimensions": [
+        1,
+        1
+      ],
+      "source_sha256": "d4f97162bf6b48b1e36e906199bc4f25f271ac782639a89c3a2f20873b8a5264"
+    }
+  ],
+  "validated_serial_identifier_allocation_controls": [
+    {
+      "directory": "/tmp/ember-tops-form-small-grey-v2/base-row",
+      "userid": "agh",
+      "requested_temperatures_keV": [
+        0.05
+      ],
+      "requested_density_count": 71,
+      "returned_dimensions": [
+        1,
+        71
+      ],
+      "source_sha256": "8efa2f614cef66837e04ec590c42d594bddbe6e04ae60e37a03868f9f84d9cbc",
+      "validated_states": 71,
+      "source_exclusions": 0
+    },
+    {
+      "directory": "/tmp/ember-tops-form-small-grey-v2/hot-dense",
+      "userid": "agg",
+      "requested_temperatures_keV": [
+        1.0,
+        1.125,
+        1.25,
+        1.375,
+        1.5,
+        1.625
+      ],
+      "requested_density_count": 12,
+      "returned_dimensions": [
+        6,
+        12
+      ],
+      "source_sha256": "4fb7599c27d38c8374536176d5eb337837fa76c147849887343f6f3e40589ff1",
+      "validated_states": 72,
+      "source_exclusions": 0
+    }
+  ],
+  "exact_grey_group_overlap_checks": [
+    {
+      "temperature_keV": 0.05,
+      "density_atomic_g_cm3": 1.0,
+      "grey": 859.67,
+      "group_accompanying_grey": 859.67,
+      "exact": true
+    },
+    {
+      "temperature_keV": 0.05,
+      "density_atomic_g_cm3": 100.0,
+      "grey": 7068.3,
+      "group_accompanying_grey": 7068.3,
+      "exact": true
+    }
+  ],
+  "observations": [
+    "A fresh official-form two-state group request returned byte-identical saved source values.",
+    "The complete 3550-state missing grey plane still timed out at results.",
+    "Two concurrent official-form GETs supplied identifier afp to different requests; both returned the same incorrect 1-by-1 result and were rejected.",
+    "Serialized official identifier allocation, unique GET URLs and a local exclusive-claim inventory produced distinct identifiers and two correct small grey tables.",
+    "These successful small requests justify bounded batching. They do not establish one cause for every prior HTTP504."
+  ],
+  "implementation": "scripts/fetch_tops_form_plan_v2.py",
+  "input_sha256": {
+    "/private/tmp/ember-tops-fresh-form-control-v1/request.json": "0df22f6d8a1e70aeb137c595ba3567c6425f1ca1a7f80952fad01ae140a360fd",
+    "/private/tmp/ember-tops-fresh-form-control-v1/form.html": "7e8ef51d2f925cce0a3fed703d213219c7a4218d9eab2f4b4046c7c6c04fe033",
+    "/private/tmp/ember-tops-fresh-form-control-v1/source.txt": "bcb3c078b5663b28129b84f8d97fd61eeb7f9e60fe9bef01deb28fe117519b8e",
+    "/private/tmp/ember-tops-fresh-form-control-v1/results.html": "f4289c6bdbcebf917236a37d32bf9ab977cff0361c1f407e8a32139553ebe092",
+    "/private/tmp/ember-tops-fresh-form-control-v1/submit.html": "e469225be12e66a95da43475dea67e26f52c20ebb4b4ddee48bf45b58ad54e49",
+    "/private/tmp/ember-tops-fresh-form-control-v1/control_receipt.json": "5e135edf24463e82890096af30999dc1434e6d515dd8932738daa8b986eab31d",
+    "/private/tmp/ember-tops-fresh-form-control-v1/receipt.json": "479dddd77796f108b072ec04722d7d331821e85faef857e439fc9740b7f343d8",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/request.json": "91795b144aac28a4962b1e0a7486c6f006f6edd48f902c9bd6401b1223204532",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/form.html": "28bbfcc979efc2b66b24f636494c9fd31d3cde7836007abe510dddc0988980db",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/http_calls.json": "c07cc7244143a21ef8e1ecd151cd569cdeec5c960aef95d1646fe52a294612e8",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/recipe.json": "906e332d00df8ce9f65a9535a618e10141be6bcdebdcb7beae3ef6709c5f35a7",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/results-error-002.html": "ac3d2ee82ed9f1e9c9550e5de29c9e0b059296ffd1c5e1b28e2c1ac7d9a7ca66",
+    "/private/tmp/ember-tops-native-uncut-family-form-v3/x000-z010/base/submit.html": "02aab4059ac0700aff200df71895e9dc0401511739b2b69d1388b87c25d0cad6",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/request.json": "c663462a013d98cfd5bd363d20342c7f2ab23ac0bdb844d051d94ccc42a8f5ee",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/form.html": "b31acef19fcf8373d0ea47630f35d11134fa9af1206379d819af25b33b16c95d",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/http_calls.json": "c430bed203044fba8728218d27e5ec7fdcbaa6dbb83cf084b8c6c0b3651c55b4",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/recipe.json": "38bc5a61a7c367d5ec0d350c1d869e35750f25ba9564c2d805246b2e4f3ee241",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/source.txt": "d4f97162bf6b48b1e36e906199bc4f25f271ac782639a89c3a2f20873b8a5264",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/results.html": "6e65e4408df7be6b758475ee6ee0a9a14374d6ca357cdf1c13968290653c4ebc",
+    "/private/tmp/ember-tops-form-small-grey-v1/base-row/submit.html": "35b5686fe97de91beadcd61f6d3bf29a0945a3a8b66a74b24645165f705b7dcc",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/request.json": "8d1583a310fd412ac8607bce98943a4638ef93d3fbbf5522baa002fe368e163f",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/form.html": "b31acef19fcf8373d0ea47630f35d11134fa9af1206379d819af25b33b16c95d",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/http_calls.json": "d551fe430e33fae8f9fdf59b34cd1bc1f4db3c252122f3862b02d4e3ef0b6b43",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/recipe.json": "3d063192ff2dab21280f7d0b9306fdfa0042d77a61abdcf0037ff3029608a274",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/source.txt": "d4f97162bf6b48b1e36e906199bc4f25f271ac782639a89c3a2f20873b8a5264",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/results.html": "6e65e4408df7be6b758475ee6ee0a9a14374d6ca357cdf1c13968290653c4ebc",
+    "/private/tmp/ember-tops-form-small-grey-v1/hot-dense/submit.html": "7758f914473f3b24a60cfa1cd8a72c09f77393730e45f659491c3095dbed941f",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/request.json": "051d911e7939935e792fc871595daeb683442f19567ff16bddbd5cd440f63ae8",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/http_calls.json": "560db992006f5df4a28d3a57c6c75577e3a94f08278bb76d304267f2eb8692c7",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/recipe.json": "f1c97404a0d05f675f35925b0cd7860b32d74d45e69db14544e5297facc40948",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/source.txt": "8efa2f614cef66837e04ec590c42d594bddbe6e04ae60e37a03868f9f84d9cbc",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/identifier_claim.json": "e9f7c992c1e65be34a8fa2158c6d4e8bb04829a0320a3b8866faeddb90584e62",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/form-00.html": "f3c429dd6334eca718660a08a9646e7157fe26766003c77523089c54de7ec0d8",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/results.html": "cf9b4d500da74bd5cb01f4df33dddcf07a77104abba51cf75294bb5b316e6620",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/submit.html": "51254618a40ff20d894742509e7c161ffb9d245643404e778545bdd62cfcbb51",
+    "/private/tmp/ember-tops-form-small-grey-v2/base-row/receipt.json": "90fdf557d62d28015d115b1152f162f0cc24e18e72a27a6f6f1e95fd08a33019",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/request.json": "2f903283d09d5f69da5ae12c8207055c715cb0035eb3b1c6951aac59e4debcee",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/http_calls.json": "14e9523d97a667db3900cff0e67af78eccdae986f03733d99bcc84e781a4dc7d",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/recipe.json": "450db946fbea409a63786aa3fad44e3851df257bc50c9e5989ff7116000dce3a",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/source.txt": "4fb7599c27d38c8374536176d5eb337837fa76c147849887343f6f3e40589ff1",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/identifier_claim.json": "c28f19a7dd654a2080c2d68e3fb899fd3f1adb31c1a418dd83739383c7960623",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/form-00.html": "27ca59342be56cc1207c491142bdad88946c2e4ae451f31c994dc651a7a95ddd",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/results.html": "a1873788e4c7444b63e966352327928f1947880d6cfd1cf881cac0d9eb722ac0",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/submit.html": "e758414a0481dad0f7b71a9426ff50acfde4102524f0f7aae765e4c33c98cf8a",
+    "/private/tmp/ember-tops-form-small-grey-v2/hot-dense/receipt.json": "30951d3e7daa5f792eaac1e1dcac6dffbd5841cd11660951025b27683edcb75e",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_form_plan.py": "5fc0a8647cdab010bc4415fb37d6b17559e7864ff06aeb45f59de97f687fdf8d",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_form_plan_v2.py": "a658aa4587c15aed10f94bbf36f76395239f901ccd23e5c20fdbc8bcb4c0e697",
+    "/private/tmp/ember-tops-fresh-form-control-v1.py": "d13488c3786cedbb4ed5e745954b629564617219b775b80cf4fddf13697c4894",
+    "/private/tmp/ember-tops-fresh-form-control-run-v1/receipt.json": "c5dc262a30a9209e9120ee690cfb3df1a3a7646774ed92f37924f1353fc0a71b",
+    "/private/tmp/ember-tops-form-grey-control-run-v1/receipt.json": "565f8baf02cdfc0a0c2c20a25522c00a21aaa97c546b1f155fb97c8109b2c779",
+    "/private/tmp/ember-tops-form-small-grey-run-v1/receipt.json": "1fafa34b53162fb9013b1128d020ef1e0ceb49710e75eab316a86d943ad5bd04",
+    "/private/tmp/ember-tops-form-small-grey-run-v2/receipt.json": "f508b811e55c88f0ce59698f261cdbbf8539832e1235a370cc8967c64617986b",
+    "/private/tmp/ember-tops-form-id-claims-v1/inventory.json": "16d9738ad519c1cef8d2225995db438e91f700c687f01ca78556823da5139369"
+  }
+}

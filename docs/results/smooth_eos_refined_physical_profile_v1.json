@@ -1,0 +1,252 @@
+{
+  "scope": "Compare the native smooth EOS with six retained independent source targets.\n\nAlso query the complete saved stellar profile and finite-difference its\nthermodynamic responses. No FreeEOS query is repeated. This is a physical\npilot, not acceptance of the full composition/temperature/density domain.\n",
+  "created_utc": "2026-09-12T18:59:32.598066+00:00",
+  "outcome": "passed",
+  "accepted_for_evolution": false,
+  "new_FreeEOS_queries": 0,
+  "independent_comparisons": [
+    {
+      "query": [
+        0.0005,
+        0.03,
+        13186744.202361828,
+        9993.256621756178,
+        1
+      ],
+      "relative_state_errors": [
+        -6.188383139260623e-13,
+        -4.3942627314663696e-13,
+        -3.2385205628315816e-13,
+        2.759230621762754e-10,
+        3.100042444970086e-10,
+        2.727769121690926e-10,
+        -2.96888069684087e-11,
+        3.0246560811519885e-10,
+        -8.157585718038263e-12,
+        4.392486374626969e-12
+      ],
+      "normalized_Hessian_error": 8.751067952212722e-08,
+      "gradient_error_over_Rgas": 4.532807162949126e-08,
+      "relative_composition_response_errors": [
+        [
+          -9.559597557995403e-11,
+          -1.8607926421942977e-08
+        ],
+        [
+          8.671197093690353e-11,
+          -1.6686239501240152e-08
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "query": [
+        0.0005,
+        0.09,
+        13186744.202361828,
+        9993.256621756178,
+        1
+      ],
+      "relative_state_errors": [
+        5.487066356835157e-10,
+        4.994675784075753e-10,
+        -3.945213045142282e-10,
+        -1.4327909192424215e-08,
+        -1.6306614614158832e-08,
+        -1.5259673302736587e-08,
+        1.95038007966275e-09,
+        -1.7210053271377035e-08,
+        -3.5473179949008227e-10,
+        -2.832556411647147e-11
+      ],
+      "normalized_Hessian_error": 1.192824500523985e-06,
+      "gradient_error_over_Rgas": 7.432984489019745e-08,
+      "relative_composition_response_errors": [
+        [
+          -5.5803193177439425e-09,
+          3.0473832568489456e-08
+        ],
+        [
+          -5.930304580736845e-09,
+          2.733076609473528e-08
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "query": [
+        0.16249999999999998,
+        0.03,
+        3679484.452637375,
+        13.843921602066386,
+        1
+      ],
+      "relative_state_errors": [
+        -8.059695133511013e-10,
+        -1.0931192617746888e-09,
+        -1.0145206896794434e-10,
+        7.578949341446872e-07,
+        9.916080276894945e-07,
+        4.986563189035564e-07,
+        -3.396567543889617e-07,
+        8.38313358064724e-07,
+        -1.54100486926545e-07,
+        -1.059439174166954e-07
+      ],
+      "normalized_Hessian_error": 2.369645633041152e-06,
+      "gradient_error_over_Rgas": 2.2570729729665118e-08,
+      "relative_composition_response_errors": [
+        [
+          4.7817137582839564e-08,
+          -3.2067446220640505e-07
+        ],
+        [
+          4.897306893347775e-08,
+          -2.98353407646168e-07
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "query": [
+        0.16249999999999998,
+        0.09,
+        3679484.452637375,
+        13.843921602066386,
+        1
+      ],
+      "relative_state_errors": [
+        1.090940004999652e-09,
+        5.683484793905791e-10,
+        1.9408918916496987e-12,
+        5.333470092239168e-07,
+        6.49350001991067e-07,
+        3.082752353389395e-07,
+        -2.0273603296150355e-07,
+        5.110113721062959e-07,
+        -1.3724760006272874e-07,
+        -8.673312557050394e-08
+      ],
+      "normalized_Hessian_error": 2.267045959743228e-06,
+      "gradient_error_over_Rgas": 3.921458358036034e-08,
+      "relative_composition_response_errors": [
+        [
+          -6.739027103019879e-08,
+          1.9496050307488133e-07
+        ],
+        [
+          -6.873594982081954e-08,
+          1.682943180369989e-07
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "query": [
+        0.55,
+        0.03,
+        5037622.821163507,
+        276.85088705410686,
+        1
+      ],
+      "relative_state_errors": [
+        -1.6292821936048085e-07,
+        -3.466742388713584e-07,
+        -7.27612192719107e-08,
+        -3.8208979258325115e-06,
+        -3.660594562027164e-06,
+        -1.4707617812526053e-06,
+        1.9440163234740737e-07,
+        -1.6651630898589787e-06,
+        1.8325102322247488e-06,
+        3.5470563974904223e-07
+      ],
+      "normalized_Hessian_error": 4.659067368376764e-05,
+      "gradient_error_over_Rgas": 6.547957331903831e-07,
+      "relative_composition_response_errors": [
+        [
+          -1.9551743833945423e-06,
+          1.658419939376543e-06
+        ],
+        [
+          -4.179125627779001e-06,
+          3.969384099633544e-06
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "query": [
+        0.55,
+        0.09,
+        5037622.821163507,
+        276.85088705410686,
+        1
+      ],
+      "relative_state_errors": [
+        -9.06601188566114e-08,
+        -1.8934527179492733e-07,
+        -3.551867244766527e-08,
+        -2.9804213992123962e-05,
+        -3.118581753336347e-05,
+        -1.530886021805511e-05,
+        3.612223388849145e-06,
+        -1.892101526013157e-05,
+        1.2174523542185511e-05,
+        2.230573677763914e-06
+      ],
+      "normalized_Hessian_error": 4.750788305081894e-05,
+      "gradient_error_over_Rgas": 5.486742180593751e-07,
+      "relative_composition_response_errors": [
+        [
+          -9.377474405880548e-07,
+          7.3990418476554964e-06
+        ],
+        [
+          -2.009274945313777e-06,
+          1.6863081335527497e-05
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "profile_zones": 512,
+  "profile_failed_checks": [],
+  "profile_maximum_errors": {
+    "first_law": 4.194017102026066e-10,
+    "energy_temperature": 1.0569720654274306e-09,
+    "heat_capacity_response": 1.940289653361397e-06,
+    "delta_response": 1.9537649193996998e-06,
+    "adiabatic_gradient_response": 1.747373641725239e-08
+  },
+  "criteria": {
+    "pressure": 0.001,
+    "energy": 0.002,
+    "thermal": 0.003,
+    "Hessian": 0.005,
+    "gradient_over_Rgas": 0.0001,
+    "composition_response": 0.005,
+    "profile_identities_and_responses": 1e-05
+  },
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_smooth_eos_physical_pilot.py": "c923610e0649a68eaeb35fb4aab96fb3e1c312f02388c2aa0879809627d8d48a",
+    "/private/tmp/ember-smooth-eos-four-plane-build-run-v1/probe": "9431dda5d77577d67259ae83d83f810caeab54326fcd774c9e395ca7b6f0b0c5",
+    "/private/tmp/ember-smooth-eos-refined-family-v1/freeeos300_gs98_z020.dat": "7d6bfa0b26264834307dad651852bc5ff693f91f3861b4934e582dee047fd7f5",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_two_compositions_v2.json": "4f78a3384f7a1ad45f0036bdce2f5ceafb0be3d97067bae7ce31cd8f9524aa0c",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_eos_composition_responses_v1.json": "fdd051820bd7cc82a3e977938fdaa2faf45539306feba9ac01a27db8ddc8adb1",
+    "/private/tmp/ember-diffusion-eos-two-compositions-run-v1/direct_source.jsonl": "da6de71bfcecf61ac6526c86c53ab1ae0e43d914ee3a36644533c00802717e13",
+    "/Users/greglaughlin/Projects/ember/docs/reports/2026-09-11/evolution_latest_profile.csv": "28ab0b571dbc495ff2f48a6c6e7cd79f09e5711f3b725a2f478d4b0390d7ef2f"
+  },
+  "artifacts": {
+    "/tmp/ember-smooth-eos-refined-physical-run-v1/profile/physical.output": "cc8fc11e3622b53d4cf717c43e81478798c9dabc946f1f415fdd5eb6f300ba1e",
+    "/tmp/ember-smooth-eos-refined-physical-run-v1/profile/physical.stderr": "df65bc29ecbe45d03f2c2e882847f5166cc088cfbddd701e2b474ad404637ffb",
+    "/tmp/ember-smooth-eos-refined-physical-run-v1/profile/physical.input": "ddeac32434a73315be9ecbbb2b41abbc5673e0e3fe115405f9ab8ce20a7a5006"
+  },
+  "remaining_work": [
+    "Broader independent source coverage including ionization and dense extension",
+    "Source-mask and composition-boundary physical comparisons",
+    "Atmosphere checks",
+    "Runtime cost and memory",
+    "Acceptance and coupling to diffusion/evolution"
+  ]
+}

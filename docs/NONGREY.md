@@ -1,15 +1,18 @@
 # Helium-rich non-grey atmospheres
 
-The plotted stellar track uses 172 gas atmospheres through 4400 K and reaches
-3.848 trillion years. An accepted 196-model gas table extends the temperature
-coverage to 5000 K. All 172 existing source states and missing-state masks
-are retained exactly, and the selected interior EOS supports all 196 matching
-states. Independent models at 4500, 4700 and 4900 K differ by at most 0.05225%
-in matching temperature and 0.5376% in gas pressure. Twelve lower-boundary
-comparisons pass, with a maximum matching-state difference of 0.007810%.
-The 24 added structures contain no condensates in the equilibrium diagnostic.
-[Atmosphere acceptance](results/nongrey_t5000_acceptance_v1.json).
-See [the current trajectory](COLD_REMNANT.md) and [EOS data](../data/eos/README.md).
+The computed track reaches 3.890 trillion years and an effective temperature
+of 5546 K using the accepted 220-model gas-atmosphere table through 5600 K.
+A 300-model extension through 6400 K and log g = 6 is accepted and installed
+separately. The 48 added sources cover X = 0.15/0.2, helium-3 fractions 0/0.12,
+5400–6400 K and log g = 5.7/6.0. All 252 previous values and 468 missing-state
+flags are exact. Six independent matching-state comparisons differ by at most
+0.4860%; all 17 lower-boundary checks pass, with a maximum difference of
+0.009372%. All 300 sources have interior-EOS support, and none of the 48
+new structures develops equilibrium condensates. The four wavelength-opacity
+tables are reused. This does not supply the composition or dense-fluid physics
+required throughout white-dwarf cooling.
+[Atmosphere acceptance](results/nongrey_warm_gravity_acceptance_v1.json),
+[current trajectory](COLD_REMNANT.md), [EOS data](../data/eos/README.md).
 
 The wavelength-opacity tables extend to a material temperature of about
 13,150 K. All 31.92 million retained absorption values in the four

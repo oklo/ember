@@ -1,0 +1,140 @@
+{
+  "baseline": "/tmp/ember-tops-ratio-hydrogen-controls-v1/x010-z020/seed",
+  "photon_boundaries": 513,
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 200.0,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "reference_report": "docs/results/tops_cool_ratio_x010-z020-control_reduction_v1.json",
+  "scope": "Cold-only density diagnostic at the exact reference compositions. All 46 successful cold requests are retained; only two unsubmitted allocation failures are retried. Hot source calculations remain preserved separately: their different density grid must not be mixed into this cold-only interpolation table.",
+  "requests": [
+    {
+      "work": "/tmp/ember-tops-cool-density-retry-v2/x010-z020/dilute-0",
+      "temperatures_keV": [
+        0.002,
+        0.0025,
+        0.003,
+        0.0035,
+        0.004,
+        0.005,
+        0.006,
+        0.007,
+        0.008,
+        0.009,
+        0.01,
+        0.0125,
+        0.015,
+        0.02
+      ],
+      "densities_g_cm3": [
+        1e-10,
+        1e-06
+      ],
+      "density_spacing": "log"
+    },
+    {
+      "work": "/tmp/ember-tops-cool-density-retry-v2/x010-z020/t020000",
+      "temperatures_keV": [
+        0.02
+      ],
+      "densities_g_cm3": [
+        0.015848931924611172,
+        0.025118864315095822,
+        0.03981071705534969,
+        0.06309573444801943,
+        0.1,
+        0.15848931924611173,
+        0.25118864315095824,
+        0.39810717055349853,
+        0.6309573444801942,
+        1.0,
+        1.5848931924611174,
+        2.5118864315095824,
+        3.9810717055349856,
+        6.309573444801943,
+        10.0,
+        15.848931924611174,
+        25.11886431509582,
+        39.810717055349855,
+        63.09573444801943,
+        100.0,
+        158.48931924611173,
+        251.18864315095823
+      ],
+      "density_spacing": "log"
+    }
+  ],
+  "retained_requests": [
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 1
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 2
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 3
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 4
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 5
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 6
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 7
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 8
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 9
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 10
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 11
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 12
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 13
+    },
+    {
+      "plan": "data/opacity/sources/tops_cool_density_pilot_x010-z020_v1_specification.json",
+      "plan_sha256": "e3a35bfb3ec7a89269d7a106806c8179e6c9c2a521b277acb76185cb46e52b1b",
+      "request_index": 14
+    }
+  ],
+  "allocation_control": "docs/results/tops_form_lease_incomplete_source_controls_v2.json"
+}

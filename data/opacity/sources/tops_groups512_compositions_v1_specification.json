@@ -1,0 +1,929 @@
+{
+  "scope": "Compare compact uncut 512-group transport with full spectra across stellar compositions and temperatures. No installed opacity changes.",
+  "relative_comparison_criterion": 0.005,
+  "seed_input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/family_manifest.json": "5920842e53af3a00d72a8d49a6c2e81fcc4d2905c63db1377b3996ae71e01805",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x000_z010.txt": "bad974c3efa52b2663f630255b5b5305895bf6bfafa049624e16a6ffed10f9a3",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x000_z010.request.json": "642e8fbd59ee93c500ba18cd4d6349a2c9a48b76e3d947079b9258b28da302aa",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-0/seed/source.txt": "bad974c3efa52b2663f630255b5b5305895bf6bfafa049624e16a6ffed10f9a3",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-0/seed/request.json": "642e8fbd59ee93c500ba18cd4d6349a2c9a48b76e3d947079b9258b28da302aa",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-0/seed/receipt.json": "bd73dad850827ef69cbf8185d280a0a4a51f6e9b462b611b2dae30af2ab526ee",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x000_z030.txt": "12f811056a026a93b218ba25632bfc3518a969c789d755d088f3448c4c103b4f",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x000_z030.request.json": "ad109465193dacade7d108eecad29951a190a9c3cb1c35d2490126702b350712",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-1/seed/source.txt": "12f811056a026a93b218ba25632bfc3518a969c789d755d088f3448c4c103b4f",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-1/seed/request.json": "ad109465193dacade7d108eecad29951a190a9c3cb1c35d2490126702b350712",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-1/seed/receipt.json": "58ace447ec14b0e0a1a9d20bbe933318b360f952631378758a367115fc685fa4",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x002p5_z020.txt": "eefc7ed76d44aed8c47b368d344651ff04342bb47d8d93af2d7b2b8b6f51e92e",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_exhaustion/tops_gs98_x002p5_z020.request.json": "368149d54f9fca4f41420c52c5f0adc7f463ff20bd2299aaa2bf9ff725e15eae",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-2/seed/source.txt": "eefc7ed76d44aed8c47b368d344651ff04342bb47d8d93af2d7b2b8b6f51e92e",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-2/seed/request.json": "368149d54f9fca4f41420c52c5f0adc7f463ff20bd2299aaa2bf9ff725e15eae",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-2/seed/receipt.json": "b1d4369cc4ff21b77a612d8bf6d13c60760006748ec0300fc5e63f536eda842e",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x010_z020.txt": "41d5e43e05903f3e81655dd765d24dfcbfdf97d1132c090b2552a44e4ce74117",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x010_z020.request.json": "4636da15edd9a3d0373019feaf6bce3ca698af1fd631d65b9b0fc522f59bd987",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-3/seed/source.txt": "41d5e43e05903f3e81655dd765d24dfcbfdf97d1132c090b2552a44e4ce74117",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-3/seed/request.json": "4636da15edd9a3d0373019feaf6bce3ca698af1fd631d65b9b0fc522f59bd987",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-3/seed/receipt.json": "ab359050415a35568b1e34af1fee9e4606ae949309602ab4dcc1527f66371c79",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z010.txt": "954fbd103479da0d9296f466e5a46f4e17144404dd5e47b6a7957d9ff248b36a",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z010.request.json": "115210ec8ef448bc3779b4119d52d88442fbf032e9c1f9d7714cc874f9cd64e0",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-4/seed/source.txt": "954fbd103479da0d9296f466e5a46f4e17144404dd5e47b6a7957d9ff248b36a",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-4/seed/request.json": "115210ec8ef448bc3779b4119d52d88442fbf032e9c1f9d7714cc874f9cd64e0",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-4/seed/receipt.json": "b2506f6bc1577e5096e1dd8343d46a3c7a086cab6e7378f3a50acf207f71427a",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z020.txt": "52d3d81bf6f36f445ea81db68a146132ad2e3edf778e329bb09e58dc332bfb5a",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z020.request.json": "e631b5b252496477b2c4b909f2d5f8700b472bff4ba66520213943ed1c8a2c26",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-5/seed/source.txt": "52d3d81bf6f36f445ea81db68a146132ad2e3edf778e329bb09e58dc332bfb5a",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-5/seed/request.json": "e631b5b252496477b2c4b909f2d5f8700b472bff4ba66520213943ed1c8a2c26",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-5/seed/receipt.json": "f89421169d0557496ed05f4a6b2e4e5eb32eb4cd2d014e122fae6ad448fd7afb",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z030.txt": "8810bda6dcb35c69bc4f2d7cf5f0be6748f775e08c06d5c2812c203a92596c77",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/hydrogen_poor/tops_gs98_x020_z030.request.json": "7e3771d656e98b03eaeac3e8d3642b950c8883593c7b3dca6bed877bafd9cfe0",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-6/seed/source.txt": "8810bda6dcb35c69bc4f2d7cf5f0be6748f775e08c06d5c2812c203a92596c77",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-6/seed/request.json": "7e3771d656e98b03eaeac3e8d3642b950c8883593c7b3dca6bed877bafd9cfe0",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-6/seed/receipt.json": "9559d405fdd18a8bc3999069f8666d05f16a4818167101726ec2d5fea0d450d1",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_gs98_x070_z020.txt": "6e99ef76f5409926168a7defe7205c73d12e42166d8a388daffe3a4d44542344",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_gs98_x070_z020.request.json": "745f82170d7ad8e6814f46ef46c7e9e3c944ddccb539e6ab8dfb5ebddc2545de",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-7/seed/source.txt": "6e99ef76f5409926168a7defe7205c73d12e42166d8a388daffe3a4d44542344",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-7/seed/request.json": "745f82170d7ad8e6814f46ef46c7e9e3c944ddccb539e6ab8dfb5ebddc2545de",
+    "/private/tmp/ember-tops-group-compositions-v1/mixture-7/seed/receipt.json": "8461fe05d317fddef98307f2312b8a6baac541f58208c643e5568f1081448127"
+  },
+  "mixtures": [
+    {
+      "X": 0.0,
+      "Z": 0.01,
+      "metals": {
+        "C": 0.00171836,
+        "N": 0.00050335,
+        "O": 0.00467356,
+        "Ne": 0.00104831,
+        "Na": 2.09e-05,
+        "Mg": 0.00039924,
+        "Al": 3.603e-05,
+        "Si": 0.00044057,
+        "P": 4.23e-06,
+        "S": 0.00023513,
+        "Cl": 2.92e-06,
+        "Ar": 4.335e-05,
+        "K": 2.28e-06,
+        "Ca": 3.896e-05,
+        "Ti": 1.95e-06,
+        "Cr": 1.117e-05,
+        "Mn": 7.79e-06,
+        "Fe": 0.00076433,
+        "Ni": 4.757e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-0/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-0/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-0/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-0/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-0/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.0,
+      "Z": 0.03,
+      "metals": {
+        "C": 0.00515508,
+        "N": 0.00151005,
+        "O": 0.01402068,
+        "Ne": 0.00314493,
+        "Na": 6.27e-05,
+        "Mg": 0.00119772,
+        "Al": 0.00010809,
+        "Si": 0.00132171,
+        "P": 1.269e-05,
+        "S": 0.00070539,
+        "Cl": 8.76e-06,
+        "Ar": 0.00013005,
+        "K": 6.84e-06,
+        "Ca": 0.00011688,
+        "Ti": 5.85e-06,
+        "Cr": 3.351e-05,
+        "Mn": 2.337e-05,
+        "Fe": 0.00229299,
+        "Ni": 0.00014271
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-1/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-1/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-1/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-1/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-1/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.025,
+      "Z": 0.02,
+      "metals": {
+        "C": 0.00343672,
+        "N": 0.0010067,
+        "O": 0.00934712,
+        "Ne": 0.00209662,
+        "Na": 4.18e-05,
+        "Mg": 0.00079848,
+        "Al": 7.206e-05,
+        "Si": 0.00088114,
+        "P": 8.46e-06,
+        "S": 0.00047026,
+        "Cl": 5.84e-06,
+        "Ar": 8.67e-05,
+        "K": 4.56e-06,
+        "Ca": 7.792e-05,
+        "Ti": 3.9e-06,
+        "Cr": 2.234e-05,
+        "Mn": 1.558e-05,
+        "Fe": 0.00152866,
+        "Ni": 9.514e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-2/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-2/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-2/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-2/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-2/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "metals": {
+        "C": 0.00343672,
+        "N": 0.0010067,
+        "O": 0.00934712,
+        "Ne": 0.00209662,
+        "Na": 4.18e-05,
+        "Mg": 0.00079848,
+        "Al": 7.206e-05,
+        "Si": 0.00088114,
+        "P": 8.46e-06,
+        "S": 0.00047026,
+        "Cl": 5.84e-06,
+        "Ar": 8.67e-05,
+        "K": 4.56e-06,
+        "Ca": 7.792e-05,
+        "Ti": 3.9e-06,
+        "Cr": 2.234e-05,
+        "Mn": 1.558e-05,
+        "Fe": 0.00152866,
+        "Ni": 9.514e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-3/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-3/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-3/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-3/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-3/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.2,
+      "Z": 0.01,
+      "metals": {
+        "C": 0.00171836,
+        "N": 0.00050335,
+        "O": 0.00467356,
+        "Ne": 0.00104831,
+        "Na": 2.09e-05,
+        "Mg": 0.00039924,
+        "Al": 3.603e-05,
+        "Si": 0.00044057,
+        "P": 4.23e-06,
+        "S": 0.00023513,
+        "Cl": 2.92e-06,
+        "Ar": 4.335e-05,
+        "K": 2.28e-06,
+        "Ca": 3.896e-05,
+        "Ti": 1.95e-06,
+        "Cr": 1.117e-05,
+        "Mn": 7.79e-06,
+        "Fe": 0.00076433,
+        "Ni": 4.757e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-4/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-4/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-4/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-4/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-4/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.2,
+      "Z": 0.02,
+      "metals": {
+        "C": 0.00343672,
+        "N": 0.0010067,
+        "O": 0.00934712,
+        "Ne": 0.00209662,
+        "Na": 4.18e-05,
+        "Mg": 0.00079848,
+        "Al": 7.206e-05,
+        "Si": 0.00088114,
+        "P": 8.46e-06,
+        "S": 0.00047026,
+        "Cl": 5.84e-06,
+        "Ar": 8.67e-05,
+        "K": 4.56e-06,
+        "Ca": 7.792e-05,
+        "Ti": 3.9e-06,
+        "Cr": 2.234e-05,
+        "Mn": 1.558e-05,
+        "Fe": 0.00152866,
+        "Ni": 9.514e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-5/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-5/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-5/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-5/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-5/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.2,
+      "Z": 0.03,
+      "metals": {
+        "C": 0.00515508,
+        "N": 0.00151005,
+        "O": 0.01402068,
+        "Ne": 0.00314493,
+        "Na": 6.27e-05,
+        "Mg": 0.00119772,
+        "Al": 0.00010809,
+        "Si": 0.00132171,
+        "P": 1.269e-05,
+        "S": 0.00070539,
+        "Cl": 8.76e-06,
+        "Ar": 0.00013005,
+        "K": 6.84e-06,
+        "Ca": 0.00011688,
+        "Ti": 5.85e-06,
+        "Cr": 3.351e-05,
+        "Mn": 2.337e-05,
+        "Fe": 0.00229299,
+        "Ni": 0.00014271
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-6/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-6/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-6/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-6/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-6/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "metals": {
+        "C": 0.00343672,
+        "N": 0.0010067,
+        "O": 0.00934712,
+        "Ne": 0.00209662,
+        "Na": 4.18e-05,
+        "Mg": 0.00079848,
+        "Al": 7.206e-05,
+        "Si": 0.00088114,
+        "P": 8.46e-06,
+        "S": 0.00047026,
+        "Cl": 5.84e-06,
+        "Ar": 8.67e-05,
+        "K": 4.56e-06,
+        "Ca": 7.792e-05,
+        "Ti": 3.9e-06,
+        "Cr": 2.234e-05,
+        "Mn": 1.558e-05,
+        "Fe": 0.00152866,
+        "Ni": 9.514e-05
+      },
+      "group_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-7/group_plan.json",
+      "group_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-7/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/groups/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/groups/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/groups/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "photon_boundaries": 513,
+        "photon_min_keV": 1e-08,
+        "photon_max_keV": 200.0,
+        "maximum_response_bytes": 20000000,
+        "maximum_group_states": 100000
+      },
+      "spectral_plan_path": "/tmp/ember-tops-group-compositions-v1/mixture-7/spectral_plan.json",
+      "spectral_plan": {
+        "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-7/seed",
+        "requests": [
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/spectra/range-0",
+            "temperatures_keV": [
+              0.05
+            ],
+            "densities_g_cm3": [
+              1.0,
+              100.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/spectra/range-1",
+            "temperatures_keV": [
+              0.5
+            ],
+            "densities_g_cm3": [
+              100.0,
+              10000.0
+            ],
+            "density_spacing": "linear"
+          },
+          {
+            "work": "/tmp/ember-tops-group-compositions-v1/mixture-7/spectra/range-2",
+            "temperatures_keV": [
+              1.25
+            ],
+            "densities_g_cm3": [
+              10000.0,
+              50000.0
+            ],
+            "density_spacing": "linear"
+          }
+        ],
+        "reused_sources": [],
+        "maximum_source_bytes_per_request": 16000000
+      }
+    }
+  ]
+}

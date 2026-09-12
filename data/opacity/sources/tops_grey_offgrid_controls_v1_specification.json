@@ -1,0 +1,80 @@
+{
+  "scope": "Three exact off-grid grey/group comparisons and native-density neighbors distinguish coarse interpolation from differing source definitions. These are diagnostic sources, not promoted interpolation nodes.",
+  "baseline_manifest": "data/opacity/sources/hydrogen_exhaustion/family_manifest.json",
+  "baseline_manifest_sha256": "5920842e53af3a00d72a8d49a6c2e81fcc4d2905c63db1377b3996ae71e01805",
+  "maximum_response_bytes": 20000000,
+  "maximum_states_per_request": 72,
+  "requests": [
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "work": "/tmp/ember-tops-grey-offgrid-controls-v1/x070",
+      "temperatures_keV": [
+        0.45
+      ],
+      "densities_g_cm3": [
+        2.037468528039707,
+        2.51188643150958
+      ]
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "work": "/tmp/ember-tops-grey-offgrid-controls-v1/x010",
+      "temperatures_keV": [
+        0.65
+      ],
+      "densities_g_cm3": [
+        2.037468528039707,
+        2.51188643150958
+      ]
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "work": "/tmp/ember-tops-grey-offgrid-controls-v1/x030",
+      "temperatures_keV": [
+        0.125
+      ],
+      "densities_g_cm3": [
+        0.05336699231206307,
+        0.06309573444801933
+      ]
+    }
+  ],
+  "comparison_targets": [
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "T_keV": 0.45,
+      "printed_density": 2.0375,
+      "requested_density": 2.037468528039707,
+      "group_source": "/tmp/ember-tops-ratio-hydrogen-controls-v1/x070-z020/base-t18",
+      "group_plan": "data/opacity/sources/tops_ratio_hydrogen_control_x070-z020_v1_specification.json",
+      "group_plan_sha256": "dc7f619f34fc88f9c15ce80ea684bcdc911f3eab705d7d0080d590e9aa196bb6",
+      "source_request_sha256": "d6d7bfe840960abbbc4db5715a79b21b233da2f74d6c193fa91b51dbf1256811"
+    },
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "T_keV": 0.65,
+      "printed_density": 2.0375,
+      "requested_density": 2.037468528039707,
+      "group_source": "/tmp/ember-tops-ratio-hydrogen-controls-v1/x010-z020/base-t18",
+      "group_plan": "data/opacity/sources/tops_ratio_hydrogen_control_x010-z020_v1_specification.json",
+      "group_plan_sha256": "233fe6361d2d2026b5d7fae5dcfd2dfe85974b7ebd11efb0082e709ef2c373a3",
+      "source_request_sha256": "d31ae31308d8404022823de558d2fc027f87acd2b31bf538291e8dac46446307"
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "T_keV": 0.125,
+      "printed_density": 0.053367,
+      "requested_density": 0.05336699231206307,
+      "group_source": "/tmp/ember-tops-ratio-hydrogen-controls-v1/x030-z020/base-t06",
+      "group_plan": "data/opacity/sources/tops_ratio_hydrogen_control_x030-z020_v1_specification.json",
+      "group_plan_sha256": "b3a6e87009822d7c58a32368e804fd9d7b5fe550279ecf99923285043589fb16",
+      "source_request_sha256": "82b1d519213b1208d1320eccdb7c543218aa720eff1b973f63d6f2818be01989"
+    }
+  ]
+}

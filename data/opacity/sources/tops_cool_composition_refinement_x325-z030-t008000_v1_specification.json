@@ -1,0 +1,24 @@
+{
+  "scope": "Resolve two failed X=.3 interpolation checks with new X=.275 and .325 candidate sources. Keep every previous candidate and all independent controls unchanged. Same physical temperatures, densities and photon grids.",
+  "baseline": "/tmp/ember-tops-cool-composition-pilot-v2/seed-x250-z030",
+  "role": "candidate",
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 6.4,
+  "photon_boundaries": 993,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "requests": [
+    {
+      "temperatures_keV": [
+        0.008
+      ],
+      "densities_g_cm3": [
+        0.60509,
+        2.0375
+      ],
+      "density_spacing": "log",
+      "work": "/tmp/ember-tops-cool-composition-refinement-v1/x325-z030-t008000"
+    }
+  ],
+  "hydrogen_atomic_mass_fraction": 0.325
+}

@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-09-11T20:53:17.908236+00:00",
+  "batch": "docs/research/fable/results/fable-batch-1/READY.json",
+  "ready_sha256": "7042f31ab1042ae079391c47f122002c664c98c87674e1d02e373cb0e40bfe3e",
+  "files_checked": 76,
+  "file_hashes_match": true,
+  "scientific_status": "provisional; quantitative review pending",
+  "scope": "File integrity and initial interpretation review only; no simulation result adopted into Ember or the paper.",
+  "required_clarifications": [
+    "Preserve sealed batch; provide a separate immutable correction to compute_cpu_hours, distinguishing process CPU time from estimated active wall time times threads.",
+    "Report mode energy available for later thermalization separately from measured irreversible heat; retain the thermalization assumption.",
+    "Keep encounter rates conditional on number density, velocity distribution and environmental history."
+  ],
+  "observed_live_job": {
+    "pid": 7166,
+    "task": "F-SPH-021",
+    "threads": 6,
+    "executable": "/Users/greglaughlin/Projects/earth-mars-swift/swift-impact/swift"
+  }
+}

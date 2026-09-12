@@ -1,0 +1,62 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Four 6000 K gravity-continuation pilots toward compact-remnant surface gravities, reusing the existing wavelength opacity and completed 6000 K seed. These source pilots do not accept an atmosphere table or imply a cooling trajectory.",
+  "requests": [
+    {
+      "name": "x150-y000-t6000-g570",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 5.7,
+      "specification": "data/atmosphere/sources/nongrey_t6000_high_gravity_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-pilot-v1/x150-y000-t6000-g540/final",
+      "initial_bottom_tau": 150,
+      "convective_iterations": 10,
+      "wait_for_seed": false
+    },
+    {
+      "name": "x150-y000-t6000-g600",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_t6000_high_gravity_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-high-gravity-pilot-v1/x150-y000-t6000-g570/final",
+      "initial_bottom_tau": 150,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    },
+    {
+      "name": "x150-y000-t6000-g630",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 6.3,
+      "specification": "data/atmosphere/sources/nongrey_t6000_high_gravity_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-high-gravity-pilot-v1/x150-y000-t6000-g600/final",
+      "initial_bottom_tau": 150,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    },
+    {
+      "name": "x150-y000-t6000-g660",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 6000,
+      "log_g": 6.6,
+      "specification": "data/atmosphere/sources/nongrey_t6000_high_gravity_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-high-gravity-pilot-v1/x150-y000-t6000-g630/final",
+      "initial_bottom_tau": 150,
+      "convective_iterations": 10,
+      "wait_for_seed": true
+    }
+  ],
+  "initial_seed_validation_sha256": "ea2f7d4c7aa7f9a37394d69d06f452f36273f75591ba24b9c9ce36b65a9a2408"
+}

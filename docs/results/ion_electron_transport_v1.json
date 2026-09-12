@@ -1,0 +1,2083 @@
+{
+  "scope": "Check Brownian ion heat relaxation, the classical limit and saved-layer responses.\n\nPhysical-layer outputs remain comparisons for a specified collision model.\nNo stellar driving gradient, settling velocity or evolved abundance is inferred.\n",
+  "created_utc": "2026-09-12T21:46:38.759320+00:00",
+  "outcome": "failed",
+  "accepted_for_stellar_evolution": false,
+  "checks": [
+    {
+      "name": "Gaussian drift current",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "Gaussian heat has no number current",
+      "relative_error": 1.3877787807814457e-17,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "Gaussian residual heat normalization",
+      "relative_error": 6.661338147750939e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "Brownian heat relaxation relative to drag",
+      "relative_error": 7.401486830834377e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "Brownian drift/heat cross cost",
+      "relative_error": 1.1102230246251565e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 0.0001543224692095361,
+      "tolerance": 0.005485799090624056,
+      "passed": true,
+      "hydrogen": 0.15,
+      "mass_scale": 1.0
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 9.655384593365665e-06,
+      "tolerance": 0.0003428624431640035,
+      "passed": true,
+      "hydrogen": 0.15,
+      "mass_scale": 16.0
+    },
+    {
+      "name": "mass-ratio error decreases",
+      "relative_error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true,
+      "hydrogen": 0.15,
+      "mass_scale": 16.0
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 6.035015291522665e-07,
+      "tolerance": 2.142890269775022e-05,
+      "passed": true,
+      "hydrogen": 0.15,
+      "mass_scale": 256.0
+    },
+    {
+      "name": "mass-ratio error decreases",
+      "relative_error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true,
+      "hydrogen": 0.15,
+      "mass_scale": 256.0
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 0.00012033741788044437,
+      "tolerance": 0.005485799090624056,
+      "passed": true,
+      "hydrogen": 1e-12,
+      "mass_scale": 1.0
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 7.523022749394215e-06,
+      "tolerance": 0.0003428624431640035,
+      "passed": true,
+      "hydrogen": 1e-12,
+      "mass_scale": 16.0
+    },
+    {
+      "name": "mass-ratio error decreases",
+      "relative_error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true,
+      "hydrogen": 1e-12,
+      "mass_scale": 16.0
+    },
+    {
+      "name": "finite-mass Burgers approaches Brownian elastic form",
+      "relative_error": 4.7019647858794415e-07,
+      "tolerance": 2.142890269775022e-05,
+      "passed": true,
+      "hydrogen": 1e-12,
+      "mass_scale": 256.0
+    },
+    {
+      "name": "mass-ratio error decreases",
+      "relative_error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true,
+      "hydrogen": 1e-12,
+      "mass_scale": 256.0
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 1.7347234759768067e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 5.890690154376045e-20,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.93049916260584e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 4.2036389056120855e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 3.111205345585802e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 8.781414375059837e-25,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.2380278681709443e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.6968585322534082e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 3.2975296554803406e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 1.1102230246251568e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.2052351633348704e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.4416022312415985e-22,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 6.422929644652313e-22,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.5931013798944315e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.4885178815673466e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 2.098825071222321e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 234,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 6.938893903907228e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 4.374358568012552e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 6.346525813842883e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 4.523879029488923e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.8212146639065966e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 5.697887593859079e-21,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 5.557764122803099e-22,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 5.551115123125787e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 5.670808424960967e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 6.299961706277623e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 8.643992880442538e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 2.2204460492503136e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.1926478592421698e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 8.774136602046006e-20,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 2.439071681953338e-20,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 1.5971864379559035e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 2.8408115856126425e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.114868061725257e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 5.689419003704816e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 2.4333693027746194e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 1.3877787807814457e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 3.5757835805110356e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 6.939270150330012e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 4.440892098500624e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.909522841264301e-21,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 3.12677387058765e-21,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 5.551115123125781e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 3.7557476458624545e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 7.088661991994202e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 2.2571540366016795e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 8.185338399833694e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.9956346746452436e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 3.201666030445905e-20,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.5721364489555369e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.340426474661844e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 7.017986443843705e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 300,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 6.938893903907228e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 5.867579119736087e-17,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.3952744223785083e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 2.2204460492503136e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 2.920730702946174e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.589443102408647e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 1.171498476089e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 5.551115123125786e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 2.0146388893449678e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.1803204213180644e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.8172118425520628e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 1.2099052894890189e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 1.110223024625157e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 3.7706892958070764e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.0483890761772055e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.5273414882066885e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.264210793275943e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 4.692011739807195e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 2.1742871091218755e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.1583821384785635e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 3.071696290315609e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "total_effective_static_screening"
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 1.0408340855860841e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.4676998452789807e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 1.68025187372065e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 4.440892098500624e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.5148682009587037e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.703858369272612e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 2.9780105799591597e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.023430943207503e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 3.3306690738754706e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 1.2247370675353619e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 3.2433360088089605e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 2.3825152811230573e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.5274159683375738e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 2.2204460492503126e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 4.0283992267009726e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.1883690152614802e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 4.1951090382485884e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 8.292064991546939e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 1.5626475988498448e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.469692916881325e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 4.2256217548300145e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 4.443107336196843e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 396,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled reciprocity",
+      "relative_error": 2.1684043449710084e-19,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "energy relaxation reduces collision cost",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full energy increases zero-element-flux conductivity",
+      "relative_error": 0.0,
+      "tolerance": 2e-11,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 5.955062123453088e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 1.606193980693201e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 2.2204460492503126e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 2.74956834831439e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.6793944415989363e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 1.0233068655555681e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 2.220446049250312e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 1.2031477866036302e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 1.7727200754301118e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.350837588247931e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 1.1102230246251568e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 3.7572481847702626e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 3.369802535352772e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero baryonic flux",
+      "relative_error": 9.281360660902555e-19,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "zero electron current",
+      "relative_error": 2.3077852026117434e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "stationary metal velocities",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "coupled entropy balance",
+      "relative_error": 4.690539402598103e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "positive coupled dissipation",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition versus collision solution",
+      "relative_error": 4.31365104913307e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "full material energy convention",
+      "relative_error": 2.526453923795429e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "conductivity independent of numerical energy scale",
+      "relative_error": 4.454018318922003e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "transport enthalpy independent of numerical energy scale",
+      "relative_error": 2.8121395919896615e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "zone": 421,
+      "screening": "electron_only_static_screening"
+    },
+    {
+      "name": "heat decomposition invalid input guards",
+      "relative_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    }
+  ],
+  "classical_mass_ratio_limits": [
+    {
+      "hydrogen": 0.15,
+      "mass_scale": 1.0,
+      "normalized_matrix_difference": 0.0001543224692095361,
+      "maximum_mass_ratio": 0.0005485799090624056
+    },
+    {
+      "hydrogen": 0.15,
+      "mass_scale": 16.0,
+      "normalized_matrix_difference": 9.655384593365665e-06,
+      "maximum_mass_ratio": 3.428624431640035e-05
+    },
+    {
+      "hydrogen": 0.15,
+      "mass_scale": 256.0,
+      "normalized_matrix_difference": 6.035015291522665e-07,
+      "maximum_mass_ratio": 2.142890269775022e-06
+    },
+    {
+      "hydrogen": 1e-12,
+      "mass_scale": 1.0,
+      "normalized_matrix_difference": 0.00012033741788044437,
+      "maximum_mass_ratio": 0.0005485799090624056
+    },
+    {
+      "hydrogen": 1e-12,
+      "mass_scale": 16.0,
+      "normalized_matrix_difference": 7.523022749394215e-06,
+      "maximum_mass_ratio": 3.428624431640035e-05
+    },
+    {
+      "hydrogen": 1e-12,
+      "mass_scale": 256.0,
+      "normalized_matrix_difference": 4.7019647858794415e-07,
+      "maximum_mass_ratio": 2.142890269775022e-06
+    }
+  ],
+  "physical_cases": [
+    {
+      "zone": 234,
+      "screening": "electron_only_static_screening",
+      "temperature_K": 12684490.485044997,
+      "density_g_cm3": 3357.399095552278,
+      "strength_min": 0.10908192592075491,
+      "strength_max": 85.52022992187186,
+      "conductivity_zero_element_flux_cgs": 22913427924782.582,
+      "one_heat_over_full_conductivity": 0.5797911918016119,
+      "transport_enthalpy_erg_g": [
+        1191142622736082.2,
+        69156403274975.71
+      ],
+      "scaled_condition": 2.7729948399543374,
+      "scaled_backward_error": 8.413520618999813e-17,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.008102227692117263,
+        0.006476000540614893,
+        0.007664893175997539,
+        0.007198975603610367,
+        0.0077931224949727325,
+        0.00844047566359376,
+        0.009752560734910118,
+        0.010323862031558663,
+        0.01115321852090932,
+        0.011777971134369675,
+        0.012621209014955677,
+        0.013286974712697816,
+        0.014144631281463026,
+        0.014847531162953833,
+        0.01544688413373767,
+        0.016456707110190698,
+        0.017346451775434136,
+        0.0187863596840003,
+        0.02051952495889715,
+        0.0213536021248925,
+        0.02229963239514593,
+        0.024153720644570695
+      ]
+    },
+    {
+      "zone": 300,
+      "screening": "total_effective_static_screening",
+      "temperature_K": 10202895.210303579,
+      "density_g_cm3": 598.1312716359992,
+      "strength_min": 0.12736925596572493,
+      "strength_max": 99.85749667712834,
+      "conductivity_zero_element_flux_cgs": 10298722938466.146,
+      "one_heat_over_full_conductivity": 0.4606847292836201,
+      "transport_enthalpy_erg_g": [
+        1027382073551024.8,
+        29448463549719.684
+      ],
+      "scaled_condition": 2.5489681291515693,
+      "scaled_backward_error": 5.570550606238528e-17,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.017232308534556307,
+        0.013290521255899456,
+        0.014964164304205033,
+        0.015774144004358958,
+        0.01719306024421223,
+        0.01872274458159392,
+        0.02182187546254729,
+        0.02320024134122166,
+        0.025116026533626178,
+        0.02661070056550929,
+        0.028563311192204267,
+        0.03014933549287123,
+        0.03213960241932489,
+        0.033809468757042084,
+        0.03526457330502479,
+        0.037584941953449566,
+        0.03965664687450505,
+        0.043094470978001745,
+        0.047162200508720026,
+        0.049131818666842346,
+        0.05134156069443657,
+        0.055688734889201064
+      ]
+    },
+    {
+      "zone": 300,
+      "screening": "electron_only_static_screening",
+      "temperature_K": 10202895.210303579,
+      "density_g_cm3": 598.1312716359992,
+      "strength_min": 0.08755727212033884,
+      "strength_max": 68.64490134234565,
+      "conductivity_zero_element_flux_cgs": 8349082812976.85,
+      "one_heat_over_full_conductivity": 0.4078162574950462,
+      "transport_enthalpy_erg_g": [
+        1084206197964681.5,
+        33178991416527.48
+      ],
+      "scaled_condition": 2.7189346698287036,
+      "scaled_backward_error": 3.1214092215966597e-18,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.018525725125163227,
+        0.013847797610719467,
+        0.01579047696323665,
+        0.015203012568347146,
+        0.016377014497418456,
+        0.017658192688056525,
+        0.020235799103531873,
+        0.021359389582267414,
+        0.02297786611369589,
+        0.024201425407218383,
+        0.025840378967847022,
+        0.027138540093926446,
+        0.02879917019394022,
+        0.03016460671649505,
+        0.03133437013798832,
+        0.033274232304272004,
+        0.03498564014877964,
+        0.03776920548776705,
+        0.04109434829541806,
+        0.0426943523612646,
+        0.04450175759338676,
+        0.048036796616042286
+      ]
+    },
+    {
+      "zone": 396,
+      "screening": "total_effective_static_screening",
+      "temperature_K": 3679484.452637375,
+      "density_g_cm3": 13.843921602066386,
+      "strength_min": 0.1020122348602931,
+      "strength_max": 79.97759213046979,
+      "conductivity_zero_element_flux_cgs": 494626288342.3884,
+      "one_heat_over_full_conductivity": 0.30636682369897605,
+      "transport_enthalpy_erg_g": [
+        406941273439362.6,
+        3012518116760.4863
+      ],
+      "scaled_condition": 2.510260241505776,
+      "scaled_backward_error": 7.939535929911557e-18,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.03914081995423889,
+        0.028630302571775512,
+        0.031456861012298054,
+        0.03316026468526686,
+        0.03594448743412929,
+        0.03895213004358053,
+        0.04500631690366379,
+        0.047694232182814496,
+        0.0514224149399997,
+        0.054328295777944416,
+        0.058112877592432034,
+        0.061185382065060426,
+        0.06502850816058911,
+        0.06825328374291971,
+        0.07106722257750364,
+        0.0755207107869369,
+        0.07949551086333112,
+        0.08610037499687113,
+        0.09387871125607156,
+        0.09764169117563552,
+        0.10185354194690818,
+        0.1101210814115648
+      ]
+    },
+    {
+      "zone": 396,
+      "screening": "electron_only_static_screening",
+      "temperature_K": 3679484.452637375,
+      "density_g_cm3": 13.843921602066386,
+      "strength_min": 0.07404375759930185,
+      "strength_max": 58.05030595785264,
+      "conductivity_zero_element_flux_cgs": 433321956800.0966,
+      "one_heat_over_full_conductivity": 0.28017661771482166,
+      "transport_enthalpy_erg_g": [
+        422001959017478.94,
+        3930343686811.5737
+      ],
+      "scaled_condition": 2.640548392139739,
+      "scaled_backward_error": 8.043684267893802e-17,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.0400844141089684,
+        0.028587396813915467,
+        0.031740371784193755,
+        0.031020207489218396,
+        0.03329002451364699,
+        0.0357718769520173,
+        0.04073403287900703,
+        0.0428974230801635,
+        0.045999856891020895,
+        0.04834880345126132,
+        0.051480552797963305,
+        0.053964543738809476,
+        0.05712814641531127,
+        0.05973358146490446,
+        0.06197185074715424,
+        0.06564612961845386,
+        0.06888948444358561,
+        0.07417985495111491,
+        0.0804669032779464,
+        0.0834910674221419,
+        0.0868983480535473,
+        0.09355025362608103
+      ]
+    },
+    {
+      "zone": 421,
+      "screening": "electron_only_static_screening",
+      "temperature_K": 2025019.3241913044,
+      "density_g_cm3": 5.502558667217064,
+      "strength_min": 0.11440503621137797,
+      "strength_max": 89.69354838972032,
+      "conductivity_zero_element_flux_cgs": 102775435370.41212,
+      "one_heat_over_full_conductivity": 0.29048250420757904,
+      "transport_enthalpy_erg_g": [
+        222250702554134.72,
+        1359908260680.8877
+      ],
+      "scaled_condition": 2.4502237382136163,
+      "scaled_backward_error": 6.208031740803927e-17,
+      "ion_heat_electron_relaxation_over_ion_diagonal": [
+        0.046784582582374376,
+        0.034555818728216704,
+        0.03783223679706395,
+        0.040997760806857325,
+        0.04460034796155217,
+        0.04847924140766011,
+        0.05630542146030002,
+        0.05980057571612764,
+        0.06459931528149686,
+        0.06837426396259237,
+        0.07325544183546955,
+        0.07724771509277394,
+        0.08221360004498489,
+        0.08640546758368277,
+        0.09008139254995821,
+        0.09583304304425425,
+        0.1009850075338589,
+        0.10959708063539103,
+        0.11971157393962127,
+        0.12461400648339302,
+        0.13009010728417575,
+        0.1408583715208236
+      ]
+    }
+  ],
+  "unsupported_physical_cases": [
+    {
+      "zone": 0,
+      "screening": "total_effective_static_screening",
+      "strength_min": 0.23909824197087515,
+      "strength_max": 187.45302170516612
+    },
+    {
+      "zone": 0,
+      "screening": "electron_only_static_screening",
+      "strength_min": 0.13096615934433462,
+      "strength_max": 102.67746892595834
+    },
+    {
+      "zone": 100,
+      "screening": "total_effective_static_screening",
+      "strength_min": 0.2355399055962931,
+      "strength_max": 184.6632859874938
+    },
+    {
+      "zone": 100,
+      "screening": "electron_only_static_screening",
+      "strength_min": 0.1298646014456093,
+      "strength_max": 101.81384753335769
+    },
+    {
+      "zone": 234,
+      "screening": "total_effective_static_screening",
+      "strength_min": 0.17593755666246774,
+      "strength_max": 137.9350444233747
+    },
+    {
+      "zone": 421,
+      "screening": "total_effective_static_screening",
+      "strength_min": 0.15237171226701496,
+      "strength_max": 119.45942241733971
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_ion_electron_transport.py": "e1edd5a9b159fbca3df2d8bd13894aa7be0dc51f3d6222065032e4c0470cf553",
+    "scripts/ion_electron_transport.py": "fa3bfebad3a0d6a0dbb79a2f883342442475548e8b6674f3956acd06d4a1b3ce",
+    "scripts/electron_elastic_mixture.py": "3dbaf2f29661491111951c431cae6e6c5f299c78158ff30a99bd6dcc9772d4d3",
+    "scripts/electron_ion_heat.py": "23af7ca9a741eae36894634737f2d5fc9681562d6c78693596d7c3be9e25f673",
+    "scripts/diffusion_composition_forces.py": "bd6abcf120216eeea78a60242896a5d5d23589f1be0af69c893b78382906056d",
+    "scripts/diffusion_burgers.py": "6a4dc64f5d307f82d800542fca8014942a0f0779c56aceb01b1246808971cefa",
+    "scripts/diffusion_reciprocal_transport.py": "0c34a2a37c4a8888393040c459ec366dd999889254c9f74bc39bc4e3c9854cca",
+    "scripts/diffusion_thermal_transport.py": "1b8d5e17c5da246e2148b968d732db25876d6031fc059117ce4246bf177ca74c",
+    "docs/results/diffusion_reciprocal_classical_v1.json": "86f154310e0b4f8f34bb4a47319f129b973f0f68348272473222bef8e2cd2e5a",
+    "docs/results/electron_elastic_mixture_v1.json": "2ecbf464350ff6a11475ce848b8ff3b715c2b436b9cc7fe3f184ddbcbce33cdc",
+    "docs/results/stellar_electron_heat_3890gyr_v1.json": "acdee65eddaf4d37a8bf2a3d7821c254eb60eac973f2149d898b6fa4382acbf0",
+    "docs/results/diffusion_material_regime_3890gyr_v1.json": "c7e7c16959e143204b6576f7019efe8b5baafe590ecd1a9fa93879a5be32182d",
+    "docs/results/yukawa_collision_table_v1.json": "4ec17b5d298e941d180e1ffc0ec71d8e94c725f8b5b09bdc30433ad5999b517a",
+    "include/ember/gs98_mixture.hpp": "e2b588d1deb926076d644448a5cff37db4bdf9560a94ae45057f3ae98c5d8834",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_reciprocal_transport.py": "6b8c1a150608c571eb3a2469072ff91201361e355be2e29c0b1f914ddde7a44e",
+    "scripts/audit_diffusion_composition_forces.py": "4779e4a3d53341cae598517f3c2aa6d771049b032d9ddd43b05930f96b3e9fa9",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_electron_elastic_mixture.py": "ae33aba67ab27d62ea7a1933465f0c4e38560226a6c2ab8bc618d00457a5282d",
+    "/Users/greglaughlin/Projects/ember/scripts/electron_elastic_mixture.py": "3dbaf2f29661491111951c431cae6e6c5f299c78158ff30a99bd6dcc9772d4d3",
+    "/Users/greglaughlin/Projects/ember/scripts/electron_ion_heat.py": "23af7ca9a741eae36894634737f2d5fc9681562d6c78693596d7c3be9e25f673",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_composition_forces.py": "bd6abcf120216eeea78a60242896a5d5d23589f1be0af69c893b78382906056d",
+    "/Users/greglaughlin/Projects/ember/docs/results/stellar_electron_heat_3890gyr_v1.json": "acdee65eddaf4d37a8bf2a3d7821c254eb60eac973f2149d898b6fa4382acbf0",
+    "/Users/greglaughlin/Projects/ember/docs/results/diffusion_material_regime_3890gyr_v1.json": "c7e7c16959e143204b6576f7019efe8b5baafe590ecd1a9fa93879a5be32182d",
+    "/Users/greglaughlin/Projects/ember/include/ember/gs98_mixture.hpp": "e2b588d1deb926076d644448a5cff37db4bdf9560a94ae45057f3ae98c5d8834",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_stellar_electron_heat.py": "111ddc7d2c0b71ef927d74ad1afca6e97ba7226d484098e75c042dfdbf7ed057",
+    "/Users/greglaughlin/Projects/ember/docs/results/electron_ion_heat_v2.json": "0522a06e1da1de188e2c29016d21787879ab71fccaae9ab6cc13d297c5b9b314",
+    "/Users/greglaughlin/Projects/ember/docs/results/stellar_electron_drag_3890gyr_v1.json": "8fb8d57aa1b21616e0078db9c83427ef47a6ec0b4054cdc59943c7e7b62923f5",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_electron_ion_heat.py": "f8c6b22e3b7e9cf7868a61fd3c57df98158c68d5329bc5729869c3c0d6a225fb",
+    "/Users/greglaughlin/Projects/ember/scripts/electron_ion_born.py": "67f976dbd80b13a5d14569f28fb9875ab6abc29e5866577b9a1342d2b871bb91",
+    "/Users/greglaughlin/Projects/ember/docs/results/electron_ion_born_v1.json": "72be82188475b4eca09abcff65f562ec10050d1e70dabebf2c39f2c3725aab75",
+    "/Users/greglaughlin/Projects/ember/docs/results/electron_ion_heat_v1.json": "e038bff721d481359961f5ddbd74e8c2d76f9f33529ee62b715ce6c166c8b780",
+    "/Users/greglaughlin/Projects/ember/scripts/check_electron_heat_reference_v2.py": "64a8dc3e4c712a2b9013db72cb0753f3fae96299bc739c9cb4cc4e7c0959e765",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_stellar_electron_drag.py": "c9dfab37995e4d203dab1d900a18877084ad15917dc821c21c13350336cd4e6b",
+    "/Users/greglaughlin/Projects/ember/scripts/ion_collision_integrals.py": "528f60777c01f0d2b6c5cec82717d3257a8c7f5d4cb5487c80116ca5118e1de3",
+    "/Users/greglaughlin/Projects/ember/docs/results/stellar_ion_collisions_3890gyr_v1.json": "bff6dcf8247dd2bc885c3359c03ffb0da4845bd5b9b174b3e3b3cc9b346d9182",
+    "/Users/greglaughlin/Projects/ember/docs/results/yukawa_collision_table_v1.json": "4ec17b5d298e941d180e1ffc0ec71d8e94c725f8b5b09bdc30433ad5999b517a",
+    "/private/tmp/ember-yukawa-table-run-v1/collision_integrals.json": "65446370775a3570d9ffefe18a7a2db02509b4361bc93fb98e42aed9c4a8ee1a",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_stellar_ion_collisions.py": "14a678edbfb870cc04a4652a0c3fcf242c6d3d80b9272f3450417224816b53ff",
+    "/private/tmp/ember-ion-collision-integrals-run-v1/electron_probe": "16bd3c4638880291a336a97a72726bad057b5800bebd8447430a11487c03246f",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_electron_probe.cpp": "53059d59210cfbddf4112b5f1153570aabdd7a56c4fd07841a69b162e4bf350b",
+    "/Users/greglaughlin/Projects/ember/docs/reports/2026-09-11/evolution_latest_profile.csv": "28ab0b571dbc495ff2f48a6c6e7cd79f09e5711f3b725a2f478d4b0390d7ef2f",
+    "/Users/greglaughlin/Projects/ember/docs/results/evolution_density_limit_3890gyr_v1.json": "2a5fafebc413e33de651df42a364d6ebdc9022c88209973ead20e6e903faf4d9",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_material_regime.py": "a0b67a2511b2c3649b6bb12519f98dc2be998a065f02024936797ceab2643e63",
+    "/Users/greglaughlin/Projects/ember/scripts/build_yukawa_collision_table.py": "6b842d435e5758c16050a5f9ab2da3ce0acb14f7dfce03cee5dae5ded0401979",
+    "/Users/greglaughlin/Projects/ember/scripts/yukawa_scattering_control.py": "a27edc00abae8613363ee447c1437c65dd59629ad93e62ee1671e9f8aba4ca0f",
+    "/Users/greglaughlin/Projects/ember/scripts/yukawa_scattering_control_v2.py": "1d27c76444f0c3ca6cb91f1989550b3d6ca8339cfd34f0706052716f51ee0338",
+    "/Users/greglaughlin/Projects/ember/docs/results/yukawa_orbit_controls_v1.json": "addec91d47e0ecdacc8275f47f5b91cf22d6a2466eacf6e26c225f9a3f6748bb",
+    "/Users/greglaughlin/Projects/ember/docs/results/ion_collision_integrals_v1.json": "aca57a85cdfbb5965d337e1f7ff948f09bf761835662319184303fe3f9860638",
+    "/tmp/ember-yukawa-table-run-v1/collision_integrals.json": "65446370775a3570d9ffefe18a7a2db02509b4361bc93fb98e42aed9c4a8ee1a"
+  },
+  "limitations": [
+    "No electron-electron collisions or higher-order ion recoil.",
+    "Fixed fully stripped metals and prescribed common Born screening.",
+    "Classical ion moments from the checked screened-potential table; no additional mixture-correlation correction.",
+    "Forces are prescribed comparison directions, not saved stellar chemical gradients.",
+    "No stellar velocity, selected conductivity replacement or abundance evolution."
+  ]
+}

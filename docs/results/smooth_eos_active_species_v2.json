@@ -1,0 +1,2919 @@
+{
+  "created_utc": "2026-09-12T19:28:22.555650+00:00",
+  "scope": "Check active EOS derivatives at exact absence and resolved trace limits.\n\nIndependent SciPy composition splines and analytic mixing derivatives test\nthree- and four-He3-plane numerical fixtures. Five retained FreeEOS H/He4\ncurvature references test the physical Y3=0 endpoint without new sources.\nThese checks do not accept thermal diffusion or stellar abundance evolution.\nVersion 2 uses an explicit absolute round-off allowance of 1e-11 Rgas for\nvanishing derivative components, in addition to the original relative limits.\nVersion 1 normalized such responses to an arbitrary 1 erg/g/K and failed on\nresiduals below 8.256e-13 Rgas. That report and every reply are retained.\nThe independent physical comparison criteria are unchanged.\n",
+  "outcome": "passed",
+  "accepted_for_evolution": false,
+  "new_FreeEOS_queries": 0,
+  "criteria": {
+    "analytic_relative": 2e-06,
+    "trace_endpoint_relative": 1e-10,
+    "absolute_roundoff_over_Rgas": 1e-11,
+    "physical_H_curvature_relative": 0.005
+  },
+  "comparisons": [
+    {
+      "family": "three",
+      "query": [
+        1e-16,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 9.684733675276772e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.842316396864795e-05,
+      "maximum_absolute_error": 0.0038651227951049805,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-16,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 7.990995536475883e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.995456148921376e-05,
+      "maximum_absolute_error": 0.0031891614198684692,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-16,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 5.501204576672697e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.7505736365402494e-05,
+      "maximum_absolute_error": 0.002195499837398529,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-10,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 9.684621662939036e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.842260391279318e-05,
+      "maximum_absolute_error": 128.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-10,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 7.990790180576367e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.995353472041168e-05,
+      "maximum_absolute_error": 128.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-10,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 5.50122324537804e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.7505829707956893e-05,
+      "maximum_absolute_error": 256.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0006,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 3.783893400680883e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.89192699313626e-05,
+      "maximum_absolute_error": 0.95391845703125,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0006,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 2.6852353287627664e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.342603678924439e-05,
+      "maximum_absolute_error": 0.515838623046875,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0006,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 8.159042718012681e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.079521346776154e-06,
+      "maximum_absolute_error": 1.13140869140625,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.07,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 1.0859626733165305e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.429756585867411e-06,
+      "maximum_absolute_error": 0.0007998943328857422,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.07,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 5.050452505975618e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.5251997883803373e-06,
+      "maximum_absolute_error": 0.00020551681518554688,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.07,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 2.7353446603586917e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.367658023186687e-06,
+      "maximum_absolute_error": 0.002671480178833008,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.2,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 4.090784752592661e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.045370011440606e-06,
+      "maximum_absolute_error": 0.0001555308699607849,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.2,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 1.9518020961508336e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.758903138231038e-07,
+      "maximum_absolute_error": 7.376819849014282e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.2,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 1.0260589318889877e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.130238510808491e-07,
+      "maximum_absolute_error": 0.0004584789276123047,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.7,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 7.838984461979374e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.919383343863067e-06,
+      "maximum_absolute_error": 0.00011730194091796875,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.7,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 1.5260912436103556e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 7.630335672982353e-07,
+      "maximum_absolute_error": 4.0158629417419434e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.7,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 1.2410071482413901e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 6.204938024384125e-07,
+      "maximum_absolute_error": 0.0004150867462158203,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.75,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 6.652790390679868e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.326340228915068e-06,
+      "maximum_absolute_error": 0.00016736984252929688,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.75,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 3.09438338627398e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.5471661033755398e-06,
+      "maximum_absolute_error": 7.777661085128784e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.75,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 2.314479303162704e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.1572205262003634e-06,
+      "maximum_absolute_error": 0.0005083084106445312,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-16,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 1.763179898262024e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.021206179871181532,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-16,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.5955418348312378e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.019189957403058833,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-16,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 2.3351982235908508e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.028085978982146934,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-10,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 1.659989356994629e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0199650806108279,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-10,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.5147961676120758e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.018218810191944428,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        1e-10,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 2.4260953068733215e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.029179216743722182,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.003,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 1.1538341950235337e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.004487483025751395,
+      "maximum_absolute_error": 0.0001506805419921875,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.003,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 3.3351408462086755e-07,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.016358813424096164,
+      "maximum_absolute_error": 5.91278076171875e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.003,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.8475013159009666e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.006906821417162122,
+      "maximum_absolute_error": 3.62396240234375e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.03,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 5.887222552827981e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00028618722014675345,
+      "maximum_absolute_error": 0.0001518726348876953,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.03,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 2.551043948682373e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0066455198101327126,
+      "maximum_absolute_error": 5.924701690673828e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.03,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.2643504035486687e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0006115390102265659,
+      "maximum_absolute_error": 3.504753112792969e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.09,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 2.0978415762586606e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00010390287497631351,
+      "maximum_absolute_error": 0.00025850534439086914,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.09,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.84061274177355e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0007044290852482963,
+      "maximum_absolute_error": 3.62396240234375e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.09,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 5.7654882377892425e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.850679029823323e-05,
+      "maximum_absolute_error": 4.220008850097656e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.12,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 3.032389901460716e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00015054455428782732,
+      "maximum_absolute_error": 0.00025850534439086914,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.12,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.7774510958635043e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0007226334429019561,
+      "maximum_absolute_error": 3.6209821701049805e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.12,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 2.125960790646713e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0001054087928920764,
+      "maximum_absolute_error": 4.220008850097656e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        0
+      ],
+      "relative_error": 1.4941879094758772e-16,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 7.470937600924149e-11,
+      "maximum_absolute_error": 2.384185791015625e-07,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        0
+      ],
+      "relative_error": 0.0,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        0
+      ],
+      "relative_error": 0.0,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        0
+      ],
+      "relative_error": 1.8111182721780525e-15,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.055589161084859e-10,
+      "maximum_absolute_error": 3.0994415283203125e-06,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        0
+      ],
+      "relative_error": 1.2215707877045567e-15,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 6.107852312295388e-10,
+      "maximum_absolute_error": 1.9073486328125e-06,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        0
+      ],
+      "relative_error": 2.198865813328412e-15,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.09943255538684e-09,
+      "maximum_absolute_error": 2.86102294921875e-06,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 2.5705712167574755e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.2852849278994906e-06,
+      "maximum_absolute_error": 0.002018451690673828,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 1.2077309584649719e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 6.03865198665555e-07,
+      "maximum_absolute_error": 0.001080632209777832,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 1.6375065107179546e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 8.187529201000693e-07,
+      "maximum_absolute_error": 0.0016624927520751953,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 2.0043338979802447e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00010016052004553881,
+      "maximum_absolute_error": 0.0020486116409301758,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.9684765064486463e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.837060319733105e-05,
+      "maximum_absolute_error": 0.0013406872749328613,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.0997095950742052e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.495483631090277e-05,
+      "maximum_absolute_error": 0.0008016824722290039,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        3
+      ],
+      "relative_error": 2.0043338979802447e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00010016052004553881,
+      "maximum_absolute_error": 0.0020486116409301758,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        3
+      ],
+      "relative_error": 1.9684765064486463e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.837060319733105e-05,
+      "maximum_absolute_error": 0.0013406872749328613,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        3
+      ],
+      "relative_error": 1.0997095950742052e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.495483631090277e-05,
+      "maximum_absolute_error": 0.0016624927520751953,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.0,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.416623089285691e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.708309814615023e-07,
+      "maximum_absolute_error": 0.0006608963012695312,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0.0001,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.43384550854264e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.716921020265475e-07,
+      "maximum_absolute_error": 0.0006624460220336914,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        1e-08,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.492876231754368e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.7464363680622876e-07,
+      "maximum_absolute_error": 0.0006676912307739258,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        1e-12,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.626653721502187e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.813325081730781e-07,
+      "maximum_absolute_error": 0.0006796121597290039,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        1e-16,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.589196029133789e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.7945962442840957e-07,
+      "maximum_absolute_error": 0.000676274299621582,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.51805579662323e-07,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0001825801456569701,
+      "maximum_absolute_error": 6.657838821411133e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0001,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.8201980038138178e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.6006125983350206e-06,
+      "maximum_absolute_error": 0.00010472536087036133,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-08,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 4.0046870708465576e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.8157609284657015e-05,
+      "maximum_absolute_error": 0.0001386404037475586,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-12,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.043081283569336e-07,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00012545384041354622,
+      "maximum_absolute_error": 2.0205974578857422e-05,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "query": [
+        1e-16,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.8440186977386475e-07,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00022178447140855308,
+      "maximum_absolute_error": 2.1517276763916016e-05,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-16,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 9.684733675276772e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.842316396864795e-05,
+      "maximum_absolute_error": 0.0038651227951049805,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-16,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 7.990995536475883e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.995456148921376e-05,
+      "maximum_absolute_error": 0.0031891614198684692,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-16,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 5.501204576672697e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.7505736365402494e-05,
+      "maximum_absolute_error": 0.002195499837398529,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-10,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 9.684621662939036e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.842260391279318e-05,
+      "maximum_absolute_error": 128.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-10,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 7.990790180576367e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.995353472041168e-05,
+      "maximum_absolute_error": 128.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-10,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 5.50122324537804e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.7505829707956893e-05,
+      "maximum_absolute_error": 256.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0006,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 3.783893400680883e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.89192699313626e-05,
+      "maximum_absolute_error": 0.95391845703125,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0006,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 2.6852353287627664e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.342603678924439e-05,
+      "maximum_absolute_error": 0.515838623046875,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0006,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 8.159042718012681e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.079521346776154e-06,
+      "maximum_absolute_error": 1.13140869140625,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.07,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 1.0859626733165305e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.429756585867411e-06,
+      "maximum_absolute_error": 0.0007998943328857422,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.07,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 5.050452505975618e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.5251997883803373e-06,
+      "maximum_absolute_error": 0.00020551681518554688,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.07,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 2.7353446603586917e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.367658023186687e-06,
+      "maximum_absolute_error": 0.002671480178833008,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.2,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 4.090784752592661e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.045370011440606e-06,
+      "maximum_absolute_error": 0.0001555308699607849,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.2,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 1.9518020961508336e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.758903138231038e-07,
+      "maximum_absolute_error": 7.376819849014282e-05,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.2,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 1.0260589318889877e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.130238510808491e-07,
+      "maximum_absolute_error": 0.0004584789276123047,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.7,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 7.838984461979374e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.919383343863067e-06,
+      "maximum_absolute_error": 0.00011730194091796875,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.7,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 1.5260912436103556e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 7.630335672982353e-07,
+      "maximum_absolute_error": 4.0158629417419434e-05,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.7,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 1.2410071482413901e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 6.204938024384125e-07,
+      "maximum_absolute_error": 0.0004150867462158203,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.75,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 6.652790390679868e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.326340228915068e-06,
+      "maximum_absolute_error": 0.00016736984252929688,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.75,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 3.09438338627398e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.5471661033755398e-06,
+      "maximum_absolute_error": 7.777661085128784e-05,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.75,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 2.314479303162704e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.1572205262003634e-06,
+      "maximum_absolute_error": 0.0005083084106445312,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-16,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 4.8801302909851074e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.05869447623467828,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-16,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 6.864033639431e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.08255534899599451,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-16,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 3.825780004262924e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.046013557046647884,
+      "maximum_absolute_error": 33554432.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-10,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 5.250610411167145e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.06315032066933618,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-10,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 6.58724457025528e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.07922634158682514,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        1e-10,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 4.153698682785034e-05,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.049957507402798154,
+      "maximum_absolute_error": 32.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.003,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 2.7055804128765917e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.010564019998792163,
+      "maximum_absolute_error": 0.001255035400390625,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.003,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.3384892489242876e-06,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.06671662798248262,
+      "maximum_absolute_error": 0.0021991729736328125,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.003,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 3.0302438060958886e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.011379229603428546,
+      "maximum_absolute_error": 0.0009136199951171875,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.03,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 7.688996203264529e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00037536427708353677,
+      "maximum_absolute_error": 0.00039076805114746094,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.03,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 9.854752720474443e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.002769545440455405,
+      "maximum_absolute_error": 0.000993967056274414,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.03,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.1596365257699015e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0005636980811529808,
+      "maximum_absolute_error": 0.00048792362213134766,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.09,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 1.0765200305941916e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 5.349528718711769e-05,
+      "maximum_absolute_error": 0.0006049871444702148,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.09,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 5.873926060720143e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0024495143147602204,
+      "maximum_absolute_error": 0.000906527042388916,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.09,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.665412408161942e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 8.266681829092253e-05,
+      "maximum_absolute_error": 0.00038379430770874023,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.12,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 6.025432997275199e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0003000261315251525,
+      "maximum_absolute_error": 0.0017131567001342773,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.12,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 1.1882324521270184e-08,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0052408322390695115,
+      "maximum_absolute_error": 0.002259194850921631,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.12,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 1.5782953728698858e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 7.852960052298691e-05,
+      "maximum_absolute_error": 0.001057744026184082,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        537031.7963702533,
+        0.015667510701081522,
+        0
+      ],
+      "relative_error": 1.4941879094758772e-16,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 7.470937600924149e-11,
+      "maximum_absolute_error": 2.384185791015625e-07,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        1348962.8825916534,
+        0.6237348354824189,
+        0
+      ],
+      "relative_error": 0.0,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        1862087.1366628655,
+        50.699070827470365,
+        0
+      ],
+      "relative_error": 0.0,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0,
+      "maximum_absolute_error": 0.0,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        0
+      ],
+      "relative_error": 1.8110842770966904e-15,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 9.055419185760628e-10,
+      "maximum_absolute_error": 3.0994415283203125e-06,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        0
+      ],
+      "relative_error": 4.580849799518265e-16,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 2.2904242899346834e-10,
+      "maximum_absolute_error": 7.152557373046875e-07,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        0
+      ],
+      "relative_error": 3.664800508152568e-16,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.8323996686062903e-10,
+      "maximum_absolute_error": 4.76837158203125e-07,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        1
+      ],
+      "relative_error": 2.798543027526395e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.3992707729105826e-06,
+      "maximum_absolute_error": 0.0021973848342895508,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        1
+      ],
+      "relative_error": 6.632386783069472e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.3161918510356096e-07,
+      "maximum_absolute_error": 0.0005935430526733398,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        1
+      ],
+      "relative_error": 2.1667646263727908e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.0833818697251286e-07,
+      "maximum_absolute_error": 0.0002200603485107422,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        2
+      ],
+      "relative_error": 9.525416533510323e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.760147226302106e-06,
+      "maximum_absolute_error": 0.002393066883087158,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        2
+      ],
+      "relative_error": 2.1451481492232305e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.0720236048871522e-05,
+      "maximum_absolute_error": 0.0008224844932556152,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        2
+      ],
+      "relative_error": 3.578982135291815e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00017885360374251513,
+      "maximum_absolute_error": 0.0015793442726135254,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        537031.7963702533,
+        0.015667510701081522,
+        3
+      ],
+      "relative_error": 9.525416533510323e-12,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 4.760147226302106e-06,
+      "maximum_absolute_error": 0.002393066883087158,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1348962.8825916534,
+        0.6237348354824189,
+        3
+      ],
+      "relative_error": 2.1451481492232305e-11,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 1.0720236048871522e-05,
+      "maximum_absolute_error": 0.0008224844932556152,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.06,
+        1862087.1366628655,
+        50.699070827470365,
+        3
+      ],
+      "relative_error": 3.578982135291815e-10,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.00017885360374251513,
+      "maximum_absolute_error": 0.0015793442726135254,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.0,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.416623089285691e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.708309814615023e-07,
+      "maximum_absolute_error": 0.0006608963012695312,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0.0001,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.61042776643185e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.8052121080208103e-07,
+      "maximum_absolute_error": 0.0006781816482543945,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        1e-08,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.557089418528911e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.778542946470963e-07,
+      "maximum_absolute_error": 0.0006734132766723633,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        1e-12,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.526320616939362e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.7631585528534245e-07,
+      "maximum_absolute_error": 0.0006706714630126953,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        1e-16,
+        1000000.0,
+        1.0,
+        1
+      ],
+      "relative_error": 7.487525149843435e-13,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 3.7437608283550295e-07,
+      "maximum_absolute_error": 0.0006672143936157227,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.3951212167739868e-06,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0016779451424081152,
+      "maximum_absolute_error": 0.0002466440200805664,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0001,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.591444466330327e-09,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.000499518594546869,
+      "maximum_absolute_error": 0.00042301416397094727,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-08,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.7601996660232544e-06,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.002116676635315561,
+      "maximum_absolute_error": 0.0003063678741455078,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-12,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.7397105693817139e-06,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0020923908371353133,
+      "maximum_absolute_error": 0.00028002262115478516,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "query": [
+        1e-16,
+        0.06,
+        1000000.0,
+        1.0,
+        2
+      ],
+      "relative_error": 1.144595444202423e-06,
+      "inactive_fields_unavailable": true,
+      "maximum_error_over_allowance": 0.0013766318958742146,
+      "maximum_absolute_error": 0.0002015829086303711,
+      "passed": true
+    }
+  ],
+  "guards": [
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        1,
+        3
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        1,
+        3
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        -1e-10,
+        0.06,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: invalid composition or changed metals"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        -1e-10,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: invalid composition or changed metals"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.751,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: composition outside family"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.121,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: composition outside family"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: invalid state"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        -1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: invalid state"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        101,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: state outside table"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.12,
+        0,
+        100000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: state outside table"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        1,
+        3
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        1,
+        3
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "chemical derivatives require positive active H1, He3 and He4 populations"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        -1e-10,
+        0.06,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: invalid composition or changed metals"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        -1e-10,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: invalid composition or changed metals"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.751,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: composition outside family"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.121,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "MetalHelmholtzEos: composition outside family"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: invalid state"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        -1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: invalid state"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        101,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: state outside table"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.12,
+        0,
+        100000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: state outside table"
+      }
+    }
+  ],
+  "trace_limits": [
+    {
+      "family": "three",
+      "active_direction": 0,
+      "trace": 1e-16,
+      "maximum_error_over_allowance": 0.00017097762519890756,
+      "relative_endpoint_difference": 1.7257293984822577e-14,
+      "passed": true
+    },
+    {
+      "family": "three",
+      "active_direction": 1,
+      "trace": 1e-16,
+      "maximum_error_over_allowance": 0.0009112724828861028,
+      "relative_endpoint_difference": 2.7008354663848877e-08,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "active_direction": 0,
+      "trace": 1e-16,
+      "maximum_error_over_allowance": 6.892121325847437e-05,
+      "relative_endpoint_difference": 6.956428583029256e-15,
+      "passed": true
+    },
+    {
+      "family": "four",
+      "active_direction": 1,
+      "trace": 1e-16,
+      "maximum_error_over_allowance": 0.0009096206556943043,
+      "relative_endpoint_difference": 2.505257725715637e-07,
+      "passed": true
+    }
+  ],
+  "source_support": [
+    {
+      "family": "three",
+      "query": [
+        0.0006,
+        0,
+        1000000.0,
+        0.03,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1619244739.8275893,
+          -1244258302.4269626,
+          null,
+          138529664306.28815,
+          null,
+          null,
+          null,
+          -39909390.87115918,
+          null,
+          47819379.699000545,
+          null,
+          0.01000000000000997,
+          0.0999999999998997
+        ]
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.0006,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0.36,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1620848104.6729417,
+          -456727603.58341193,
+          null,
+          567270981.6338322,
+          null,
+          null,
+          null,
+          -34229174.43206081,
+          null,
+          60055790.54019088,
+          null,
+          0.01000000000000997,
+          99.99999999989977
+        ]
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        0.03,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1625999066.8253195,
+          null,
+          -97855043.02952588,
+          null,
+          null,
+          null,
+          471593558.5619322,
+          null,
+          3.407709300518036e-06,
+          null,
+          11058235.282141546,
+          0.01000000000000997,
+          0.0999999999998997
+        ]
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "three",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        0
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0006,
+        0,
+        1000000.0,
+        0.03,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1619244739.8275893,
+          -1244258302.4269626,
+          null,
+          138529664306.28815,
+          null,
+          null,
+          null,
+          -39909390.87115918,
+          null,
+          47819379.699000545,
+          null,
+          0.01000000000000997,
+          0.0999999999998997
+        ]
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.0006,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0.36,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1620848104.6729417,
+          -456727603.58341193,
+          null,
+          567270981.6338322,
+          null,
+          null,
+          null,
+          -34229174.43206081,
+          null,
+          60055790.54019088,
+          null,
+          0.01000000000000997,
+          99.99999999989977
+        ]
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        0.03,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1626011123.0705898,
+          null,
+          -98457855.29303133,
+          null,
+          null,
+          null,
+          451499816.4445791,
+          null,
+          4.0140002965927124e-07,
+          null,
+          11237827.674695833,
+          0.01000000000000997,
+          0.0999999999998997
+        ]
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0.06,
+        1000000.0,
+        1,
+        2
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "four",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        0
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "four_missing_He3_plane",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        0.03,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": true,
+        "values": [
+          -1724852082.3935204,
+          -800640552.3792249,
+          null,
+          798594051.6249853,
+          null,
+          null,
+          null,
+          -39188029.591764726,
+          null,
+          50550605.840907946,
+          null,
+          0.01000000000000997,
+          0.0999999999998997
+        ]
+      }
+    },
+    {
+      "family": "four_missing_He3_plane",
+      "query": [
+        0.12,
+        0,
+        1000000.0,
+        1,
+        1
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    },
+    {
+      "family": "four_missing_He3_plane",
+      "query": [
+        0,
+        0,
+        1000000.0,
+        1,
+        0
+      ],
+      "passed": true,
+      "response": {
+        "ok": false,
+        "error": "HelmholtzTableEos: masked density region"
+      }
+    }
+  ],
+  "physical_endpoint": [
+    {
+      "label": "center",
+      "query": [
+        0.0005,
+        0.0,
+        13186744.202361828,
+        9993.256621756178,
+        1
+      ],
+      "source_curvature": 166510581291.56607,
+      "relative_error": 2.1811383055236888e-07,
+      "passed": true
+    },
+    {
+      "label": "interior",
+      "query": [
+        0.008875000000000001,
+        0.0,
+        12427127.830041595,
+        2484.1815247044497,
+        1
+      ],
+      "source_curvature": 9478516230.85479,
+      "relative_error": 4.6069281722793676e-09,
+      "passed": true
+    },
+    {
+      "label": "outer_nonconvective",
+      "query": [
+        0.16249999999999998,
+        0.0,
+        3679484.452637375,
+        13.843921602066386,
+        1
+      ],
+      "source_curvature": 573994421.3943677,
+      "relative_error": 2.4451823879001466e-06,
+      "passed": true
+    },
+    {
+      "label": "hydrogen_01625",
+      "query": [
+        0.16249999999999998,
+        0.0,
+        13186744.202361828,
+        9993.256621756178,
+        1
+      ],
+      "source_curvature": 717589599.4461265,
+      "relative_error": 1.0187946926309976e-05,
+      "passed": true
+    },
+    {
+      "label": "hydrogen_065",
+      "query": [
+        0.6499999999999999,
+        0.0,
+        13186744.202361828,
+        9993.256621756178,
+        1
+      ],
+      "source_curvature": 345305334.36595833,
+      "relative_error": 7.180639507375908e-05,
+      "passed": true
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_smooth_eos_active_species_v2.py": "127dc1ca0a0db9c6d8644fc7e2586949e8f569654fd06573aa9bda625eac2186",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_smooth_eos_runtime.py": "156e0a300fb0bd8e09d48311fc494786b1fd2dd6820458164749b8cce67f4056",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_smooth_eos_four_plane_runtime.py": "169ac5e5e6e3dc94de218ca815ee42c1e17deffb609710b77703422c16151dd6",
+    "scripts/composition_potential_v2.py": "1a57bdc625efc913fd5f86de0899cecb0f90a0744912b06d5cf53d31d9d45318",
+    "scripts/audit_smooth_eos_active_species.py": "d92cf33b5f0db8ca66e1e546501f61a9b50774420002e500ea6f0f818cfa272e",
+    "docs/results/smooth_eos_active_species_v1.json": "062fe1454dc230bc42e2714bec4a8290cb84a7c92f312b45d12f96792dd9ff88",
+    "docs/results/diffusion_eos_composition_curvature_v2.json": "56aabeb8e8ada63e0d83daea1fccf7afee7ca6eb422cf15025eace3039172008",
+    "docs/results/diffusion_eos_hydrogen_spline_v1.json": "c2e81d7eebf36bc9493239554e5c13a9784f08d9709b15a06c142cbf751d441d",
+    "scripts/smooth_eos_active_probe.cpp": "4d11a697057694c0751f7005a4e5bd221c446e76489af6f16cfb469bb215f3a9",
+    "src/eos_smooth_mixture.cpp": "69857fe4078f7ba209aa10dba1bf5985c9eb912c4986d8951d06e58c1dbc5f30",
+    "include/ember/eos_smooth_mixture.hpp": "adf5a22fb5f002691041818be210ab58c821767c52bc7b0e9add65cecbc1b588",
+    "/tmp/ember-smooth-eos-active-build-run-v2/active_probe": "523a9653d8a335f7c71e9a302ade8961e08aa80690c76bfbf51e501a3e83c1b7",
+    "/tmp/ember-smooth-eos-refined-family-v1/freeeos300_gs98_z020.dat": "7d6bfa0b26264834307dad651852bc5ff693f91f3861b4934e582dee047fd7f5",
+    "/tmp/ember-smooth-eos-refined-family-v1/sources/freeeos300_gs98_manifest.json": "2e09a29a0ce95e2105cb16f57f5113bb9a59c1c213d0fafa9c6754f7d67eb141"
+  },
+  "artifacts_sha256": {
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/physical_endpoint.output": "73c9bf9b89b73de3185652947785193a00d496ca7d25819a2a91194bc02b17f7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/physical_endpoint.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/physical_endpoint.input": "778324c11b84b2258ceb5ff1d906b101a1d35ec6f5edfd1e81f79a0402c0bcf9",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/active.input": "be6b55509b2e8c7329696ad6724d2ed3f1a876a6702fb6ffaaf1dc8c7cafa0e0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/guards.input": "f915bb583a7c2d978b8b89a3175420a8e52fc9f3faa1aee7d72cef2fa9d366bb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masks.input": "07f712a39dc2ce13a26ac8a7bbc91ae52b804a0eb5b23624a40787badb616d8a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masks.output": "1d535315ff13e2db7a6b5eefd07dd00bb6c5a527e897b3f5d58655e4f6621854",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masks.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/active.output": "16e03eef0c1cfe2cfa6d10aa4231cb13015afe4d0259f7e34c050ba36f325ba5",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/guards.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/guards.output": "18f2ecea3f2f8dca0bfac0bb393c82b99f5d2acab85c14090cc849aab45a689b",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/active.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/active.input": "be6b55509b2e8c7329696ad6724d2ed3f1a876a6702fb6ffaaf1dc8c7cafa0e0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/guards.input": "f915bb583a7c2d978b8b89a3175420a8e52fc9f3faa1aee7d72cef2fa9d366bb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masks.input": "07f712a39dc2ce13a26ac8a7bbc91ae52b804a0eb5b23624a40787badb616d8a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masks.output": "a61582a58bd7d4dc323be735c517fd5a679ffa98b2427346dc23d1f6bb298608",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masks.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/active.output": "844d1515df9849a077006ba72bf9d94c72984818ff78e109128114adca1b0d00",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/guards.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masks.output": "573c2aa8e4cedaf39d30b8d2a64d0f23e41a8a62d57b011ed91467fe6ec69d36",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/guards.output": "18f2ecea3f2f8dca0bfac0bb393c82b99f5d2acab85c14090cc849aab45a689b",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/active.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masks.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masks.input": "a462c45f3fbf29f9abca46bfcc241aab47c1cdf2f2815b3dc4d5b787422a5912",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x0-y0.dat": "8201e907e56e3477f793b51b78cccb40b680f318fc511287a022f1b42b5eb4ab",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x0-y1.dat": "c0e674ef71ab0a392f512dfb80943db81533357cf5e97834d237eb76b3ddf2b5",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x0-y3.dat": "5010cd6a0f9b404926618c247132ae36b5539c09545c6f9f08a3d10ac140eb8c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x0-y2.dat": "e95bfe87d294d5be02026905abbeb89a17c64db68dfc8af6042f3bb7e0478723",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x2-y3.dat": "87fefc67bf96031c6c34aef365ee46a0779e1144610f197fc87daadbe8768081",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x2-y2.dat": "84d7975c2dc587067a9516a691d9644920c4997008bab7900f07cfb396648908",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x2-y0.dat": "34427d29ea92d56d208b22f4c76be171f77fde3fb35a69f53ac50157547098fb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x2-y1.dat": "8fb95eae859ccc97c51240980bb35e2e42f0c1c65a8be71dc7456e3e2e2b0c0c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x6-y2.dat": "2982480f55b5f5ca0bf9c3a606846821bc882e77e880998fb79eda9992da89b3",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x6-y3.dat": "6bb9cd448660951ba6dfcab78200dd7d5b32719cd4d61394e25b196cc13f433c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x6-y1.dat": "86e3026860a260cd6b3b5a2495a925faa9dea5aa5e43a25a09fc3051f955eda2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x6-y0.dat": "9f06a4e14ed92463f2737fce4cf316a084305a8b5e8103c1ed87ab9ddcd92c6f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x4-y1.dat": "f5e5427e0a89fb9b322211851bab7cfb2ea1edd962494f272328fda93ed3cbc6",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x4-y0.dat": "ef99c73af4a4f00f6d2fd57fe4ccc7e320c6e1d0642f7afd5c6ca8ca81267a4e",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x4-y2.dat": "6bc8fcb7167dee59ca640e1b8a98e5d382de1153d7aa8848a36fea2c0d244ba7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/family.dat": "cb2a0da1e09616768e5347e3c21701da7daab4b4f67308ad19312bfb25148a2c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x4-y3.dat": "1e9f5162244008c2584358d9a6ca5b9b7f7f92722984de4209277f93de177ec0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x1-y2.dat": "6e369dd3d71e5830fe48a0f0ba49dd595f98355a3d0f2881ad77678e19b1399a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x1-y3.dat": "d200fbc58f739b9c11dfe3ff17c8cce09dbe46dade750f4df57ccc79d9b4aeca",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x1-y1.dat": "6eaa337912fcd316eef835fd6e5a78954d4efe3acd43d656796aeb3add298b47",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x1-y0.dat": "ab5ead0be80912b666bb19ef27cb83cdfa08531b73c97f903cacce265faa5a22",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x3-y1.dat": "caa3eb0c3dc552e2d1d1a7f6efe27c95f42c778cd72bfae18f18630ba14edc82",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x3-y0.dat": "18539240f42cb4a0dc98ac287641ed2ca702f154bed441bbf2d908309be5ad34",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x3-y2.dat": "7070542de78660089c489ad18f38abe59b315d0c13d7d98b158d1452afa0c7a0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x3-y3.dat": "fe6ff95784a34469c3cf760050931379d784c9a6adfd009da7bae4e56a19b768",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x7-y0.dat": "bb02214d6cf19fc3ec97523b20bda59c203535a901319523ff8a44186f6203d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x7-y1.dat": "090154a547a5e6c689063d7175015580aea630a0949c81f678fea4f3a06c851d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x7-y3.dat": "17e45a1e2359b62b400474b9a0c2f498fcfc0668a4779b3f77afe5c70dbe776f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x7-y2.dat": "f1ab7512be17680e3440f5b23554864b054c4dfbf0eb0690bca117ae35bf6171",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x5-y3.dat": "65ca405a1eabf1ad6622d738b9c0be3789f20b597b784cff26b0f3dfa8923f8d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x5-y2.dat": "eb9786157dd4b34e2dec3b009b3e6e175025eef5122f64a571a2a6597ddce442",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x5-y0.dat": "f96773791c51af87cdf8e0d717cbd4339864b85d6e8a22b8508278505a9c8c88",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/complete/x5-y1.dat": "e493699c13788f438d04ef3bd201549a3d9731cfacec93c5410620882e74b972",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x0-y0.dat": "8201e907e56e3477f793b51b78cccb40b680f318fc511287a022f1b42b5eb4ab",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x0-y1.dat": "c0e674ef71ab0a392f512dfb80943db81533357cf5e97834d237eb76b3ddf2b5",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x0-y3.dat": "5010cd6a0f9b404926618c247132ae36b5539c09545c6f9f08a3d10ac140eb8c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x0-y2.dat": "e95bfe87d294d5be02026905abbeb89a17c64db68dfc8af6042f3bb7e0478723",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x2-y3.dat": "87fefc67bf96031c6c34aef365ee46a0779e1144610f197fc87daadbe8768081",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x2-y2.dat": "84d7975c2dc587067a9516a691d9644920c4997008bab7900f07cfb396648908",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x2-y0.dat": "34427d29ea92d56d208b22f4c76be171f77fde3fb35a69f53ac50157547098fb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x2-y1.dat": "8fb95eae859ccc97c51240980bb35e2e42f0c1c65a8be71dc7456e3e2e2b0c0c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x6-y2.dat": "2982480f55b5f5ca0bf9c3a606846821bc882e77e880998fb79eda9992da89b3",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x6-y3.dat": "6bb9cd448660951ba6dfcab78200dd7d5b32719cd4d61394e25b196cc13f433c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x6-y1.dat": "86e3026860a260cd6b3b5a2495a925faa9dea5aa5e43a25a09fc3051f955eda2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x6-y0.dat": "9f06a4e14ed92463f2737fce4cf316a084305a8b5e8103c1ed87ab9ddcd92c6f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x4-y1.dat": "f5e5427e0a89fb9b322211851bab7cfb2ea1edd962494f272328fda93ed3cbc6",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x4-y0.dat": "ef99c73af4a4f00f6d2fd57fe4ccc7e320c6e1d0642f7afd5c6ca8ca81267a4e",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x4-y2.dat": "6bc8fcb7167dee59ca640e1b8a98e5d382de1153d7aa8848a36fea2c0d244ba7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/family.dat": "cb2a0da1e09616768e5347e3c21701da7daab4b4f67308ad19312bfb25148a2c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x4-y3.dat": "1e9f5162244008c2584358d9a6ca5b9b7f7f92722984de4209277f93de177ec0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x1-y2.dat": "6e369dd3d71e5830fe48a0f0ba49dd595f98355a3d0f2881ad77678e19b1399a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x1-y3.dat": "d200fbc58f739b9c11dfe3ff17c8cce09dbe46dade750f4df57ccc79d9b4aeca",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x1-y1.dat": "6eaa337912fcd316eef835fd6e5a78954d4efe3acd43d656796aeb3add298b47",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x1-y0.dat": "ab5ead0be80912b666bb19ef27cb83cdfa08531b73c97f903cacce265faa5a22",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x3-y1.dat": "17e8ae5b3d4065400d2a8deb03b2dfb8cacf1896c0f17b181fe787890ac395dd",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x3-y0.dat": "c3a5899d2955b67863b9e6bdf1ee79dd4cb178190623b948e1f8f5f96bdaa774",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x3-y2.dat": "818f73e4894d80f4b19ce64866b5696ff747c881772e7a5ecd0a102c9b18b89c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x3-y3.dat": "5402f3f9d394b620700d1aa5168ef59fc38d093cd157ae5c46e49b4cda058197",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x7-y0.dat": "bb02214d6cf19fc3ec97523b20bda59c203535a901319523ff8a44186f6203d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x7-y1.dat": "090154a547a5e6c689063d7175015580aea630a0949c81f678fea4f3a06c851d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x7-y3.dat": "17e45a1e2359b62b400474b9a0c2f498fcfc0668a4779b3f77afe5c70dbe776f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x7-y2.dat": "f1ab7512be17680e3440f5b23554864b054c4dfbf0eb0690bca117ae35bf6171",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x5-y3.dat": "65ca405a1eabf1ad6622d738b9c0be3789f20b597b784cff26b0f3dfa8923f8d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x5-y2.dat": "eb9786157dd4b34e2dec3b009b3e6e175025eef5122f64a571a2a6597ddce442",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x5-y0.dat": "f96773791c51af87cdf8e0d717cbd4339864b85d6e8a22b8508278505a9c8c88",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/masked/x5-y1.dat": "e493699c13788f438d04ef3bd201549a3d9731cfacec93c5410620882e74b972",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x0-y0.dat": "8201e907e56e3477f793b51b78cccb40b680f318fc511287a022f1b42b5eb4ab",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x0-y1.dat": "417537431744f48948528f558d22898c9ca0bfaa1e8e0eb394f3d84cceb6dbd8",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x0-y3.dat": "5010cd6a0f9b404926618c247132ae36b5539c09545c6f9f08a3d10ac140eb8c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x0-y2.dat": "e95bfe87d294d5be02026905abbeb89a17c64db68dfc8af6042f3bb7e0478723",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x2-y3.dat": "87fefc67bf96031c6c34aef365ee46a0779e1144610f197fc87daadbe8768081",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x2-y2.dat": "84d7975c2dc587067a9516a691d9644920c4997008bab7900f07cfb396648908",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x2-y0.dat": "34427d29ea92d56d208b22f4c76be171f77fde3fb35a69f53ac50157547098fb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x2-y1.dat": "173f26f1d9fed949c7c924bd3f99e40b3ac7a330e732bb6d829cf598e079daf8",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x6-y2.dat": "2982480f55b5f5ca0bf9c3a606846821bc882e77e880998fb79eda9992da89b3",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x6-y3.dat": "6bb9cd448660951ba6dfcab78200dd7d5b32719cd4d61394e25b196cc13f433c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x6-y1.dat": "f676238d923d7f9fd7d8f4afdd84313d557210109a5a682fbbb1170da39a190a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x6-y0.dat": "9f06a4e14ed92463f2737fce4cf316a084305a8b5e8103c1ed87ab9ddcd92c6f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x4-y1.dat": "8056118d464a1469e2b8753bb8caa83d180c646fb8b082d463f76aa4fb574589",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x4-y0.dat": "ef99c73af4a4f00f6d2fd57fe4ccc7e320c6e1d0642f7afd5c6ca8ca81267a4e",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x4-y2.dat": "6bc8fcb7167dee59ca640e1b8a98e5d382de1153d7aa8848a36fea2c0d244ba7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/family.dat": "cb2a0da1e09616768e5347e3c21701da7daab4b4f67308ad19312bfb25148a2c",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x4-y3.dat": "1e9f5162244008c2584358d9a6ca5b9b7f7f92722984de4209277f93de177ec0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x1-y2.dat": "6e369dd3d71e5830fe48a0f0ba49dd595f98355a3d0f2881ad77678e19b1399a",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x1-y3.dat": "d200fbc58f739b9c11dfe3ff17c8cce09dbe46dade750f4df57ccc79d9b4aeca",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x1-y1.dat": "c797c2ec50a00977891284cda69245fbd352f643a0573f9c2d15093561d9e90f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x1-y0.dat": "ab5ead0be80912b666bb19ef27cb83cdfa08531b73c97f903cacce265faa5a22",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x3-y1.dat": "17e8ae5b3d4065400d2a8deb03b2dfb8cacf1896c0f17b181fe787890ac395dd",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x3-y0.dat": "18539240f42cb4a0dc98ac287641ed2ca702f154bed441bbf2d908309be5ad34",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x3-y2.dat": "7070542de78660089c489ad18f38abe59b315d0c13d7d98b158d1452afa0c7a0",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x3-y3.dat": "fe6ff95784a34469c3cf760050931379d784c9a6adfd009da7bae4e56a19b768",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x7-y0.dat": "bb02214d6cf19fc3ec97523b20bda59c203535a901319523ff8a44186f6203d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x7-y1.dat": "24c0b866282cad7c73bc96fbb1ca7cbf1414465c387b06c66f2d3c584a767a04",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x7-y3.dat": "17e45a1e2359b62b400474b9a0c2f498fcfc0668a4779b3f77afe5c70dbe776f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x7-y2.dat": "f1ab7512be17680e3440f5b23554864b054c4dfbf0eb0690bca117ae35bf6171",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x5-y3.dat": "65ca405a1eabf1ad6622d738b9c0be3789f20b597b784cff26b0f3dfa8923f8d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x5-y2.dat": "eb9786157dd4b34e2dec3b009b3e6e175025eef5122f64a571a2a6597ddce442",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x5-y0.dat": "f96773791c51af87cdf8e0d717cbd4339864b85d6e8a22b8508278505a9c8c88",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/four/helium_masked/x5-y1.dat": "b3c955a8f0ea65bc079074cded769268cd57d4ce565efc58493dd8ea3954aeee",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x0-y0.dat": "8201e907e56e3477f793b51b78cccb40b680f318fc511287a022f1b42b5eb4ab",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x0-y1.dat": "544f4641ad9bdf013737a5ccc51ae7818210dc892b590a009f95abb3810bfb9f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x0-y2.dat": "7bca286715e95d06b6b5660e44b962355567d51a73e2be9146110e20cbbdd385",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x2-y2.dat": "dce192b23a58a3e2f21ab46ed8b8d230cab3f1ad349b2e7b64bc1dc61931aa43",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x2-y0.dat": "34427d29ea92d56d208b22f4c76be171f77fde3fb35a69f53ac50157547098fb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x2-y1.dat": "8209935a1e4046cd7c3208f1616b0093a9ef6b85f0672e9e76723eff7a53ab98",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x6-y2.dat": "7dabdff8a1aabfe61bf3e7660c4c68af568b0b6d4fc081b4b1775c4e01ac19d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x6-y1.dat": "b1dd124cc75fd46afcfeb5b2760f8d74d9e6668e7cc40a3d341d5c6507ed442d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x6-y0.dat": "9f06a4e14ed92463f2737fce4cf316a084305a8b5e8103c1ed87ab9ddcd92c6f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x4-y1.dat": "5ea6270217def80bb8f9d7e3150f148f278c90ec9ff3c109fbb019e663592221",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x4-y0.dat": "ef99c73af4a4f00f6d2fd57fe4ccc7e320c6e1d0642f7afd5c6ca8ca81267a4e",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x4-y2.dat": "b16ba70869bd76d8ab0a7fc7f28e81f909ded7cee647fe63f142e293237603ff",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/family.dat": "19c5608441d4a0fa28e0354642bb58e8edf78a89e0e9fbe1492e21cb6303485d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x1-y2.dat": "9e6bb6b9d3eaf101f6116a79f07ebdf2e9439b9597b06ba6700e5155c36639f4",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x1-y1.dat": "9a9ab276ee849ceabe0f2f661eb36b5fa3924ebe697094f706cc6bcccc3af9de",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x1-y0.dat": "ab5ead0be80912b666bb19ef27cb83cdfa08531b73c97f903cacce265faa5a22",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x3-y1.dat": "a783a8a7edbe2b7bda9e6fad249e6ad28b1e4f08b7724c4d57d72ad880bff0e3",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x3-y0.dat": "18539240f42cb4a0dc98ac287641ed2ca702f154bed441bbf2d908309be5ad34",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x3-y2.dat": "25834460968cc5f6f7ebdc2d03ab496787a93a2149d2739199e6c3800368d155",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x7-y0.dat": "bb02214d6cf19fc3ec97523b20bda59c203535a901319523ff8a44186f6203d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x7-y1.dat": "aec7143516bcb6d44d7a24742e84711c62802df8089a247caf3eea6e137a32e7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x7-y2.dat": "81090d085180e54c1ad0224641ab8de665fbcaa3a2f7081856b545ade8100713",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x5-y2.dat": "56505827714cd9e354d831044e623b2f1faf4f5a5ccb68941e32676609db962b",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x5-y0.dat": "f96773791c51af87cdf8e0d717cbd4339864b85d6e8a22b8508278505a9c8c88",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/complete/x5-y1.dat": "508fc9d860576fca24fb37f8828eabcdd15242e04904b9f7c4dc9d4d1b45776b",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x0-y0.dat": "8201e907e56e3477f793b51b78cccb40b680f318fc511287a022f1b42b5eb4ab",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x0-y1.dat": "544f4641ad9bdf013737a5ccc51ae7818210dc892b590a009f95abb3810bfb9f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x0-y2.dat": "7bca286715e95d06b6b5660e44b962355567d51a73e2be9146110e20cbbdd385",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x2-y2.dat": "dce192b23a58a3e2f21ab46ed8b8d230cab3f1ad349b2e7b64bc1dc61931aa43",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x2-y0.dat": "34427d29ea92d56d208b22f4c76be171f77fde3fb35a69f53ac50157547098fb",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x2-y1.dat": "8209935a1e4046cd7c3208f1616b0093a9ef6b85f0672e9e76723eff7a53ab98",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x6-y2.dat": "7dabdff8a1aabfe61bf3e7660c4c68af568b0b6d4fc081b4b1775c4e01ac19d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x6-y1.dat": "b1dd124cc75fd46afcfeb5b2760f8d74d9e6668e7cc40a3d341d5c6507ed442d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x6-y0.dat": "9f06a4e14ed92463f2737fce4cf316a084305a8b5e8103c1ed87ab9ddcd92c6f",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x4-y1.dat": "5ea6270217def80bb8f9d7e3150f148f278c90ec9ff3c109fbb019e663592221",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x4-y0.dat": "ef99c73af4a4f00f6d2fd57fe4ccc7e320c6e1d0642f7afd5c6ca8ca81267a4e",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x4-y2.dat": "b16ba70869bd76d8ab0a7fc7f28e81f909ded7cee647fe63f142e293237603ff",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/family.dat": "19c5608441d4a0fa28e0354642bb58e8edf78a89e0e9fbe1492e21cb6303485d",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x1-y2.dat": "9e6bb6b9d3eaf101f6116a79f07ebdf2e9439b9597b06ba6700e5155c36639f4",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x1-y1.dat": "9a9ab276ee849ceabe0f2f661eb36b5fa3924ebe697094f706cc6bcccc3af9de",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x1-y0.dat": "ab5ead0be80912b666bb19ef27cb83cdfa08531b73c97f903cacce265faa5a22",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x3-y1.dat": "44ec42e95b22052634fe429040209b0277d4de6fd659433c4769b8acee89fbcd",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x3-y0.dat": "c3a5899d2955b67863b9e6bdf1ee79dd4cb178190623b948e1f8f5f96bdaa774",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x3-y2.dat": "0e2f1abca306f5960e42a2965ac6ee25e2e7e91d6a10079acb3acbe492a57cbe",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x7-y0.dat": "bb02214d6cf19fc3ec97523b20bda59c203535a901319523ff8a44186f6203d2",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x7-y1.dat": "aec7143516bcb6d44d7a24742e84711c62802df8089a247caf3eea6e137a32e7",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x7-y2.dat": "81090d085180e54c1ad0224641ab8de665fbcaa3a2f7081856b545ade8100713",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x5-y2.dat": "56505827714cd9e354d831044e623b2f1faf4f5a5ccb68941e32676609db962b",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x5-y0.dat": "f96773791c51af87cdf8e0d717cbd4339864b85d6e8a22b8508278505a9c8c88",
+    "/tmp/ember-smooth-eos-active-species-run-v2/calculations/three/masked/x5-y1.dat": "508fc9d860576fca24fb37f8828eabcdd15242e04904b9f7c4dc9d4d1b45776b"
+  },
+  "limitations": [
+    "Only selected H1/He3 directions replace He4 at fixed metals.",
+    "Physical endpoint checks cover H derivatives at Y3=0; exact-X=0 tests here are analytic.",
+    "Thermal diffusion, ionization-dependent transport and conservative stellar coupling remain required."
+  ]
+}

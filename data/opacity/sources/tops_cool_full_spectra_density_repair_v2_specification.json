@@ -1,0 +1,37 @@
+{
+  "scope": "Recompute only the two spectra in the one request where rounding requested density to printed source precision changed a printed electron count. Match the original group request densities. Preserve all 24 original spectra.",
+  "baseline_manifest": "data/opacity/sources/hydrogen_exhaustion/family_manifest.json",
+  "baseline_manifest_sha256": "5920842e53af3a00d72a8d49a6c2e81fcc4d2905c63db1377b3996ae71e01805",
+  "maximum_response_bytes": 20000000,
+  "requests": [
+    {
+      "work": "/tmp/ember-tops-cool-full-spectra-density-repair-v2/x010-z020/t002500",
+      "X": 0.1,
+      "Z": 0.02,
+      "temperatures_keV": [
+        0.0025
+      ],
+      "densities_g_cm3": [
+        2.037468528039707,
+        23.101297000831593
+      ],
+      "density_spacing": "log"
+    }
+  ],
+  "reference_groups": [
+    {
+      "request_index": 0,
+      "group_reduction_report": "docs/results/tops_cool_ratio_x010-z020-control_reduction_v1.json",
+      "coordinates": [
+        [
+          0.0025,
+          2.0375
+        ],
+        [
+          0.0025,
+          23.101
+        ]
+      ]
+    }
+  ]
+}

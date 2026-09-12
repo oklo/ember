@@ -10,7 +10,7 @@ import shutil
 import subprocess
 import sys
 from fetch_tops_composition import fraction_label
-from eos_source_coverage import absent_source_rows, inconsistent_source_rows
+from eos_source_coverage import absent_source_rows, inconsistent_source_rows, validate_source_precision
 
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -32,8 +32,7 @@ def main():
             raise ValueError('source physics differs from family specification')
         if raw.get('source_coverage')!=spec.get('source_coverage'):
             raise ValueError('source coverage differs from family specification')
-        if raw.get('precision_fallback')!=spec.get('precision_fallback'):
-            raise ValueError('source numerical precision differs from family specification')
+        validate_source_precision(raw,spec)
         absent=absent_source_rows(raw)
         excluded=inconsistent_source_rows(raw)
         if excluded and spec.get('source_consistency_exclusion_limit')!=1e-7:

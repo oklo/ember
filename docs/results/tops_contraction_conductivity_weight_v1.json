@@ -1,0 +1,146 @@
+{
+  "scope": "Test the optical-conductivity weight implied by returned TOPS absorption.\n\nInterpret the index-one absorption as sigma_1=c*rho*kappa_abs/(4*pi), then\ncompare its measured-frequency integral to pi*n_e*e^2/(2*m_e). This tests\nwhether those spectra alone supply the free-electron conductivity weight.\nIt does not recover omitted frequencies, isolate free-free from bound\nabsorption, infer a unique collision rate, or adopt an opacity correction.\n",
+  "accepted_for_stellar_opacity": false,
+  "references": [
+    "https://doi.org/10.1016/j.hedp.2017.02.008",
+    "https://doi.org/10.1103/PhysRevE.91.053102"
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_conductivity_weight.py": "50f59741811af3001d7f29447034cb597c25cb9142430ada1e48b7785d15cf32",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_classical_cutoff_v1.json": "bb33cbc27e48df2526001f73ce947719256a139beca9261f3fc6a99290705a60",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_means_v1.json": "0f3d95d038625616f37ec5cee4ec14f401dfc340f8666703967a278c31eafa9e",
+    "/private/tmp/ember-plasma-conduction-probe-v1": "4cb8e7015fb3c88f623aec33442d234ec158869e3c724fada94a887a180e637a",
+    "/Users/greglaughlin/Projects/ember/data/conduction/condtab21wd_metals.dat": "6bcab3766cbfe74400aca70da1befe91b6b008ec6f1af4bd2380ac04e9e9e31a",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_classical_cutoff.py": "6f3494e0dd606994c40e728021c61209e6b6e252ea62c87e304edab7cd926d39",
+    "/Users/greglaughlin/Projects/ember/scripts/benchmark_conduction_profile.cpp": "f7f0ca4fc541ebfe751de4a3b1c80e56e493bc8b329c0fb626bea3080905f28d",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/receipt.json": "561bfc83f69470be9531bcf5cae922837a4345c13e8cbb3551c849d0f8973085",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/request.json": "834569dbccd6dbfb262a533ab20752df8a1be30a2484db8071fbd53b62b1cd9c",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-off/source.txt": "bcc21feddb3897e1a95dab2efd368a497a431d1af94bb479e0d4a0d38e950838",
+    "/private/tmp/ember-tops-contraction-spectra-v2/tops_contraction_classical_cutoff_v1.conduction.txt": "31327835cc476b0d7eda8569ab40795357d0b5657b39a7e711c82552ea598375"
+  },
+  "analytic_checks": {
+    "power_law_max_relative_error": 1.1102230246251565e-15,
+    "drude_sum_rule_relative_error": 0.0
+  },
+  "records": [
+    {
+      "temperature_keV": 1.125,
+      "density": 10000.0,
+      "free_electron_density": 3.0065007236279084e+27,
+      "energy_range_keV": [
+        0.0014062,
+        33750.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 4076.210008407077,
+      "measured_weight_over_classical_free_electron_sum": 0.12352283064183223,
+      "low_frequency_logarithmic_slope": 2.1057773248463145,
+      "high_frequency_logarithmic_slope": -2.173313355969922,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 3.6600597214972853e-09,
+        "high_frequency_power_law_extrapolation": 1.11808685584855e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 0.0
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 20000.0,
+      "free_electron_density": 6.014779214511337e+27,
+      "energy_range_keV": [
+        0.0014062,
+        33750.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 4372.096992428847,
+      "measured_weight_over_classical_free_electron_sum": 0.13245003898724722,
+      "low_frequency_logarithmic_slope": 2.099953663069562,
+      "high_frequency_logarithmic_slope": -2.1861432617815284,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 3.393482686033822e-09,
+        "high_frequency_power_law_extrapolation": 2.1037568377458416e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 2.220446049250313e-16
+    },
+    {
+      "temperature_keV": 1.125,
+      "density": 50000.0,
+      "free_electron_density": 1.5040651718060681e+28,
+      "energy_range_keV": [
+        0.0014062,
+        33750.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 4703.680423808241,
+      "measured_weight_over_classical_free_electron_sum": 0.14246007017950557,
+      "low_frequency_logarithmic_slope": 2.0930919575771894,
+      "high_frequency_logarithmic_slope": -2.1877393845224837,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 3.21002025009712e-09,
+        "high_frequency_power_law_extrapolation": 4.928817440355952e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 4.440892098500626e-16
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 10000.0,
+      "free_electron_density": 3.006945165441789e+27,
+      "energy_range_keV": [
+        0.0017188,
+        41250.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 3628.1675833542563,
+      "measured_weight_over_classical_free_electron_sum": 0.10992939236630409,
+      "low_frequency_logarithmic_slope": 2.1074854033712427,
+      "high_frequency_logarithmic_slope": -2.1152517321336255,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 4.713242939853426e-09,
+        "high_frequency_power_law_extrapolation": 1.1106618773079025e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 2.220446049250313e-16
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 20000.0,
+      "free_electron_density": 6.015075509053925e+27,
+      "energy_range_keV": [
+        0.0017188,
+        41250.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 3948.796003510992,
+      "measured_weight_over_classical_free_electron_sum": 0.11962049843585615,
+      "low_frequency_logarithmic_slope": 2.1027163918021254,
+      "high_frequency_logarithmic_slope": -2.1126374476555543,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 4.144799665914101e-09,
+        "high_frequency_power_law_extrapolation": 2.1024081612969175e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 4.440892098500626e-16
+    },
+    {
+      "temperature_keV": 1.375,
+      "density": 50000.0,
+      "free_electron_density": 1.5040651718060681e+28,
+      "energy_range_keV": [
+        0.0017188,
+        41250.0
+      ],
+      "integrated_absorption_keV_cm2_per_g": 4309.434629835033,
+      "measured_weight_over_classical_free_electron_sum": 0.13051957286316668,
+      "low_frequency_logarithmic_slope": 2.0961200401565243,
+      "high_frequency_logarithmic_slope": -2.1197091306163505,
+      "formal_tail_weight_ratios": {
+        "low_frequency_power_law_extrapolation": 3.768619307420886e-09,
+        "high_frequency_power_law_extrapolation": 4.85214229091691e-09
+      },
+      "tail_note": "Extrapolations of endpoint slopes only, not physical tail models or bounds.",
+      "quadrature_relative_error": 2.220446049250313e-16
+    }
+  ],
+  "interpretation": "Do not use the returned absorption alone to reconstruct a complete causal dielectric function. Its finite-frequency conductivity weight must be checked with a supported treatment of missing response and existing multiple-collision corrections."
+}

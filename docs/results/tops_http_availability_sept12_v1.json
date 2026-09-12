@@ -1,0 +1,46 @@
+{
+  "scope": "Read-only uncached GET comparison of the live submission form and static FAQ. No scientific request or result retrieval; no identifier claimed.",
+  "created_utc": "2026-09-12T21:01:20.830109+00:00",
+  "requests": [
+    {
+      "name": "form",
+      "url": "https://aphysics2.lanl.gov/opacity/lanl/",
+      "started_utc": "2026-09-12T21:01:20.303769+00:00",
+      "method": "GET",
+      "timeout_seconds": 15,
+      "maximum_bytes": 256000,
+      "status": 500,
+      "body_path": "/tmp/ember-tops-http-availability-v1/form.html",
+      "body_sha256": "ae5163256b944013e27cbef0d2bcd33a6dacbb92463509f91d5f3df782142910",
+      "bytes": 265,
+      "headers": {
+        "Date": "Sat, 12 Sep 2026 21:01:20 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "265",
+        "Server": "gunicorn"
+      },
+      "ended_utc": "2026-09-12T21:01:20.581250+00:00",
+      "elapsed_seconds": 0.27750599943101406
+    },
+    {
+      "name": "static_faq",
+      "url": "https://aphysics2.lanl.gov/static/opacdocs/opac-faq.html",
+      "started_utc": "2026-09-12T21:01:20.581348+00:00",
+      "method": "GET",
+      "timeout_seconds": 15,
+      "maximum_bytes": 256000,
+      "status": 200,
+      "body_path": "/tmp/ember-tops-http-availability-v1/static_faq.html",
+      "body_sha256": "7127635c165963d58f41fbb0ca47df00d0ffba06191e97fd9e8c5dd4d31bcaa9",
+      "bytes": 10500,
+      "headers": {
+        "Date": "Sat, 12 Sep 2026 21:01:20 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "10500",
+        "Server": "gunicorn"
+      },
+      "ended_utc": "2026-09-12T21:01:20.829969+00:00",
+      "elapsed_seconds": 0.24865670781582594
+    }
+  ]
+}

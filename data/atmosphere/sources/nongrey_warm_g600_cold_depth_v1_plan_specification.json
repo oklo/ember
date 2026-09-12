@@ -1,0 +1,37 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Check the two X=0.15, 5400 K, logg=6 atmosphere lower boundaries at a deeper column after the shallow X3=0 control lost tau100 coverage. Reuse the verified 6000 K seed, retain original sources and reject unsupported temperatures.",
+  "requests": [
+    {
+      "name": "x150-y000-t5400-g600-tau800",
+      "XH": 0.15,
+      "X3": 0.0,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": false,
+      "initial_bottom_tau": 800,
+      "validation_role": "independent_deeper_lower_boundary"
+    },
+    {
+      "name": "x150-y120-t5400-g600-tau800",
+      "XH": 0.15,
+      "X3": 0.12,
+      "teff_K": 5400,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_warm_gravity_v1_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-high-gravity-column-pilot-v1/x150-y000-t6000-g600-column320/final",
+      "convective_iterations": 10,
+      "composition_continuation": true,
+      "initial_bottom_tau": 800,
+      "validation_role": "independent_deeper_lower_boundary"
+    }
+  ]
+}

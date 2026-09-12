@@ -1,0 +1,2274 @@
+{
+  "scope": "Classical projected transport versus independently assembled Burgers equations.\n\nSynthetic nonzero momentum/heat collision coefficients test coupled velocities,\nheat flux, conservation, reciprocity and positive entropy. Maxwellian ideal\nmixtures supply hydrostatic forces; this does not accept degenerate transport.\n",
+  "created_utc": "2026-09-12T20:09:14.607146+00:00",
+  "outcome": "passed",
+  "accepted_for_stellar_evolution": false,
+  "cases": [
+    {
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.286287014727301,
+      "backward_error": 6.758680533661656e-17
+    },
+    {
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.286287014727301,
+      "backward_error": 6.758680533661656e-17
+    },
+    {
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.279087015208037,
+      "backward_error": 6.67510944616131e-17
+    },
+    {
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.279087015208037,
+      "backward_error": 6.67510944616131e-17
+    },
+    {
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.2790869864014915,
+      "backward_error": 6.675353176107679e-17
+    },
+    {
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.2790869864014915,
+      "backward_error": 6.675353176107679e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.427764482162964,
+      "backward_error": 1.776240722040086e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.427764482162964,
+      "backward_error": 1.776240722040086e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.410158987187081,
+      "backward_error": 6.178453635208315e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.410158987187081,
+      "backward_error": 6.178453635208315e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 2.4101586036133824,
+      "backward_error": 6.178599527851586e-17
+    },
+    {
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 2.4101586036133824,
+      "backward_error": 6.178599527851586e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 3.8824626619227245,
+      "backward_error": 2.895852706469612e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 3.8824626619227245,
+      "backward_error": 2.895852706469612e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 3.0261832051153705,
+      "backward_error": 4.8591215151472327e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 3.0261832051153705,
+      "backward_error": 4.8591215151472327e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0,
+      "condition": 3.026182958290449,
+      "backward_error": 4.841352714218936e-17
+    },
+    {
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10,
+      "condition": 3.026182958290449,
+      "backward_error": 4.841352714218936e-17
+    }
+  ],
+  "checks": [
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 3.5724007800060013e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 6.849326620732981e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 2.267492187444664e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 1.0408340855860843e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 2.977000650005e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 2.046710645106229e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 5.766829526704798e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.8738041303756285e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 2.0724237107640485e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 2.784967088681517e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 3.395699986340955e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.7023394902321807e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 1.0408340855860843e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 8.90504439003105e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 2.1914750942567053e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.780178807184177e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 3.1195238804029156e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 5.455116114523855e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 1.428717600911254e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.8307752640961364e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.9250719018816476e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 2.541098841762901e-21,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 1.837611865933899e-24,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 6.704389449326407e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 2.178443559605796e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 4.1321946984266897e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 4.1714613431479955e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 5.919358892595392e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.6028043212129365e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5060394531267099e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 2.541098841762901e-21,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 8.113812984817069e-25,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 7.892478500688173e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 3.205608633176658e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 6.239047579337374e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 4.0913369499271066e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 5.322387566939751e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 3.410084565815235e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.4342902700241163e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 4.1359030627651375e-25,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 1.731683568578049e-32,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 6.845637525846737e-33,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 5.994191091474328e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 4.1321945776742324e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 2.0857306247604993e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.112168900240716e-33,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5060394378436503e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 4.1359030627651375e-25,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.112168900240716e-33,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 2,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 4.3819116175473546e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.5137790425264527e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 4.226220144974928e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 7.670217942510239e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.4620870238157255e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 1.561251128379126e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 3.6564509700658734e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 4.356017847764299e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 2.2115499614359546e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 1.3390097890183062e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 3.0197200288461164e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 1.1177285385288173e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.4186767551629563e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 3.3765345505412354e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 1.561251128379126e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 3.347524472545766e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 1.047493095474353e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 2.1780368067021668e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 6.911182105148629e-19,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 8.496878642269746e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 5.734596620054959e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 2.7350141511131023e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 2.820129339650625e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.204170427930421e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 1.3276372878546466e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 9.261837032501551e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 7.922164496974308e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.12805173586025e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 5.535933146358436e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.181886755258892e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 1.9699253512118322e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5007160301336176e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.204170427930421e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 1.1533194054913404e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 1.609152812714891e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.9612228079391825e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 2.489281711443934e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 3.7173843098977933e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.1469192901165667e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 3.418768496583287e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.4100645686331798e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 3.914096088144544e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 3.469446951953614e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 1.3276372535349261e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 9.261836863906804e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.7824878004796593e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 4.0076445447800206e-31,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 2.3066387504281156e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.1818867333200595e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 3.9398506614593226e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 3.2004190553574623e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5007160158965974e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 3.469446951953614e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 8.045763913881101e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 3.922445582405119e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 3.1862805634572543e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 3,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 2.9121761754735385e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 7.193390499166196e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 5.872915394227144e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.2257171157165232e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.5511151231257815e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 1.094417619418069e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.342154328091172e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 2.1805173119239183e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 9.774568735332704e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.1753264068383978e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 1.886157855253988e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 3.064327082453985e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.3350903190956717e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.5511151231257815e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 4.925250382275832e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.333626282677731e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 0.15,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "stationary unselected metals",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "stationary-metal entropy balance",
+      "relative_error": 2.106645807462803e-16,
+      "tolerance": 2e-10,
+      "passed": true
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 3.5643641014738607e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 5.621200786582753e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 4.464860372834431e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.1637432980174862e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5691439251505124e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 2.7755575615628907e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 1.7821820507369306e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.9003572939058494e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 7.718490138343297e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 1.6119722387585893e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.5268364447351619e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 3.620875764609667e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 2.7755575615628907e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.3706904185568805e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 6.958994311412028e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-08,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 1.996043865223122e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.1242400909687503e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 2.8277451623522857e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.1637432897815175e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 1.5691441133713256e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.551115123125783e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.9003575983354217e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 1.543698274962856e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": 0.0
+    },
+    {
+      "name": "independent Burgers velocities",
+      "relative_error": 1.2326846303446875e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent Burgers residual heat velocities",
+      "relative_error": 1.5268363897552686e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent residual heat flux",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "mass and heat response",
+      "relative_error": 1.1586802153365987e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "entropy balance",
+      "relative_error": 2.1173455790390855e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive entropy",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "Onsager reciprocal response",
+      "relative_error": 5.551115123125783e-17,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "positive transport matrix",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "baryonic mass constraint",
+      "relative_error": 2.3705473660474742e-17,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero current constraint",
+      "relative_error": 9.168469721130477e-18,
+      "tolerance": 1e-13,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "independent full material energy flux",
+      "relative_error": 1.3706903936817921e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "full-energy force convention",
+      "relative_error": 3.479497092560611e-18,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "zero-force equilibrium",
+      "relative_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "ions": 5,
+      "hydrogen": 1e-16,
+      "temperature_logarithmic_gradient": -2e-10
+    },
+    {
+      "name": "invalid operator guards",
+      "relative_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    }
+  ],
+  "guards": 6,
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_reciprocal_transport.py": "6b8c1a150608c571eb3a2469072ff91201361e355be2e29c0b1f914ddde7a44e",
+    "scripts/diffusion_reciprocal_transport.py": "0c34a2a37c4a8888393040c459ec366dd999889254c9f74bc39bc4e3c9854cca",
+    "scripts/diffusion_thermal_transport.py": "1b8d5e17c5da246e2148b968d732db25876d6031fc059117ce4246bf177ca74c",
+    "scripts/diffusion_burgers.py": "6a4dc64f5d307f82d800542fca8014942a0f0779c56aceb01b1246808971cefa",
+    "scripts/diffusion_composition_forces.py": "bd6abcf120216eeea78a60242896a5d5d23589f1be0af69c893b78382906056d",
+    "scripts/audit_diffusion_composition_forces.py": "4779e4a3d53341cae598517f3c2aa6d771049b032d9ddd43b05930f96b3e9fa9"
+  },
+  "limitations": [
+    "Classical Maxwellian particles only",
+    "Synthetic collision coefficients",
+    "No stellar settling or evolved composition"
+  ]
+}

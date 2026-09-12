@@ -1,0 +1,60 @@
+{
+  "scope": "Distinguish density spacing, dilute coordinates, and source batch size after empty photon-group responses. Each reply must independently validate.",
+  "baseline": "/tmp/ember-tops-group-compositions-v1/mixture-0/seed",
+  "photon_boundaries": 513,
+  "photon_min_keV": 1e-08,
+  "photon_max_keV": 200.0,
+  "maximum_response_bytes": 20000000,
+  "maximum_group_states": 100000,
+  "requests": [
+    {
+      "work": "/tmp/ember-tops-group-format-controls-v1/known-log",
+      "temperatures_keV": [
+        0.05
+      ],
+      "densities_g_cm3": [
+        1.0,
+        100.0
+      ],
+      "density_spacing": "log"
+    },
+    {
+      "work": "/tmp/ember-tops-group-format-controls-v1/dilute-linear",
+      "temperatures_keV": [
+        0.05
+      ],
+      "densities_g_cm3": [
+        1e-10,
+        1e-06
+      ],
+      "density_spacing": "linear"
+    },
+    {
+      "work": "/tmp/ember-tops-group-format-controls-v1/dilute-log",
+      "temperatures_keV": [
+        0.05
+      ],
+      "densities_g_cm3": [
+        1e-10,
+        1e-06
+      ],
+      "density_spacing": "log"
+    },
+    {
+      "work": "/tmp/ember-tops-group-format-controls-v1/twelve-linear",
+      "temperatures_keV": [
+        0.025,
+        0.03,
+        0.04,
+        0.05,
+        0.06,
+        0.07
+      ],
+      "densities_g_cm3": [
+        1.0,
+        100.0
+      ],
+      "density_spacing": "linear"
+    }
+  ]
+}

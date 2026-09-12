@@ -13,6 +13,84 @@ inputs intact; develop in a separate build and use separate output paths.
 Generated bulk tables and raw source calculations remain local under the
 publication policy in [DATA_REPRODUCTION.md](DATA_REPRODUCTION.md).
 
+## Accepted atmosphere coverage on 2026-09-12
+
+The cooler-opacity source grid is partly complete: 529 requests are verified,
+and six composition planes have been integrated. The first two numerical
+table checks pass. Source-service failures interrupted retrieval; uncertain
+remote results remain pending and completed calculations will be reused.
+The full family still requires assembly and independent physical comparisons.
+[Source inventory](results/tops_cool_family_source_inventory_v4.json).
+
+An offline diffusion-equation solver passes 284 numerical and equilibrium
+checks, including coupled heat flow and mass and charge conservation. These
+use synthetic collision coefficients. A separate numerical table of screened
+ion collisions now passes independent scattering and interpolation checks,
+and has been evaluated on the 422 hot zones of the saved structure.
+A finite-temperature electron-drag comparison also passes its numerical checks;
+it gives electron-to-ion resistance ratios up to 1.879% for prescribed hydrogen
+motion in the nonconvective hot region. Direct quantum scattering at three
+layers changes the total resistance in prescribed H/He motions by at most
+0.1918%. Thermal diffusion in degenerate matter, nonideal forces and coupling
+to stellar evolution remain required. No stellar settling velocity or
+abundance evolution has yet been calculated.
+[Diffusion work](DIFFUSION.md).
+
+The separate gas-atmosphere table now contains 300 accepted sources, extending
+to log g = 6 at 5400–6400 K for X = 0.15–0.2. Six independent comparisons
+agree within 0.4860%; all 17 depth checks pass. All 252 previous source values
+and missing-state flags remain exact, and the added structures have EOS
+support and no equilibrium condensates.
+[Acceptance](results/nongrey_warm_gravity_acceptance_v1.json).
+The actual stellar trajectory remains at 3.890 Tyr. Consistent cooler opacity
+is still required before selecting the corrected hot opacity for a fresh run.
+The separate C++ EOS composition interpolation now uses an assembled
+152-plane family. All 102 independent chemical comparisons pass, with maximum
+curvature difference 0.1499%; all 7936 retained source comparisons, 348
+atmosphere queries and thermodynamic checks across 512 stellar zones pass.
+Only 44 missing planes were calculated; all 108 completed planes were reused.
+Three first-law-flagged isotherms have explicit, independently checked
+higher-precision replacements, and five new unconverged states remain masked.
+The force prototype also passes 510 checks in 72 analytic mixtures. Selected
+composition derivatives now support an exactly absent unselected species;
+128 analytic comparisons and five independent zero-He3 physical comparisons
+pass, with maximum physical curvature difference 0.007181%. Full EOS replies
+remain byte identical. Conservative transport into an empty cell and
+consistent thermal diffusion in degenerate matter remain required. No stellar
+settling rate or updated evolutionary trajectory is claimed.
+[Composition derivatives and measured cost](EOS_COMPOSITION_FORCES.md).
+The saved nonconvective interior has a mass-weighted temperature change of
+0.1028 per pressure scale height, or 0.02633 where T/T_F is below 0.3.
+Those gradients do not establish that thermal diffusion can be omitted.
+The material exchange-enthalpy and heat-flux transformation now passes
+analytic and physical checks; six independent FreeEOS controls agree within
+0.0007647%. A coupled classical collision operator also passes velocity and
+full-energy comparisons. A finite-degeneracy electron heat calculation now
+passes 436 checks against independent integration and analytic limits. In
+the tested fixed-ion elastic collision model, a single heat variable can
+substantially underestimate conductivity in the classical regime. The full
+energy dependence is calculated as a reference; electron–electron collisions,
+ion heat coupling and conservative stellar transport remain required.
+[Electron heat comparison](DIFFUSION_ELECTRON_HEAT.md).
+Across the 422 saved hot layers, a single heat variable gives 27.82–81.43%
+of the full-energy conductivity in that collision model. The electron energy
+dependence can be reduced to a small mixture matrix; independent collision
+integrals and prescribed-current checks pass. Complete mixture transport
+and conservative stellar coupling remain required.
+[Temperature gradients and energy transport](DIFFUSION_THERMAL.md).
+
+A coupled ion/electron comparison now passes 412 checks in twelve saved-layer
+and screening cases. Five additional ion-collision table nodes cover all 844
+hot-layer and screening combinations, preserving all checked original queries
+exactly. Electron–electron collisions and actual stellar driving forces remain
+to be assessed. [Coupled transport](ION_ELECTRON_TRANSPORT.md).
+
+The cooler plasma-correction composition pilot now passes 24 independent
+comparisons within 0.4130%. Its source calculations retain 16.65 MB and reuse
+all successful controls. The full cooler opacity must still combine this
+correction with adequately sampled grey means and pass the runtime checks.
+[Composition comparison](results/tops_cool_composition_pilot_v3.json).
+
 ## Progress on 2026-09-11
 
 The latest computed continuation reaches **3.890 trillion years**, effective
@@ -131,7 +209,7 @@ optical calculation and checked against independent Mie and small-particle
 results. A fixed 2800 K profile control includes its calculated alumina mass.
 Atmospheric coupling, complete material coverage, grain phase/size/settling
 and condensate thermodynamics remain unfinished. The evolving star still uses
-gas-only atmospheres. The [working paper](reports/2026-09-11/ember_status_and_future.pdf)
+gas-only atmospheres. The [working paper](reports/2026-09-12/ember_status_and_future.pdf)
 now compares Ember primarily with values and figure curves from LBA97, while
 keeping the reconstructed F77 results as a separate supplementary comparison.
 
@@ -228,6 +306,9 @@ exactly zero at finite time and is not by itself a disappearance calculation.
 3. **Stratification and shell burning.** Add conservative microscopic
    diffusion/settling with the ambipolar electric field and appropriate
    collision physics, alongside the existing convection and slow mixing.
+   The [diffusion work plan](DIFFUSION.md) records the measured electron
+   degeneracy and ion coupling in the current structure; these effects cannot
+   be deferred solely because the surface remains warm.
    Resolve moving boundaries and thin fuel layers with mass/energy-conserving
    remeshing if fixed-mesh convergence fails. Account for diffusion energetics
    and assess semiconvective heat transport. Establish convergence in endpoint

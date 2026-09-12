@@ -1,0 +1,3727 @@
+{
+  "scope": "Independent current, collision, classical and degenerate electron heat checks.\n\nMomentum-space Gauss quadrature provides an independent integration path.\nSaved displaced-distribution drag controls are reused. Analytic Lorentz and\nconstant-frequency cases check both the two-mode and exact elastic response.\nDifferences between those responses are measured model truncation, not failures\nto be hidden by changing tolerances. No stellar transport is accepted here.\n",
+  "created_utc": "2026-09-12T20:32:15.786497+00:00",
+  "outcome": "failed",
+  "accepted_for_stellar_evolution": false,
+  "checks": [
+    {
+      "name": "number-current normalization",
+      "normalized_error": 5.250582468496084e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -25.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 1.2434497875771222e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -25.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.1002329873984378e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 4.986264812350509e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0658141036394969e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 8.501031708025141e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 8.158762673146453e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.319567223189717e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 2.7343802933850662e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.1002329873984378e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 4.986264812350509e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0658141036394969e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 8.560201281801451e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 9.147252527187463e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.388492943858968e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 2.398940743420454e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.1002329873984378e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 4.986264812350509e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0658141036394969e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.0899403496539384e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 7.789468892465743e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.2673450483541802e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.5462677055193192e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.1002329873984378e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 4.986264812350509e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0658141036394969e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.415323480246304e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 9.807730607999298e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.9264125147796915e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0182101362553768e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.1002329873984378e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 4.986264812350509e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0658141036394969e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.5178462535784362e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 9.161564300369316e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.128474056742175e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0946268847857714e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -25.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 1.3673422696738193e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -25.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 1.3786074280576316e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -25.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 1.36734226967382e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -25.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -8.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 7.105006069311961e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -8.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.188386065665947e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.544638210639233e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.776330508367407e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.9638850571834113e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.5554984665566364e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.5577062611953587e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.4394647641744735e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.188386065665947e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.544638210639233e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.776330508367407e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.1952002012286022e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.5026755829501065e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.3419840845160128e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.3953416127393847e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.188386065665947e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.544638210639233e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.776330508367407e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.306547976305668e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 4.863904873922795e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 9.855250444215127e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0534644159523266e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.188386065665947e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.544638210639233e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.776330508367407e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.913297698480999e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.258110682336381e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 8.639182397083138e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.013634434504652e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.188386065665947e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.544638210639233e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.776330508367407e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.757485132004977e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 5.9661290352338846e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 8.291169094093112e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 9.065612097843215e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 5.880003064624331e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -8.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 5.018557742342458e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -8.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 5.880003064624335e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -8.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 3.2296131374576947e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -2.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 1.2157287019369105e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -2.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.099248539347497e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 3.1966082687526595e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 4.062682052774448e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 6.574784250062229e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 5.973263111035507e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 8.469213610249651e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 7.12937855188109e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.099248539347497e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 3.1966082687526595e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 4.062682052774448e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 5.105331853718483e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 7.449742763168469e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.0636108028580173e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 6.316086255729788e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.099248539347497e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 3.1966082687526595e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 4.062682052774448e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 4.131449914825448e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 4.3164278783113046e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.8870676637986503e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.7611025743510123e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.099248539347497e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 3.1966082687526595e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 4.062682052774448e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.4995779043660002e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 5.646647966451e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.3496032301040402e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.7208831897755428e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 2.099248539347497e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 3.1966082687526595e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 4.062682052774448e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 4.076769961667868e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.845917395988898e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 2.3271561864520748e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.724835680625324e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -2.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 1.8129739023505397e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -2.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 2.0471899076951284e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -2.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 1.812973902350539e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": -2.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 0.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 1.6926986511026622e-14,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 0.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.3098162747794571e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.3901528980689621e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 2.2386647016954083e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.980476106421039e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.2467477465282486e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.0089732791670875e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 7.839144920836244e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.3098162747794571e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.3901528980689621e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 2.2386647016954083e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.105728580631048e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.1344519190993994e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 9.305244423819955e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 5.668328332490325e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.3098162747794571e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.3901528980689621e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 2.2386647016954083e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.399047468854994e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.4668386126002333e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.680997849442763e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 3.1435051996483417e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.3098162747794571e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.3901528980689621e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 2.2386647016954083e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.3045626426955434e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.1171921520808662e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 6.4640791637240026e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 6.163740663035237e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.3098162747794571e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.3901528980689621e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 2.2386647016954083e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.434498697833355e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.7233193288317968e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 7.913367917399885e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 5.389941965464698e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 2.939046153976348e-14,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 0.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 2.945108857612991e-14,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 0.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 2.939046153976349e-14,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 0.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 1.447568751324175e-14,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 6.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 1.9652797909351006e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 6.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.4242208682382806e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 7.675980344423908e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 7.545387295316324e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.618204878400849e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.851967187789269e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 8.663117025782324e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 8.51110626722452e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.4242208682382806e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 7.675980344423908e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 7.545387295316324e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.531691165812943e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.941135336142697e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 6.807516292501969e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 8.017373742946433e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.4242208682382806e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 7.675980344423908e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 7.545387295316324e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.1629995301076744e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.692937567406561e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 4.382035226814384e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 8.884805693861042e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.4242208682382806e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 7.675980344423908e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 7.545387295316324e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 9.289981407387855e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.6280862469211827e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.4528151739015674e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 7.99184121870769e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.4242208682382806e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 7.675980344423908e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 7.545387295316324e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 7.457405712048511e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.92904018999219e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.008705328987806e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 5.597721251985073e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 7.591498083110459e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 6.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 7.56405834611071e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 6.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 7.591498083110459e-15,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 6.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 20.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 1.7548060461974526e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 20.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.1087480796314936e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.1141267199657128e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 9.529510496363026e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.354987237191916e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.763167016847881e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.4164706455414064e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 3.135972514039901e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.1087480796314936e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.1141267199657128e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 9.529510496363026e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.5263770402440377e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.4418229044736975e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 4.631691240447402e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 4.533338092683572e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.1087480796314936e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.1141267199657128e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 9.529510496363026e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 4.631934759465282e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.1488834428491414e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 8.577656961972744e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 4.9798780234177465e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.1087480796314936e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.1141267199657128e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 9.529510496363026e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 7.635049085708072e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 3.655445488331662e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.984227661771192e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 4.520361778090429e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 1.1087480796314936e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.1141267199657128e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 9.529510496363026e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.552156267486553e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.3458553920171823e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 6.66603959662193e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 5.176135900680831e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 20.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 1.2917322951536813e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 20.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 1.9084374820267001e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 20.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 1.9084374820267001e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 20.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 0.0,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 100.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 4.261153999879089e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 100.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 3.410184380648154e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.4151033799407887e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0802682943159412e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.3333143986173676e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.2931700681319226e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.523731079986237e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 2.457023129450653e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 3.410184380648154e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.4151033799407887e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0802682943159412e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.451908777979391e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 6.025073381396979e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 7.355726333938173e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 2.1479852474955466e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 3.410184380648154e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.4151033799407887e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0802682943159412e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 2.617133797742761e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.7107622723708611e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 6.844811471019529e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 2.688340713725639e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 3.410184380648154e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.4151033799407887e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0802682943159412e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.6050723201020382e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 7.967040378619781e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 5.6794866711302895e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 5.776104274499341e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 3.410184380648154e-16,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 1.4151033799407887e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.0802682943159412e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 3.5544683328938236e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 2.277414401562981e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 3.376744916249132e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 4.782570243282259e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 100.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 1.1367281268827183e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 100.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 2.1686718842578682e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 100.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 2.1686718842578682e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 100.0
+    },
+    {
+      "name": "number-current normalization",
+      "normalized_error": 1.1641532039071835e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 10000.0
+    },
+    {
+      "name": "independent ideal electron enthalpy",
+      "normalized_error": 0.00017322593120734148,
+      "tolerance": 2e-10,
+      "passed": false,
+      "eta": 10000.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 7.33416518461531e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 2.969649644080684e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.780477709810306e-13,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.8673267214341928e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.810418524206188e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.0988391876505557e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0848422285126573e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 7.33416518461531e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 2.969649644080684e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.780477709810306e-13,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.871436753090346e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.8288176542102469e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.117423266046019e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.1008804199826131e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 2.638341230600934e-17,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 7.33416518461531e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 2.969649644080684e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.780477709810306e-13,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.8897372992252156e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.84534531982585e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.103236464707753e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.084763802870601e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 1.3488686125462983e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 7.33416518461531e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 2.969649644080684e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.780477709810306e-13,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.864991088129969e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.8306519775863147e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.110378449639229e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0980364090367528e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 4.350180125951732e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "independent current normalization",
+      "normalized_error": 7.33416518461531e-15,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent centered current mean",
+      "normalized_error": 2.969649644080684e-14,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent current variance",
+      "normalized_error": 1.780477709810306e-13,
+      "tolerance": 2e-09,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent momentum-space collision matrix",
+      "normalized_error": 1.8593734948597048e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "independent exact elastic response",
+      "normalized_error": 1.8466965159047047e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space collision quadrature order",
+      "normalized_error": 1.1115200229848021e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "momentum-space exact-response quadrature order",
+      "normalized_error": 1.0855288653210325e-13,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "variational response does not exceed exact response",
+      "normalized_error": 3.180918489642233e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "two-mode heat bound",
+      "normalized_error": 0.0,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "constant-frequency collision oracle",
+      "normalized_error": 2.3283064078143665e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 10000.0
+    },
+    {
+      "name": "constant-frequency exact response",
+      "normalized_error": 4.235164788520753e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 10000.0
+    },
+    {
+      "name": "constant-frequency two-mode completeness",
+      "normalized_error": 2.1175823942603766e-16,
+      "tolerance": 2e-10,
+      "passed": true,
+      "eta": 10000.0
+    },
+    {
+      "name": "classical Coulomb collision moments",
+      "normalized_error": 1.3887148965891964e-11,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "classical exact Lorentz heat and drift response",
+      "normalized_error": 8.083558656037168e-12,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "classical current mean",
+      "normalized_error": 2.454214609315386e-12,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "classical current heat variance",
+      "normalized_error": 6.140865593806666e-13,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "retained classical Born drag",
+      "normalized_error": 3.839179805185337e-12,
+      "tolerance": 2e-09,
+      "passed": true,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "retained classical Born drag",
+      "normalized_error": 4.7584235480055345e-12,
+      "tolerance": 2e-09,
+      "passed": true,
+      "b_thermal": 0.3
+    },
+    {
+      "name": "retained classical Born drag",
+      "normalized_error": 6.058860899478659e-12,
+      "tolerance": 2e-09,
+      "passed": true,
+      "b_thermal": 1.0
+    },
+    {
+      "name": "retained classical Born drag",
+      "normalized_error": 9.044784225854471e-12,
+      "tolerance": 2e-09,
+      "passed": true,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "retained classical Born drag",
+      "normalized_error": 1.1090354737383386e-11,
+      "tolerance": 2e-09,
+      "passed": true,
+      "b_thermal": 100.0
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 3.4295463608197305e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 2.972624409051108e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 7.317828819450238e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 1.190114793610834e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 0.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 4.036317134185221e-15,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "retained finite displaced-distribution drag",
+      "normalized_error": 1.4378339713911322e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "degenerate current variance",
+      "normalized_error": 3.454361312497882e-08,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "degenerate heat-to-drag limit",
+      "normalized_error": 9.07469246253479e-08,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "degenerate conductivity limit",
+      "normalized_error": 8.235066151218717e-08,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "degenerate thermal coupling vanishes",
+      "normalized_error": 0.0001147757012925624,
+      "tolerance": 0.0002,
+      "passed": true
+    },
+    {
+      "name": "degenerate heat truncation vanishes",
+      "normalized_error": 1.3868462411803506e-07,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "tail and adaptive tolerance collision_moments",
+      "normalized_error": 4.260266934971455e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "tail and adaptive tolerance exact_elastic_mobility",
+      "normalized_error": 1.3449182262528695e-16,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": -8.0,
+      "b_thermal": 0.1
+    },
+    {
+      "name": "tail and adaptive tolerance collision_moments",
+      "normalized_error": 1.0501718112699303e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "tail and adaptive tolerance exact_elastic_mobility",
+      "normalized_error": 2.8278822773888812e-14,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 6.0,
+      "b_thermal": 10.0
+    },
+    {
+      "name": "tail and adaptive tolerance collision_moments",
+      "normalized_error": 1.5751488170388367e-17,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "tail and adaptive tolerance exact_elastic_mobility",
+      "normalized_error": 1.150289623293474e-17,
+      "tolerance": 2e-08,
+      "passed": true,
+      "eta": 10000.0,
+      "b_thermal": 0.05
+    },
+    {
+      "name": "invalid inputs",
+      "normalized_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    }
+  ],
+  "guards": 6,
+  "comparisons": [
+    {
+      "eta": -25.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9200236260291319,
+      "isothermal_drift_ratio": 0.9686704366982584,
+      "collision_cross_over_drag": 0.13511628902611206,
+      "collision_heat_over_drag": 0.4509766565656807
+    },
+    {
+      "eta": -25.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.9547041233930822,
+      "isothermal_drift_ratio": 0.9760043198789599,
+      "collision_cross_over_drag": 0.0892032828845548,
+      "collision_heat_over_drag": 0.411824242151718
+    },
+    {
+      "eta": -25.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.8485040137522627,
+      "isothermal_drift_ratio": 0.9976962476881895,
+      "collision_cross_over_drag": -0.16208886690071975,
+      "collision_heat_over_drag": 0.31450664028084613
+    },
+    {
+      "eta": -25.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.44490690743030237,
+      "isothermal_drift_ratio": 0.996702545311985,
+      "collision_cross_over_drag": -0.3773468362913023,
+      "collision_heat_over_drag": 0.3649713424851922
+    },
+    {
+      "eta": -25.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.2767838615845078,
+      "isothermal_drift_ratio": 0.9887745898013863,
+      "collision_cross_over_drag": -0.48099599986496855,
+      "collision_heat_over_drag": 0.4275207838920326
+    },
+    {
+      "eta": -8.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9200304849930546,
+      "isothermal_drift_ratio": 0.9686763952012141,
+      "collision_cross_over_drag": 0.13510547649626392,
+      "collision_heat_over_drag": 0.45096215868536815
+    },
+    {
+      "eta": -8.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.9547096993494438,
+      "isothermal_drift_ratio": 0.9760093255823176,
+      "collision_cross_over_drag": 0.08919346696409236,
+      "collision_heat_over_drag": 0.4118128137511735
+    },
+    {
+      "eta": -8.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.8485016674158095,
+      "isothermal_drift_ratio": 0.9976969195920076,
+      "collision_cross_over_drag": -0.1620905763752041,
+      "collision_heat_over_drag": 0.3145082515678036
+    },
+    {
+      "eta": -8.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.4449224207719425,
+      "isothermal_drift_ratio": 0.9967028732468498,
+      "collision_cross_over_drag": -0.3773381576890867,
+      "collision_heat_over_drag": 0.36497608462317777
+    },
+    {
+      "eta": -8.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.27680678037744927,
+      "isothermal_drift_ratio": 0.9887759784226178,
+      "collision_cross_over_drag": -0.48098168127642316,
+      "collision_heat_over_drag": 0.42752371747200196
+    },
+    {
+      "eta": -2.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9226056481811252,
+      "isothermal_drift_ratio": 0.9708565314253282,
+      "collision_cross_over_drag": 0.13105804290496997,
+      "collision_heat_over_drag": 0.4455444563593805
+    },
+    {
+      "eta": -2.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.956790851066386,
+      "isothermal_drift_ratio": 0.9778352002245518,
+      "collision_cross_over_drag": 0.08552234322807717,
+      "collision_heat_over_drag": 0.4075472001781901
+    },
+    {
+      "eta": -2.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.8476440870704399,
+      "isothermal_drift_ratio": 0.9979369357639889,
+      "collision_cross_over_drag": -0.16269049127121485,
+      "collision_heat_over_drag": 0.31512176534597097
+    },
+    {
+      "eta": -2.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.4508420114066147,
+      "isothermal_drift_ratio": 0.9968253465279261,
+      "collision_cross_over_drag": -0.3739958869161593,
+      "collision_heat_over_drag": 0.3667249032241337
+    },
+    {
+      "eta": -2.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.285524051259992,
+      "isothermal_drift_ratio": 0.9892925152764778,
+      "collision_cross_over_drag": -0.4754912919619946,
+      "collision_heat_over_drag": 0.428565780069472
+    },
+    {
+      "eta": 0.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.933735695816245,
+      "isothermal_drift_ratio": 0.9790575464664607,
+      "collision_cross_over_drag": 0.11384061996894723,
+      "collision_heat_over_drag": 0.42275412428606346
+    },
+    {
+      "eta": 0.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.9654856186401456,
+      "isothermal_drift_ratio": 0.9845880355038268,
+      "collision_cross_over_drag": 0.06998392161231844,
+      "collision_heat_over_drag": 0.38972294584520084
+    },
+    {
+      "eta": 0.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.8445878996308335,
+      "isothermal_drift_ratio": 0.9987338433038219,
+      "collision_cross_over_drag": -0.1642690134030605,
+      "collision_heat_over_drag": 0.31793876677535626
+    },
+    {
+      "eta": 0.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.4787296736942081,
+      "isothermal_drift_ratio": 0.9973396225204862,
+      "collision_cross_over_drag": -0.3575392363081941,
+      "collision_heat_over_drag": 0.3734386695433568
+    },
+    {
+      "eta": 0.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.32595779923926754,
+      "isothermal_drift_ratio": 0.9914085505249579,
+      "collision_cross_over_drag": -0.44906442102906374,
+      "collision_heat_over_drag": 0.43155828615263
+    },
+    {
+      "eta": 6.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9919977862244604,
+      "isothermal_drift_ratio": 0.9991753067520722,
+      "collision_cross_over_drag": 0.023791433265913473,
+      "collision_heat_over_drag": 0.3220681825824462
+    },
+    {
+      "eta": 6.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.9974176798840941,
+      "isothermal_drift_ratio": 0.9995812218621385,
+      "collision_cross_over_drag": -0.006678774821285492,
+      "collision_heat_over_drag": 0.3156391291408069
+    },
+    {
+      "eta": 6.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.8788654005049203,
+      "isothermal_drift_ratio": 0.9999449948315605,
+      "collision_cross_over_drag": -0.12532932396414137,
+      "collision_heat_over_drag": 0.3274461581332899
+    },
+    {
+      "eta": 6.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.7490091959336775,
+      "isothermal_drift_ratio": 0.9996241957162504,
+      "collision_cross_over_drag": -0.18797185142018083,
+      "collision_heat_over_drag": 0.3577636821862804
+    },
+    {
+      "eta": 6.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.6940538385380023,
+      "isothermal_drift_ratio": 0.9991696591470022,
+      "collision_cross_over_drag": -0.21206955007611417,
+      "collision_heat_over_drag": 0.3738619668487477
+    },
+    {
+      "eta": 20.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9989379760470123,
+      "isothermal_drift_ratio": 0.9999974116781088,
+      "collision_cross_over_drag": -0.010223047716791141,
+      "collision_heat_over_drag": 0.30509357353901945
+    },
+    {
+      "eta": 20.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.9944732911732455,
+      "isothermal_drift_ratio": 0.9999991578728776,
+      "collision_cross_over_drag": -0.023343789402004593,
+      "collision_heat_over_drag": 0.3056413841304116
+    },
+    {
+      "eta": 20.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.9713039396129408,
+      "isothermal_drift_ratio": 0.99999753072349,
+      "collision_cross_over_drag": -0.05318332859212938,
+      "collision_heat_over_drag": 0.30983602120701453
+    },
+    {
+      "eta": 20.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.9592452097893357,
+      "isothermal_drift_ratio": 0.9999917863183984,
+      "collision_cross_over_drag": -0.06355817496137045,
+      "collision_heat_over_drag": 0.3120885842491068
+    },
+    {
+      "eta": 20.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.9540882227773929,
+      "isothermal_drift_ratio": 0.999987051969443,
+      "collision_cross_over_drag": -0.06756745068820473,
+      "collision_heat_over_drag": 0.3130184558494917
+    },
+    {
+      "eta": 100.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9993681612302462,
+      "isothermal_drift_ratio": 0.9999999989659714,
+      "collision_cross_over_drag": -0.007752318767379919,
+      "collision_heat_over_drag": 0.30410360917273327
+    },
+    {
+      "eta": 100.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.999061683766937,
+      "isothermal_drift_ratio": 0.999999997919039,
+      "collision_cross_over_drag": -0.009447364899033951,
+      "collision_heat_over_drag": 0.30415905474945804
+    },
+    {
+      "eta": 100.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.9984109442945573,
+      "isothermal_drift_ratio": 0.9999999893997134,
+      "collision_cross_over_drag": -0.012295963495090002,
+      "collision_heat_over_drag": 0.3042748195091231
+    },
+    {
+      "eta": 100.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.998137697999384,
+      "isothermal_drift_ratio": 0.9999999809709832,
+      "collision_cross_over_drag": -0.013312318232292938,
+      "collision_heat_over_drag": 0.30432079783211513
+    },
+    {
+      "eta": 100.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.9980036411331816,
+      "isothermal_drift_ratio": 0.9999999751299481,
+      "collision_cross_over_drag": -0.01378375348560559,
+      "collision_heat_over_drag": 0.30434244882355665
+    },
+    {
+      "eta": 10000.0,
+      "b_thermal": 0.05,
+      "zero_drift_heat_ratio": 0.9999998195728418,
+      "isothermal_drift_ratio": 0.9999999999999997,
+      "collision_cross_over_drag": -0.000130914200747044,
+      "collision_heat_over_drag": 0.30396358565973436
+    },
+    {
+      "eta": 10000.0,
+      "b_thermal": 0.1,
+      "zero_drift_heat_ratio": 0.999999813462216,
+      "isothermal_drift_ratio": 0.9999999999999999,
+      "collision_cross_over_drag": -0.00013311261398851707,
+      "collision_heat_over_drag": 0.3039635866642125
+    },
+    {
+      "eta": 10000.0,
+      "b_thermal": 1.0,
+      "zero_drift_heat_ratio": 0.9999998000268907,
+      "isothermal_drift_ratio": 0.9999999999999999,
+      "collision_cross_over_drag": -0.0001378229706388817,
+      "collision_heat_over_drag": 0.3039635888259679
+    },
+    {
+      "eta": 10000.0,
+      "b_thermal": 10.0,
+      "zero_drift_heat_ratio": 0.9999997922181909,
+      "isothermal_drift_ratio": 1.0000000000000002,
+      "collision_cross_over_drag": -0.0001404881098602639,
+      "collision_heat_over_drag": 0.3039635900515728
+    },
+    {
+      "eta": 10000.0,
+      "b_thermal": 100.0,
+      "zero_drift_heat_ratio": 0.999999787132631,
+      "isothermal_drift_ratio": 1.0,
+      "collision_cross_over_drag": -0.0001421969740878363,
+      "collision_heat_over_drag": 0.30396359083762253
+    }
+  ],
+  "classical_constant_log_heat_ratio": 0.14159822657491986,
+  "degenerate_convergence": [
+    {
+      "T_over_TF": 0.01,
+      "eta": 99.99177411113422,
+      "b_thermal": 0.38283120002509136,
+      "current_variance": 3.2887325267801897,
+      "cross_over_drag": -0.011478016700686584,
+      "heat_over_drag": 0.3042391923998711,
+      "kappa_relative_to_degenerate": -0.0008220608257133444,
+      "two_mode_to_exact_heat": 0.9986151823329286
+    },
+    {
+      "T_over_TF": 0.001,
+      "eta": 999.9991775317513,
+      "b_thermal": 0.038283120002509136,
+      "current_variance": 3.289856769385668,
+      "cross_over_drag": -0.0011477574616195242,
+      "heat_over_drag": 0.3039663092834129,
+      "kappa_relative_to_degenerate": -8.234923339234257e-06,
+      "two_mode_to_exact_heat": 0.9999861317384091
+    },
+    {
+      "T_over_TF": 0.0001,
+      "eta": 9999.99991775332,
+      "b_thermal": 0.003828312000250914,
+      "current_variance": 3.2898680200525208,
+      "cross_over_drag": -0.0001147757012925624,
+      "heat_over_drag": 0.30396357851077077,
+      "kappa_relative_to_degenerate": -8.235066151218717e-08,
+      "two_mode_to_exact_heat": 0.9999998613153759
+    }
+  ],
+  "inputs_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_electron_ion_heat.py": "f8c6b22e3b7e9cf7868a61fd3c57df98158c68d5329bc5729869c3c0d6a225fb",
+    "scripts/electron_ion_heat.py": "23af7ca9a741eae36894634737f2d5fc9681562d6c78693596d7c3be9e25f673",
+    "scripts/electron_ion_born.py": "67f976dbd80b13a5d14569f28fb9875ab6abc29e5866577b9a1342d2b871bb91",
+    "docs/results/electron_ion_born_v1.json": "72be82188475b4eca09abcff65f562ec10050d1e70dabebf2c39f2c3725aab75"
+  },
+  "limitations": [
+    "Nonrelativistic fixed-ion elastic scattering",
+    "Born Yukawa potential and no correlations",
+    "Two-mode truncation explicitly measured against exact Lorentz response",
+    "No electron-electron collisions, moving-ion heat coupling or stellar diffusion"
+  ]
+}

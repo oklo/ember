@@ -1,0 +1,35 @@
+{
+  "scope": "One changed source-allocation status after the preserved full inventory. Completed-source counts are carried forward; the new attempt never reached scientific submission.",
+  "created_utc": "2026-09-12T21:09:17.193617+00:00",
+  "base_inventory": "docs/results/tops_cool_family_source_inventory_v4.json",
+  "source_requests": 2915,
+  "status_counts": {
+    "validated": 529,
+    "pending_existing_result": 4,
+    "submission_or_execution_unconfirmed": 1,
+    "allocation_failed_fetch_not_started": 8,
+    "not_started": 2373
+  },
+  "validated_source_states": 12632,
+  "all_source_work_complete": false,
+  "accepted_for_stellar_opacity": false,
+  "changed_requests": [
+    {
+      "original_task_id": 538,
+      "previous_status": "not_started",
+      "status": "allocation_failed_fetch_not_started",
+      "scientific_submissions": 0,
+      "source_directory_empty": true,
+      "error": "HTTP 500 on fresh official form GET",
+      "work": "/tmp/ember-tops-cool-family-v1/x075-z030/t002500/density-2",
+      "observation_utc": "2026-09-12T20:54:36.529217+00:00"
+    }
+  ],
+  "input_sha256": {
+    "docs/results/tops_cool_family_source_inventory_v4.json": "f308119cc99f6c0ec676c5cca3e13c231207d0d93ce5288d65d9f75bcf5807df",
+    "/tmp/ember-tops-cool-new-source-run-v1/receipt.json": "9a4355281c19e3b82d6525e5cbbe5abb5649004edde42f3a77ad3b11f5b2205e",
+    "/tmp/ember-tops-cool-new-source-run-v1/task_results.jsonl": "8487530b2f4601b4d959a9a609066707d9d13ea76517503d4239dfcddbf38d57",
+    "/tmp/ember-tops-cool-new-source-run-v1/task-0000-a1-allocate.log": "5834d0d092bd3ab33c339d5804566b2b0040480c493e307d0fa8bfa162ce8c9a",
+    "docs/results/tops_http_availability_sept12_v1.json": "fa7ce478260a54bb646b3df3acab0d6c059780f9f326f7c07fa53bb4034185b0"
+  }
+}

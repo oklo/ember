@@ -1,0 +1,59 @@
+{
+  "scope": "Complete collection of the missing Y3=.06 source plane, reusing completed pilot isotherms. All returned source values and flags remain unchanged. This is source collection, not physical EOS acceptance.",
+  "created_utc": "2026-09-12T13:16:47.118376+00:00",
+  "outcome": "source_collection_complete_validation_pending",
+  "accepted_for_evolution": false,
+  "source_states": 5232684,
+  "source_isotherms": 11124,
+  "reused_pilot_states": 11745,
+  "reused_pilot_isotherms": 25,
+  "new_collection_cpu_seconds": 17267.511208000004,
+  "prior_pilot_cpu_seconds": 34.698104,
+  "elapsed_seconds": 2203.3349927086383,
+  "retained_source_files_bytes": 954543452,
+  "failed_process_requests": 0,
+  "nonconverged_states": [
+    {
+      "hydrogen": 0.1,
+      "helium3": 0.06,
+      "requested_logT": 4.9625,
+      "requested_logQ": 2.3000000000000003,
+      "requested_temperature_K": 91727.59353897804,
+      "requested_baryonic_density_g_cm3": 5.543065366083516,
+      "info": 5.0,
+      "task_id": 6297,
+      "source_file": "/tmp/ember-helium3-midpoint-full-run-v1/isotherms/request-06297.json.gz",
+      "source_sha256": "e832b89d654d8d6e23cc4ad855f588689d4c7686e265cb54600d2e7bb2b3239f",
+      "density_index": 424
+    }
+  ],
+  "converged_first_law_failures": 0,
+  "converged_nonpositive_pressure_or_zero_heat_response": 0,
+  "source_identity": {
+    "probe": "/tmp/ember-freeeos-precision-builder-check-v1/probe",
+    "probe_sha256": "44c284b28594ca6d19c0d69a1402686f8dbb758746d220bced89927f0eb15a4f",
+    "library": "/private/tmp/ember-freeeos-precision-builder-check-v1/build/src/libfree_eos.1.0.0.dylib",
+    "library_sha256": "8bc34713242b920d80cf2c034fbbef4ad845dcaf3741addad7efee107167f123",
+    "relative_electron_integral_target": 1e-11,
+    "source_archive_sha256": "4ab1c15a51385a3eab3b08c6f3f240739c0105d92ec828d635ac95720edefb09",
+    "source_options": [
+      3,
+      223,
+      -2
+    ],
+    "build_receipt_sha256": "d6cd5ffb4a1275bd5e9a82381467097690228f35e6df8b62389da0cad22121c3"
+  },
+  "inputs_sha256": {
+    "/tmp/ember-helium3-midpoint-full-run-v1/receipt.json": "4381a7202bb089f9608a58c0073758ded62e651f7162436e9de092a31a396fa4",
+    "/tmp/ember-helium3-midpoint-full-run-v1/source_manifest.json": "15a870adca72358d01b6958e3be352eae9983148538a436730a2f07f6e510514",
+    "data/eos/sources/helium3_midpoint_full_v1_specification.json": "5cbb7993903ebdec4fbae5b9490e126c92e20d773490dc7f6c023a2b47b915e9",
+    "scripts/collect_helium3_midpoint_sources.py": "7560155b7a703ee80f143714115214d69a3a678568b9a2c890cdb6795e246e39"
+  },
+  "remaining_work": [
+    "Import raw states with full source-stencil masks",
+    "Independent composition/thermodynamic comparisons",
+    "Stellar and atmosphere coverage",
+    "Runtime cost and memory",
+    "Acceptance before evolution"
+  ]
+}

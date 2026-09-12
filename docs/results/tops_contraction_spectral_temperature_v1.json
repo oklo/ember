@@ -1,0 +1,441 @@
+{
+  "scope": "Withhold a native temperature and compare spectral and grey interpolation.\n\nAtomic absorption and scattering are interpolated at fixed photon energy.\nElectron dispersion and the full Rosseland weight are evaluated at the query\ntemperature. The withheld spectrum is used only as an independent reference.\nThis is an interpolation experiment, not an installed opacity prescription.\n",
+  "accepted_for_stellar_opacity": false,
+  "power_law_control_absolute_error": 2.220446049250313e-16,
+  "records": [
+    {
+      "density_atomic_g_cm3": 10000,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 10.160686611360152,
+      "grey_hermite_relative_error": 0.002161334803372217,
+      "runtime_control_relative_difference": 3.774758283725532e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 10.206455833521074,
+          "electron_density": 3.0067340659941996e+27,
+          "cutoff_u": 1.615763331798458,
+          "frequency_intervals": 34489,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": 0.0045045402846841665,
+          "electron_density_relative_error": -7.02039564988155e-05
+        },
+        "hermite": {
+          "rosseland": 10.194959669433011,
+          "electron_density": 3.006739616886544e+27,
+          "cutoff_u": 1.6157648103098416,
+          "frequency_intervals": 34489,
+          "quadrature_relative_change": 3.669842207898455e-12,
+          "relative_error": 0.0033731045335598786,
+          "electron_density_relative_error": -6.83579326975492e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 11892,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 11.10303471452273,
+      "grey_hermite_relative_error": 0.0022999182223246706,
+      "runtime_control_relative_difference": 3.774758283725532e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 11.156018357747095,
+          "electron_density": 3.575868010001363e+27,
+          "cutoff_u": 1.760643684181262,
+          "frequency_intervals": 34113,
+          "quadrature_relative_change": 4.440892098500626e-16,
+          "relative_error": 0.004771996538483592,
+          "electron_density_relative_error": -4.679972646703945e-05
+        },
+        "hermite": {
+          "rosseland": 11.140111010282112,
+          "electron_density": 3.575872410742028e+27,
+          "cutoff_u": 1.7606447568475165,
+          "frequency_intervals": 34113,
+          "quadrature_relative_change": 7.272404900504625e-12,
+          "relative_error": 0.003339293869889959,
+          "electron_density_relative_error": -4.5569106461251785e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 12968,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 11.651145429212221,
+      "grey_hermite_relative_error": 0.004144225718848427,
+      "runtime_control_relative_difference": 3.552713678800501e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 11.708148118547925,
+          "electron_density": 3.8995073590324603e+27,
+          "cutoff_u": 1.837778841765437,
+          "frequency_intervals": 33914,
+          "quadrature_relative_change": 0.0,
+          "relative_error": 0.004892453680372499,
+          "electron_density_relative_error": -7.266191835364477e-05
+        },
+        "hermite": {
+          "rosseland": 11.707922556309866,
+          "electron_density": 3.8995097584908307e+27,
+          "cutoff_u": 1.8377794012123725,
+          "frequency_intervals": 33914,
+          "quadrature_relative_change": 8.843481502651684e-12,
+          "relative_error": 0.004873094018317703,
+          "electron_density_relative_error": -7.204663960169722e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 14142,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 12.25989880142204,
+      "grey_hermite_relative_error": -0.0024760837512388667,
+      "runtime_control_relative_difference": 3.9968028886505635e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 12.225444517237507,
+          "electron_density": 4.2527413630047605e+27,
+          "cutoff_u": 1.9183052398125764,
+          "frequency_intervals": 33704,
+          "quadrature_relative_change": 4.440892098500626e-16,
+          "relative_error": -0.0028103237019000415,
+          "electron_density_relative_error": -2.3398407822394773e-05
+        },
+        "hermite": {
+          "rosseland": 12.23716911499353,
+          "electron_density": 4.252743979687363e+27,
+          "cutoff_u": 1.9183058233378953,
+          "frequency_intervals": 33704,
+          "quadrature_relative_change": 3.254951863596034e-12,
+          "relative_error": -0.0018539864640539916,
+          "electron_density_relative_error": -2.2783129075665265e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 15422,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 12.934012511006353,
+      "grey_hermite_relative_error": -0.010587252741202757,
+      "runtime_control_relative_difference": 2.886579864025407e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 12.780682971567304,
+          "electron_density": 4.637779216739225e+27,
+          "cutoff_u": 2.0022574856242357,
+          "frequency_intervals": 33486,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": -0.011854754223298625,
+          "electron_density_relative_error": -4.679511553284943e-05
+        },
+        "hermite": {
+          "rosseland": 12.787302177298121,
+          "electron_density": 4.637784923787843e+27,
+          "cutoff_u": 2.0022587028277763,
+          "frequency_intervals": 33486,
+          "quadrature_relative_change": 7.142975100293825e-11,
+          "relative_error": -0.011342986840579217,
+          "electron_density_relative_error": -4.5564616776960776e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 16818,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 13.445090462570196,
+      "grey_hermite_relative_error": -0.0011712126001597323,
+      "runtime_control_relative_difference": 3.9968028886505635e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 13.399461998977612,
+          "electron_density": 5.057709502193948e+27,
+          "cutoff_u": 2.0898230017358577,
+          "frequency_intervals": 33258,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": -0.003393689593953142,
+          "electron_density_relative_error": -2.339725517452873e-05
+        },
+        "hermite": {
+          "rosseland": 13.399066537987153,
+          "electron_density": 5.057712614014584e+27,
+          "cutoff_u": 2.0898236364486693,
+          "frequency_intervals": 33258,
+          "quadrature_relative_change": 1.6828538562663198e-11,
+          "relative_error": -0.0034231026344648807,
+          "electron_density_relative_error": -2.2782006745103445e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 20000,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 14.654931572481097,
+      "grey_hermite_relative_error": 0.0021280617209213926,
+      "runtime_control_relative_difference": 3.774758283725532e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 14.70063459138321,
+          "electron_density": 6.0149347797299e+27,
+          "cutoff_u": 2.2763477874536897,
+          "frequency_intervals": 32773,
+          "quadrature_relative_change": 4.440892098500626e-16,
+          "relative_error": 0.003118610187708759,
+          "electron_density_relative_error": -2.3396102644679395e-05
+        },
+        "hermite": {
+          "rosseland": 14.68648176566099,
+          "electron_density": 6.014938480313425e+27,
+          "cutoff_u": 2.276348477633771,
+          "frequency_intervals": 32773,
+          "quadrature_relative_change": 4.4228176676597286e-11,
+          "relative_error": 0.0021528720911352384,
+          "electron_density_relative_error": -2.2780884511464095e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 25149,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 16.75052660790032,
+      "grey_hermite_relative_error": 0.0025752703083634643,
+      "runtime_control_relative_difference": 3.3306690738754696e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 16.773766554644755,
+          "electron_density": 7.563852314344106e+27,
+          "cutoff_u": 2.548123705242649,
+          "frequency_intervals": 32065,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": 0.0013874158877771325,
+          "electron_density_relative_error": 2.5862554586586484e-05
+        },
+        "hermite": {
+          "rosseland": 16.784000808360414,
+          "electron_density": 7.563856967642807e+27,
+          "cutoff_u": 2.5481244758780894,
+          "frequency_intervals": 32065,
+          "quadrature_relative_change": 8.518963312553751e-12,
+          "relative_error": 0.0019983969008059432,
+          "electron_density_relative_error": 2.6477772712585335e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 28201,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 18.060948043037186,
+      "grey_hermite_relative_error": -0.002689569595460184,
+      "runtime_control_relative_difference": 3.774758283725532e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 17.9602167246227,
+          "electron_density": 8.482194366397999e+27,
+          "cutoff_u": 2.695680993617212,
+          "frequency_intervals": 31678,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": -0.005577299606557395,
+          "electron_density_relative_error": 7.512121180930365e-05
+        },
+        "hermite": {
+          "rosseland": 17.970252100184144,
+          "electron_density": 8.482266482286592e+27,
+          "cutoff_u": 2.695692245058454,
+          "frequency_intervals": 31678,
+          "quadrature_relative_change": 1.9405810292028036e-11,
+          "relative_error": -0.005021660138599837,
+          "electron_density_relative_error": 8.362388256988318e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 31623,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 19.343750153205708,
+      "grey_hermite_relative_error": 0.005508787489775013,
+      "runtime_control_relative_difference": 3.552713678800501e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 19.353654954329503,
+          "electron_density": 9.511919585318529e+27,
+          "cutoff_u": 2.8515399032693267,
+          "frequency_intervals": 31272,
+          "quadrature_relative_change": 0.0,
+          "relative_error": 0.0005120414110679761,
+          "electron_density_relative_error": 7.511751164490654e-05
+        },
+        "hermite": {
+          "rosseland": 19.36794607804594,
+          "electron_density": 9.512000451980668e+27,
+          "cutoff_u": 2.851551787324743,
+          "frequency_intervals": 31272,
+          "quadrature_relative_change": 6.276201780508472e-11,
+          "relative_error": 0.001250839400250614,
+          "electron_density_relative_error": 8.361976357385004e-05
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 39764,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 22.63233775066885,
+      "grey_hermite_relative_error": 0.0006541781864053409,
+      "runtime_control_relative_difference": 4.218847493575595e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 22.5655738707827,
+          "electron_density": 1.1960940405529713e+28,
+          "cutoff_u": 3.1899037627370923,
+          "frequency_intervals": 30390,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": -0.0029499329950648523,
+          "electron_density_relative_error": -1.3322676295501878e-15
+        },
+        "hermite": {
+          "rosseland": 22.573283681602142,
+          "electron_density": 1.1960940405529713e+28,
+          "cutoff_u": 3.1899037627370923,
+          "frequency_intervals": 30390,
+          "quadrature_relative_change": 3.057110120607831e-12,
+          "relative_error": -0.0026092783572462253,
+          "electron_density_relative_error": -1.3322676295501878e-15
+        }
+      }
+    },
+    {
+      "density_atomic_g_cm3": 50000,
+      "temperature_keV": 1.25,
+      "reference_rosseland": 26.80079400191923,
+      "grey_hermite_relative_error": 0.004777009839087132,
+      "runtime_control_relative_difference": 4.218847493575595e-15,
+      "methods": {
+        "linear": {
+          "rosseland": 26.91022799414919,
+          "electron_density": 1.5040651718060714e+28,
+          "cutoff_u": 3.5670623245211113,
+          "frequency_intervals": 29408,
+          "quadrature_relative_change": 2.220446049250313e-16,
+          "relative_error": 0.004083236945223501,
+          "electron_density_relative_error": 2.220446049250313e-15
+        },
+        "hermite": {
+          "rosseland": 26.90116594854271,
+          "electron_density": 1.5040651718060714e+28,
+          "cutoff_u": 3.5670623245211113,
+          "frequency_intervals": 29408,
+          "quadrature_relative_change": 2.739086735203955e-11,
+          "relative_error": 0.003745110932769302,
+          "electron_density_relative_error": 2.220446049250313e-15
+        }
+      }
+    }
+  ],
+  "maximum_relative_errors": {
+    "linear": 0.011854754223298625,
+    "hermite": 0.011342986840579217
+  },
+  "radiative_interpolation_relative_criterion": 0.005,
+  "assumptions": [
+    "The withheld temperature supplies reference values only.",
+    "Atomic absorption and scattering are interpolated at fixed photon energy, avoiding artificial movement of bound edges with temperature.",
+    "Interpolated free-electron density enters the independently evaluated electron dispersion at the target temperature.",
+    "Passing a coarsened native-temperature comparison would remain a sampled check, not a global physical error bound."
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_pilot_v2.json": "071c23352a0524524d210f5b0ba61b3760caa29a00ffcfb2a7348ef799ba30da",
+    "/Users/greglaughlin/Projects/ember/scripts/build_tops_spectral_pilot.py": "499e6ea56cc186dc1f44dd1aa5b7354efcefb958b37fc3b791962914b4cc49aa",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/receipt.json": "246542f7bd2802818b7d7a4f1a42858595f7fb5610be0405ed4be3baaa890373",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/request.json": "664812d712006711ec5cb5a5bca23dc2f6410e7b899411d43edc709961c0a5d4",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/source.txt": "8c1742054b2d4d77b32a38a0ef1b450d2ef82e90ab70ce89de1c32031edf7274",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/receipt.json": "d903ed4e99b1af80a1fda5feb52e1bb4af3ee4bfbd1eeae60a8c289d8b8d80f3",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/request.json": "35463cee56486e79568bdaeaab9c9f49c8d033a71fcab635c818df97aa8eff42",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/source.txt": "efeb11044237b21dd8bb98f4ad6f93af391b42149901ace753044ab95492ae1e",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/receipt.json": "615b7dcf325524d3819e2e3b43f988b24dbe2ab887ce3bd1ec1eec05d78d9855",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/request.json": "02af782cb9a19d68f7bded640963ca26b91a4c6a4bdaf1029cdeed407f7c30f2",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/source.txt": "72b1559a5f464ea682e594ade8fe2b4d80d5197070b2a653aab60b8c03629850",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_electron_dispersion_v1.json": "cf55dc9ba12e3152d30c16b7582dd7d39b33725bd95efdd2f31484f577c72972",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_pilot_v2.json": "f93bf1cd13227777fead6b0e4dcfa7c30145fe5747d13173f73fa071b32f727b",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/receipt.json": "ca6dc8a3eb86cc596a741688189d0bb0483f79cc52d419dc38881f1b1bf06c5e",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/request.json": "555f9e6a2005be0555b5b4450384165dd61ccc6d66586ac0da8ceee91f133988",
+    "/private/tmp/ember-tops-coordinate-control-v1/temperature/source.txt": "1b9458ea811e371cdbe998ca2b90d375fe8b78fe0234c5370509e0993f1ac464",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/receipt.json": "a6659e61fbb0ffb9fb25bc5f9fca672fc7253a9d0ca6a2035f1b03cc8f940f79",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/request.json": "31d7b1e6208b534a4d602187a1d5b18a3d3c351f810f819b31acc59e08e43e43",
+    "/private/tmp/ember-tops-coordinate-range-control-v1/source.txt": "5556ce18a00685085793bd3255760a521d852ffffc71000f05972133489e7db0",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/receipt.json": "391f94962041d84b7a66a537874bd27bc4017924ece833c5004ec23edb6bcffc",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/request.json": "c81afb26e08ecd27d67ee3ee0a2ded8d13e6620083955e63e5f230e30408b6af",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-0/source.txt": "1d9262b9fbc428db11042266d08655a2db4de0c4ae94f5a37f565f9440d78e97",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/receipt.json": "be9e13fe53783f8539e9f0b4c2738661f850b5a49d951591f36cc1b0d2145afa",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/request.json": "cda82ece11d130e438a1a39b2ba260d177971d4bf1a375c4aaf41d20b1e15d69",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-1/source.txt": "466a7924b9fc8622c03c6752801700051acc87c4de2d5193811795d97b425597",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/receipt.json": "b8ef28627853d1b0b3b963d2d7fe63525da92c17b99cc196c9c96b28a5c8a208",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/request.json": "ebce359aeb5f8b171547dbbcb946491de85b9e27eafd8efeb0208ec5fb56ce99",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-2/source.txt": "f28d33c66992acaee386c7036bb55059c8ff4d492187e7d8e94f1fa426b4df74",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/receipt.json": "42897277919aa9a2eb707b361bf6c787b17189b2365b8c6ed05ba3b24793e2a3",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/request.json": "c18a1f8fe3c65420f53dea8dce3b5016206a8cb3360796e737896181e9af01a2",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-3/source.txt": "ffe056e366152726f20dcf0111323ab779e9d7dbdc7d33b0dfb8d1a2374230ae",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/receipt.json": "b8c636a601c6075f3cf876e2cc4039468be54afe12530fb5416d18308e435d5c",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/request.json": "bb11b0bb3a109b99134dcda766eab1b40c19142397e7b9db9f2ab95d09812c0b",
+    "/private/tmp/ember-tops-contraction-runtime-v5/range-4/source.txt": "9ae37970b910c79e1fc512ce7a34a05d4631072edef6c57e350e5b49b73d8841",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_v5.json": "663d9c976e595ae0b07c41f0cf99de663859b245ee17b259af252cb5e11df240",
+    "/private/tmp/ember-tops-spectral-runtime-probe-v1": "9cb1cf12413f33e68546b37351586ddaed246bf25a15921d8104363aec2320c5",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_runtime.py": "a9950b1e87cf2e30a40357e2d292c76ab4ad675f2843f20f2a5153a7e5afc759",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_table_probe.cpp": "3dbcb22211359e4aa7767768dc2eca6630b8ec68373fb41631dc0e26af9bbca2",
+    "/Users/greglaughlin/Projects/ember/src/composition.cpp": "001d8ffee38da9d15003c0fd1bcdb89d8a6a3a6e507c2b24d2e9a0a72a11c746",
+    "/Users/greglaughlin/Projects/ember/src/opacity_table.cpp": "1c29a6c2ffce9f3eae36867e28847d0c0849f5bcfe8b2393ac25f1e05d27a335",
+    "/Users/greglaughlin/Projects/ember/src/interp.cpp": "7b98222e6ece17ebedfe11d63d188479b344c7d5c55b0fea739e9a678fd9655a",
+    "/Users/greglaughlin/Projects/ember/src/opacity_blend.cpp": "8dbbd44a2a14f4f5c7bf6e83434c0dd6d049edf79759d12ac3fc2fba2b9a0081",
+    "/Users/greglaughlin/Projects/ember/include/ember/composition.hpp": "32b882c578c7ce8b8a6c0dec36d58a77cbe8dd0e2a17545b742a278b3eb2442e",
+    "/Users/greglaughlin/Projects/ember/include/ember/opacity_table.hpp": "76f509e22c59c4a1e42e74087cd8f7a91bca630c58ed4201b1b40fcdbf3e173b",
+    "/Users/greglaughlin/Projects/ember/include/ember/interp.hpp": "93b846717f1e3f07dacfd53794dd8a8b5c408e9e6d85ae992d9c477a2e68b459",
+    "/Users/greglaughlin/Projects/ember/include/ember/opacity_blend.hpp": "eafb02c6813a905454734f2d8ddd85bf299b1afddaaad2c4ac1334d98b7e1435",
+    "/private/tmp/ember-tops-runtime-check-v1/full.dat": "8832f210c13f85fbe26c7ffdc7a0e070e92394f670b8f8cad037658a7c5792e8",
+    "/private/tmp/ember-tops-runtime-check-v1/temperature-withheld.dat": "c0de7fbf66dbe9615176ee6160381f2099bed790d89e1a5dab82042bfcfac291",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_v1.json": "59bebd635f68d5269aaf0e6dd12515d356eead78f9ab7c12314bab448676c811",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/receipt.json": "a173d2854221d270e0ebbb087c1152a468d6c31da71e80ad59b8f42771e37004",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/request.json": "fbe33504f9ea196400a6926e91829b5532a464da75ae7a03bd0eaf622a7eaad0",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-0/source.txt": "b7443b0cd23ff3f545a4f1e5b5bfa215485025ee15f7a8c233993349a557f139",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/receipt.json": "a2c173627314bf9a1322ee132c71391c04bfd64b57beade6ddd675932a8fe97e",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/request.json": "ec02d501b28b3a6e937d4194cdf02f381fcf55aa5b96be4fdb5c90f1db96b026",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/ends-2/source.txt": "d63901c9cc38a1179a4c45f528ad041714d630c51939aa2240d1cbd081df52ba",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/receipt.json": "f18b15debd78be9c0d598af2cd09c78569321afaa5e669cbbcaae21bb79d82ae",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/request.json": "95838542e5dea9243f682882a2fa0f686fe67d9da96b4ee44a6c29a80009e7cd",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-0/source.txt": "eaba5ac61fbe9c9e8ab32282bbdc2098b1207d2f2eb8463117f5f0bc53af328d",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/receipt.json": "11e5fe5b53aa8c3a1dfebf974b7948df21d5527544832d949d8a3c687031670f",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/request.json": "cda55f4285f16f72db7fa78853a6dd544171f06b61076729647b5d009423f313",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-2/source.txt": "0b820a5cfd88130de4f70cd8be230d1ed0ac8f1ee4bbde3950e14621c4931083",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/receipt.json": "cf7427806158f37edc14b6f7f0775f3f6ed071fb5b386046d8ec970bf74693fa",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/request.json": "0f9a78710a268f2b2a08e573efe1cf79cb364b789c9305c427f333ea5bef8a62",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-4/source.txt": "3dd58e8d162e9b2a60ec7da58ecc7621aa54b552f772e6afa49a0564a24b0eab",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/receipt.json": "b604333100d449a25a6662d006a4fd4e59dcfd67cee462f39cd4ab7408961523",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/request.json": "b09e40edd50e50d457c82ad53828e1b3a7cc3d3041d6ae2ee6a35f62de20bcf8",
+    "/private/tmp/ember-tops-contraction-runtime-fine-v1/checks-6/source.txt": "39b5e84d50b2fa833443baaa2338b209152601e22a7bd491b8c9bab794e86fd2",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_fine_v1.json": "9a7b5484fa22c291ecf72b550d43a39c7ce29c5f8c6bd26dfa06640e1a11d229",
+    "/private/tmp/ember-tops-runtime-fine-check-v1/full.dat": "e0b5b68a91b3094d35290a589bd270007078ac93d6de7c595c5cc45e2838fd1c",
+    "/private/tmp/ember-tops-runtime-fine-check-v1/temperature-withheld.dat": "45b558bd5431a387d58f5a3ac1bcf489527d9bd66e2dbd0912b42cccf7fa5ea8",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_fine_v1.json": "f4038b82a1ec6b546d28dceb4ea7ee369a2e7ff461cf53ced9dddfb5dbe5aa8a",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/receipt.json": "f36a6ca84db7fbe05d2e47240c86af04debe8b718875b8603f7de396ddada33d",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/request.json": "aafcf8c6724bf94c3e53ffcd988436ad02515af90358049e762d44dd8ab9c22d",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-0/source.txt": "32e8912cec2d80f090f0824046400faed8a3aabfea6ea10143831c8dcba0200a",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/receipt.json": "d135261021fc747b9ccedd3e1abb41a90809feadfadedb4a53dfd7149b47d4c9",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/request.json": "3a2d2080be1fe9b922729ce1ce8d48954d3a0bc6e83b68a65a0ad8d6aa7a70db",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-1/source.txt": "25b7e131c616e9a0cbfb4f87586e5dda4d4ff0220c846047ab6ab3c3df1bc4bb",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/receipt.json": "c06d5dc01e9cbb13cab6a394ad862e32358202d9d2580560736e1cfe700bc804",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/request.json": "4d1bc630550abec1c44288cbbbb680d50685801a30d941c2cdaa9a0785802ac2",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-2/source.txt": "006d04a111172b39ff01417ff05464dd436847db70679f493ca70bcb2538d4e3",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/receipt.json": "df56d8d9a95d4580768e1b465bc384d11414f4b5d42b1027403cbe6b5ddb5665",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/request.json": "c4d995541f7aa5ca0f33be8c767141dda74189ead0713b0d2d47ecf8f0685e3c",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-3/source.txt": "a2b0fafe2e8cd70b230d4bf6e8203eea130d77aac8d46a42282fe7151b150258",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/receipt.json": "c86cda3a45c7eb72c6f7dcba6d87bf06097defd1ec381a4ba3e9813981292bf9",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/request.json": "862c04351981e97a569324ddd96398f3b6163914504279557646e5247f9d9b24",
+    "/private/tmp/ember-tops-contraction-runtime-adaptive-v1/range-4/source.txt": "b9ad4c1449abdf86ccb30bd51bf5debd78ff8ba60feb3644ab47c4ac2afed956",
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_runtime_adaptive_v1.json": "5099dc4614863cbd3ad24c1c3aeadf1cc24282b3e3783d4089a28b94a7d1174a",
+    "/private/tmp/ember-tops-runtime-adaptive-check-v1/full.dat": "05ad4724c11f5cd634ed12f8c697e0aa0c575ecc9b7bccf3707d9ad38585e594",
+    "/private/tmp/ember-tops-runtime-adaptive-check-v1/temperature-withheld.dat": "aaf101e15c5cbc2676acb54ae65d2b175cf7c865cb88444c6fb4d4dc78eade3f",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_spectral_runtime_adaptive_v1.json": "e9a366f02e9d88f850dce7dea54954e65bca0913506325d5e6e8d2cfa538f5de",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_temperature.py": "62c744cb9fb22a9499fdbb877119b3b7ce800de689fbe87d70f310d003496574"
+  }
+}

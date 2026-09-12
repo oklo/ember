@@ -1,0 +1,186 @@
+{
+  "scope": "Compare independently validated atmosphere solutions at different columns.\n\nThe final optical depths, not TAULAS or the seed trimming parameter, define\nthe tested lower boundaries. This local comparison does not bound all grid\ncells, spectral errors or the physical uncertainty of the source model.\n",
+  "coordinates": [
+    0.15,
+    0.12,
+    5600.0,
+    5.7
+  ],
+  "models": [
+    {
+      "work": "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200",
+      "state": {
+        "T": 10368.35195745768,
+        "Pgas": 3446040.2042519036,
+        "source_density": 1.0731040248056753e-05,
+        "column_mass": 6.875808412582609,
+        "flux_error": 2.4979627584853503e-05,
+        "correction": 4.7e-07,
+        "effective_flux_error": 0.00020727325306235667,
+        "hydrostatic_error": 8.524149860744679e-06,
+        "chemical_density_error": 8.881784197001252e-15,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          91.36463793863305,
+          100.96389998074284
+        ],
+        "optical_depth_range": [
+          1.4473031804659976e-09,
+          675.9227017130454
+        ],
+        "column_mass_range": [
+          2.4422969999999998e-05,
+          11.55099
+        ],
+        "temperature_range": [
+          3414.4539776352635,
+          11969.774958218542
+        ],
+        "density_range": [
+          1.169628157503756e-10,
+          1.5377753333583894e-05
+        ]
+      },
+      "seed_bottom_tau": null,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "f5a8bc436547296614e87787e92c7997620d7d7bfed7133cdc439b9cc1af37f3",
+      "relative_difference_from_deepest": {
+        "T": 7.77902284432308e-06,
+        "Pgas": -3.7201687517196547e-06,
+        "source_density": -1.0988966383296273e-05
+      }
+    },
+    {
+      "work": "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800",
+      "state": {
+        "T": 10368.271302438363,
+        "Pgas": 3446053.0241506808,
+        "source_density": 1.0731158172393163e-05,
+        "column_mass": 6.875833989857096,
+        "flux_error": 2.837604386840553e-05,
+        "correction": 4.84e-07,
+        "effective_flux_error": 0.00020727775994255904,
+        "hydrostatic_error": 8.524083577543529e-06,
+        "chemical_density_error": 9.43689570931383e-15,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.03105644421787,
+          109.36028043152145
+        ],
+        "optical_depth_range": [
+          2.8752342770283626e-09,
+          1842.072997120155
+        ],
+        "column_mass_range": [
+          3.907673000000002e-05,
+          16.008180000000003
+        ],
+        "temperature_range": [
+          3448.1379270737393,
+          12907.14446232164
+        ],
+        "density_range": [
+          1.8531277105272406e-10,
+          1.952352431424982e-05
+        ]
+      },
+      "seed_bottom_tau": 800.0,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "88bfd05e77a5a688ab4f3aa1d47d79afa2aa95a14a03cebd7e75feaf12e2cdcd",
+      "relative_difference_from_deepest": {
+        "T": 0.0,
+        "Pgas": 0.0,
+        "source_density": 0.0
+      }
+    }
+  ],
+  "relative_matching_state_tolerance": 0.0001,
+  "maximum_matching_state_relative_difference": 7.77902284432308e-06,
+  "passed": true,
+  "input_files_sha256": {
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/provenance.json": "35e22fd1dd73bab9b8aa0e3cacf23604228824fd544d59538adcb019bcc110d7",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/validated.json": "f5a8bc436547296614e87787e92c7997620d7d7bfed7133cdc439b9cc1af37f3",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/completed.json": "5dc5229ef98de1869d19eb034cd1f929aa763cc3feaff0d0b347f8323469ea3b",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-001/opacity/fort.63": "c7484de37d156cd25bc08d51c2841f8421cca05e1db480e7120ae47f49a437e0",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/run.log.gz": "d34f923e44c5426b24580826b41a962c726d0143dac3c8f2c349202d87ddf312",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/fort.9.gz": "1828f0ddef0a605bdd4d48ae46aec8a4b82b49ce15ebdfae73f2d0178e0391e5",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/final/fort.8.gz": "0933cd8882e3626662afcf590118d431155a9ad5a166629d48f6bf94ae0f94d1",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/fort.7.gz": "4e2fe306e826ad36889e565b604cbb97735f84e4996137e469a98387d20c2117",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/fort.8.gz": "18b82cea9b1f61e9f93c8d685a4ef168af94dee093e9eee738f16db2015e2e3a",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/fort.9.gz": "cf72e1710389a7812286b8c98fcf7d0f256091f7cca1444174e66141da0436ad",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/completed.json.gz": "42ae6943afd097a3170bf721c8a062e49a1e1cc1c68c062328dba0baf822ef26",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/initializer/run.log.gz": "080e1ca6ce7f5c0429cde2954201311fe67c56695fcc05c0c5c6e4a6e2e14810",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/fort.7.gz": "a944c85f664947db8c7cdac9c5c682f653e18d5eb466d7b795c712c2a8f7569e",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/fort.8.gz": "c79cb1e5554c6d85e947d6d1abc83d28bca4307b795fcb1d39cfd6cfa54c1bac",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/fort.9.gz": "b514c76b2ee82c94d77604a61be0bfd0c8511fb357a841e4c960d3d9d0a40a38",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/completed.json.gz": "35ceeb4531a37ed804d12d60ebc0aa908b737d8f33fb83ec9064972a41c99130",
+    "/private/tmp/ember-nongrey-warm-depth-repairs-v1/x150-y120-t5600-g570-seed200/refined_initializer/run.log.gz": "749b565188a4de4e6fe42501ee50aecddc4514a2ed158d92c0033d2380d2ab0f",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/provenance.json": "e92c75176af606da9dcac475a7498878a116572248ae9189db296e5b93c1677b",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/validated.json": "88bfd05e77a5a688ab4f3aa1d47d79afa2aa95a14a03cebd7e75feaf12e2cdcd",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/completed.json": "6b15111a8370e34d7e27c63b63369fbee3840b51bf5b293651df8d9ac9d8d98d",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/run.log.gz": "986380d0aa0ea96ed48f9cd8b588ab1170274de3de3eb681cbadcdfb60528236",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/fort.9.gz": "a052810e55619b3fdaa01abe395a333a4326365d6e55900b361e086155b428cf",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/final/fort.8.gz": "57a0a24c6c3fb6975b0e1aaa571f38ec429d6a099d6911cb4101b9033532f109",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/fort.7.gz": "97f76295c34ee7cbf021991f798494641450d94804de43058321c851a757d3e7",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/fort.8.gz": "ddeba301505b1dacd721cb662d8564be170e249bbf055364ca7360ce269472e1",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/fort.9.gz": "4703c5e42e1c37f6f72c6542a77dcec4a4363b74b83e7a7a627e91acd74b2219",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/completed.json.gz": "0e49ae961e9e155488851aadc1e3627b06960087538a8f41b43585140c46fca3",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/initializer/run.log.gz": "8f1ee4885f5d088355c6e2866f2af5301fcda5b67100f98eef066bedc6fa8cbf",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/fort.5.gz": "72728558b2009ee7798bca640d6ad567217b13f894f4f6c493a67846639e82c0",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/fort.7.gz": "f3721d162784fb923b18b6fc42f04df3ba37272b98e22a7ceaddfd0c7db5dd98",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/fort.8.gz": "f7d43b10724c0c992da37bd50c431699a51c7ffca795f8930e35233eb8902b13",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/fort.9.gz": "3c9c465063ba429e2d02cf432883b6f90e373425ff810cbb52b6b4579134a4e9",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/ember-masses.dat.gz": "0dcbca28c798220f55c205f3c0be296661c8ef3ee83e0dd56ea405466db9d0a5",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/opacity.sha256.gz": "62115256338190e4d8ca3fb01ae6ac612a3089745672470836116720f33cf78f",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/completed.json.gz": "086cb05ee7425e331562c7e46488e72b1611a43da29e1727b01a8a556110cb97",
+    "/private/tmp/ember-nongrey-warm-controls-repairs-v2/x150-y120-t5600-g570-seed320-tau800/refined_initializer/run.log.gz": "f41e8306cec65b116e699e6764af4ec0719584c92e1e13b9b0ee12ed1ca54ba4"
+  },
+  "script_sha256": "21d03327582104aeb75173f535f59fcb2d6d9475e144f26d7feadf89e5bce061"
+}

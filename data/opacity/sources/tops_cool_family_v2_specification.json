@@ -1,0 +1,348 @@
+{
+  "scope": "Prepare complete cold/transition source grids with explicit source reuse.\n\nCover the original cold atomic density range through 251.2 g/cm3, retaining\nindependent controls. Use separate fine grey and plasma-ratio composition\ngrids. Group-accompanying grey means replace duplicate grey requests. This\nsource specification does not accept its eventual interpolation tables.\n",
+  "ratio_X": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.25,
+    0.275,
+    0.325,
+    0.4,
+    0.5,
+    0.6,
+    0.65,
+    0.75
+  ],
+  "ratio_Z": [
+    0.01,
+    0.03
+  ],
+  "temperatures_keV": [
+    0.002,
+    0.0025,
+    0.003,
+    0.0035,
+    0.004,
+    0.005,
+    0.006,
+    0.007,
+    0.008,
+    0.009,
+    0.01,
+    0.0125,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.04,
+    0.05,
+    0.06
+  ],
+  "cold_temperatures_keV": [
+    0.002,
+    0.0025,
+    0.003,
+    0.0035,
+    0.004,
+    0.005,
+    0.006,
+    0.007,
+    0.008,
+    0.009,
+    0.01,
+    0.0125,
+    0.015,
+    0.02
+  ],
+  "density_spacing_dex": 0.05,
+  "maximum_density_atomic_g_cm3_requested": 251.18864315095823,
+  "ratio_planes": [
+    {
+      "X": 0.0,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x000-z010_v1_specification.json",
+      "sha256": "545c02ececd23351066660bc693ecc6b1b8ee95c153dc4928057586d8881d254",
+      "reduction_report": "docs/results/tops_cool_family_x000-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x000-z010"
+    },
+    {
+      "X": 0.0,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x000-z030_v1_specification.json",
+      "sha256": "338334deec4bb1e31d8b6a3e9ab37701b23dbf42b4d27e1e01be984e02f83f7e",
+      "reduction_report": "docs/results/tops_cool_family_x000-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x000-z030"
+    },
+    {
+      "X": 0.025,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x025-z010_v1_specification.json",
+      "sha256": "2fe14be3952f84e5b028021f6ac691ba0797045bde87a1548fe03343bea55e6e",
+      "reduction_report": "docs/results/tops_cool_family_x025-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x025-z010"
+    },
+    {
+      "X": 0.025,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x025-z030_v1_specification.json",
+      "sha256": "6f702c40dd60db67331a22db05719cb078ed4a52291cc2d4358a013997edb671",
+      "reduction_report": "docs/results/tops_cool_family_x025-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x025-z030"
+    },
+    {
+      "X": 0.05,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x050-z010_v1_specification.json",
+      "sha256": "207b5df02969561b3324b8875168929f2c3d55ce41071e4895c4526a7c7d9ae5",
+      "reduction_report": "docs/results/tops_cool_family_x050-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x050-z010"
+    },
+    {
+      "X": 0.05,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x050-z030_v1_specification.json",
+      "sha256": "430c89d2d26e36af30906e08af7e02e9f64b29e73503fad982de55b331ec7429",
+      "reduction_report": "docs/results/tops_cool_family_x050-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x050-z030"
+    },
+    {
+      "X": 0.075,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x075-z010_response_v2_specification.json",
+      "sha256": "c6ee482bb8ee2530efe78b895d6521577635d53cef9c6609e82d34bc9984049b",
+      "reduction_report": "docs/results/tops_cool_family_x075-z010_reduction_v2.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v2/x075-z010"
+    },
+    {
+      "X": 0.075,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x075-z030_v1_specification.json",
+      "sha256": "4ca7f3dace09303e91d7c0551a83e21051c3de8a0d9addfbc6df327e4a7b810d",
+      "reduction_report": "docs/results/tops_cool_family_x075-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x075-z030"
+    },
+    {
+      "X": 0.125,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x125-z010_v1_specification.json",
+      "sha256": "c4a7919820e1c81d39756de17f301ccbf81981ee4fe5d563469ca825dd186b9e",
+      "reduction_report": "docs/results/tops_cool_family_x125-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x125-z010"
+    },
+    {
+      "X": 0.125,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x125-z030_v1_specification.json",
+      "sha256": "5b1f034e3e10a21d7d53d5348b9f17720f5fd9151234f759b2dc20498559617d",
+      "reduction_report": "docs/results/tops_cool_family_x125-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x125-z030"
+    },
+    {
+      "X": 0.15,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x150-z010_v1_specification.json",
+      "sha256": "b1d70633cef1b6b47f22c4282a301fd81d9a0f215185ea8b50e29c5bd1119786",
+      "reduction_report": "docs/results/tops_cool_family_x150-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x150-z010"
+    },
+    {
+      "X": 0.15,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x150-z030_v1_specification.json",
+      "sha256": "7743cd4b3f810687173ae2adac1b0a9453a037479cc06362ffdd413ea68536a2",
+      "reduction_report": "docs/results/tops_cool_family_x150-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x150-z030"
+    },
+    {
+      "X": 0.175,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x175-z010_v1_specification.json",
+      "sha256": "ff0bad7bcfdeb6a943ca6f53a61ac36f0607d4233e569e4518a3890c4ad62f3a",
+      "reduction_report": "docs/results/tops_cool_family_x175-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x175-z010"
+    },
+    {
+      "X": 0.175,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x175-z030_v1_specification.json",
+      "sha256": "3d89d7c49eed9fc39a6f68a0e7d55c977f53a44861cbd8bf84786ab712efe926",
+      "reduction_report": "docs/results/tops_cool_family_x175-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x175-z030"
+    },
+    {
+      "X": 0.2,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x200-z010_v1_specification.json",
+      "sha256": "198be03b74955a321cc2ba9d8967468f64bf0fa45a7f44708346a450111e6f2e",
+      "reduction_report": "docs/results/tops_cool_family_x200-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x200-z010"
+    },
+    {
+      "X": 0.2,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x200-z030_v1_specification.json",
+      "sha256": "8edee9a4a4f98a08ffeaad20a37b1fc7480985a621a6aaed59a27fddd5d119cb",
+      "reduction_report": "docs/results/tops_cool_family_x200-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x200-z030"
+    },
+    {
+      "X": 0.25,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x250-z010_v1_specification.json",
+      "sha256": "43d15de07d3a96c8bf3a5f0f4811320eb8b4b5e32601109e735290227c47195b",
+      "reduction_report": "docs/results/tops_cool_family_x250-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x250-z010"
+    },
+    {
+      "X": 0.25,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x250-z030_v1_specification.json",
+      "sha256": "df4e14eeab4881060ca25feba7798c7aecfe937c6252527d4d278c13a40aeb0a",
+      "reduction_report": "docs/results/tops_cool_family_x250-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x250-z030"
+    },
+    {
+      "X": 0.275,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x275-z010_v1_specification.json",
+      "sha256": "48598bc3e855806d1090d88f372393532a9fd667595494d5bdef26a3e6d7b4bc",
+      "reduction_report": "docs/results/tops_cool_family_x275-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x275-z010"
+    },
+    {
+      "X": 0.275,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x275-z030_v1_specification.json",
+      "sha256": "72ced3b87c910f5037b920797dd5843ac0c532626a405cab5cf9d367b78dedd7",
+      "reduction_report": "docs/results/tops_cool_family_x275-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x275-z030"
+    },
+    {
+      "X": 0.325,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x325-z010_v1_specification.json",
+      "sha256": "be4ec6d1f33eb9e13c03bf5e81bee50ff7f098894ec2cfd340e2cf17ead755cf",
+      "reduction_report": "docs/results/tops_cool_family_x325-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x325-z010"
+    },
+    {
+      "X": 0.325,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x325-z030_v1_specification.json",
+      "sha256": "1c0d27965ea6ab28864f04a474f97a8e8e3f16570665aec202106a8bded2e8a5",
+      "reduction_report": "docs/results/tops_cool_family_x325-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x325-z030"
+    },
+    {
+      "X": 0.4,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x400-z010_v1_specification.json",
+      "sha256": "4f41d603187f3d3ab40d677c90459d09af2a124cf6ba4656c381f80a6f6423e4",
+      "reduction_report": "docs/results/tops_cool_family_x400-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x400-z010"
+    },
+    {
+      "X": 0.4,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x400-z030_v1_specification.json",
+      "sha256": "d8e5b39747348bb8ac6436471f0fce4593c97ef3fbbf813f7f8146cf5f743a7f",
+      "reduction_report": "docs/results/tops_cool_family_x400-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x400-z030"
+    },
+    {
+      "X": 0.5,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x500-z010_v1_specification.json",
+      "sha256": "444cc48b95a9f2dd3cfe98658e2ddde6d8c2d9fd2696d14f9a87863284bfac4c",
+      "reduction_report": "docs/results/tops_cool_family_x500-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x500-z010"
+    },
+    {
+      "X": 0.5,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x500-z030_v1_specification.json",
+      "sha256": "8cce050cc1f14c66980b81f8e74e2d70164b6c156efd2d8e51071e561bc44c73",
+      "reduction_report": "docs/results/tops_cool_family_x500-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x500-z030"
+    },
+    {
+      "X": 0.6,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x600-z010_v1_specification.json",
+      "sha256": "25905a1effa391670bd42f79698c953c48323ea6550fd5550ed22290e6b3020d",
+      "reduction_report": "docs/results/tops_cool_family_x600-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x600-z010"
+    },
+    {
+      "X": 0.6,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x600-z030_v1_specification.json",
+      "sha256": "75a3e9e0fe7ea12601afa57ee5656e07a269c1ccbcc1fcc8a101470276055ba8",
+      "reduction_report": "docs/results/tops_cool_family_x600-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x600-z030"
+    },
+    {
+      "X": 0.65,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x650-z010_v1_specification.json",
+      "sha256": "67a7427e7bf37673fb0c9b624058e55f66678c390ddf2b6f21b43d21b67a1319",
+      "reduction_report": "docs/results/tops_cool_family_x650-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x650-z010"
+    },
+    {
+      "X": 0.65,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x650-z030_v1_specification.json",
+      "sha256": "3984a5e3a1d874e4121f97f3ef59ad66466acdce045842a27e136a17e9690116",
+      "reduction_report": "docs/results/tops_cool_family_x650-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x650-z030"
+    },
+    {
+      "X": 0.75,
+      "Z": 0.01,
+      "plan": "data/opacity/sources/tops_cool_family_x750-z010_v1_specification.json",
+      "sha256": "484b72e6105f4c54ad47e0b618bbacd7aadaf15ca1ccd4e25f6f11ec9bd53fba",
+      "reduction_report": "docs/results/tops_cool_family_x750-z010_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x750-z010"
+    },
+    {
+      "X": 0.75,
+      "Z": 0.03,
+      "plan": "data/opacity/sources/tops_cool_family_x750-z030_v1_specification.json",
+      "sha256": "c571b6a91046a92f1fe693066fd3f1cf1c5c153ce7cebdb4e4e6d00b842304a8",
+      "reduction_report": "docs/results/tops_cool_family_x750-z030_reduction_v1.json",
+      "output_directory": "/tmp/ember-cool-family-reduced-v1/x750-z030"
+    }
+  ],
+  "grey_baseline_plan": "data/opacity/sources/tops_native_uncut_family_batched_form_v4_specification.json",
+  "hot_grey_refinement_plan": "data/opacity/sources/tops_grey_density_refinement_v1_specification.json",
+  "grey_refinement_plan": "data/opacity/sources/tops_cool_family_grey_refinement_v1_specification.json",
+  "retained_grey": [
+    {
+      "X": 0.1,
+      "Z": 0.02,
+      "report": "docs/results/tops_cool_grey_refined_x010-z020_v1.json",
+      "sha256": "5a98021f7d82ddca76fe14ed4b1941fc9255311fa27b5b6bdff7513e6c47ee10"
+    },
+    {
+      "X": 0.3,
+      "Z": 0.02,
+      "report": "docs/results/tops_cool_grey_refined_x030-z020_v1.json",
+      "sha256": "48115b1922b3325b1506f8d990a24381a8a9768be1566ce13a3c4b1457010068"
+    },
+    {
+      "X": 0.7,
+      "Z": 0.02,
+      "report": "docs/results/tops_cool_grey_refined_x070-z020_v1.json",
+      "sha256": "0514356a0305537989fd73c0d5a4ee004174adf6ebee5ae1598da7807df072ab"
+    }
+  ],
+  "independent_controls": "docs/results/tops_cool_ratio_hydrogen_comparison_v1.json",
+  "accepted_for_stellar_opacity": false,
+  "response_recovery": "Three interrupted responses are fetched again with their existing result handles; all completed sources and every scientific coordinate are retained."
+}

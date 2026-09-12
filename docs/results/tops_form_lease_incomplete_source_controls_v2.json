@@ -1,0 +1,63 @@
+{
+  "scope": "Read-only controls for skipping scientifically incomplete or unsubmitted source identifiers, while retaining complete source verification and exact identifier matching. No global claim, old source, or allocation history is modified.",
+  "passed": true,
+  "cases": [
+    {
+      "case": "incomplete_group",
+      "source_root": "/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09",
+      "userid": "ahv",
+      "reusable": false,
+      "reason": "ValueError: incomplete or inconsistent frequency groups",
+      "verified_source_sha256": null
+    },
+    {
+      "case": "complete_group",
+      "source_root": "/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000",
+      "userid": "aqg",
+      "reusable": true,
+      "reason": null,
+      "verified_source_sha256": {
+        "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/receipt.json": "4b5aeaf1b7dda2677c796a5c95dee26459e58872adbd380ca52f9b3f016565bd",
+        "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/request.json": "fc4a935d807825499c0f1efa6280399f718c483eaac713d06087193948c83183",
+        "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/source.txt": "782324525de151923e40255f50af5c051b52e53385c8ad87c5a8f351e47e8059"
+      }
+    },
+    {
+      "case": "unsubmitted_request",
+      "source_root": "/tmp/ember-tops-cool-density-pilot-v1/x010-z020/dilute-0",
+      "userid": "aaa",
+      "reusable": false,
+      "reason": null,
+      "verified_source_sha256": null
+    }
+  ],
+  "input_sha256": {
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/request.json": "14d4fe24de199627a2db1192df07c3c42e6e8a1165a66e55170a70be4f51049d",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/lease_allocation.json": "02d1ded9eac742c8a9c4fb421ec208d81ac05b6d873e00c407976d02fc70e964",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/http_calls.json": "65175d6cbb845677460f7d80b16d236eb50ff15ec855fb4f48745f45ef157860",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/recipe.json": "28b2c4caef06137ee3a857b45fed0cc75dda65b7275950a9917397269eddb2d5",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/source.txt": "50d5301475d6b0bb4d0f85c4acd1f113427beb871ffb7f3333e9c7fdc7fd1695",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/identifier_lease.json": "01cd3e270d21ba21b269e664ba1621483ed68b3f33c424b62df45b43e8efbd85",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/lease-form-00.html": "16f18e02ac2d87abf285876b39fa70c9f86d5848285dfad5900aadd6fa37ebab",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/results.html": "3b5bf87cfa26ac2802b9b8fa7acef609fbe34e04babb674ea1249b255f55b01a",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/submit.html": "d030f99538b9e4802b00676f672df9455046f2340b5bcc7429a09d1795803a92",
+    "/private/tmp/ember-tops-cool-ratio-v1/x000-z010/r2-t09/receipt.json": "040d5abd05e830e8eda9fed6ecd1e548a988ce6456d4896d2bb853c3b3ee300c",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/request.json": "fc4a935d807825499c0f1efa6280399f718c483eaac713d06087193948c83183",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/lease_allocation.json": "0f919a2c2d1926f9773e4ce190e8352a90bb00d81b2e1cc7f2e90937ea12b27b",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/results.html.gz": "bafe48a6c72a67efd44bcdd9ba2a0c7a5bc2eb84c443a1ac90b7469dc6648287",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/http_calls.json": "14fe988e02c8d0af89991d34c0d9045d6341bea0bd90c15d88253e1ac745c6bf",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/recipe.json": "8fcb19e726f1f716537157c4f4f44564db44adebebacbd29fd104f8e055a32d6",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/source.txt": "782324525de151923e40255f50af5c051b52e53385c8ad87c5a8f351e47e8059",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/identifier_lease.json": "4935cd63f5c313dc46bf76559eddc70c9950bb4a2dcf653fdf80d1c66132a133",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/lease-form-00.html": "26f3978400f9fa8cf9fdd5d260815240826817315fd8569b1518458627d24314",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/submit.html": "0c9bbf7b34dea03a45d67b3c8f383300db19a52bde0c561813894df51dd7546a",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/results_html_archive.json": "0b9d7b91249c1d1caf61f29a6a0d8da75d1fcdb5e144adaaa75e1546df7cb765",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/t002000/receipt.json": "4b5aeaf1b7dda2677c796a5c95dee26459e58872adbd380ca52f9b3f016565bd",
+    "/private/tmp/ember-tops-cool-density-pilot-v1/x010-z020/dilute-0/lease-form-00.html": "89eb4af14866ed3c511ea9c797a86b9542f1754bd577b41a6305174645dcdf75",
+    "/private/tmp/ember-check-tops-lease-v2.py": "20d4ee0ee966b68409d7f31d58c58704e53360635509d338fcf44fed2d7889a8",
+    "/Users/greglaughlin/Projects/ember/scripts/prepare_tops_form_lease_v2.py": "ec646badf1abbc9c27a6e085e32608c3e09ddd910b5e38a4998cecef37c9ae48",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_form_plan_v2.py": "a658aa4587c15aed10f94bbf36f76395239f901ccd23e5c20fdbc8bcb4c0e697",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_groups.py": "a418fb2501b0d41a323152f27290e5d072c8ebb1e46ea9b60274c8cb7d5ca20d"
+  }
+}

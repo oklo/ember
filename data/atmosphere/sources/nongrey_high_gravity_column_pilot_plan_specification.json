@@ -1,0 +1,33 @@
+{
+  "prepared": "/tmp/ember-nongrey-hydrogen-poor-warm-v1/prepared.json",
+  "initializer": "/tmp/ember-nongrey-conref-indexed-fine-v1/source.json",
+  "initializer_depths": 100,
+  "initializer_frequencies": 5000,
+  "scope": "Two independent high-gravity pilot atmospheres at 6000 K and log g=6.0. Scale only the trial column and pressure to retain a lower boundary below the matching depth. Acceptance requires canonical convergence, actual lower-boundary span and EOS support.",
+  "requests": [
+    {
+      "name": "x150-y000-t6000-g600-column200",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_high_gravity_column_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-high-gravity-deep-pilot-v1/x150-y000-t6000-g570/final",
+      "initial_column_factor": 2.0,
+      "convective_iterations": 10
+    },
+    {
+      "name": "x150-y000-t6000-g600-column320",
+      "XH": 0.15,
+      "X3": 0,
+      "teff_K": 6000,
+      "log_g": 6.0,
+      "specification": "data/atmosphere/sources/nongrey_high_gravity_column_pilot_specification.json",
+      "opacity": "/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63",
+      "initial": "/tmp/ember-nongrey-t6000-high-gravity-deep-pilot-v1/x150-y000-t6000-g570/final",
+      "initial_column_factor": 3.2,
+      "convective_iterations": 10
+    }
+  ]
+}

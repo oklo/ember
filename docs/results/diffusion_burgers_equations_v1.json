@@ -1,0 +1,1174 @@
+{
+  "scope": "Verify the offline transport equations; synthetic collisions are not a model.\n\nChecks include analytic binary drift, charge/baryon conservation, equilibrium\nunder arbitrary electron compressibility, trace limits, heat-flow coupling,\nspecies permutations, dimensional scaling and explicit invalid-input guards.\nNo stellar velocities, diffusion coefficients or settling times are inferred.\n",
+  "status": "pass",
+  "accepted_for_stellar_evolution": false,
+  "physical_collision_coefficients_supplied": false,
+  "numpy_version": "2.5.3",
+  "barycentric_frame": "zero ion baryonic mass flux; electron mass retained only in collision kinematics",
+  "checks": [
+    {
+      "name": "analytic binary velocities 1.0 classical",
+      "error": 5.100951638485831e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1.0 classical",
+      "error": 1.812222066094844e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 classical pair_equation_relative_residual",
+      "error": 4.69530901744417e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 classical baryon_flux_relative_residual",
+      "error": 3.946670169837484e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 classical current_relative_residual",
+      "error": 1.6444459040989514e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1.0 suppressed",
+      "error": 6.121141966182998e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1.0 suppressed",
+      "error": 5.436666198284532e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 suppressed pair_equation_relative_residual",
+      "error": 1.2268715460833586e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 suppressed baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1.0 suppressed current_relative_residual",
+      "error": 1.6444459040989526e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 0.1 classical",
+      "error": 1.296661906503098e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 0.1 classical",
+      "error": 2.976364717824645e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 classical pair_equation_relative_residual",
+      "error": 4.012406873452059e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 classical baryon_flux_relative_residual",
+      "error": 3.823336727030061e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 classical current_relative_residual",
+      "error": 3.732304900196012e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 0.1 suppressed",
+      "error": 1.296661906503098e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 0.1 suppressed",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 suppressed pair_equation_relative_residual",
+      "error": 7.120236651376635e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 suppressed baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.1 suppressed current_relative_residual",
+      "error": 7.464609800392024e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 0.0001 classical",
+      "error": 2.4485996151594572e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 0.0001 classical",
+      "error": 1.449816313355549e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 classical pair_equation_relative_residual",
+      "error": 6.607832715208521e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 classical baryon_flux_relative_residual",
+      "error": 7.226809800127829e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 classical current_relative_residual",
+      "error": 1.8066572847289712e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 0.0001 suppressed",
+      "error": 7.472533005247367e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 0.0001 suppressed",
+      "error": 1.449816313355549e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 suppressed pair_equation_relative_residual",
+      "error": 5.775029681859489e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 suppressed baryon_flux_relative_residual",
+      "error": 3.613404900063915e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 0.0001 suppressed current_relative_residual",
+      "error": 5.419971854186915e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-08 classical",
+      "error": 2.4484568007558625e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-08 classical",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 classical pair_equation_relative_residual",
+      "error": 8.353740591343259e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 classical baryon_flux_relative_residual",
+      "error": 8.821495286359746e-25,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 classical current_relative_residual",
+      "error": 8.821495264306008e-25,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-08 suppressed",
+      "error": 4.560606183029455e-25,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-08 suppressed",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 suppressed pair_equation_relative_residual",
+      "error": 1.5329662644413413e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 suppressed baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-08 suppressed current_relative_residual",
+      "error": 4.410747632153005e-25,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-12 classical",
+      "error": 2.4484567864746274e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-12 classical",
+      "error": 1.4497776528762618e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 classical pair_equation_relative_residual",
+      "error": 4.169185384580155e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 classical baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 classical current_relative_residual",
+      "error": 5.38421341366913e-29,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-12 suppressed",
+      "error": 2.4484567864746274e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-12 suppressed",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 suppressed pair_equation_relative_residual",
+      "error": 5.038494799774524e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 suppressed baryon_flux_relative_residual",
+      "error": 5.384213413670475e-29,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-12 suppressed current_relative_residual",
+      "error": 2.692106706834565e-29,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-16 classical",
+      "error": 1.2242283932365993e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-16 classical",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 classical pair_equation_relative_residual",
+      "error": 6.706530355312823e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 classical baryon_flux_relative_residual",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 classical current_relative_residual",
+      "error": 3.2862630698661386e-33,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary velocities 1e-16 suppressed",
+      "error": 2.4484567864731986e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "analytic binary electric force 1e-16 suppressed",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 suppressed pair_equation_relative_residual",
+      "error": 6.666666666666665e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 suppressed baryon_flux_relative_residual",
+      "error": 3.286263069866139e-33,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "binary 1e-16 suppressed current_relative_residual",
+      "error": 3.286263069866139e-33,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 0.0,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 1.1217111278476422e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 3.115436262619297e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.955881743701345e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.2886912470007782e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 1.6792123247455492e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.2886912470007782e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 8.101247034455194e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 7.851977894933496e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.955881743701345e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.2154224156547244e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 2.0941232763762648e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 1.981689659197501e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 2.2434222556952843e-15,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.126066344347376e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 5.91176348740269e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 3.569225319788267e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.707515902276031e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 1.485317736700831e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 1.601803490566433e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.5701555541974386e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.955881743701345e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.6109607105944975e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 5.348673268361152e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 3.221921421188995e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 6.309441070969123e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 2.8042077144262444e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 4.572369936274273e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.851775893770634e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.4845423718379275e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 7.010466711333235e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 4.206311571639366e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 4.565593653872186e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.851775893770634e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 1.0748814951248222e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.8122537795845826e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 5.888769604699425e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 7.01051928606561e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 6.7762071115240245e-21,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 8.470333587448683e-22,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 1.9568186074718261e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 1.7838234205246228e-12,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 1.7836163167608127e-12,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.311916037591517e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 5.703551787541268e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.4498682664709544e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 1.6123112419144818e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 2.1032083647137156e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 1.4021389098092021e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 3.3763600970079687e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.851780017069853e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 4.3493329586285325e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.4671622738617694e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 3.505347274522742e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 1.4021389098092021e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.3118280955149765e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 5.703560034139706e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.8122220660951612e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 1.0362081566280222e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 1.8122220660951612e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 8.833475131796973e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 7.01069454904601e-16,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 4.569102313224749e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.851780017069853e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 3.5245175096213774e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electron force",
+      "error": 3.069435537675638e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "equilibrium total hydrostatic force",
+      "error": 3.0692820735723437e-13,
+      "tolerance": 1e-08
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.2661370723830656e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 2.851780017069853e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium drift",
+      "error": 2.1093552861812316e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "zero equilibrium residual heat flow",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equilibrium electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "helium classical electric limit",
+      "error": 2.0838886172214188e-13,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "helium degenerate electric limit",
+      "error": 4.999750025003191e-05,
+      "tolerance": 5.1e-05
+    },
+    {
+      "name": "coupled heat pair_equation_relative_residual",
+      "error": 4.825319616771197e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "coupled heat baryon_flux_relative_residual",
+      "error": 6.532425060353094e-18,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "coupled heat current_relative_residual",
+      "error": 2.1824238269816023e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate velocity scaling",
+      "error": 5.673670131023603e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate heat scaling",
+      "error": 4.4254533416312405e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "collision-independent field scaling",
+      "error": 4.569840336948106e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit scaling",
+      "error": 1.3616808314456646e-15,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit electric scaling",
+      "error": 1.5232801123160353e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate velocity scaling",
+      "error": 5.673670131023603e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate heat scaling",
+      "error": 5.5318166770390507e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "collision-independent field scaling",
+      "error": 1.5232801123160353e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit scaling",
+      "error": 3.4042020786141616e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit electric scaling",
+      "error": 4.569840336948106e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate velocity scaling",
+      "error": 1.2482074288251925e-15,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate heat scaling",
+      "error": 5.5318166770390507e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "collision-independent field scaling",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit scaling",
+      "error": 1.0212606235842485e-15,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit electric scaling",
+      "error": 1.5232801123160353e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate velocity scaling",
+      "error": 1.4751542340661367e-15,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "inverse collision-rate heat scaling",
+      "error": 1.6595450031117153e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "collision-independent field scaling",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit scaling",
+      "error": 6.808404157228323e-16,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equation density-unit electric scaling",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "ion permutation velocity",
+      "error": 4.255252598267702e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "ion permutation heat",
+      "error": 5.5318166770390507e-17,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "ion permutation electric field",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "force reversal velocities",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "force reversal heat",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "force reversal electric force",
+      "error": 0.0,
+      "tolerance": 1e-10
+    },
+    {
+      "name": "equal-species no separation",
+      "error": 1.0797354357609358e-16,
+      "tolerance": 1e-10
+    }
+  ],
+  "check_count": 188,
+  "invalid_input_controls": [
+    {
+      "name": "negative temperature",
+      "reason": "invalid gravity or temperature"
+    },
+    {
+      "name": "nonfinite force",
+      "reason": "invalid gravity or temperature"
+    },
+    {
+      "name": "absent species",
+      "reason": "positive populations, masses and ion charges required"
+    },
+    {
+      "name": "non-neutral plasma",
+      "reason": "last population must be electrons"
+    },
+    {
+      "name": "missing heat approximation",
+      "reason": "explicit heat-flow approximation required"
+    },
+    {
+      "name": "disconnected populations",
+      "reason": "disconnected collision graph"
+    },
+    {
+      "name": "asymmetric resistance",
+      "reason": "collision matrices must be symmetric"
+    },
+    {
+      "name": "nonfinite coefficient",
+      "reason": "finite square collision matrices required"
+    }
+  ],
+  "binary_controls": [
+    {
+      "test": "binary",
+      "number_ratio": 1.0,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.447120500451045,
+      "pair_equation_relative_residual": 4.69530901744417e-17,
+      "baryon_flux_relative_residual": 3.946670169837484e-17,
+      "current_relative_residual": 1.6444459040989514e-17
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1.0,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.4471205004510472,
+      "pair_equation_relative_residual": 1.2268715460833586e-16,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 1.6444459040989526e-17
+    },
+    {
+      "test": "binary",
+      "number_ratio": 0.1,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.805472710272469,
+      "pair_equation_relative_residual": 4.012406873452059e-17,
+      "baryon_flux_relative_residual": 3.823336727030061e-18,
+      "current_relative_residual": 3.732304900196012e-18
+    },
+    {
+      "test": "binary",
+      "number_ratio": 0.1,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.805472710272471,
+      "pair_equation_relative_residual": 7.120236651376635e-18,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 7.464609800392024e-18
+    },
+    {
+      "test": "binary",
+      "number_ratio": 0.0001,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.872832773188274,
+      "pair_equation_relative_residual": 6.607832715208521e-17,
+      "baryon_flux_relative_residual": 7.226809800127829e-21,
+      "current_relative_residual": 1.8066572847289712e-21
+    },
+    {
+      "test": "binary",
+      "number_ratio": 0.0001,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.872832773188273,
+      "pair_equation_relative_residual": 5.775029681859489e-18,
+      "baryon_flux_relative_residual": 3.613404900063915e-21,
+      "current_relative_residual": 5.419971854186915e-21
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-08,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.872905584823337,
+      "pair_equation_relative_residual": 8.353740591343259e-17,
+      "baryon_flux_relative_residual": 8.821495286359746e-25,
+      "current_relative_residual": 8.821495264306008e-25
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-08,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.8729055848233367,
+      "pair_equation_relative_residual": 1.5329662644413413e-17,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 4.410747632153005e-25
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-12,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.8729055921051074,
+      "pair_equation_relative_residual": 4.169185384580155e-17,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 5.38421341366913e-29
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-12,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.8729055921051083,
+      "pair_equation_relative_residual": 5.038494799774524e-18,
+      "baryon_flux_relative_residual": 5.384213413670475e-29,
+      "current_relative_residual": 2.692106706834565e-29
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-16,
+      "heat_flow": "classical",
+      "scaled_condition_number": 3.8729055921058335,
+      "pair_equation_relative_residual": 6.706530355312823e-17,
+      "baryon_flux_relative_residual": 0.0,
+      "current_relative_residual": 3.2862630698661386e-33
+    },
+    {
+      "test": "binary",
+      "number_ratio": 1e-16,
+      "heat_flow": "suppressed",
+      "scaled_condition_number": 3.872905592105835,
+      "pair_equation_relative_residual": 6.666666666666665e-18,
+      "baryon_flux_relative_residual": 3.286263069866139e-33,
+      "current_relative_residual": 3.286263069866139e-33
+    }
+  ],
+  "equilibrium_controls": [
+    {
+      "hydrogen_helium_number_ratio": 1.0,
+      "electron_stiffness_over_nkT": 1.0,
+      "electric_force_over_mu_g": 1.125
+    },
+    {
+      "hydrogen_helium_number_ratio": 1.0,
+      "electron_stiffness_over_nkT": 2.0,
+      "electric_force_over_mu_g": 1.3846153846153844
+    },
+    {
+      "hydrogen_helium_number_ratio": 1.0,
+      "electron_stiffness_over_nkT": 10.0,
+      "electric_force_over_mu_g": 1.6981132075471697
+    },
+    {
+      "hydrogen_helium_number_ratio": 1.0,
+      "electron_stiffness_over_nkT": 10000.0,
+      "electric_force_over_mu_g": 1.7998920064796113
+    },
+    {
+      "hydrogen_helium_number_ratio": 0.0001,
+      "electron_stiffness_over_nkT": 1.0,
+      "electric_force_over_mu_g": 1.3333055564814502
+    },
+    {
+      "hydrogen_helium_number_ratio": 0.0001,
+      "electron_stiffness_over_nkT": 2.0,
+      "electric_force_over_mu_g": 1.5999720008399745
+    },
+    {
+      "hydrogen_helium_number_ratio": 0.0001,
+      "electron_stiffness_over_nkT": 10.0,
+      "electric_force_over_mu_g": 1.9047358283473528
+    },
+    {
+      "hydrogen_helium_number_ratio": 0.0001,
+      "electron_stiffness_over_nkT": 10000.0,
+      "electric_force_over_mu_g": 1.9998750043749842
+    },
+    {
+      "hydrogen_helium_number_ratio": 1e-12,
+      "electron_stiffness_over_nkT": 1.0,
+      "electric_force_over_mu_g": 1.3333333333330555
+    },
+    {
+      "hydrogen_helium_number_ratio": 1e-12,
+      "electron_stiffness_over_nkT": 2.0,
+      "electric_force_over_mu_g": 1.59999999999972
+    },
+    {
+      "hydrogen_helium_number_ratio": 1e-12,
+      "electron_stiffness_over_nkT": 10.0,
+      "electric_force_over_mu_g": 1.904761904761644
+    },
+    {
+      "hydrogen_helium_number_ratio": 1e-12,
+      "electron_stiffness_over_nkT": 10000.0,
+      "electric_force_over_mu_g": 1.9999000049995
+    }
+  ],
+  "synthetic_fixture_relative_heat_flow_effect": 1.206896724936546,
+  "largest_scaled_linear_condition_number": 3.872905592105835,
+  "limitations": [
+    "Synthetic collision matrices test the equations, not physical diffusion rates.",
+    "No stellar velocities, time-dependent abundances or settling times were calculated.",
+    "The classical heat equations are not valid for degenerate electrons.",
+    "Suppressed residual heat flow is an explicit comparison, not an accepted stellar prescription.",
+    "Ionization, nonideal ion forces, screened collision integrals and energy coupling remain required."
+  ],
+  "references": {
+    "equations_and_equilibrium_limits": "https://arxiv.org/html/1710.08424v2#S3",
+    "classical_multicomponent_transport": "https://arxiv.org/abs/astro-ph/9304005"
+  },
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_diffusion_burgers.py": "b538e376d0dc76df4a765da9e068b35e93eee9179bb8be5c1a9589de5b37a577",
+    "/Users/greglaughlin/Projects/ember/scripts/diffusion_burgers.py": "6a4dc64f5d307f82d800542fca8014942a0f0779c56aceb01b1246808971cefa"
+  }
+}

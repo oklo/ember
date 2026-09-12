@@ -1,0 +1,403 @@
+{
+  "scope": "Build a small continuous spectral-opacity table and test its interpolation.\n\nFinite-temperature transverse electron dispersion, absorption divided by its\nrefractive index, unchanged scattering and full Rosseland normalization follow\nthe individually checked hot-state calculation. A log-bilinear pilot measures\nthe sampling needed; it is not the runtime stellar interpolation or a complete\ncomposition family. The previous physical opacity tables remain unchanged.\n",
+  "accepted_for_stellar_opacity": false,
+  "limit_checks": {
+    "zero_temperature_relative_error": 7.742917418340767e-12,
+    "dilute_first_order_absolute_error": 1.9385605298793962e-07,
+    "nonrelativistic_index_absolute_error": 1.1102230246251565e-16,
+    "series_vs_logarithmic_relative_error": 1.7985612998927536e-14
+  },
+  "reused_reference_relative_error": 0.0,
+  "records": [
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 10000.0,
+      "rosseland_atomic_cm2_g": 13.70977160201307,
+      "reported_conditional_rosseland_atomic_cm2_g": 11.136,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 6.570359478259517,
+        "fermi_momentum_over_mc": 0.172422484956331,
+        "plasma_frequency_squared_ratio": 0.9842107681212489,
+        "vstar_squared": 0.03128715675650056,
+        "density_inversion_relative_error": 8.881784197001252e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9854586815383721
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 3.0065007236279084e+27,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 20000.0,
+      "rosseland_atomic_cm2_g": 20.10118547515985,
+      "reported_conditional_rosseland_atomic_cm2_g": 12.814,
+      "quadrature_relative_change": 4.440892098500626e-16,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 10.513330912075022,
+        "fermi_momentum_over_mc": 0.2172601253193259,
+        "plasma_frequency_squared_ratio": 0.9764114777135469,
+        "vstar_squared": 0.04657846145503245,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9772029657900596
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 6.014779214511337e+27,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 50000.0,
+      "rosseland_atomic_cm2_g": 39.082430893250006,
+      "reported_conditional_rosseland_atomic_cm2_g": 12.372,
+      "quadrature_relative_change": 4.440892098500626e-16,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 19.29106859852254,
+        "fermi_momentum_over_mc": 0.29489156293036556,
+        "plasma_frequency_squared_ratio": 0.9587474696633641,
+        "vstar_squared": 0.08076327275069134,
+        "density_inversion_relative_error": 1.1746159600534156e-13,
+        "zero_temperature_frequency_squared_ratio": 0.9591643138344242
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 1.5040651718060681e+28,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 10000.0,
+      "rosseland_atomic_cm2_g": 7.816429212621296,
+      "reported_conditional_rosseland_atomic_cm2_g": 6.8551,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 5.319584349624435,
+        "fermi_momentum_over_mc": 0.1724309807673798,
+        "plasma_frequency_squared_ratio": 0.9836353347762266,
+        "vstar_squared": 0.03240031794600318,
+        "density_inversion_relative_error": 1.8207657603852567e-14,
+        "zero_temperature_frequency_squared_ratio": 0.9854572796166112
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 3.006945165441789e+27,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 20000.0,
+      "rosseland_atomic_cm2_g": 11.155910936220945,
+      "reported_conditional_rosseland_atomic_cm2_g": 8.35,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 8.567757712775967,
+        "fermi_momentum_over_mc": 0.21726369275049057,
+        "plasma_frequency_squared_ratio": 0.9760293141579519,
+        "vstar_squared": 0.04730473081413394,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9772022425324025
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 6.015075509053925e+27,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 50000.0,
+      "rosseland_atomic_cm2_g": 19.517836864797147,
+      "reported_conditional_rosseland_atomic_cm2_g": 9.0914,
+      "quadrature_relative_change": 3.552713678800501e-15,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 15.764486987348631,
+        "fermi_momentum_over_mc": 0.29489156293036556,
+        "plasma_frequency_squared_ratio": 0.9585429397823931,
+        "vstar_squared": 0.08113599326028875,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9591643138344242
+      },
+      "source": "/tmp/ember-tops-contraction-spectra-v2/cutoff-on",
+      "free_electron_density_cm3": 1.5040651718060681e+28,
+      "role": "anchor"
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 14142.0,
+      "rosseland_atomic_cm2_g": 16.66852086002353,
+      "reported_conditional_rosseland_atomic_cm2_g": 12.246,
+      "quadrature_relative_change": 4.440892098500626e-16,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 8.325376765417612,
+        "fermi_momentum_over_mc": 0.19354979167606498,
+        "plasma_frequency_squared_ratio": 0.9807814411217989,
+        "vstar_squared": 0.03802548555593724,
+        "density_inversion_relative_error": 4.440892098500626e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9817795933259564
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/density-checks",
+      "free_electron_density_cm3": 4.252631362838841e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 31623.0,
+      "rosseland_atomic_cm2_g": 27.159748120590095,
+      "reported_conditional_rosseland_atomic_cm2_g": 13.139,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002201570081520608,
+        "kinetic_chemical_potential_over_kT": 14.26275224124496,
+        "fermi_momentum_over_mc": 0.2531195999399267,
+        "plasma_frequency_squared_ratio": 0.9688497985311503,
+        "vstar_squared": 0.061288654592656915,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9694267426502555
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/density-checks",
+      "free_electron_density_cm3": 9.511673613372637e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 14142.0,
+      "rosseland_atomic_cm2_g": 9.254395096893177,
+      "reported_conditional_rosseland_atomic_cm2_g": 7.6103,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 6.768113959185067,
+        "fermi_momentum_over_mc": 0.19355297009451822,
+        "plasma_frequency_squared_ratio": 0.9803081928166113,
+        "vstar_squared": 0.038933945930983885,
+        "density_inversion_relative_error": 1.3322676295501878e-15,
+        "zero_temperature_frequency_squared_ratio": 0.9817790111571065
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/density-checks",
+      "free_electron_density_cm3": 4.252840872709904e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 31623.0,
+      "rosseland_atomic_cm2_g": 14.47643085403021,
+      "reported_conditional_rosseland_atomic_cm2_g": 8.9836,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.002690807877414076,
+        "kinetic_chemical_potential_over_kT": 11.64449037936582,
+        "fermi_momentum_over_mc": 0.25312375557282746,
+        "plasma_frequency_squared_ratio": 0.9685674107468302,
+        "vstar_squared": 0.06181588777542297,
+        "density_inversion_relative_error": 0.0,
+        "zero_temperature_frequency_squared_ratio": 0.9694257843295746
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/density-checks",
+      "free_electron_density_cm3": 9.512142099488649e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 10000.0,
+      "rosseland_atomic_cm2_g": 10.160686611360152,
+      "reported_conditional_rosseland_atomic_cm2_g": 8.6295,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.0024461889794673416,
+        "kinetic_chemical_potential_over_kT": 5.884588729079542,
+        "fermi_momentum_over_mc": 0.1724309807673798,
+        "plasma_frequency_squared_ratio": 0.983933263930669,
+        "vstar_squared": 0.03182411591312693,
+        "density_inversion_relative_error": 5.10702591327572e-15,
+        "zero_temperature_frequency_squared_ratio": 0.9854572796166112
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/temperature-checks",
+      "free_electron_density_cm3": 3.006945165441789e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 20000.0,
+      "rosseland_atomic_cm2_g": 14.654931572481097,
+      "reported_conditional_rosseland_atomic_cm2_g": 10.25,
+      "quadrature_relative_change": 1.5543122344752192e-15,
+      "electron": {
+        "theta": 0.0024461889794673416,
+        "kinetic_chemical_potential_over_kT": 9.444441590424447,
+        "fermi_momentum_over_mc": 0.21726369275049057,
+        "plasma_frequency_squared_ratio": 0.9762287484437331,
+        "vstar_squared": 0.04692575420398821,
+        "density_inversion_relative_error": 0.0,
+        "zero_temperature_frequency_squared_ratio": 0.9772022425324025
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/temperature-checks",
+      "free_electron_density_cm3": 6.015075509053925e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 50000.0,
+      "rosseland_atomic_cm2_g": 26.80079400191923,
+      "reported_conditional_rosseland_atomic_cm2_g": 10.57,
+      "quadrature_relative_change": 4.440892098500626e-16,
+      "electron": {
+        "theta": 0.0024461889794673416,
+        "kinetic_chemical_potential_over_kT": 17.35198394879352,
+        "fermi_momentum_over_mc": 0.29489156293036556,
+        "plasma_frequency_squared_ratio": 0.9586502068288618,
+        "vstar_squared": 0.0809405112968398,
+        "density_inversion_relative_error": 1.2959633366449452e-12,
+        "zero_temperature_frequency_squared_ratio": 0.9591643138344242
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/temperature-checks",
+      "free_electron_density_cm3": 1.5040651718060681e+28,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 14142.0,
+      "rosseland_atomic_cm2_g": 12.25989880142204,
+      "reported_conditional_rosseland_atomic_cm2_g": 9.6131,
+      "quadrature_relative_change": 2.220446049250313e-16,
+      "electron": {
+        "theta": 0.0024461889794673416,
+        "kinetic_chemical_potential_over_kT": 7.470371086657625,
+        "fermi_momentum_over_mc": 0.19355297009451822,
+        "plasma_frequency_squared_ratio": 0.9805545760680588,
+        "vstar_squared": 0.038461041976417885,
+        "density_inversion_relative_error": 4.440892098500626e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9817790111571065
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/combined-checks",
+      "free_electron_density_cm3": 4.252840872709904e+27,
+      "role": "independent_check"
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 31623.0,
+      "rosseland_atomic_cm2_g": 19.343750153205708,
+      "reported_conditional_rosseland_atomic_cm2_g": 10.79,
+      "quadrature_relative_change": 1.9984014443252818e-15,
+      "electron": {
+        "theta": 0.0024461889794673416,
+        "kinetic_chemical_potential_over_kT": 12.822804651042508,
+        "fermi_momentum_over_mc": 0.25311544417056986,
+        "plasma_frequency_squared_ratio": 0.9687167412151042,
+        "vstar_squared": 0.06153697843588671,
+        "density_inversion_relative_error": 2.220446049250313e-16,
+        "zero_temperature_frequency_squared_ratio": 0.9694277009895126
+      },
+      "source": "/tmp/ember-tops-contraction-pilot-v2/combined-checks",
+      "free_electron_density_cm3": 9.511205127256625e+27,
+      "role": "independent_check"
+    }
+  ],
+  "comparisons": [
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 14142.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": -0.004075117515525473,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.02453459318017992
+      }
+    },
+    {
+      "temperature_keV": 1.125,
+      "density_atomic_g_cm3": 31623.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.03199622355073495,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.04170353673538374
+      }
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 14142.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.009035728813094002,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.005860860160783132
+      }
+    },
+    {
+      "temperature_keV": 1.375,
+      "density_atomic_g_cm3": 31623.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.019315747441643882,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.030141225801981752
+      }
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 10000.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.004582230962468126,
+        "reported_conditional_rosseland_atomic_cm2_g": 0.0002514015470362896
+      }
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 20000.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.006875883808678207,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.0016013392976507168
+      }
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 50000.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.012762459582130736,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.0043435277313336185
+      }
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 14142.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.0010252712198151048,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.022319742606086157
+      }
+    },
+    {
+      "temperature_keV": 1.25,
+      "density_atomic_g_cm3": 31623.0,
+      "relative_interpolation_errors": {
+        "rosseland_atomic_cm2_g": 0.03459139354347074,
+        "reported_conditional_rosseland_atomic_cm2_g": -0.038199871233025595
+      }
+    }
+  ],
+  "maximum_relative_interpolation_errors": {
+    "rosseland_atomic_cm2_g": 0.03459139354347074,
+    "reported_conditional_rosseland_atomic_cm2_g": 0.04170353673538374
+  },
+  "radiative_interpolation_relative_criterion": 0.005,
+  "pilot_interpolation_passed": false,
+  "assumptions": [
+    "Atomic mass basis retained; no conversion to runtime baryonic tables yet.",
+    "Collisionless finite-temperature electron model; hot-state collision sensitivity was evaluated separately.",
+    "This interpolation check uses the stated log-bilinear pilot, not Ember runtime derivatives."
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_contraction_spectral_pilot_v2.json": "071c23352a0524524d210f5b0ba61b3760caa29a00ffcfb2a7348ef799ba30da",
+    "/Users/greglaughlin/Projects/ember/scripts/build_tops_spectral_pilot.py": "499e6ea56cc186dc1f44dd1aa5b7354efcefb958b37fc3b791962914b4cc49aa",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/receipt.json": "6207f752d68e0cbd205ede31bffafc67fce1741bf42051eaba76de9c7587bf93",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/request.json": "265637af19d626d9b1ffbdf8804eedc8a24d90cd3a830a50442fdf637e13b98e",
+    "/private/tmp/ember-tops-contraction-spectra-v2/cutoff-on/source.txt": "84d8e4dd3d4f0af2b1eda02b9fd077996ded948fc9359c1f0fab45cb4ead7483",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/receipt.json": "246542f7bd2802818b7d7a4f1a42858595f7fb5610be0405ed4be3baaa890373",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/request.json": "664812d712006711ec5cb5a5bca23dc2f6410e7b899411d43edc709961c0a5d4",
+    "/private/tmp/ember-tops-contraction-pilot-v2/density-checks/source.txt": "8c1742054b2d4d77b32a38a0ef1b450d2ef82e90ab70ce89de1c32031edf7274",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/receipt.json": "d903ed4e99b1af80a1fda5feb52e1bb4af3ee4bfbd1eeae60a8c289d8b8d80f3",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/request.json": "35463cee56486e79568bdaeaab9c9f49c8d033a71fcab635c818df97aa8eff42",
+    "/private/tmp/ember-tops-contraction-pilot-v2/temperature-checks/source.txt": "efeb11044237b21dd8bb98f4ad6f93af391b42149901ace753044ab95492ae1e",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/receipt.json": "615b7dcf325524d3819e2e3b43f988b24dbe2ab887ce3bd1ec1eec05d78d9855",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/request.json": "02af782cb9a19d68f7bded640963ca26b91a4c6a4bdaf1029cdeed407f7c30f2",
+    "/private/tmp/ember-tops-contraction-pilot-v2/combined-checks/source.txt": "72b1559a5f464ea682e594ade8fe2b4d80d5197070b2a653aab60b8c03629850",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_contraction_electron_dispersion_v1.json": "cf55dc9ba12e3152d30c16b7582dd7d39b33725bd95efdd2f31484f577c72972"
+  }
+}

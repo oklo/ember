@@ -1,0 +1,66 @@
+{
+  "created_utc": "2026-09-12T19:08:11.214054+00:00",
+  "scope": "Repeated cached EOS evaluations and loading of the four-He3-plane family, not stellar steps or chemical-force evaluations. Linear and smooth methods use the same tables; their physical responses differ.",
+  "outcome": "completed",
+  "accepted_for_evolution": false,
+  "raw": {
+    "profile_zones": 512,
+    "calls_per_block": 102400,
+    "linear_load_cpu_seconds": 44.631436,
+    "smooth_load_cpu_seconds": 46.583528,
+    "blocks": [
+      {
+        "mode": "linear",
+        "cpu_seconds": 0.015305,
+        "elapsed_seconds": 0.015307959,
+        "checksum": 28932761082137.01
+      },
+      {
+        "mode": "smooth",
+        "cpu_seconds": 0.036649,
+        "elapsed_seconds": 0.036653542,
+        "checksum": 28932215153923.02
+      },
+      {
+        "mode": "smooth",
+        "cpu_seconds": 0.036273,
+        "elapsed_seconds": 0.03627375,
+        "checksum": 28932215153923.02
+      },
+      {
+        "mode": "linear",
+        "cpu_seconds": 0.014781,
+        "elapsed_seconds": 0.014784333,
+        "checksum": 28932761082137.01
+      }
+    ],
+    "peak_rss_platform_units": 6220300288,
+    "total_elapsed_seconds": 91.393626166
+  },
+  "mean_cpu_microseconds_per_query": {
+    "linear": 0.146904296875,
+    "smooth": 0.356064453125
+  },
+  "smooth_to_linear_query_ratio": 2.4237851492388485,
+  "standalone_smooth_probe_peak_rss_bytes": 4148936704,
+  "peak_rss_units": "bytes on macOS; paired benchmark retains both EOS objects",
+  "timing_limitations": [
+    "One short alternating linear/smooth/smooth/linear comparison with repeated profile data.",
+    "Other validation jobs shared the machine.",
+    "Load and source preparation costs are separate from repeated evaluation.",
+    "No full evolution speedup or slowdown is established."
+  ],
+  "inputs_sha256": {
+    "/tmp/ember-smooth-eos-refined-support-run-v1/receipt.json": "7942c59c7d4cd6d3de0780446cb68f1fc98143158904eb51ad235f179b280885",
+    "/tmp/ember-smooth-eos-refined-support-run-v1/benchmark.log": "269cca25342b1e6aabd8466cbf125ba374f7e57b00c846ff7839e10ed19b3806",
+    "/tmp/ember-smooth-eos-refined-support-run-v1/benchmark": "01c642f6b20b81f1b9b8ea95b120d6e23541fc304b8bb3d84bd7d92a198cc661",
+    "scripts/benchmark_smooth_eos.cpp": "3cd8bea12a1b710476a69e26c900fbe256f58f4e0146354f43e85abd8be94e93",
+    "/tmp/ember-smooth-eos-refined-physical-run-v1/receipt.json": "60874b01d728a95bb6c02b9b76a7ebdb0638426380a5514c643df1b6aa527cfc",
+    "/tmp/ember-smooth-eos-refined-family-v1/sources/freeeos300_gs98_manifest.json": "2e09a29a0ce95e2105cb16f57f5113bb9a59c1c213d0fafa9c6754f7d67eb141"
+  },
+  "benchmark_input_sha256": {
+    "/tmp/ember-smooth-eos-refined-support-run-v1/benchmark": "01c642f6b20b81f1b9b8ea95b120d6e23541fc304b8bb3d84bd7d92a198cc661",
+    "/tmp/ember-smooth-eos-refined-family-v1/freeeos300_gs98_z020.dat": "7d6bfa0b26264834307dad651852bc5ff693f91f3861b4934e582dee047fd7f5",
+    "docs/reports/2026-09-11/evolution_latest_profile.csv": "28ab0b571dbc495ff2f48a6c6e7cd79f09e5711f3b725a2f478d4b0390d7ef2f"
+  }
+}

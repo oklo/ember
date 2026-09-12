@@ -10,7 +10,7 @@ Laughlin, Bodenheimer & Adams (1997). It is an active research code: numerical
 checks, comparisons with the earlier model, and physical limitations are
 reported alongside each result.
 
-## Status — September 11, 2026
+## Status — September 12, 2026
 
 The **0.1 solar-mass model has reached 3.890 trillion years**, with surface
 temperature **5546 K**, central hydrogen **X = 0.0008157** and central density
@@ -20,9 +20,26 @@ input, final-profile EOS and mixing checks. Central hydrogen crosses
 is the immediate constraint.
 [History, endpoint and transport checks](docs/results/evolution_density_limit_3890gyr_v1.json).
 
-The paper and its figures now show this full calculated trajectory. The core
-carries heat by radiation and conduction, with a convective envelope.
+The paper and its figures show this calculated trajectory. The core carries
+heat by radiation and conduction, with a convective envelope. Separate work
+for microscopic diffusion has produced a **152-table equation of state**;
+all **102 chemical-derivative comparisons**, **7936 thermal/source comparisons**
+and **348 atmosphere queries** pass. Selected composition derivatives also
+pass checks when another species is exactly absent. A force calculation
+passes analytic mixture checks. The measured stellar temperature gradients
+require an explicit assessment of thermal diffusion. Electron heat comparisons
+show where a single heat variable underestimates transport in a controlled
+collision model. Conservative coupling to stellar evolution remains required,
+alongside consistent higher-density opacity.
 [Progress and next work](docs/PROJECT_STATUS.md).
+
+An [analytic comparison with LBA97](docs/LBA97_LIFETIME_SCALE.md) relates
+the shorter early evolution to the higher equilibrium luminosity. Ember's
+initial temperature and radius also agree closely with the independent
+Chabrier–Baraffe model published in 1997. The coupled ion/electron transport
+comparison passes **412 checks** in twelve layer and screening cases;
+electron–electron collisions and stellar coupling remain to be added.
+[Transport comparison](docs/ION_ELECTRON_TRANSPORT.md).
 
 | State plotted in the paper at 3.890 trillion years | Value |
 |---|---:|
@@ -49,8 +66,8 @@ required physics. The [approximation remit](docs/APPROXIMATION_REMIT.md) matches
 model detail to the physical question and uncertainty; the [handoff](HANDOFF.md)
 records calculations and inputs.
 
-The [September 11 working paper](docs/reports/2026-09-11/ember_status_and_future.pdf)
-([source and figures](docs/reports/2026-09-11/README.md)) now presents the
+The [working paper](docs/reports/2026-09-12/ember_status_and_future.pdf)
+([source and figures](docs/reports/2026-09-12/README.md)) presents the
 track through **3.890 trillion years**. All its Ember curves refer to that
 calculation. It compares Ember
 primarily with Laughlin, Bodenheimer and Adams (1997), using stated values and
@@ -84,11 +101,12 @@ and their missing-state masks remain exact.
 The accepted atmosphere extension through **5600 K** contains 220 source
 models and was used for the 3.890-trillion-year continuation.
 [Acceptance record](docs/results/nongrey_t5600_acceptance_v1.json).
-A separately accepted **252-model grid through 6400 K** passes source,
-interpolation, lower-boundary, chemistry and EOS checks. Its four independent
-matching-state comparisons differ by at most **0.4336%**; all 220 existing
-source states and missing-data flags remain exact.
-[6400 K acceptance](docs/results/nongrey_t6400_acceptance_v1.json).
+A separately accepted **300-model grid through 6400 K and log g = 6** passes
+source, interpolation, depth, chemistry and EOS checks. Six independent
+matching-state comparisons differ by at most **0.4860%**; all 252 previous
+source values and missing-state flags remain exact. The 48 added structures
+provide warm contraction coverage for **X = 0.15–0.2**.
+[Atmosphere acceptance](docs/results/nongrey_warm_gravity_acceptance_v1.json).
 
 The **numerical-electron EOS** evaluates electron integrals directly.
 All 4736 independent source comparisons, 2240 thermodynamic identities and
@@ -106,13 +124,23 @@ atmosphere and retained-data checks and is accepted and installed separately.
 The plotted track uses the base EOS.
 [Dense EOS acceptance](docs/results/numerical_electron_hot_dense_exhaustion_acceptance_v1.json).
 
-Independent spectral integration identifies a normalization issue in the TOPS
-plasma-cutoff means that requires attention before using the dense opacity
-extension. A correction to this normalization alone changes the combined
-radiative and conductive opacity of the model at 3.848 trillion years by at most
-0.7555% in a fixed-structure estimate. This is not a stellar-lifetime error
-estimate. No trial opacity correction is selected.
+The dense opacity extension includes the plasma's effect on photon propagation.
+Independent hot-interior comparisons agree within **0.2871%**, and the combined
+radiative and conductive opacity changes by at most **3.333%** on the saved
+3.890-trillion-year structure. The connection to cooler tables still differs
+by as much as **1.194%**, so the extension is not yet selected for evolution.
+The required cooler source grid has **529 verified requests**; completed
+calculations are retained while source-service failures interrupt retrieval.
 [Calculation and limitations](docs/PLASMA_OPACITY.md).
+
+An independent microscopic-diffusion calculation now includes numerically
+integrated ion collisions and finite-temperature electron scattering.
+Direct quantum scattering changes the total resistance in the tested
+hydrogen and helium motions by at most **0.1918%**. These are comparisons at
+three stellar layers. Forces consistent with the equation of state, thermal
+diffusion and coupling to abundance and energy evolution remain required;
+no stellar settling velocity has yet been calculated.
+[Element separation](docs/DIFFUSION.md).
 
 Numerical controls through 3.600 trillion years find central-hydrogen changes
 of 0.1849% with a fourfold tighter time control and 1.683% with twice as many
@@ -218,11 +246,11 @@ returns one. Those should surface, not be optimised away.
 | Composition | GS98 elemental inventory for forward evolution; legacy AAG21 carrier abundances retained |
 | Low-T opacity | AESOPUS 2.1 gas (Marigo et al. 2024), nine X planes at Z=.01/.02/.03, log R to 6; Ferguson (2005) also available with grains |
 | High-T opacity | LANL TOPS ATOMIC with refined hydrogen-poor composition planes, Z=.01/.02/.03; source-domain masks and smooth blends |
-| Equation of state | FreeEOS 3.0 EOS1 represented by one C2 Helmholtz potential; 64-plane GS98 H/He3 family through XH=0 within its original thermal domain; isotope corrections and masked invalid states |
+| Equation of state | FreeEOS 3.0 EOS1 represented by one C2 Helmholtz potential; 72-plane GS98 H/He3 family with numerical electron integrals through XH=0 within its checked thermal domain; isotope corrections and masked invalid states |
 | Conduction | Ioffe pure-ion tables; Cassisi et al. (2007, 2021), Blouin et al. (2020); approximate mixture resistivities |
 | Convection | Böhm–Vitense MLT; Schwarzschild or full-EOS Ledoux buoyancy; semiconvective and thermohaline composition transport |
 | Nuclear rates | Reduced pp network with SFII or optional SFIII rates, finite-degeneracy SVH screening and atomic mass-defect heating; the plotted track uses SFII |
-| Atmosphere | TLUSTY208/SYNSPEC54 non-grey gas grid at tau=100; 96 nodes selected, 108-node candidate under refinement; AMES-COND/grey default control retained |
+| Atmosphere | TLUSTY208/SYNSPEC54 non-grey gas grid at tau=100; 220 nodes selected through 5600 K; separate 300-node extension accepted through 6400 K and log g=6; AMES-COND/grey default control retained |
 | Thermal neutrinos | Optional HRW plasma-decay sink with analytic derivatives; other thermal channels remain to be supplied |
 
 ## Licence

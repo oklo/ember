@@ -1,0 +1,74 @@
+{
+  "scope": "Integrate independent group controls without constructing an opacity table.\n\nControl coordinates need not form an interpolation grid. Preserve every source\nand quadrature result, including failed native-grey recovery diagnostics.\n",
+  "accepted_for_stellar_opacity": false,
+  "X": 0.1,
+  "Z": 0.02,
+  "states": 2,
+  "photon_boundaries": 993,
+  "maximum_uncut_recovery_relative_error": 2.850358811978815e-06,
+  "uncut_recovery_check_passed": true,
+  "records": [
+    {
+      "temperature_keV": 0.0125,
+      "density_atomic_g_cm3": 2.0375,
+      "rosseland_atomic_cm2_g": 103010.74058688246,
+      "uncut_recombined_rosseland": 81537.21197355684,
+      "uncut_source_rosseland": 81537.0,
+      "uncut_recovery_relative_error": 2.59972229588179e-06,
+      "quadrature_relative_change": 9.838796444228137e-13,
+      "uncut_quadrature_relative_change": 2.220446049250313e-16,
+      "quadrature_order": 32,
+      "quadrature_trials": [
+        {
+          "order": 32,
+          "transport_relative_change": 9.838796444228137e-13,
+          "uncut_relative_change": 2.220446049250313e-16
+        }
+      ],
+      "free_electron_density_cm3": 3.649899447405943e+23,
+      "cutoff_u": 1.794615123285563,
+      "source": "/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500",
+      "refractive_ratio": 1.263358632133383,
+      "native_uncut_times_ratio_atomic_cm2_g": 103010.47278825965
+    },
+    {
+      "temperature_keV": 0.0125,
+      "density_atomic_g_cm3": 6.8606,
+      "rosseland_atomic_cm2_g": 156540.3067077962,
+      "uncut_recombined_rosseland": 67736.80692524515,
+      "uncut_source_rosseland": 67737.0,
+      "uncut_recovery_relative_error": -2.850358811978815e-06,
+      "quadrature_relative_change": 1.0342837697407958e-12,
+      "uncut_quadrature_relative_change": 2.220446049250313e-16,
+      "quadrature_order": 32,
+      "quadrature_trials": [
+        {
+          "order": 32,
+          "transport_relative_change": 1.0342837697407958e-12,
+          "uncut_relative_change": 2.220446049250313e-16
+        }
+      ],
+      "free_electron_density_cm3": 1.6170497200440018e+24,
+      "cutoff_u": 3.7773115157149997,
+      "source": "/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500",
+      "refractive_ratio": 2.311008059186422,
+      "native_uncut_times_ratio_atomic_cm2_g": 156540.75290511068
+    }
+  ],
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/data/opacity/sources/tops_cool_composition_pilot_x100-z020-t012500_v2_specification.json": "924ef881681b3d18adfbde018b8f9e0f439511260f7bc454eebabb92f6bc00ee",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_controls.py": "f6421c0e5120ab08fd21432a0fb337ec5aa89c711430b437845be680bd2d172f",
+    "/Users/greglaughlin/Projects/ember/scripts/tops_groups.py": "a418fb2501b0d41a323152f27290e5d072c8ebb1e46ea9b60274c8cb7d5ca20d",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_factors.py": "774abc67b490b34957c168740cf3187f34d2820fe3b26dd7ecb0ab54919f9d1e",
+    "/Users/greglaughlin/Projects/ember/scripts/reduce_tops_group_plan.py": "fbcf8b1fe77668a955f9b8123112f0984a143cb1cb7ede285750f10a619d5486",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_electron_dispersion.py": "1fb8a38c63a6b92a05dbe80c0b2732ca5e2e2c8f47eff1816f7a5a15cccdf221",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/Users/greglaughlin/Projects/ember/scripts/import_tops_composition.py": "25a1a3d5b54b5ceeaed7a8f90fea242a1adf726d5ba09819582ea0e46b253de4",
+    "/Users/greglaughlin/Projects/ember/scripts/fetch_tops_group_plan.py": "e070dd4fd286a7cda2af6487d9c34eb13c12c81f4304d0526df82bfb2321447a",
+    "/private/tmp/ember-tops-cool-composition-pilot-v2/seed-x100-z020/receipt.json": "6c593a16070be4659708115bc7fcfd91b0aa78f4fd4b2bbb242ec8ec0b1491fa",
+    "/private/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500/receipt.json": "476244a0c2070df3a61ee702dd5077abe71a06507c7c9e8ffa7cb663f510ba33",
+    "/private/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500/request.json": "744793d0532e9e4d1660e5cc8bc252ac9e8e783b5ab28c1a78eb8bf8606fab5a",
+    "/private/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500/source.txt": "f54c9165d521f0bf6ec49356055d4cb75b73ef37759c59522b4cff72b2aaf20e",
+    "/private/tmp/ember-tops-cool-composition-pilot-v2/x100-z020-t012500/recipe.json": "09f45e869a871fd4a4af6bbc3a0e5fe09bcdaf613328395e3945b3b201d94f62"
+  }
+}

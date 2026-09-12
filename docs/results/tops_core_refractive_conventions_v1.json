@@ -1,0 +1,88 @@
+{
+  "scope": "Measure absorption/scattering sensitivity in existing TOPS spectral controls.\n\nThese collisionless comparisons isolate conventions. They do not adopt a\ndielectric function, approximate all collective scattering corrections, or\nchange the selected stellar opacity. The absorption-only result excludes\nscattering; it is not a physical replacement for a scattering calculation.\n",
+  "accepted_for_stellar_opacity": false,
+  "input_sha256": {
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_refractive_conventions.py": "15e1438ad4dba0c0bd8a59c0871cea8eb3fdf1beca60adfc9d5b4f9908fb1996",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_core_classical_cutoff_v1.json": "63dfaff18985f3cbb0c75cb3a4bc6826509654323fcd27800fe7eb0aa7ff5bc8",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_spectral_means.py": "72fe12c1aca5f76ffdf97ab8968dad3c4b93d7d6bdbef27f8d2a146c68e05860",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-on/receipt.json": "cfd9d622973c2de39d69b28f0aace6304df92e0537146ca54aa00c2c700d0fcc",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-on/request.json": "aba04c138af5cc9a61230131ece7d3dccd99dc4494af785b357f2d299ac70770",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-on/source.txt": "4386fa47fb46256bf16089debb9d31910484ca8ed28def68e0b3e1246a96dd2b",
+    "/Users/greglaughlin/Projects/ember/docs/results/tops_core_spectral_means_v1.json": "d8bf28c958e1c8226d44be586467110f389dd14a3c5c5ec5f0a7725c72923bd8",
+    "/private/tmp/ember-plasma-conduction-probe-v1": "4cb8e7015fb3c88f623aec33442d234ec158869e3c724fada94a887a180e637a",
+    "/Users/greglaughlin/Projects/ember/data/conduction/condtab21wd_metals.dat": "6bcab3766cbfe74400aca70da1befe91b6b008ec6f1af4bd2380ac04e9e9e31a",
+    "/Users/greglaughlin/Projects/ember/scripts/audit_tops_classical_cutoff.py": "6f3494e0dd606994c40e728021c61209e6b6e252ea62c87e304edab7cd926d39",
+    "/Users/greglaughlin/Projects/ember/scripts/benchmark_conduction_profile.cpp": "f7f0ca4fc541ebfe751de4a3b1c80e56e493bc8b329c0fb626bea3080905f28d",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-off/receipt.json": "3998d10e439a1e351f15474499065e18f39e9a95a29967ada77f3994ae84c096",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-off/request.json": "72e59caf9cb4dddb3565e3f132a9dda96ace65479713980b12629f62232c0360",
+    "/private/tmp/ember-tops-core-spectrum-v1/cutoff-off/source.txt": "4bbf4dd2fcc1af0fd1e9668e71ccf499207696b149d29a5fc3087513e0d75d8b",
+    "/private/tmp/ember-tops-core-spectrum-v1/tops_core_classical_cutoff_v1.conduction.txt": "e95744f1ac6ea6a82839f8f31aeb60039aa6b7e367b7337c077b1a3538776ee5"
+  },
+  "references": [
+    "https://doi.org/10.1103/PhysRevE.91.053102",
+    "https://articles.adsabs.harvard.edu/pdf/1996ApJ...466L.115I"
+  ],
+  "assumptions": "Classical collisionless n from the existing source-electron controls. Scattering variants vary only its explicit factor; the density-dependent electron structure factor is not recalculated.",
+  "records": [
+    {
+      "temperature_keV": 1.0,
+      "density": 3981.1,
+      "classical_cutoff_u": 1.2841573118697693,
+      "radiative_opacities": {
+        "n2_over_reported_total": 11.25200781098194,
+        "n3_over_reported_total": 11.501650247850174,
+        "n3_over_summed_components": 11.501645758465965,
+        "absorption_divided_by_n_scattering_unchanged": 11.499579462894324,
+        "absorption_divided_by_n_scattering_times_n": 11.497548468737783,
+        "absorption_only_divided_by_n": 11.286922849701625
+      },
+      "combined_opacities": {
+        "n2_over_reported_total": 3.1395611095564395,
+        "n3_over_reported_total": 3.1586906380306234,
+        "n3_over_summed_components": 3.158690299435445,
+        "absorption_divided_by_n_scattering_unchanged": 3.1585344363885945,
+        "absorption_divided_by_n_scattering_times_n": 3.158381196570463,
+        "absorption_only_divided_by_n": 3.1422732978817183
+      },
+      "combined_relative_to_n3_total": {
+        "n2_over_reported_total": -0.006056157650852101,
+        "n3_over_reported_total": 0.0,
+        "n3_over_summed_components": -1.0719478971132901e-07,
+        "absorption_divided_by_n_scattering_unchanged": -4.945138980949615e-05,
+        "absorption_divided_by_n_scattering_times_n": -9.796510504533895e-05,
+        "absorption_only_divided_by_n": -0.005197514422982885
+      },
+      "quadrature_relative_difference": 2.220446049250313e-16
+    },
+    {
+      "temperature_keV": 1.0,
+      "density": 4000.0,
+      "classical_cutoff_u": 1.287201927132775,
+      "radiative_opacities": {
+        "n2_over_reported_total": 11.283641258766162,
+        "n3_over_reported_total": 11.535248428684678,
+        "n3_over_summed_components": 11.535253208005068,
+        "absorption_divided_by_n_scattering_unchanged": 11.533181251739249,
+        "absorption_divided_by_n_scattering_times_n": 11.531144880817694,
+        "absorption_only_divided_by_n": 11.32100734090502
+      },
+      "combined_opacities": {
+        "n2_over_reported_total": 3.122765733897868,
+        "n3_over_reported_total": 3.141730835350486,
+        "n3_over_summed_components": 3.141731189878093,
+        "absorption_divided_by_n_scattering_unchanged": 3.141577473149739,
+        "absorption_divided_by_n_scattering_times_n": 3.1414263573067465,
+        "absorption_only_divided_by_n": 3.1256208180804563
+      },
+      "combined_relative_to_n3_total": {
+        "n2_over_reported_total": -0.006036513771079388,
+        "n3_over_reported_total": 0.0,
+        "n3_over_summed_components": 1.1284467871242043e-07,
+        "absorption_divided_by_n_scattering_unchanged": -4.881455757499431e-05,
+        "absorption_divided_by_n_scattering_times_n": -9.691410871792705e-05,
+        "absorption_only_divided_by_n": -0.00512775222140649
+      },
+      "quadrature_relative_difference": 2.220446049250313e-16
+    }
+  ]
+}

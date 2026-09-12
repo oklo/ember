@@ -1,0 +1,186 @@
+{
+  "scope": "Compare independently validated atmosphere solutions at different columns.\n\nThe final optical depths, not TAULAS or the seed trimming parameter, define\nthe tested lower boundaries. This local comparison does not bound all grid\ncells, spectral errors or the physical uncertainty of the source model.\n",
+  "coordinates": [
+    0.15,
+    0.0,
+    3800.0,
+    6.6
+  ],
+  "models": [
+    {
+      "work": "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200",
+      "state": {
+        "T": 5970.357370207253,
+        "Pgas": 55722022.078390054,
+        "source_density": 0.00032066916812726985,
+        "column_mass": 13.996736901606873,
+        "flux_error": 2.3857085364120678e-05,
+        "correction": 2.74e-07,
+        "effective_flux_error": 0.00020600385679725441,
+        "hydrostatic_error": 2.0038860149007576e-07,
+        "chemical_density_error": 3.1663560662309465e-13,
+        "iterations": 1,
+        "depths": 400,
+        "tau_bracket": [
+          98.06138608098544,
+          102.8072549935396
+        ],
+        "optical_depth_range": [
+          5.621341231977609e-09,
+          118.3740019998294
+        ],
+        "column_mass_range": [
+          3.148460000000002e-05,
+          14.89083
+        ],
+        "temperature_range": [
+          2701.931646552038,
+          6065.1884642321
+        ],
+        "density_range": [
+          1.5647276098708473e-09,
+          0.00033524586664406794
+        ]
+      },
+      "seed_bottom_tau": null,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "0cdf4721c0165ecd5885d473e63f839104a640ad324dc1f65cd3b33227a67df5",
+      "relative_difference_from_deepest": {
+        "T": -8.494036388695392e-07,
+        "Pgas": -7.264122717010046e-06,
+        "source_density": -7.669628332651612e-06
+      }
+    },
+    {
+      "work": "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320",
+      "state": {
+        "T": 5970.362441454836,
+        "Pgas": 55722426.852936804,
+        "source_density": 0.00032067162755947007,
+        "column_mass": 13.996838576355168,
+        "flux_error": 7.396405235837733e-06,
+        "correction": 8.26e-08,
+        "effective_flux_error": 0.00020602617622389463,
+        "hydrostatic_error": 2.002247059262885e-07,
+        "chemical_density_error": 3.7636560534792807e-13,
+        "iterations": 2,
+        "depths": 400,
+        "tau_bracket": [
+          97.54696231124987,
+          104.29797429264875
+        ],
+        "optical_depth_range": [
+          1.5553963665360834e-08,
+          417.09535033551884
+        ],
+        "column_mass_range": [
+          5.037535999999999e-05,
+          23.825329999999997
+        ],
+        "temperature_range": [
+          2720.1386481425207,
+          6925.440732089803
+        ],
+        "density_range": [
+          2.4921204364869848e-09,
+          0.0004649046341835736
+        ]
+      },
+      "seed_bottom_tau": null,
+      "initializer": {
+        "base_source_sha256": "65b3eba1355d9bf0bd4591d878fcc50741ad093661b319da460782b54f6c0840",
+        "patched_source_sha256": "478fc2d8498322a1595d347901b6d931706662bde622bd858709b11317c1537d",
+        "patch_sha256": "7b9c13a7b8bc5af262486328432643c0a63768b884e4054e1a68550383d9b3eb",
+        "indexed_russel_lookup": true,
+        "opacity_derivative_relative_step": 0.0001,
+        "executable": "/private/tmp/ember-nongrey-conref-indexed-fine-v1/tlusty/tlusty.exe",
+        "executable_sha256": "effc447c81e25cb50464f8c18c2ccc53afd94fde52b5425d9660cbc1c8fa4a53",
+        "preparation_receipt_sha256": "ca43336bf463f315e10a0af2d04e90d27adf86dd0a1fcb243f5d2fb234ad407b"
+      },
+      "validation_sha256": "018661edbb09202b26899114a67a3a8ab4858d71a4e7db7ad3f8885fe8e20a4f",
+      "relative_difference_from_deepest": {
+        "T": 0.0,
+        "Pgas": 0.0,
+        "source_density": 0.0
+      }
+    }
+  ],
+  "relative_matching_state_tolerance": 0.0001,
+  "maximum_matching_state_relative_difference": 7.264122717010046e-06,
+  "passed": true,
+  "input_files_sha256": {
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/provenance.json": "a228cd7a8f2fbb046546208d7dc816e6cd19fa68f9f20ac27b15714992409a54",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/validated.json": "0cdf4721c0165ecd5885d473e63f839104a640ad324dc1f65cd3b33227a67df5",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/completed.json": "8d360b8c6299a5f3890714b1fdfc52e10db29afa94b73ad2242ef042be2bade4",
+    "/private/tmp/ember-nongrey-x015-opacity-13k-v1/plane-000/opacity/fort.63": "15676f5497bb5be124f9e6cd8ffeb936ab8a5ef8355f36b5d0c5d2afc6b78a62",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/run.log.gz": "4e06117347f6d5a4bc0506b138c139b1d40e942d4951053723ef9febcbb3e313",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/fort.9.gz": "9160adec1500e2b57f1b342e8c37ee73165f3a1ada9ad793e46d7c6876315a6c",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/final/fort.8.gz": "4566dc7faaf5a771416dbf9352a907fe18c7195d33e396ca328f5fba2de0e29b",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/fort.7.gz": "d86d2fb8831438ee5d6934a2116f8f5184cf9703af93adaa1c940b6f8140c952",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/fort.8.gz": "f595722491f84af1ecf2ca1451cd813c828e0b2c4fd1e34fcb59a668aee8d470",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/fort.9.gz": "b48abb1832c2d967f723352b6245c25aec292cb4ffcaca4626a0c240a43b8cb9",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/completed.json.gz": "db9430d119711c40f1d9b8e430416ee763e863a10bbb3fb1ea7cd368aad91eae",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/initializer/run.log.gz": "541b5884ed46c0fc437fad8993b28ce8fa1edb76ee6db0e9922c57121d243401",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/fort.7.gz": "d6df5e915780c3c5d37e8427f2b2d3e7d12945b74f623e66760777a4122c513a",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/fort.8.gz": "12ca4f601488d26bc76a672d2bbf9b3e63a371c82c2e658da4b6c94c20271f0f",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/fort.9.gz": "0bc4e506e4bcf0093801f0f0a03838dad15528008bfbc2a974b2011256019169",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/completed.json.gz": "b367929d7e1e3d841b35c1b461e9be354276f52e0b1954a8257ce9e16191de3e",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column200/refined_initializer/run.log.gz": "18e358e0840f466397aaf8b859c6abb9764eb892dc1f6b28253a05dbcdafc7ba",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/provenance.json": "75e8404b58ee1a0ccb2ee6606348926b31ac284cae7838d28f1b6b80a4a08898",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/validated.json": "018661edbb09202b26899114a67a3a8ab4858d71a4e7db7ad3f8885fe8e20a4f",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/completed.json": "41c21faea64396cf918600dee323450641e16fa35dc9e8e87e67b7c619f8f948",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/run.log.gz": "015ecb62cc36149a53accb62d6c20bd2443653b2336a4b2ac2c4ac7ff7948242",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/fort.9.gz": "6c0a3d0163fcfe9e819b66db90a46bca8e50676b9c93901cec274d9132ad8391",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/tas.gz": "fc4827c44b8797f0858dee885c9b062991dac09773553f46c61965b2b8e6e009",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/final/fort.8.gz": "f0b941da411f8eb7ae134c04197a62390a6023c2d60d339b07cc74315fdf439a",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/fort.7.gz": "c0bd0f13262b96b341915c7174c9b8ee3e5fe34c9472efdd9059bb8e17e64639",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/fort.8.gz": "22dc26f344105c3eef32d7905cfe3b77ebb1d94004a2c19a1378897068c0f616",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/fort.9.gz": "8868d2c65f358d79065db24e17094b60ca7a4640906ac3da46a99bc92696ba6f",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/tas.gz": "89bca72243e96230e6f3caf831f1284d8669283faddb8dff028a41839c18189e",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/completed.json.gz": "547ab4e119f9ab1e5105207aa78292f61827d7d49c66232c311cf8c94de47e3f",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/initializer/run.log.gz": "cfdb5ba591ee4a85fc98e1ec0aeadaead2aae35979daf3a0f15947a21bc62457",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/fort.5.gz": "e3f523cb903780af28db0a2497e9c8c74cd7a2fd8b8ce23c9d5529e34ff9f4f0",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/fort.7.gz": "53781244478b2a33add0db82716a7abbc1fc1eb517bf65c9edb4b9c83f1f5b69",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/fort.8.gz": "0c5e9bf32e3fb6bca32cfc27ab83555417c38b83afb105f31ec3c347fa24bf59",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/fort.9.gz": "8e2db88d3e14612cec109037b27b42a341619b259ed93fd11b9d60d378d0145d",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/fort.15.gz": "3b5b7c9726f30e1192f8787d8882699df34861e25945b04e79025a2568932fe1",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/tas.gz": "640bce056a93d4b38d4f20d905eb8d9c29ef93d5ce5a8c858d28cee88ebc6ed3",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/ember-masses.dat.gz": "18e654b11ff4e6a55c5ecc6cbcb222793ee55879307cf4499935d8f09db69179",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/opacity.sha256.gz": "58733e0a147bffcbeaaaa47bda89b1b5df08dee4d33058628d6c7c6f008e9296",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/physics.json.gz": "5cc725d97279c028688e3ecca7a2ee1cc396a3bf7f3d4dc42c86d0e734cb6837",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/completed.json.gz": "a96ec7c1e62b6d9b6c678fdb9566f853dead264dd955687439ca768abe4ebd4d",
+    "/private/tmp/ember-nongrey-contraction-column-pilots-v1/x150-y000-t3800-g660-column320/refined_initializer/run.log.gz": "024f999b722139698fcf2edb52d40cb789e91d50f14be1fe7ed1dc4bfbca1ec5"
+  },
+  "script_sha256": "21d03327582104aeb75173f535f59fcb2d6d9475e144f26d7feadf89e5bce061"
+}
