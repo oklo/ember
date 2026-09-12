@@ -1,26 +1,26 @@
 {
-  "validated_utc": "2026-09-12T21:29:34.181405+00:00",
-  "scope": "Paper includes electron heat comparisons across 422 saved hot layers and exact elimination of electron energy dependence in a common elastic mixture collision model. Stellar track remains 3.890 Tyr; complete mixture transport and stellar diffusion remain required.",
+  "validated_utc": "2026-09-12T23:16:54.700146+00:00",
+  "scope": "Paper adds analytic LBA97 luminosity/fuel comparison, contemporary 1997 models, and conditional microscopic transport evaluated on the saved star. No new stellar evolution or selected transport prescription.",
   "paper": {
-    "pages": 18,
+    "pages": 20,
     "compiler": "Tectonic",
     "compiler_exit_code": 0,
-    "build_receipt": "/tmp/ember-paper-sept12-update-v8/receipt.json",
+    "build_receipt": "/tmp/ember-paper-sept12-update-v9/receipt.json",
     "warnings": [],
-    "visual_inspection": "All 18 pages are pixel-identical to inspected build v7. Changed pages 11\u201314 of v7 were rendered and visually inspected; all other pages match the previously inspected daily PDF. No overflow or missing references.",
+    "visual_inspection": "All 20 pages rendered and visually inspected; first three pages are pixel-identical to preceding verified build. No overflow or missing references.",
     "timeline_pages": [
-      15,
-      16,
       17,
-      18
+      18,
+      19,
+      20
     ],
     "prose_decimal_precision_candidates": [],
     "files_sha256": {
-      "README.md": "4fc3533103322385cda07f96992ea9803b113dfc4986334b14342d12a21d2501",
+      "README.md": "980ed152824324b2584605e282615f292ce6ad97443e02e8aa9573dff7e53355",
       "convection_current.pdf": "3244c51940648125582e5d5d317014e9f034b7cca3aa0734f9442a2354be0a22",
-      "ember_status_and_future.log": "71e1e0013d072f48ee041de93253db4b4c0963b32ae731bd75b8d94944bd0113",
-      "ember_status_and_future.pdf": "b355610cf71f1ef42524a717465b220ddb76a185e139158fa7bc2c499da58e4b",
-      "ember_status_and_future.tex": "258cf442876a77cf331a1da7284068aa79ed339335c197c074c3a84153b7e957",
+      "ember_status_and_future.log": "a478a419a9100d046fef5776bae6a868cb3c3c4136e99fdea7903bca2959b9e7",
+      "ember_status_and_future.pdf": "92378b709c18125b7b7569fa7121251e160385caf2c5a1d7a1251255de7907db",
+      "ember_status_and_future.tex": "5a029c3f28d6f99e96bc43fc37b69481fee56b15467f189e7edc7d94d5ebea36",
       "lba97_composition.pdf": "170228270e560c7e3c8bf2cdc6a4c2e73c297c7e9b5c58ba66bbc66b5739cbc4",
       "lba97_hr.pdf": "52274e4c29e0af82b0c30810a4fd1133f4a2b2438d01d709f5fab3d4f64bb98d",
       "lifetime_decay_reference.pdf": "c9290a07597fd24b2acfe3b9d3191f85912652d2fefc42f12130bc2a4942c1f0",
@@ -29,8 +29,8 @@
       "photospheric_evolution.pdf": "d0ba9cccf99824bb9771135c91a3b15b380c1f01b5c8dd436cd2661d9cef42f4"
     },
     "render_comparison": {
-      "path": "/tmp/ember-paper-sept12-update-v8/render_comparison.json",
-      "sha256": "695bed280189cf47aebce62f0c3aa301251da0bda43d65e79400030c690607f4"
+      "path": "/tmp/ember-paper-sept12-update-v9/render_comparison.json",
+      "sha256": "c5834953de8a0e3dfcb24cb5aa07f93f1eec8a0b35e51dbd680387b14891df74"
     }
   },
   "copied_inputs": {
@@ -84,7 +84,11 @@
     "../../results/diffusion_reciprocal_classical_v1.json": "86f154310e0b4f8f34bb4a47319f129b973f0f68348272473222bef8e2cd2e5a",
     "../../results/electron_ion_heat_v2.json": "0522a06e1da1de188e2c29016d21787879ab71fccaae9ab6cc13d297c5b9b314",
     "../../results/stellar_electron_heat_3890gyr_v1.json": "acdee65eddaf4d37a8bf2a3d7821c254eb60eac973f2149d898b6fa4382acbf0",
-    "../../results/electron_elastic_mixture_v1.json": "2ecbf464350ff6a11475ce848b8ff3b715c2b436b9cc7fe3f184ddbcbce33cdc"
+    "../../results/electron_elastic_mixture_v1.json": "2ecbf464350ff6a11475ce848b8ff3b715c2b436b9cc7fe3f184ddbcbce33cdc",
+    "../../results/ion_collision_table_extension_v1.json": "664774a1584c042eedd2257222a5214794c74b10ee6c824e510d641633c34984",
+    "../../results/ion_electron_transport_v2.json": "5f77329d5f90096f256da8c2b2ad149218f9e103e92651b7334be16d868a1b4a",
+    "../../results/stellar_diffusion_flux_comparison_3890gyr_v1.json": "19c39a5276330de8dd3a70b3345cef286efe2193135ecef7930c2899aef833cd",
+    "../../results/lba97_lifetime_scale_v1.json": "74693f1bb675bc94184fe6a4eb4fd1020134be7f8e692a0827a1aac94e1f41cc"
   },
   "preserved_previous_paper": {
     "path": "../2026-09-11/ember_status_and_future.pdf",
@@ -92,8 +96,8 @@
   },
   "figure_data_and_history_validation": "../2026-09-11/validation.json",
   "previous_same_day_validation": {
-    "path": "/tmp/ember-paper-sept12-update-v8/previous-validation.json",
-    "sha256": "90a2be2a22a6ee5170305012efe4af6f0ef0d503cedef813e19cf3b68f864e0c"
+    "path": "/tmp/ember-paper-sept12-update-v9/previous-validation.json",
+    "sha256": "8cebb02ab9c9eb1ac5012586dd1b20de01fb150f659b6e76867d39da9ebcde14"
   },
   "electron_heat_sources_sha256": {
     "docs/DIFFUSION_ELECTRON_HEAT.md": "66357629731e74f901d8efb3fcb460cf80f61f909469fcfdb5d39db442a76db6",
@@ -117,7 +121,23 @@
     "profile_and_mixture_numeric_claims_verified": true
   },
   "mechanical_validation": {
-    "path": "/tmp/ember-paper-sept12-update-v8/mechanical_validation.json",
-    "sha256": "f4b60b0ccdedc29c743a2b1c29ebc1c22b1c5222b83a968cf6b8c17380d76a35"
+    "path": "/tmp/ember-paper-sept12-update-v9/mechanical_validation.json",
+    "sha256": "31c02298cd222a092d8c26e35979422434e8dda5b5e176a83bde993fa33f1947"
+  },
+  "stellar_diffusion_sources_sha256": {
+    "scripts/stellar_diffusion_flux_comparison.py": "35190227e58fd18ba042129ea2effca4509e92ac70ac29a6681f0b6be469e36e",
+    "docs/STELLAR_DIFFUSION_FLUX.md": "23c8afa4abc41ce8e598b83c63eafa216bc457e3a33748bf47989cde7857e0e5",
+    "docs/LBA97_LIFETIME_SCALE.md": "b82e9b599ae5c8d2cbef360e0654293a92c55af67b7b92a08750b4b1db0e6e2e",
+    "scripts/compare_lba97_lifetime_scale.py": "a94fea83b5774d4fc82e4e34d8cd80fcaeef131091c3ef9868a3efb3bf919044"
+  },
+  "conditional_stellar_diffusion": {
+    "accepted_for_evolution": false,
+    "report": "../../results/stellar_diffusion_flux_comparison_3890gyr_v1.json",
+    "cached_EOS_replies": 512,
+    "new_EOS_queries": 0,
+    "new_scattering_calculations": 0,
+    "hot_layers": 422,
+    "nonconvective_hot_layers": 397,
+    "checks": 19012
   }
 }

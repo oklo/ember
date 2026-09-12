@@ -32,8 +32,8 @@ it gives electron-to-ion resistance ratios up to 1.879% for prescribed hydrogen
 motion in the nonconvective hot region. Direct quantum scattering at three
 layers changes the total resistance in prescribed H/He motions by at most
 0.1918%. Thermal diffusion in degenerate matter, nonideal forces and coupling
-to stellar evolution remain required. No stellar settling velocity or
-abundance evolution has yet been calculated.
+to stellar evolution remain required. Conditional stellar velocities are
+reported below; abundance evolution has not yet been calculated.
 [Diffusion work](DIFFUSION.md).
 
 The separate gas-atmosphere table now contains 300 accepted sources, extending
@@ -57,7 +57,7 @@ composition derivatives now support an exactly absent unselected species;
 pass, with maximum physical curvature difference 0.007181%. Full EOS replies
 remain byte identical. Conservative transport into an empty cell and
 consistent thermal diffusion in degenerate matter remain required. No stellar
-settling rate or updated evolutionary trajectory is claimed.
+accepted settling prescription or updated evolutionary trajectory is claimed.
 [Composition derivatives and measured cost](EOS_COMPOSITION_FORCES.md).
 The saved nonconvective interior has a mass-weighted temperature change of
 0.1028 per pressure scale height, or 0.02633 where T/T_F is below 0.3.
@@ -82,8 +82,17 @@ and conservative stellar coupling remain required.
 A coupled ion/electron comparison now passes 412 checks in twelve saved-layer
 and screening cases. Five additional ion-collision table nodes cover all 844
 hot-layer and screening combinations, preserving all checked original queries
-exactly. Electron–electron collisions and actual stellar driving forces remain
-to be assessed. [Coupled transport](ION_ELECTRON_TRANSPORT.md).
+exactly. The saved stellar driving forces have also been evaluated below;
+electron–electron collisions remain to be added.
+[Coupled transport](ION_ELECTRON_TRANSPORT.md).
+
+The conditional collision model has also been applied to the saved stellar
+gradients. Across the hot nonconvective region, the mass-weighted thermal
+contribution to hydrogen drift is 26.32–27.61% of its nonthermal value. Local
+pressure-scale drift times near enclosed mass fraction 0.6972 are 12.48–14.70
+billion years. These provisional estimates require electron–electron collisions
+and conservative evolution coupling before selection.
+[Stellar diffusion comparison](STELLAR_DIFFUSION_FLUX.md).
 
 The cooler plasma-correction composition pilot now passes 24 independent
 comparisons within 0.4130%. Its source calculations retain 16.65 MB and reuse

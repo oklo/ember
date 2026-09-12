@@ -41,6 +41,14 @@ comparison passes **412 checks** in twelve layer and screening cases;
 electron–electron collisions and stellar coupling remain to be added.
 [Transport comparison](docs/ION_ELECTRON_TRANSPORT.md).
 
+The conditional collision model has also been applied to the saved stellar
+gradients. Across the hot nonconvective region, the mass-weighted thermal
+contribution to hydrogen drift is 26.32–27.61% of its nonthermal value. Local
+pressure-scale drift times near enclosed mass fraction 0.6972 are 12.48–14.70
+billion years. These provisional estimates require electron–electron collisions
+and conservative evolution coupling before selection.
+[Stellar diffusion comparison](docs/STELLAR_DIFFUSION_FLUX.md).
+
 | State plotted in the paper at 3.890 trillion years | Value |
 |---|---:|
 | Initial composition | XH = 0.7, He3 = 0, Z = 0.02; GS98 metals |

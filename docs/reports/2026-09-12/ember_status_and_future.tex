@@ -154,6 +154,54 @@ differ. Ember initially radiates about twice the published luminosity and
 has a hotter surface. These comparisons should not be interpreted as a
 measurement of the error in one isolated physical ingredient.
 
+
+\subsection{Luminosity and the nuclear timescale}
+An initially $0.1\Ms$ star with $X=0.7$ contains $0.07\Ms$ of hydrogen.
+Taking about $6\times10^{18}\,\mathrm{erg\,g^{-1}}$ of deposited energy gives
+a nuclear budget of order $8\times10^{50}$ erg. Its burning time scales as
+this budget divided by its mean nuclear luminosity. During full convection,
+this can be written $dt\simeq-M q_{\rm eff}\,dX/L_{\rm nuc}(X)$, with
+$q_{\rm eff}$ accounting for neutrino losses and energy temporarily stored
+in $^3$He. A persistently lower luminosity therefore lengthens the nuclear clock.
+
+The initial Ember/LBA97 luminosity ratio is 2.006, close to the ratio 1.943
+of their ages at maximum $^3$He. At their early luminosity minima, the F77
+AJR and Ferguson models have $T_{\rm eff}=3218$ and 3278 K and luminosities
+0.001331 and $0.001405\Ls$. Their luminosity ratios relative to LBA97 are
+3.193 and 3.370; the corresponding $^3$He peak-age ratios are 3.323 and 3.632.
+The peak abundances differ, so this is an approximate comparison of stages.
+The ratios change later in evolution; a single time rescaling is insufficient.
+
+A simple structural estimate gives the same scale. At fixed mass and
+composition, homologous ideal-gas interiors have $\rho_c\propto R^{-3}$
+and $T_c\propto R^{-1}$. Taking $\epsilon_{pp}\propto\rho T^\nu$ with
+$\nu\simeq4$--6 and equating nuclear power to
+$4\pi R^2\sigma T_{\rm eff}^4$ gives
+\[
+R\propto T_{\rm eff}^{-4/(\nu+5)},\qquad
+L\propto T_{\rm eff}^{4(\nu+3)/(\nu+5)}
+\simeq T_{\rm eff}^{3.1\text{--}3.3}.
+\]
+The Ember/LBA97 temperature ratio then predicts a luminosity ratio
+1.959--2.029, including the radius adjustment. Partial degeneracy and
+nonideal thermodynamics limit this estimate. The thermal times
+$GM^2/(RL)$ are only about 3.0 and 5.5 billion years, respectively;
+a starting thermal imbalance cannot itself sustain a trillion-year offset.
+The relevant difference is the equilibrium sequence maintained by the physics.
+
+The low LBA97 luminosity was already a recognized issue in 1997. Their
+section 3.1 reports a poorer fit to the observed mass--luminosity relation
+than the Burrows models, while noting uncertainty in the bolometric
+corrections used for the Hyades comparison. The independent solar-metallicity
+model of Chabrier and Baraffe \cite{chabrier97}, at $0.1\Ms$ and 1 billion
+years, gives 2811 K, $0.1240\Rs$ and $0.0008511\Ls$, close to Ember;
+its helium fraction is 0.275 rather than 0.28. Thus the cooler LBA97 model
+also differed from contemporary detailed atmosphere calculations.
+Chabrier and Baraffe find that a grey Eddington boundary generally makes
+low-mass models hotter, so the use of a grey atmosphere alone does not
+explain LBA97's lower temperature. Controlled atmosphere, opacity and EOS
+substitutions are needed to identify its cause.
+
 \begin{figure}[H]\centering
 \includegraphics[width=\textwidth]{lba97_composition.pdf}
 \caption{Hydrogen consumption and the buildup and depletion of $^3$He.
@@ -593,8 +641,8 @@ Integrating out the electron energy dependence gives a small collision matrix
 for the mixture. Independent integrations recover the prescribed electron
 current, heat flow and dissipation, allowing these coefficients to be reused
 without a discretized electron-energy solve at each stellar step.
-Electron--electron collisions, ion recoil and correlations, and relativistic
-effects remain outside this comparison. These results do not measure an error
+Electron--electron collisions, higher-order ion recoil and correlations, and
+relativistic effects remain outside this comparison. These results do not measure an error
 in the conductivity used on the plotted stellar track.
 The \doc{docs/DIFFUSION_ELECTRON_HEAT.md}{electron heat-transport calculation}
 gives the equations, independent checks and remaining physical requirements.
@@ -610,8 +658,36 @@ The small central gradient alone does not justify omitting thermal diffusion;
 its effect also depends on collision coefficients and competing forces.
 \end{samepage}
 
-Thermal diffusion in degenerate matter and conservative species and energy
-transport, including transport into initially empty cells, remain required.
+Applying the coupled ion/electron comparison to the saved density,
+temperature and composition gradients gives provisional microscopic velocities.
+The calculation uses the EOS chemical derivatives and their matching material
+enthalpy differences, screened ion collisions, the full elastic electron
+energy response and the leading ion recoil term. Across 397 hot
+nonconvective layers, covering 97.43\% of the mass, the mass-weighted mean
+magnitude of the thermal contribution to hydrogen velocity is 26.32--27.61\%
+of the corresponding mean without the thermal force. The range compares
+the two specified screening choices; it is not a physical uncertainty bound.
+Thermal diffusion reverses the hydrogen drift in layers containing 5.530\%
+of that region's mass, where competing forces nearly cancel.
+
+At enclosed mass fraction 0.6972, the provisional outward hydrogen velocity
+is $(1.133\text{--}1.335)\times10^{-9}\,\mathrm{cm\,s^{-1}}$.
+The local time $H_P/|w_{\rm H}|$ is 12.48--14.70 billion years;
+near mass fraction 0.9738 it is 3.562--4.081 billion years.
+These are local drift times, not remaining nuclear lifetimes. They motivate
+including diffusion in an evolutionary calculation. Doubling the radial
+spacing changes the mass-weighted hydrogen velocity by less than 0.09\%;
+imposing hydrostatic balance with the actual enclosed mass changes it by
+less than 0.014\%. These comparisons address the saved spatial sampling.
+Electron--electron collisions, correlated-mixture transport and the connection
+between kinetic heat flow and nonideal partial enthalpies still require
+physical assessment. The numerical conservation and entropy checks do not
+establish the accuracy of these provisional velocities.
+The equations and retained outputs are documented in the
+\doc{docs/STELLAR_DIFFUSION_FLUX.md}{stellar diffusion comparison}.
+
+Conservative species and energy transport, including transport into initially
+empty cells, remains required.
 The associated microscopic heat flux must also account for the electron
 conduction already included in the stellar energy equation.
 The plotted track
@@ -733,6 +809,9 @@ The full spectral radiative properties of Proxima Centauri.
 \bibitem{lba97} Laughlin, G., Bodenheimer, P., \& Adams, F. C. (1997).
 The End of the Main Sequence. \emph{ApJ}, 482, 420.
 \href{https://doi.org/10.1086/304125}{doi:10.1086/304125}.
+\bibitem{chabrier97} Chabrier, G., \& Baraffe, I. (1997).
+Structure and evolution of low-mass stars. \emph{A\&A}, 327, 1039.
+\href{https://arxiv.org/abs/astro-ph/9704118}{arXiv:astro-ph/9704118}, Table 2.
 \bibitem{ajr83} Alexander, D. R., Johnson, H. R., \& Rypma, R. L. (1983).
 \emph{ApJ}, 272, 773, Table 2.
 \href{https://adsabs.harvard.edu/pdf/1983ApJ...272..773A}{Published opacity table}.

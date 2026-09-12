@@ -10,8 +10,17 @@ are alternatives, not uncertainties hidden inside a single predicted track.
 A coupled ion/electron comparison now passes 412 checks in twelve saved-layer
 and screening cases. Five additional ion-collision table nodes cover all 844
 hot-layer and screening combinations, preserving all checked original queries
-exactly. Electron–electron collisions and actual stellar driving forces remain
-to be assessed. [Coupled transport](ION_ELECTRON_TRANSPORT.md).
+exactly. The saved stellar driving forces have also been evaluated below;
+electron–electron collisions remain to be added.
+[Coupled transport](ION_ELECTRON_TRANSPORT.md).
+
+The conditional collision model has also been applied to the saved stellar
+gradients. Across the hot nonconvective region, the mass-weighted thermal
+contribution to hydrogen drift is 26.32–27.61% of its nonthermal value. Local
+pressure-scale drift times near enclosed mass fraction 0.6972 are 12.48–14.70
+billion years. These provisional estimates require electron–electron collisions
+and conservative evolution coupling before selection.
+[Stellar diffusion comparison](STELLAR_DIFFUSION_FLUX.md).
 
 
 The 44 additional EOS composition planes are complete: about **6.427 million
@@ -32,9 +41,10 @@ At 20:38 UTC, another bounded retrieval of two saved result handles still
 returned server errors after a further pause. No duplicate scientific
 calculation was submitted; the remote results remain uncertain.
 A fresh attempt for an unstarted planned source at 20:54 UTC also failed
-before scientific submission. At 21:01 UTC, the ordinary submission form
-returned HTTP 500 while static documentation loaded successfully. Completed
-data remain intact. [Live HTTP check](results/tops_http_availability_sept12_v1.json).
+before scientific submission. The latest read-only check, at 23:26 UTC,
+again returned HTTP 500 for the submission form while static documentation
+loaded successfully. Completed data remain intact.
+[Live HTTP check](results/tops_http_availability_sept12_v3.json).
 
 - **Evolution:** computed through **3.890 trillion years**, with surface
   temperature **5546 K**, central hydrogen **X = 0.0008157** and central density
@@ -110,8 +120,9 @@ data remain intact. [Live HTTP check](results/tops_http_availability_sept12_v1.j
   most **0.08116%**, **0.08991%** and **0.1918%**, respectively. These are
   sampled comparisons, not global bounds on diffusion velocities. Ionic
   correlations, thermal diffusion, nonideal forces and abundance/energy
-  coupling remain required. No stellar settling velocity or abundance
-  evolution is claimed. [Electron-drag comparison](ELECTRON_ION_DRAG.md).
+  coupling remain required. Conditional stellar velocities are reported above;
+  abundance evolution remains uncomputed.
+  [Electron-drag comparison](ELECTRON_ION_DRAG.md).
   [Diffusion implementation and remaining physics](DIFFUSION.md).
   An EOS-based force prototype now passes 510 checks in 72 analytic-mixture
   cases, including conserved mass/current and positive frictional heating.
@@ -142,7 +153,8 @@ data remain intact. [Live HTTP check](results/tops_http_availability_sept12_v1.j
   **6.047 elapsed seconds**, using **23.41 CPU seconds** and **4.284 MB**
   of artifacts. A small mixture matrix retains the full energy dependence
   for the assumed common collision kernel and passes 716 independent integral
-  and current checks. The complete ion/electron thermal system remains required.
+  and current checks. The coupled ion/electron comparison is complete for the
+  stated collision model; electron–electron collisions remain required.
   A direct EOS comparison also finds missing hydrogen-composition free-energy
   curvature in the selected linear interpolation. A smooth interpolation
   with analytic mixing restored agrees within **0.007181%** in five controls;
@@ -153,11 +165,13 @@ data remain intact. [Live HTTP check](results/tops_http_availability_sept12_v1.j
   Pressure and energy composition derivatives also pass. The full source
   addition is complete and the assembled physical family passes these six
   controls in C++, with all completed pilot rows reused.
-- **Paper:** the [18-page PDF](reports/2026-09-12/ember_status_and_future.pdf)
+- **Paper:** the [20-page PDF](reports/2026-09-12/ember_status_and_future.pdf)
   includes the accepted 300-model atmosphere grid, dense-opacity comparisons
   and the element-separation calculation, including checked zero-abundance
   composition derivatives, measured stellar temperature gradients and the
-  electron heat-transport comparison with its physical limits.
+  electron heat-transport comparison with its physical limits. It also includes
+  the analytic LBA97 lifetime comparison, contemporary low-mass models and
+  provisional diffusion velocities on the saved stellar structure.
   It ends with a four-page lifetime
   timeline. Stellar plots show the
   checked **3.890-trillion-year** track. Later events and decay curves are
@@ -178,11 +192,10 @@ data remain intact. [Live HTTP check](results/tops_http_availability_sept12_v1.j
 ## New comparisons
 
 The coupled ion/electron prototype retains ion heat flow and the leading
-Brownian heat-relaxation term. Its first audit passes 214 checks and completes
-six layer/screen cases; six others need the ion collision table extended from
-strength 100 through at least 187.5. The report remains failed/incomplete and
-no extrapolation was used. Extend only the missing source intervals, retaining
-all completed results. [Coupled transport](ION_ELECTRON_TRANSPORT.md).
+Brownian heat-relaxation term. The ion collision table extends through strength
+205.4, covering all 844 saved layer/screen combinations without extrapolation.
+All 412 checks pass in twelve cases, and every checked original table query is
+preserved exactly. [Coupled transport](ION_ELECTRON_TRANSPORT.md).
 
 A fuel-budget comparison finds that the initial luminosity ratios relative to
 LBA97 explain the scale of the early evolution-time differences. Contemporary

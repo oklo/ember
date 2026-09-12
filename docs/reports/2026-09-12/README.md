@@ -4,7 +4,7 @@
 [LaTeX source](ember_status_and_future.tex), and
 [build and source record](validation.json).
 
-The 18-page paper describes the calculated track through **3.890 trillion
+The 20-page paper describes the calculated track through **3.890 trillion
 years**, compares it with LBA97 and observed low-mass stars, and ends with a
 four-page timeline through conditional nucleon decay. The atmosphere discussion
 includes the accepted **300-model** warm grid. The added opacity and element
@@ -23,6 +23,12 @@ a complete mixture transport prescription remains required. These are not
 error estimates for the conduction used on the plotted track.
 The computing section gives measured
 EOS query and loading costs.
+The luminosity discussion adds the analytic fuel-budget comparison with LBA97
+and the independent Chabrier–Baraffe model published in 1997. Applying the
+conditional transport model to the saved stellar gradients gives provisional
+H/He drift estimates and a 26.32–27.61% mass-weighted thermal contribution to
+hydrogen velocity relative to its nonthermal value. Electron–electron
+collisions and conservative stellar coupling remain required.
 These separate calculations have not extended the plotted track.
 
 The figures and lifetime calculations retain their verified inputs. Their
@@ -39,8 +45,9 @@ tectonic ember_status_and_future.tex
 ```
 
 The PDF has been checked for missing references, text overflow and excessive
-numeric precision in the prose. Changed pages 11–14 were rendered and inspected;
-all other pages match the previously inspected PDF pixel for pixel.
+numeric precision in the prose. All 20 pages were rendered and inspected. Pages 1–3 match the preceding
+verified PDF pixel for pixel; the added discussion changes pagination
+thereafter. The timeline occupies pages 17–20.
 The figures retain their common opacity scale, radius-scaled
 track points and captions without plot titles. The September 11 PDF remains
 the archive for that day; revisions on September 12 replace this day's files.

@@ -1,30 +1,112 @@
-# Ember handoff — 12 September 2026, GitHub publication update
+# Ember handoff — 12 September 2026, stellar diffusion and paper update
 
 ## Objective and immediate state
 
-The full objective is the 0.1-solar-mass lifetime through hydrogen exhaustion,
-helium-remnant cooling past 100 K and conditional nucleon decay. Stable baryons
-and environmental alternatives remain part of the scope. Do not recreate or
-complete the active goal. The preceding question-only turn made no changes;
-this goal turn is PROGRESS: PDF installed, Fable correction independently
-reviewed, coupled ion/electron comparison implemented, and the user's LBA97
-lifetime/historical question analyzed with primary sources and saved outputs.
+The full objective remains a physically supported 0.1-solar-mass lifetime,
+through hydrogen exhaustion, helium-remnant cooling past 100 K and conditional
+nucleon decay, with stable-baryon and environmental alternatives. Do not
+recreate or complete the active goal. Previous publication turn: PROGRESS
+(local reviewed commit, tested sources, current documentation). This turn:
+PROGRESS (actual saved-gradient transport comparison, live TOPS check,
+new primary collision literature, and updated installed PDF).
 
-Star unchanged at 3.890 Tyr. All reservations are terminal/released. The last
-actual process inspection at 21:46 UTC found no scientific process; the short
-v1 transport audit completed with exit1; its six unsupported source cases
-were then completed by v2 at 21:58 UTC with exit0. Inspect current processes before launching new work.
+The selected star remains at 3.890 Tyr. No evolution, EOS, opacity or scattering
+source was rerun. Current reservations are terminal/released; the last actual
+process inspection preceded the short transport calculation and found no
+science jobs. Transport and paper controllers then completed with exit0.
+Inspect current jobs before a new allocation; never infer a live job from a
+reservation alone. Fable's last visible STATUS is still 21:01, acknowledging
+P001–P062. P063 assigns the latent-heat/quantum-helium correction; P065 records
+primary transport progress. No Fable-owned result or STATUS was changed.
 
-The 18-page daily PDF is now installed from verified build v8, SHA256
-`b355610cf71f1ef42524a717465b220ddb76a185e139158fa7bc2c499da58e4b`.
-`docs/reports/2026-09-12/validation.json` verifies 21 source reports. All pages
-are pixel-identical to visually inspected v7; v8 changed only samepage grouping.
-It includes the saved-profile electron heat comparison and exact elastic
-mixture reduction. The new lifetime-history note and partial coupled-ion audit
-below are NOT yet added to the PDF. The user explicitly requested a GitHub push again after the previous
-publication refusal. Publication is being prepared on the existing branch;
-verify the remote before claiming success. Bulk source tables and raw
-archives remain local under docs/DATA_REPRODUCTION.md.
+## New completed stellar diffusion comparison
+
+Frozen `scripts/stellar_diffusion_flux_comparison.py`, report
+`docs/results/stellar_diffusion_flux_comparison_3890gyr_v1.json`, outcome
+`completed_conditional_comparison`. All 19012 numerical checks pass.
+Reuses 512 chemical EOS replies, 844 electron layer/screening results and the
+extended ion table; no new EOS or scattering source calls. All 422 hot layers
+are evaluated; 397 nonconvective layers cover 97.43% of mass.
+Receipt `/tmp/ember-stellar-diffusion-flux-run-v1/receipt.json`, released, exit0,
+1.839 CPU s, 1.994 elapsed s, 134.3 MB RSS, report 10.12 MB. Do not rerun it
+or modify the executed script/report. It retains 3x3 mobility matrices, EOS
+exchange enthalpies, gradients and four conditional solutions per screen.
+
+For H1, mass-weighted |thermal velocity| / mean |nonthermal velocity| is
+26.32–27.61%, for total and electron-only screening. Thermal forcing reverses
+H drift in 5.530% of hot nonconvective mass. At mass coordinate 0.6972,
+outward H drift is 1.133e-9–1.335e-9 cm/s, HP/|w| 12.48–14.70 Gyr;
+near coordinate 0.9738 the crossing time is 3.562–4.081 Gyr. These are LOCAL
+conditional drift times, not remaining lifetimes. Saved density derivatives
+and independent hydrostatic-density reconstruction differ in mass-weighted
+H speed by 0.01292–0.01318%; doubled spacing by 0.08585–0.08951%.
+
+Method: local quadratic derivatives, even central reflection; primary saved
+rho gradient retained. Hydrostatic comparison uses actual Gm/r² and EOS
+pressure/temperature/composition derivatives, including radiation pressure.
+Phi=Fmat/T; reduced F'=-[Hphi c'+Phi_c,lnrho(lnrho'+delta_mat lnT')],
+thermal coordinate e0 grad(1/T). EOS enthalpy supplies Q=Q'+hEOS dot j.
+Numerical conservation, entropy and force-transform tests PASS. BUT physical
+matching of kinetic heat to nonideal partial enthalpy still needs assessment;
+no e-e collisions/correlation correction/partly ionized metals/conservative
+abundance update. This is NOT a selected transport prescription.
+Full definitions: `docs/STELLAR_DIFFUSION_FLUX.md`.
+
+## Next scientific action: electron-electron collision brackets
+
+Continue from the existing mixture operator and retained physical gradients.
+Do not patch a scalar conductivity into a matrix with unmatched cross terms.
+Read the new full Pauli-blocked collision derivation before implementing an
+arbitrary degeneracy switch or repeating electron-ion quadratures.
+
+Primary sources found this turn:
+- Daligault2016, doi10.1063/1.4944392, sectionIII reciprocal quantum Landau
+  operator, null modes and small-angle limitation. Web HTML readable.
+- Shaffer/Starrett2020, arXiv2002.00928, qLFP+mean-force scattering, 17-page PDF.
+- Babati et al.2026, arXiv2606.02881, 7-page results preprint.
+- IMPORTANT companion arXiv2606.02890, 22-page derivation: sectionsV–VI
+  variational moments and electronic coefficients, AppendixA reduced brackets,
+  AppendixB quantum scattering. This avoids the qLFP small-angle approximation.
+  Source abstract/sections located; detailed normalization/brackets still need
+  independent derivation/checks, not accepted merely because published.
+PDFs/text/source hashes: `/tmp/ember-electron-collision-literature-v1/` and
+`sources.json`. The companion PDF's extracted text contains a NUL; use rg -a
+or the readable arXiv HTML. Research note: `docs/ELECTRON_COLLISION_RESEARCH.md`.
+A useful bounded next implementation compares the classical Spitzer limit,
+strong degeneracy, momentum-null modes and reciprocal heat/current responses,
+then evaluates the existing physical cases. Preserve existing no-e-e reference.
+
+## Paper and GitHub
+
+Installed daily PDF is now **20 pages**, SHA256
+`92378b709c18125b7b7569fa7121251e160385caf2c5a1d7a1251255de7907db`.
+Build `/tmp/ember-paper-sept12-update-v9/receipt.json`, exit0, 0.5291 CPU s.
+All 20 pages rendered and inspected; first three pixel-identical to v8;
+no warnings, overflows or excess decimal precision. Timeline pages 17–20.
+Validation verifies25 physical reports plus copied figures and source hashes.
+Installer `/tmp/ember-install-paper-sept12-v9.py` completed. It includes
+analytic LBA97 fuel/homology and 1997 Chabrier–Baraffe comparison plus provisional stellar fluxes.
+Only current daily PDF/source replaced; prior day preserved.
+
+The user renewed the request to push to GitHub after the preceding publication
+attempt was rejected by automatic approval review. The publication target is
+public https://github.com/oklo/ember.git, branch
+`codex/atmosphere5000-density-checks`, with existing pull request #1.
+The prepared update includes the current 20-page paper, README, LBA97 analysis,
+conditional stellar diffusion and their supporting code and numerical reports.
+Generated bulk tables, raw source archives and Fable's active working files
+remain local under `docs/DATA_REPRODUCTION.md`.
+Use `git status`, `git log` and `git ls-remote` to establish publication state;
+the review record is `/tmp/ember-sept12-github-publication-v2.json`.
+The preceding review is preserved at `/tmp/ember-sept12-github-publication.json`.
+
+TOPS: after more than one hour, live form GET again returned HTTP 500, static documentation 200.
+`docs/results/tops_http_availability_sept12_v3.json`, raw
+`/tmp/ember-tops-http-availability-v3/`. No scientific submission or new remote ID.
+529 verified requests unchanged; preserve pending IDs and don't duplicate.
+
+Previous detailed handoff preserved at
+`docs/handoffs/2026-09-12-before-stellar-diffusion-flux-comparison.md`.
 
 ## New completed electron comparisons
 
