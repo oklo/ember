@@ -1,4 +1,5 @@
 #include "ember/nuclear.hpp"
+#include "ember/nuclear_cn.hpp"
 #include "ember/constants.hpp"
 #include <algorithm>
 #include <cmath>
@@ -109,5 +110,97 @@ int main() {
   for(double& x:atomic.X)x/=scale;
   const auto b=modern.eval(4.5e6,360,comp),a=modern.eval(4.5e6,360*scale,atomic);
   check(std::abs(a.eps*scale/b.eps-1)<1e-12,"changing mass convention preserves heat per physical volume",a.eps*scale/b.eps);
+  double reuse_error=0;
+  for(double temperature:{3e6,8.751e6,1.5e7})for(double density:{1.,1e3,3e4,1e5}) {
+    set_screening_reuse(0);
+    ScreeningState exact;
+    try {exact=pp_screening(temperature,density,comp,PPReaction::he3_he3,PPScreening::salpeter_van_horn);}
+    catch(const std::domain_error&) {
+      set_screening_reuse(1e-4);
+      check(rejects([&]{pp_screening(temperature,density,comp,PPReaction::he3_he3,PPScreening::salpeter_van_horn);}),
+            "screening reuse retains the quantum-ion boundary");
+      continue;
+    }
+    set_screening_reuse(1e-4);
+    const auto reused=pp_screening(temperature,density,comp,PPReaction::he3_he3,PPScreening::salpeter_van_horn);
+    reuse_error=std::max(reuse_error,std::abs(std::expm1(reused.log_factor-exact.log_factor)));
+  }
+  check(reuse_error<1e-7,"screening reuse preserves He3 rates through current dense-core conditions",reuse_error);
+  check(rejects([&]{latest_network.eval(2.001e7,100,comp);}),"screening reuse retains nuclear temperature bounds");
+  set_screening_reuse(0);
+  check(rejects([]{set_quantum_screening(-1);}) && rejects([]{set_quantum_screening(2);}),
+        "invalid quantum screening domains are rejected");
+  set_quantum_screening(1);
+  double quantum_derivatives=0,helium_channels=0;
+  for(auto [temperature,density]:{std::pair{3e6,700.},std::pair{5e6,4.3e4},std::pair{1e7,1e-8}}) {
+    auto mixture=solar_scaled(.1,.02);mixture.basis=AbundanceBasis::baryon_mass;
+    mixture.X[1]=1e-5;mixture.X[2]-=1e-5;
+    const auto response=latest_network.composition_response(temperature,density,mixture);
+    const auto& state=response.state;
+    const double delta=1e-5;
+    const double derivative=(std::log(latest_network.eval(temperature*std::exp(delta),density,mixture).eps)
+      -std::log(latest_network.eval(temperature*std::exp(-delta),density,mixture).eps))/(2*delta);
+    quantum_derivatives=std::max(quantum_derivatives,std::abs(derivative-state.dlneps_dlnT));
+    for(std::size_t j=0;j<NSPEC;++j) {
+      if(mixture.X[j]<1e-8)continue;
+      const double dx=mixture.X[j]*1e-4;auto plus=mixture,minus=mixture;
+      plus.X[j]+=dx;minus.X[j]-=dx;
+      const double fd=(latest_network.eval(temperature,density,plus).eps
+                     -latest_network.eval(temperature,density,minus).eps)/(2*dx);
+      quantum_derivatives=std::max(quantum_derivatives,
+        std::abs(fd-response.deps_dX[j])/std::max(state.eps,std::abs(response.deps_dX[j])));
+    }
+    double helium_rate=0;
+    for(auto reaction:{PPReaction::he3_he3,PPReaction::he3_he4}) {
+      const auto bare=pp_bare_rate(temperature,reaction,PPRates::solar_fusion_iii);
+      const auto screen=pp_screening(temperature,density,mixture,reaction,PPScreening::salpeter_van_horn);
+      helium_rate+=density*bare.molar_rate*std::exp(screen.log_factor)*mixture.X[1]/3
+        *(reaction==PPReaction::he3_he3?.5*mixture.X[1]/3:mixture.X[2]/4);
+    }
+    helium_channels=std::max(helium_channels,std::abs(state.dXdt[2]/4/helium_rate-1));
+  }
+  check(quantum_derivatives<1e-5,"quantum-screened network temperature and abundance derivatives",quantum_derivatives);
+  check(helium_channels<1e-11,"burning network uses the distinct helium-reaction quantum factors",helium_channels);
+  check(!rejects([&]{cn_screening(5e6,4.3e4,comp,PPScreening::salpeter_van_horn);}),
+        "quantum correction continues through the former classical boundary");
+  check(rejects([&]{latest_network.eval(2e5,1e6,comp);}),"thermo-pycnonuclear conditions remain unsupported");
+  set_quantum_screening(1.6);
+  auto cold=solar_scaled(1e-8,.13);cold.basis=AbundanceBasis::baryon_mass;
+  cold.metal_inventory=MetalInventory::gs98;
+  cold.X[1]=1e-12;cold[Species::H2]=1e-9;cold.X[2]=1-cold.Z()-cold.X[0]-cold.X[1]-cold[Species::H2];
+  cold.cn_molality=initial_gs98_cn(cold);
+  cold.cn_mass_convention=CNMassConvention::explicit_metal_mass;
+  PPCNNetwork total(PPRates::solar_fusion_iii,PPScreening::salpeter_van_horn);
+  const auto warm_before=total.composition_response(1e7,1000,cold);
+  check(rejects([&]{total.eval(1.1e5,5e4,cold);}),"depleted cold core still refuses by default");
+  check(rejects([]{set_quantum_burning_fuel_limit(-1);})
+      && rejects([]{set_quantum_burning_fuel_limit(1.001e-6);})
+      && rejects([]{set_quantum_burning_fuel_limit(std::numeric_limits<double>::quiet_NaN());}),
+        "trace-fuel omission requires a finite fraction no larger than one ppm");
+  set_quantum_burning_fuel_limit(1e-6);
+  const auto warm_after=total.composition_response(1e7,1000,cold);
+  check(warm_before.state.eps==warm_after.state.eps
+      && warm_before.state.dXdt==warm_after.state.dXdt
+      && warm_before.d_dXdt_dX==warm_after.d_dXdt_dX
+      && warm_before.deps_dX==warm_after.deps_dX,"supported reactions unchanged by trace-fuel option");
+  const auto zero=total.composition_response(1.1e5,5e4,cold);
+  bool exact_zero=zero.state.eps==0 && zero.state.eps_neutrino==0;
+  for(std::size_t i=0;i<NSPEC;++i) {
+    exact_zero&=zero.state.dXdt[i]==0 && zero.deps_dX[i]==0;
+    for(double d:zero.d_dXdt_dX[i])exact_zero&=d==0;
+  }
+  const auto cn_zero=total.cn().response(1.1e5,5e4,cold,*cold.cn_molality);
+  for(double f:cn_zero.frequency)exact_zero&=f==0;
+  check(exact_zero,"omitted pp, D and CN reactions preserve fuel with zero heat and derivatives");
+  const auto flagged=cn_screening(1.1e5,5e4,cold,CNReaction::n14_p,PPScreening::salpeter_van_horn);
+  check(flagged.reaction_omitted && flagged.zeta>1.6 && std::exp(flagged.log_factor)==0,
+        "omission is distinct from a supported screening factor");
+  for(auto fuel:{Species::H1,Species::He3,Species::H2}) {
+    auto rich=cold;rich[fuel]=2e-6;
+    check(rejects([&]{total.eval(1.1e5,5e4,rich);}),"fuel-rich cells retain the quantum-domain refusal");
+  }
+  set_quantum_burning_fuel_limit(0);
+  check(rejects([&]{total.eval(1.1e5,5e4,cold);}),"disabling omission restores strict refusal");
+  set_quantum_screening(0);
   return failures?1:0;
 }

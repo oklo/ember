@@ -11,16 +11,399 @@ import shlex
 import subprocess
 import sys
 import tempfile
+import threading
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from generate_nongrey_grid import composition, resample_initial_structure, input_fingerprint, continuation_structure, truncate_initial_structure, scale_initial_column
-from import_nongrey_grid import source_state, source_inputs, import_grid, source_diagnostics_match
+from generate_nongrey_grid import composition, resample_initial_structure, input_fingerprint, continuation_structure, truncate_initial_structure, scale_initial_column, run_opacity_jobs, atmosphere_inputs, validate_source_capacity
+from import_nongrey_grid import source_state, source_inputs, import_grid, source_diagnostics_match, source_float
 from nongrey_opacity import read_table, validate_table, merge_isotherms
 from assemble_nongrey_grid import complete_cells
 
 
+def material_data(test):
+    """Mark checks that require the separately retained atmosphere sources."""
+    test.material_data = True
+    return test
+
+
 class SourceAcceptance(unittest.TestCase):
+    def assert_patch_digest(self, path, expected):
+        # Archived calculations retain their own source version when the
+        # current patch advances. Verify those bytes rather than relabel them.
+        contents = path.read_bytes()
+        if hashlib.sha256(contents).hexdigest() != expected:
+            archive = path.parent/"nongrey_validation"/f"{expected}.patch.gz"
+            contents = gzip.decompress(archive.read_bytes())
+        self.assertEqual(hashlib.sha256(contents).hexdigest(), expected)
+
+    def test_missing_required_collision_induced_absorption_is_rejected(self):
+        from import_nongrey_grid import source_failure
+        for partner in ("H2", "He"):
+            self.assertIsNotNone(source_failure(f"Warning: requested temperature is below 200 K\nCIA H2-{partner} opacity set to 0"))
+        self.assertIsNone(source_failure("Reading in H2-H2 CIA opacity tables..."))
+        # Atomic-H collision absorption is separately allowed to vanish in cold molecular gas.
+        self.assertIsNone(source_failure("CIA H2-H opacity set to 0"))
+
+    def test_native_temperature_bracket_on_uniform_and_irregular_axes(self):
+        import shutil
+        from bisect import bisect_right
+        from prepare_nongrey_sources import SOURCES
+        compiler=shutil.which("gfortran")
+        if compiler is None:
+            self.skipTest("optional native atmosphere compiler is unavailable")
+        lines=(SOURCES/"tlusty208-temperature-axis.patch").read_text().splitlines()
+        additions="\n".join(line[1:] for line in lines if line.startswith("+") and not line.startswith("+++"))
+        helper=additions[additions.index("      SUBROUTINE EMBER_TAB_BRACKET"):]
+        helper=helper[:helper.index("      END\n")+len("      END\n")]
+        driver="""program check_axis
+          implicit none
+          integer n,j,i,ios
+          real(8) a(100),x,y
+          do
+            read(*,*,iostat=ios) n,x
+            if(ios.ne.0) exit
+            read(*,*) a(1:n)
+            j=max(1,min(n-1,1+int((x-a(1))/(a(n)-a(1))*(n-1))))
+            call ember_tab_bracket(x,a,n,j)
+            y=a(j)**2+(x-a(j))/(a(j+1)-a(j))*(a(j+1)**2-a(j)**2)
+            write(*,'(i4,es25.16)') j,y
+          enddo
+        end program
+        """
+        with tempfile.TemporaryDirectory() as temporary:
+            d=Path(temporary);(d/'axis.f').write_text(helper);(d/'driver.f90').write_text(driver)
+            subprocess.run([compiler,'-fcheck=all','-o',str(d/'check'),str(d/'axis.f'),str(d/'driver.f90')],check=True,capture_output=True)
+            cases=[]
+            for grid in ([1.,2.],[1.,2.,3.,4.],[1.,1.001,2.,4.,8.],
+                         [math.log(t) for t in (200.,207.2218,221.3327,236.4044,252.5025,9458.)]):
+                for x in [*grid,*[grid[0]+(grid[-1]-grid[0])*i/100 for i in range(-1,102)]]:
+                    k=max(0,min(len(grid)-2,bisect_right(grid,x)-1))
+                    expected=grid[k]**2+(x-grid[k])/(grid[k+1]-grid[k])*(grid[k+1]**2-grid[k]**2)
+                    cases.append((grid,x,expected))
+            data=''.join(f'{len(g)} {x:.17g}\n'+' '.join(f'{v:.17g}'for v in g)+'\n'for g,x,_ in cases)
+            rows=subprocess.check_output([str(d/'check')],input=data,text=True).splitlines()
+            self.assertEqual(len(rows),len(cases))
+            for row,(grid,x,expected) in zip(rows,cases):
+                index,value=row.split();self.assertTrue(1<=int(index)<len(grid))
+                self.assertAlmostEqual(float(value),expected,delta=1e-12*max(1.,abs(expected)))
+
+    def test_native_radiation_moments_with_subnormal_intensities(self):
+        import shutil
+        from prepare_nongrey_sources import SOURCES
+        compiler=shutil.which("gfortran")
+        if compiler is None:
+            self.skipTest("optional native atmosphere compiler is unavailable")
+        lines=(SOURCES/"tlusty208-radiation-moments.patch").read_text().splitlines()
+        added="\n".join(line[1:]for line in lines if line.startswith("+")and not line.startswith("+++"))+"\n"
+        helper=added[added.index("      SUBROUTINE EMBER_RTE_MOMENTS"):]
+        helper=helper[:helper.index("      END\n")+len("      END\n")]
+        driver="""program test_moments
+ implicit none
+ real(8)::w(2),mu(2),i(2),fk,fh,x,js,ks,hs,error
+ integer::j
+ w=.5d0;mu=[.5d0-.5d0/sqrt(3.d0),.5d0+.5d0/sqrt(3.d0)];error=0
+ do j=0,3
+  if(j==0)x=1.d0
+  if(j==1)x=1.d-300
+  if(j==2)x=1.d-310
+  if(j==3)x=1.d300
+  i=[.3d0,.7d0]*x
+  call ember_rte_moments(2,w,mu,i,fk,fh)
+  js=sum(w*[.3d0,.7d0]);ks=sum(w*mu**2*[.3d0,.7d0]);hs=sum(w*mu*[.3d0,.7d0])
+  error=max(error,abs(fk-ks/js),abs(fh-hs/js))
+ end do
+ ! One angular ray with the smallest representable intensity: weighting it
+ ! underflows to zero, but its direction and normalized moments remain known.
+ i=[nearest(0.d0,1.d0),0.d0]
+ if(sum(w*i)/=0.d0)error stop 'regression did not exercise weighted underflow'
+ call ember_rte_moments(2,w,mu,i,fk,fh)
+ error=max(error,abs(fk-mu(1)**2),abs(fh-mu(1)))
+ i=0.d0
+ call ember_rte_moments(2,w,mu,i,fk,fh)
+ error=max(error,abs(fk-1.d0/3.d0),abs(fh-.5d0))
+ if(error>1.d-13)error stop 'radiation moments incorrect'
+ write(*,*) 'maximum absolute moment error:',error
+end program
+"""
+        with tempfile.TemporaryDirectory() as temporary:
+            d=Path(temporary);(d/'moments.f').write_text(helper);(d/'driver.f90').write_text(driver)
+            subprocess.run([compiler,'-O2','-fcheck=all','-o',str(d/'check'),str(d/'moments.f'),str(d/'driver.f90')],check=True,capture_output=True)
+            result=subprocess.check_output([str(d/'check')],text=True)
+            self.assertIn("maximum absolute moment error",result)
+
+    def test_explicit_temperature_axis_requires_ordered_nodes_and_patched_reader(self):
+        from generate_nongrey_grid import temperatures, validate_temperature_reader
+        from prepare_nongrey_sources import SOURCES, digest
+        spec = dict(log_temperature=[4,math.log10(200),math.log10(800)],
+                    temperature_K=[200,207,400,800],temperature_spacing="explicit")
+        self.assertEqual(temperatures(spec), [200,207,400,800])
+        with self.assertRaisesRegex(ValueError, "patched TLUSTY"):
+            validate_temperature_reader({},spec)
+        name="tlusty208-temperature-axis.patch"
+        validate_temperature_reader({"patches":{name:digest(SOURCES/name)}},spec)
+        for values in ([200,400,207,800],[200,207,207,800],[201,207,400,800],
+                       [200,float('nan'),400,800],[200,207,800]):
+            with self.assertRaises(ValueError):
+                temperatures(dict(spec,temperature_K=values))
+        with self.assertRaisesRegex(ValueError, "logarithmic grid"):
+            temperatures(dict(spec,temperature_spacing="uniform_log"))
+        with self.assertRaisesRegex(ValueError, "unknown opacity"):
+            temperatures(dict(spec,temperature_spacing="unrecognized"))
+
+    def test_numerical_solver_comparison_requires_unchanged_evidence(self):
+        from extend_mixed_atmosphere import numerical_variants
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory); source = path/'source'; source.write_text('reviewed source')
+            report = dict(passed=True, maximum_allowed_relative_difference=.001,
+                          variant_executable_sha256='new', reference_executable_sha256='old',
+                          cases=[dict(accepted=True, relative_changes=dict(T=1e-7, Pgas=-2e-7))],
+                          input_sha256={'source':hashlib.sha256(source.read_bytes()).hexdigest()})
+            receipt = path/'comparison.json'; receipt.write_text(json.dumps(report))
+            variants, evidence = numerical_variants([receipt])
+            self.assertEqual(variants, {'new':'old'}); self.assertIn(str(receipt), evidence)
+            source.write_text('changed')
+            with self.assertRaisesRegex(ValueError, 'dependency changed'):
+                numerical_variants([receipt])
+            source.write_text('reviewed source'); report['cases'][0]['relative_changes']['Pgas']=.01
+            receipt.write_text(json.dumps(report))
+            with self.assertRaisesRegex(ValueError, 'comparison failed'):
+                numerical_variants([receipt])
+
+    def test_mixed_extension_preserves_values_and_disabled_cells(self):
+        from extend_mixed_atmosphere import render
+        axes = [[.98, .9955], [3600., 3800.], [6.3, 6.5]]
+        header = ['EMBER_COMPOSITION_ATMOSPHERE 4', 'hydrogen 2 .98 .9955',
+                  'helium3 1 0', 'log_teff 2 3.5563025007672873 3.5797835966168101',
+                  'log_g 2 6.3 6.5', 'data']
+        old = {key: f'1 {3.7+i*.001:.17g} {9+i*.01:.17g}'
+               for i, key in enumerate(itertools.product(*axes))}
+        cell = ((.98, .9955), (3600., 3800.), (6.3, 6.5))
+        additions = {(h, 3400., g): dict(T=4800., Pgas=1e9)
+                     for h, g in itertools.product(axes[0], axes[2])}
+        text, new_axes, cells = render(header, axes, old, {cell: 0}, additions)
+        lines = text.splitlines()
+        rows = dict(zip(itertools.product(*new_axes),
+                        lines[lines.index('data')+1:lines.index('cells')], strict=True))
+        self.assertTrue(all(rows[k] == value for k, value in old.items()))
+        self.assertEqual([c['supported'] for c in cells], [True, False])
+        self.assertIn('hydrogen 2 .98 .9955', lines)
+        self.assertEqual(new_axes[1], [3400., 3600., 3800.])
+
+    def test_mixed_extension_rejects_changed_old_interpolation_and_partial_cells(self):
+        from extend_mixed_atmosphere import render
+        axes = [[.98, .9955], [3600., 3800.], [6.3, 6.5]]
+        header = ['hydrogen 2 .98 .9955', 'log_teff 2 3.5563 3.5798',
+                  'log_g 2 6.3 6.5', 'data']
+        old = {k: '1 3.7 9' for k in itertools.product(*axes)}
+        cell = ((.98, .9955), (3600., 3800.), (6.3, 6.5))
+        state = dict(T=4800., Pgas=1e9)
+        with self.assertRaisesRegex(ValueError, 'interior coordinate'):
+            render(header, axes, old, {cell: 1}, {(.98, 3700., 6.3): state})
+        with self.assertRaisesRegex(ValueError, 'replace an existing'):
+            render(header, axes, old, {cell: 1}, {(.98, 3600., 6.3): state})
+        _, _, cells = render(header, axes, old, {cell: 1}, {(.98, 3400., 6.3): state})
+        self.assertEqual([c['supported'] for c in cells], [False, True])
+
+    def test_mixed_extension_rejects_unfinished_source(self):
+        from extend_mixed_atmosphere import load_column
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path/'result.json').write_text(json.dumps(dict(accepted=False)))
+            with self.assertRaisesRegex(ValueError, 'unaccepted atmosphere'):
+                load_column(path, {})
+
+    def test_depth_control_requires_verified_donor_and_deeper_boundary(self):
+        from generate_nongrey_grid import main
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            prepared, spec = root/'prepared.json', root/'spec.json'
+            prepared.write_text('{}')
+            spec.write_text(json.dumps({'tau':100., 'depths':100}))
+            base = ['generate_nongrey_grid.py', str(prepared), str(spec), str(root/'work')]
+            invalid = [
+                ['--initial-bottom-tau','300'],
+                ['--initial-bottom-tau','100','--composition-donor',str(root/'donor')],
+                ['--initial-bottom-tau','nan','--continuation-models',str(root/'donor')],
+                ['--initial-bottom-tau','300','--composition-donor',str(root/'donor'),
+                 '--initial-models',str(root/'other')],
+            ]
+            for arguments in invalid:
+                with self.subTest(arguments=arguments), patch.object(sys,'argv',base+arguments):
+                    with self.assertRaisesRegex(ValueError,'initial bottom depth'):
+                        main()
+            self.assertFalse((root/'work').exists())
+
+    def test_capacity_requires_matching_build_and_enforces_all_dimensions(self):
+        spec = dict(log_temperature=[31, 3.2, 4.2], log_density=[19, -13, -3],
+                    depths=100, atmosphere_frequencies=20000, opacity_frequencies=30000)
+        with self.assertRaisesRegex(ValueError, "compiled source capacity"):
+            validate_source_capacity({}, spec)
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            binary, header, receipt = [root/p for p in ["tlusty", "BASICS.FOR", "build.json"]]
+            binary.write_bytes(b"synthetic executable")
+            header.write_text("C     PARAMETER (MTABT=21)\n"
+                              "      PARAMETER (MTABT=35, MTABR=37,\n"
+                              "     * MDEPTH=400, MFREQ=32000, MFRTAB=30005) ! selected build\n")
+            sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+            receipt.write_text(json.dumps(dict(executable_sha256=sha(binary),
+                                               input_sha256={str(header): sha(header)})))
+            prepared = dict(tlusty=str(binary), executables={"tlusty": sha(binary)},
+                            tlusty_build=str(receipt), tlusty_build_sha256=sha(receipt))
+            self.assertEqual(validate_source_capacity(prepared, spec)["MTABT"], 35)
+            for key, value in [("log_temperature", [36, 3.2, 4.2]),
+                               ("log_density", [20, -13, -3]), ("depths", 401),
+                               ("atmosphere_frequencies", 32001), ("opacity_frequencies", 30006)]:
+                with self.subTest(key=key), self.assertRaises(ValueError):
+                    validate_source_capacity(prepared, dict(spec, **{key: value}))
+            binary.write_bytes(b"different executable")
+            with self.assertRaisesRegex(ValueError, "selected executable"):
+                validate_source_capacity(prepared, spec)
+            binary.write_bytes(b"synthetic executable")
+            header.write_text(header.read_text()+"C changed\n")
+            with self.assertRaisesRegex(ValueError, "header missing or changed"):
+                validate_source_capacity(prepared, spec)
+            receipt.write_text(receipt.read_text()+"\n")
+            with self.assertRaisesRegex(ValueError, "build record changed"):
+                validate_source_capacity(prepared, spec)
+
+    def test_explicit_relaxation_changes_only_numerical_input_and_fingerprint(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root/"data").mkdir()
+            table = root/"table.bin"
+            table.write_bytes(b"synthetic table")
+            spec = dict(alpha=1.9, atmosphere_frequencies=5000, depths=100,
+                        tau_top=1e-7, tau_bottom=1000.)
+            prepared = dict(data_sha256="synthetic", synple=str(root))
+            abundance, masses = composition(.999, 0, [0]*5)
+            plain, damped = root/"plain", root/"damped"
+            atmosphere_inputs(plain, prepared, spec, table, abundance, masses, 4600, 5.65)
+            atmosphere_inputs(damped, prepared, dict(spec, newton_relaxation=.3),
+                              table, abundance, masses, 4600, 5.65)
+            self.assertNotIn("ORELAX", (plain/"tas").read_text())
+            self.assertEqual((damped/"tas").read_text(),
+                             (plain/"tas").read_text()+"ORELAX=0.3\n")
+            for name in ["fort.5", "ember-masses.dat", "opacity.sha256"]:
+                self.assertEqual((plain/name).read_bytes(), (damped/name).read_bytes())
+            self.assertNotEqual(input_fingerprint("same-binary", plain),
+                                input_fingerprint("same-binary", damped))
+            tightened = root/"tightened"
+            atmosphere_inputs(tightened, prepared, dict(spec, temperature_convergence=1e-8),
+                              table, abundance, masses, 4600, 5.65)
+            self.assertEqual((tightened/"tas").read_text(),
+                             (plain/"tas").read_text().replace("CHMAX=1.e-6", "CHMAX=1e-08"))
+            for name in ["fort.5", "ember-masses.dat", "opacity.sha256"]:
+                self.assertEqual((plain/name).read_bytes(), (tightened/name).read_bytes())
+            self.assertNotEqual(input_fingerprint("same-binary", plain),
+                                input_fingerprint("same-binary", tightened))
+            # .17g formerly expanded 1e-7 to a 22-character token, aborting
+            # TLUSTY before it could read the atmosphere or solve any physics.
+            for threshold in [1e-7, 1.2e-7]:
+                changed = root/str(threshold)
+                atmosphere_inputs(changed, prepared, dict(spec, temperature_convergence=threshold),
+                                  table, abundance, masses, 4600, 5.65)
+                token = (changed/"tas").read_text().split("CHMAX=")[1].replace(",", " ").split()[0]
+                self.assertLessEqual(len(token), 6)
+                self.assertEqual(float(token), threshold)
+                self.assertEqual((changed/"tas").read_text(),
+                                 (plain/"tas").read_text().replace("CHMAX=1.e-6", "CHMAX="+token))
+            unsupported = root/"unsupported"
+            with self.assertRaisesRegex(ValueError, "six-character field"):
+                atmosphere_inputs(unsupported, prepared,
+                                  dict(spec, temperature_convergence=1.23456e-7),
+                                  table, abundance, masses, 4600, 5.65)
+            self.assertFalse(unsupported.exists())
+            bottom = root/"bottom-flux"
+            selected = dict(spec, bottom_integral_exclusion_depths=1)
+            with self.assertRaisesRegex(ValueError, "patched TLUSTY"):
+                atmosphere_inputs(bottom, prepared, selected, table, abundance, masses, 4600, 5.65)
+            from prepare_nongrey_sources import SOURCES, digest
+            name = "tlusty208-bottom-flux.patch"
+            patched = dict(prepared, patches={name:digest(SOURCES/name)})
+            atmosphere_inputs(bottom, patched, selected, table, abundance, masses, 4600, 5.65)
+            self.assertEqual((bottom/"tas").read_text(),
+                             (plain/"tas").read_text().replace("IDLST=0", "IDLST=1"))
+            for value in [-1, .5, 2, math.nan, math.inf]:
+                with self.assertRaisesRegex(ValueError, "must be 0 or 1"):
+                    atmosphere_inputs(root/"invalid-bottom", patched,
+                        dict(spec, bottom_integral_exclusion_depths=value), table, abundance, masses, 4600, 5.65)
+
+    def test_energy_balance_depth_is_explicit_and_inside_the_atmosphere(self):
+        from generate_nongrey_grid import energy_balance_tau_division
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root/"data").mkdir()
+            table = root/"table.bin"
+            table.write_bytes(b"synthetic table")
+            spec = dict(alpha=1.9, atmosphere_frequencies=5000, depths=100,
+                        tau_top=1e-7, tau=100., tau_bottom=1000.)
+            prepared = dict(data_sha256="synthetic", synple=str(root))
+            abundance, masses = composition(.999, 0, [0]*5)
+            plain, changed = root/"plain", root/"changed"
+            atmosphere_inputs(plain, prepared, spec, table, abundance, masses, 4800, 6.)
+            atmosphere_inputs(changed, prepared, dict(spec, energy_balance_tau_division=.0001),
+                              table, abundance, masses, 4800, 6.)
+            self.assertEqual((changed/"tas").read_text(),
+                             (plain/"tas").read_text().replace("TAUDIV=0.01", "TAUDIV=0.0001"))
+            for name in ["fort.5", "ember-masses.dat", "opacity.sha256"]:
+                self.assertEqual((plain/name).read_bytes(), (changed/name).read_bytes())
+            self.assertNotEqual(input_fingerprint("same-binary", plain),
+                                input_fingerprint("same-binary", changed))
+            for value in [0., spec["tau_top"], spec["tau"], math.inf, math.nan]:
+                with self.subTest(value=value), self.assertRaisesRegex(ValueError, "transition depth"):
+                    energy_balance_tau_division(dict(spec, energy_balance_tau_division=value))
+
+    def test_temperature_iteration_stays_below_independent_correction_limit(self):
+        from generate_nongrey_grid import temperature_convergence
+        self.assertEqual(temperature_convergence({}), 1e-6)
+        self.assertEqual(temperature_convergence(dict(temperature_convergence=1e-8)), 1e-8)
+        self.assertEqual(temperature_convergence(dict(temperature_convergence=5e-6)), 5e-6)
+        for value in [0., -1e-8, 1e-5, math.inf, math.nan]:
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "temperature convergence"):
+                temperature_convergence(dict(temperature_convergence=value))
+        with self.assertRaisesRegex(ValueError, "six-character field"):
+            temperature_convergence(dict(temperature_convergence=1.23456e-7))
+
+    def test_single_composition_uses_four_independent_opacity_workers(self):
+        barrier = threading.Barrier(4, timeout=5)
+        lock = threading.Lock()
+        active = 0
+        peak = 0
+        seen = []
+
+        def source(job):
+            nonlocal active, peak
+            with lock:
+                active += 1
+                peak = max(peak, active)
+                seen.append(job)
+            barrier.wait()
+            with lock:
+                active -= 1
+            return job
+
+        for planes in [["one"], ["one", "two"]]:
+            seen.clear()
+            expected = [(p, i, 1000 + 100*i) for p in planes
+                        for i in reversed(range(8))]
+            result = run_opacity_jobs(planes, list(range(1000, 1800, 100)), source, 8)
+            self.assertEqual(result, expected)
+            self.assertCountEqual(seen, expected)
+            self.assertEqual(peak, 4)
+            self.assertEqual(active, 0)
+
+    def test_failed_isotherm_cannot_be_returned_as_a_complete_opacity_family(self):
+        def source(job):
+            if job[1] == 1:
+                raise RuntimeError("source row failed validation")
+            return job
+
+        with self.assertRaisesRegex(RuntimeError, "failed validation"):
+            run_opacity_jobs(["one"], [1000, 2000, 3000], source, 4)
+
     def test_trial_column_scaling_retains_temperature_and_hydrostatic_relation(self):
         n=24
         mass=[10**(-5+6*i/(n-1)) for i in range(n)]
@@ -107,6 +490,25 @@ class SourceAcceptance(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'mass grid'):
             truncate_initial_structure(damaged,log,1000)
 
+    def test_seed_top_preserves_deeper_mesh(self):
+        n=60; tau=[10**(-9+12*i/(n-1)) for i in range(n)]
+        mass=[2*t for t in tau]; rows=[[3000+t**.25,1e12,1e-5,1e15]for t in tau]
+        seed=f'{n} -4\n'+'\n'.join(map(str,mass))+'\n'+'\n'.join(' '.join(map(str,r))for r in rows)+'\n'
+        log='FINAL MODEL ATMOSPHERE\n'+'\n'.join(f'{i+1} {m} {t} 3000 1e12 1e-5 1e7 -3 .5 .5 1'for i,(m,t)in enumerate(zip(mass,tau)))
+        words=truncate_initial_structure(seed,log,top_tau=1e-6).split()
+        cut=next(i for i,t in enumerate(tau)if t>=1e-6); count=n-cut
+        self.assertEqual(int(words[0]),count)
+        self.assertEqual(list(map(float,words[2:2+count])),mass[cut:])
+        self.assertEqual(list(map(float,words[2+count:])),[x for row in rows[cut:]for x in row])
+        both=truncate_initial_structure(seed,log,100.,top_tau=1e-6).split(); count=int(both[0])
+        self.assertEqual(float(both[2]),mass[cut]); self.assertAlmostEqual(float(both[1+count]),200.)
+        for top in (0.,-1.,float('nan'),1000.,100.):
+            with self.assertRaises(ValueError):truncate_initial_structure(seed,log,100.,top_tau=top)
+        with self.assertRaisesRegex(ValueError,'mass grid'):
+            truncate_initial_structure(seed,log.replace(f'1 {mass[0]} ','1 99 '),top_tau=1e-6)
+        with self.assertRaisesRegex(ValueError,'twenty'):
+            truncate_initial_structure(seed,log,top_tau=50.)
+
     def test_warm_composition_extension_preserves_complete_old_cells(self):
         old_axes = [[.3, .7], [0, .12], [2600, 2800, 3000, 3200], [4.9, 5.15, 5.4]]
         old = set(itertools.product(*old_axes))
@@ -144,6 +546,34 @@ class SourceAcceptance(unittest.TestCase):
         self.assertAlmostEqual(s["Pgas"],1e7,places=5)
         self.assertLess(s["tau_bracket"][0],100)
         self.assertGreater(s["tau_bracket"][1],100)
+
+    def test_fortran_three_digit_exponents(self):
+        # Captured from a converged260 K source: E24.16 drops the E when
+        # the exponent grows to three digits. These are finite electron densities.
+        for token, expected in [('1.0830427720391221-102', 1.0830427720391221e-102),
+                                ('-9.0089621066998618-103', -9.0089621066998618e-103),
+                                ('+.125+103', 1.25e102), ('2.5D-10', 2.5e-10)]:
+            self.assertEqual(source_float(token), expected)
+        for token in ('1.2-3-102', '1.2E-102junk', '*****'):
+            with self.assertRaises(ValueError): source_float(token)
+        log = self.log.replace('4000 1e12 ', '4000 1.0830427720391221-102 ')
+        self.assertEqual(self.parse(log=log), self.parse())
+        with self.assertRaisesRegex(ValueError, 'flux error'):
+            self.parse(log=log.replace('.8 .2 1\n', '.82 .2 1.02\n'))
+
+    def test_cold_checkpoint_can_seed_next_atmosphere(self):
+        from solve_column import valid_structure
+        mass = [10**(-3+i/10) for i in range(30)]
+        seed = '30 -4\n' + ' '.join(map(str, mass)) + '\n'
+        seed += '137.7 1.0830427720391221-102 1.758e-5 7e18\n' * 30
+        self.assertTrue(valid_structure(seed, 30))
+        self.assertTrue(valid_structure(resample_initial_structure(seed, 40), 40))
+        continued = continuation_structure(seed, 260., 6.5, 250., 6.5)
+        self.assertTrue(valid_structure(continued, 30))
+        electron = float(continued.split()[2+30+1])
+        self.assertAlmostEqual(electron/1.0830427720391221e-102, 260/250)
+        self.assertTrue(valid_structure(scale_initial_column(seed, 2.), 30))
+        self.assertFalse(valid_structure(seed.replace('1.0830427720391221-102', '-1.0830427720391221-102'), 30))
 
     def test_legacy_depth_metadata_preserves_exact_recorded_diagnostics(self):
         current=self.parse()
@@ -203,6 +633,16 @@ class SourceAcceptance(unittest.TestCase):
             self.assertAlmostEqual(a[1]*x,y/3+(1-x-y-.02)/4,places=14)
             self.assertAlmostEqual(a[0]*x,x,places=14)
             self.assertAlmostEqual(a[1]*w[1]*hm*x/mu,1-x-.02,places=14)
+
+    def test_pure_hydrogen_source_does_not_restore_solar_helium(self):
+        a,w=composition(1.,0.,[0.]*5)
+        mu=1.66053906660e-24; hm=1.67333e-24
+        self.assertEqual(a[0],1.)
+        self.assertTrue(all(0 < v < 1e-90 for v in a[1:]))
+        self.assertAlmostEqual(w[1]*hm/mu,4.,places=14)
+        self.assertAlmostEqual(sum(v*m for v,m in zip(a,w))*hm/mu,1.,places=13)
+        with self.assertRaises(ValueError):
+            composition(1.001,0.,[0.]*5)
 
     def test_initial_structure_preserves_hydrostatic_power_law(self):
         mass = [10**(-4+5*i/19) for i in range(20)]
@@ -271,6 +711,46 @@ class SourceAcceptance(unittest.TestCase):
                              "HMIX0=1.9,IFRSET=20000,ND=200,TAUFIR=1e-7,TAULAS=1000,TAUDIV=.01,CHMAX=1e-6,ILGDER=1,NITER=200,DPSILT=1.03,DERT=.001"}
         marker=f"EMBER ELEMENT MASSES: {w[0]} {w[1]}\nEMBER MOLECULAR EQUILIBRIUM TOLERANCE: 1e-8\n"
         source_inputs(inputs,spec,.55,.1,2800,5,marker)
+        bottom_spec = dict(spec, bottom_integral_exclusion_depths=1)
+        bottom_inputs = dict(inputs, parameters=inputs["parameters"].replace("IDLST=0", "IDLST=1"))
+        bottom_marker = marker+"EMBER BOTTOM TOTAL FLUX: IDLST=1\n"
+        source_inputs(bottom_inputs,bottom_spec,.55,.1,2800,5,bottom_marker)
+        with self.assertRaisesRegex(ValueError, "did not enable"):
+            source_inputs(bottom_inputs,bottom_spec,.55,.1,2800,5,marker)
+        with self.assertRaisesRegex(ValueError, "settings mismatch"):
+            source_inputs(bottom_inputs,spec,.55,.1,2800,5,bottom_marker)
+        with self.assertRaisesRegex(ValueError, "settings mismatch"):
+            source_inputs(inputs,bottom_spec,.55,.1,2800,5,bottom_marker)
+        precise = dict(spec, molecular_equilibrium_tolerance=1e-11)
+        precise_marker = marker.replace("TOLERANCE: 1e-8", "TOLERANCE: 1e-11")
+        source_inputs(inputs,precise,.55,.1,2800,5,precise_marker)
+        for declared, actual in [(spec, precise_marker), (precise, marker),
+                                 (precise, precise_marker+marker)]:
+            with self.assertRaisesRegex(ValueError,"molecular equilibrium tolerance mismatch"):
+                source_inputs(inputs,declared,.55,.1,2800,5,actual)
+        for value in [0, -1e-11, 1e-7, math.nan, math.inf]:
+            with self.assertRaisesRegex(ValueError,"invalid source molecular equilibrium tolerance"):
+                source_inputs(inputs,dict(spec,molecular_equilibrium_tolerance=value),
+                              .55,.1,2800,5,marker)
+        tightened = {**inputs, "parameters":inputs["parameters"].replace("CHMAX=1e-6", "CHMAX=1e-8")}
+        source_inputs(tightened,dict(spec,temperature_convergence=1e-8),.55,.1,2800,5,marker)
+        bounded = {**inputs, "parameters":inputs["parameters"].replace("CHMAX=1e-6", "CHMAX=5e-6")}
+        source_inputs(bounded,dict(spec,temperature_convergence=5e-6),.55,.1,2800,5,marker)
+        with self.assertRaisesRegex(ValueError,"settings mismatch"):
+            source_inputs(inputs,dict(spec,temperature_convergence=1e-8),.55,.1,2800,5,marker)
+        balanced = {**inputs, "parameters":inputs["parameters"].replace("TAUDIV=.01", "TAUDIV=.0001")}
+        with self.assertRaisesRegex(ValueError,"settings mismatch"):
+            source_inputs(balanced,spec,.55,.1,2800,5,marker)
+        source_inputs(balanced,dict(spec,energy_balance_tau_division=.0001),.55,.1,2800,5,marker)
+        with self.assertRaisesRegex(ValueError,"settings mismatch"):
+            source_inputs(inputs,dict(spec,energy_balance_tau_division=.0001),.55,.1,2800,5,marker)
+        with self.assertRaisesRegex(ValueError,"settings mismatch"):
+            source_inputs(inputs,dict(spec,newton_relaxation=.3),.55,.1,2800,5,marker)
+        source_inputs({**inputs,"parameters":inputs["parameters"]+",ORELAX=.3"},
+                      dict(spec,newton_relaxation=.3),.55,.1,2800,5,marker)
+        with self.assertRaisesRegex(ValueError,"settings mismatch"):
+            source_inputs({**inputs,"parameters":inputs["parameters"]+",ORELAX=1"},
+                          dict(spec,newton_relaxation=.3),.55,.1,2800,5,marker)
         with self.assertRaisesRegex(ValueError,"abundance mismatch"):
             source_inputs(inputs,spec,.55,0,2800,5,marker)
         with self.assertRaisesRegex(ValueError,"did not load"):
@@ -322,6 +802,28 @@ class SourceAcceptance(unittest.TestCase):
             p.write_bytes(blob+b"x")
             with self.assertRaisesRegex(ValueError,"trailing"):read_table(p)
 
+    def test_extended_opacity_density_rows(self):
+        def rec(fmt,*values):
+            b=struct.pack("<"+fmt,*values);n=struct.pack("<i",len(b));return n+b+n
+        prefix=b"".join(rec("4sdd",b"X   ",1.,1.) for _ in range(92))
+        prefix+=rec("id",1,10000)+rec("10i",*([1]*10))
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"opacity.bin"
+            for nr in [20,64,100]:
+                with self.subTest(density_rows=nr):
+                    blob=prefix+rec("3i",2,2,nr)+rec("2d",7.,8.)
+                    blob+=rec(f"{nr}d",*range(-nr,0))+rec(f"{2*nr}d",*range(2*nr))
+                    for f in [1e15,1e14]:
+                        blob+=rec("d",f)
+                        for j in range(nr):blob+=rec("2f",j+.5,j+1.5)
+                    p.write_bytes(blob);table=read_table(p)
+                    self.assertEqual(table["shape"],(2,nr,2))
+                    self.assertEqual(list(table["log_opacity"]),[v for j in range(nr) for v in [j+.5,j+1.5]]*2)
+                    p.write_bytes(blob[:-1])
+                    with self.assertRaisesRegex(ValueError,"truncated"):read_table(p)
+            p.write_bytes(prefix+rec("3i",2,2,101))
+            with self.assertRaisesRegex(ValueError,"dimensions"):read_table(p)
+
     def test_isotherms_preserve_source_cell_order(self):
         def rec(fmt,*values):
             data=struct.pack("<"+fmt,*values);m=struct.pack("<i",len(data));return m+data+m
@@ -346,6 +848,7 @@ class SourceAcceptance(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,"unordered"):
                     merge_isotherms(list(reversed(paths)),output)
 
+    @material_data
     def test_archived_reference_flux_convergence(self):
         root=Path(__file__).resolve().parents[1]/"data/atmosphere/sources/nongrey_validation"
         opacity={"temperature_K":[3000,15000],"density_g_cm3":[1e-12,1e-5]}
@@ -360,6 +863,7 @@ class SourceAcceptance(unittest.TestCase):
                 self.assertAlmostEqual(s["T"],9889.132721137456,places=7)
                 self.assertAlmostEqual(s["Pgas"],263084.78873140743,places=6)
 
+    @material_data
     def test_archived_electron_grid_matches_independent_state_log(self):
         root=Path(__file__).resolve().parents[1]/"data/atmosphere/sources/nongrey_validation"
         with tempfile.TemporaryDirectory() as d:
@@ -378,6 +882,7 @@ class SourceAcceptance(unittest.TestCase):
                     count+=1
                 self.assertEqual(count,nt*nr)
 
+    @material_data
     def test_archived_cool_molecular_density_closure(self):
         root=Path(__file__).resolve().parents[1]/"data/atmosphere/sources/nongrey_validation"
         log=gzip.decompress((root/"chemical-pilot-100-run.log.gz").read_bytes()).decode()
@@ -388,6 +893,7 @@ class SourceAcceptance(unittest.TestCase):
         self.assertAlmostEqual(s["T"],4031.7664955028854,places=7)
         self.assertAlmostEqual(s["source_density"],9.691865923733929e-5,places=12)
 
+    @material_data
     def test_archived_density_rollback_control_is_rejected(self):
         root=Path(__file__).resolve().parents[1]/"data/atmosphere/sources/nongrey_validation"
         log=gzip.decompress((root/"rollback-control-run.log.gz").read_bytes()).decode()
@@ -396,6 +902,7 @@ class SourceAcceptance(unittest.TestCase):
             source_state(log,changes,2800,5.15,
                          {"temperature_K":[1400,15000],"density_g_cm3":[1e-13,1e-3]})
 
+    @material_data
     def test_installed_physical_family_reimports_without_missing_cells(self):
         data=Path(__file__).resolve().parents[1]/"data/atmosphere"
         root=data/"sources/nongrey_gs98_z020"
@@ -403,7 +910,7 @@ class SourceAcceptance(unittest.TestCase):
         for name,expected in manifest["archive_files_sha256"].items():
             self.assertEqual(hashlib.sha256((root/name).read_bytes()).hexdigest(),expected,name)
         for name,expected in manifest["provenance"]["patches"].items():
-            self.assertEqual(hashlib.sha256((data/"sources"/name).read_bytes()).hexdigest(),expected,name)
+            self.assert_patch_digest(data/"sources"/name, expected)
         with tempfile.TemporaryDirectory() as temporary:
             d=Path(temporary)
             records=import_grid(root/"manifest.json",d/"grid.dat")
@@ -431,6 +938,7 @@ class SourceAcceptance(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,"output checksum mismatch"):
                 import_grid(d/"manifest.json",d/"bad.dat")
 
+    @material_data
     def test_archived_completed_structure_can_seed_a_new_source_run(self):
         from generate_nongrey_grid import completed_initial_structure
         root=Path(__file__).resolve().parents[1]/"data/atmosphere/sources/nongrey_gs98_z020"
@@ -448,6 +956,7 @@ class SourceAcceptance(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,"receipt checksum mismatch"):
                 completed_initial_structure(d,spec,3200,5.4,300)
 
+    @material_data
     def test_archived_native_convection_jacobian(self):
         root=Path(__file__).resolve().parents[1]
         report=json.loads((root/"docs/results/nongrey_convection_jacobian.json").read_text())
@@ -470,12 +979,13 @@ class SourceAcceptance(unittest.TestCase):
                 elif column==2:
                     self.assertLess(coefficient*finite_difference,0)
 
+    @material_data
     def test_archived_native_opacity_derivative_and_state_restoration(self):
         root=Path(__file__).resolve().parents[1]
         report=json.loads((root/"docs/results/nongrey_opacity_derivative.json").read_text())
         sources=root/"data/atmosphere/sources/nongrey_validation"
-        self.assertEqual(hashlib.sha256((sources.parent/"tlusty208-ember.patch").read_bytes()).hexdigest(),
-                         report["corrected_patch_sha256"])
+        self.assert_patch_digest(sources.parent/"tlusty208-ember.patch",
+                                 report["corrected_patch_sha256"])
         for name,expected in report["files"].items():
             self.assertEqual(hashlib.sha256((sources/name).read_bytes()).hexdigest(),expected)
         self.assertEqual(hashlib.sha256((root/"scripts/nongrey_opacity_derivative_probe.f").read_bytes()).hexdigest(),
@@ -494,6 +1004,7 @@ class SourceAcceptance(unittest.TestCase):
                     self.assertGreater(abs(mass),.001)
                     self.assertGreater(abs(pressure),.001)
 
+    @material_data
     def test_interrupted_checkpoint_is_only_a_verified_initial_guess(self):
         from generate_nongrey_grid import checkpoint_initial_structure
         root=Path(__file__).resolve().parents[1]
@@ -517,4 +1028,22 @@ class SourceAcceptance(unittest.TestCase):
                 checkpoint_initial_structure(d,.7,.12,3200,5.4)
 
 
-if __name__ == "__main__": unittest.main()
+if __name__ == "__main__":
+    modes = [flag for flag in ("--only-material-data", "--without-material-data")
+             if flag in sys.argv]
+    if len(modes) > 1:
+        raise SystemExit("choose one material-data test selection")
+    mode = modes[0] if modes else None
+    if mode:
+        sys.argv.remove(mode)
+
+    class SelectedLoader(unittest.TestLoader):
+        def getTestCaseNames(self, case):
+            names = super().getTestCaseNames(case)
+            if mode is None:
+                return names
+            return [name for name in names
+                    if bool(getattr(getattr(case, name), "material_data", False))
+                    == (mode == "--only-material-data")]
+
+    unittest.main(testLoader=SelectedLoader())

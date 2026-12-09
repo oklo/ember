@@ -1,6 +1,7 @@
 #include "ember/boundary.hpp"
 #include "ember/eos_composite.hpp"
 #include "ember/relaxation.hpp"
+#include "ember/evolution.hpp"
 #include "../examples/radiative_polytrope.hpp"
 #include <algorithm>
 #include <cmath>
@@ -27,6 +28,16 @@ static double distance(const Model& a, const Model& b) {
       error = std::max(error, std::abs(a.y[i][static_cast<Var>(v)] - b.y[i][static_cast<Var>(v)]) / scale);
     }
   return error;
+}
+static double energy_imbalance(const Model& m,const Model& previous,const Physics& p,double dt) {
+  long double power=0;const auto weights=nodal_mass_weights(m);
+  for(std::size_t i=0;i<m.size();++i) {
+    const auto e=p.eos->eval(m.T(i),m.rho(i),m.comp[i]);
+    const auto old=p.eos->eval(previous.T(i),previous.rho(i),previous.comp[i]);
+    power+=weights[i]*(p.nuclear->eval(m.T(i),m.rho(i),m.comp[i]).eps
+        -(e.E-old.E+e.P*(1/m.rho(i)-1/previous.rho(i)))/dt);
+  }
+  return static_cast<double>(power/m.y.back().L-1);
 }
 
 int main() {
@@ -96,6 +107,13 @@ int main() {
     check(r.converged && r.residual < 1e-9 && r.correction < 1e-8,
           "complete model satisfies residual and correction tolerances", r.residual);
     check(distance(initial, untouched) == 0.0, "relaxation leaves its input unchanged");
+    if(points==128)for(std::size_t threads:{2UL,4UL}) {
+      RelaxationOptions options;options.zone_threads=threads;
+      const auto parallel=relax(initial,p,benchmark.atmosphere,options);
+      check(parallel.converged && distance(parallel.model,r.model)==0
+            && parallel.iterations==r.iterations && parallel.residual==r.residual,
+            "parallel zones preserve the analytic stellar benchmark exactly");
+    }
     if (!r.converged) continue;
     const double error = std::abs(r.model.r(points - 1) / benchmark.reference.r(points - 1) - 1.0);
     check(error < 0.04, "radius approaches the independent Lane-Emden value", error);
@@ -120,6 +138,51 @@ int main() {
       check(distance(dynamic.model, r.model) < 1e-7,
             "an equilibrium stays fixed under a thermal step", distance(dynamic.model, r.model));
       check(dynamic.model.age == perturbed.age, "relaxation does not advance age or claim a time integrator");
+
+      auto trial=r.model;
+      for(auto& point:trial.y)point.L*=1+5e-6;
+      RelaxationOptions loose;loose.residual_tolerance=loose.correction_tolerance=1e-3;
+      loose.max_iterations=0;
+      const auto local_only=relax(trial,p,benchmark.atmosphere,loose,1e12,&r.model);
+      check(local_only.converged && std::abs(local_only.luminosity_balance)>4e-6,
+            "local stopping tests can leave a resolved global energy residual");
+      loose.luminosity_balance_tolerance=1e-9;
+      const auto incomplete=relax(trial,p,benchmark.atmosphere,loose,1e12,&r.model);
+      check(!incomplete.converged && incomplete.iterations==0,
+            "energy stopping check refuses an unfinished thermal solve");
+      loose.max_iterations=10;
+      const auto balanced=relax(trial,p,benchmark.atmosphere,loose,1e12,&r.model);
+      const double imbalance=energy_imbalance(balanced.model,r.model,p,1e12);
+      check(balanced.converged && std::abs(imbalance)<1e-9,
+            "extra Newton correction satisfies independently integrated first law",imbalance);
+      check(std::abs(imbalance-balanced.luminosity_balance)<1e-12,
+            "assembled energy residual matches the physical global balance");
+
+      // A boundary calculation has finite precision. Corrections to the
+      // interior energy balance must remain possible after the boundary
+      // residual reaches that precision, well below its acceptance limit.
+      class RoundedAtmosphere final : public Atmosphere {
+        const Atmosphere& base_;double spacing_;
+      public:
+        RoundedAtmosphere(const Atmosphere& a,double spacing):base_(a),spacing_(spacing){}
+        AtmosphereState eval(double T,double g,const Composition& c)const override {
+          auto a=base_.eval(T,g,c);
+          a.T=std::exp(spacing_*std::round(std::log(a.T)/spacing_));
+          a.P=std::exp(spacing_*std::round(std::log(a.P)/spacing_));
+          return a;
+        }
+        const char* name()const override{return "finite precision test atmosphere";}
+      };
+      for(double spacing:{1e-6,3e-6,1e-5}) {
+        RoundedAtmosphere rounded(benchmark.atmosphere,spacing);
+        auto displaced=r.model;
+        for(auto& point:displaced.y){point.L*=1.001;point.lnT+=.001;point.lnrho-=.001;}
+        const auto corrected=relax(displaced,p,rounded,loose,1e12,&r.model);
+        const double balance=energy_imbalance(corrected.model,r.model,p,1e12);
+        check(corrected.converged && corrected.residual<=loose.residual_tolerance
+              && corrected.correction<=loose.correction_tolerance && std::abs(balance)<1e-9,
+              "finite boundary precision does not block global energy convergence",balance);
+      }
     }
   }
 
@@ -157,6 +220,10 @@ int main() {
     Model invalid = initial; invalid.m.back() *= 0.99;
     rejects([&] { (void)relax(invalid, p, b.atmosphere); }, "surface mass must equal the model total mass");
     rejects([&] { (void)relax(initial, p, b.atmosphere, {}, 1.0); }, "thermal solve requires a previous model");
+    for(std::size_t threads:{0UL,65UL}) {
+      options={};options.zone_threads=threads;
+      rejects([&]{(void)relax(initial,p,b.atmosphere,options);},"invalid zone thread count rejected");
+    }
   }
   std::printf("%s (%d failures)\n", failures ? "FAILED" : "ALL PASS", failures);
   return failures ? 1 : 0;

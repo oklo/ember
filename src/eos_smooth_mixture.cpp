@@ -1,5 +1,6 @@
 #include "ember/eos_smooth_mixture.hpp"
 #include "ember/constants.hpp"
+#include "composition_spline.hpp"
 #include <algorithm>
 #include <cmath>
 #include <limits>
@@ -8,6 +9,7 @@
 
 namespace ember {
 namespace {
+using detail::SplineFactor;
 double xlogx(double n) {return n>0?n*std::log(n):0.;}
 double full_mixing(const Composition& c) {
   const double n1=c.X[0],n3=c.X[1]/3,n4=c.X[2]/4;
@@ -17,46 +19,6 @@ double full_mixing(const Composition& c) {
 double source_mixing(const Composition& c) {
   return constants::R_gas*(xlogx(c.X[0])+xlogx(c.X[1]/3+c.X[2]/4));
 }
-
-// Eliminate the two endpoint second derivatives with the not-a-knot
-// conditions, then factor the remaining tridiagonal system once per axis.
-class SplineFactor {
-public:
-  explicit SplineFactor(std::span<const double> x):h_(x.size()-1),d_(x.size()-2),
-      upper_(x.size()-2),lower_factor_(x.size()-2) {
-    if(x.size()<4)throw std::invalid_argument("composition spline needs four nodes");
-    for(std::size_t i=0;i<h_.size();++i)h_[i]=x[i+1]-x[i];
-    for(std::size_t k=0;k<d_.size();++k) {
-      d_[k]=2*(h_[k]+h_[k+1]);upper_[k]=h_[k+1];
-    }
-    d_.front()+=h_[0]*(h_[0]+h_[1])/h_[1];
-    upper_.front()-=h_[0]*h_[0]/h_[1];
-    const auto last=h_.size()-1;
-    d_.back()+=h_[last]*(h_[last-1]+h_[last])/h_[last-1];
-    for(std::size_t k=1;k<d_.size();++k) {
-      double lower=h_[k];
-      if(k+1==d_.size())lower-=h_[last]*h_[last]/h_[last-1];
-      lower_factor_[k]=lower/d_[k-1];d_[k]-=lower_factor_[k]*upper_[k-1];
-    }
-    for(double d:d_)if(!std::isfinite(d) || d==0)
-      throw std::runtime_error("singular composition spline");
-  }
-  // Reuse caller-owned scratch. No heap allocation during source-node solves.
-  void slopes(std::span<const double> v,std::span<double> m,std::span<double> s) const {
-    const auto n=v.size();
-    for(std::size_t i=1;i+1<n;++i)
-      s[i]=6*((v[i+1]-v[i])/h_[i]-(v[i]-v[i-1])/h_[i-1]);
-    for(std::size_t k=1;k<d_.size();++k)s[k+1]-=lower_factor_[k]*s[k];
-    s[n-2]/=d_.back();
-    for(std::size_t k=d_.size()-1;k>0;--k)s[k]=(s[k]-upper_[k-1]*s[k+1])/d_[k-1];
-    s[0]=((h_[0]+h_[1])*s[1]-h_[0]*s[2])/h_[1];
-    s[n-1]=((h_[n-3]+h_[n-2])*s[n-2]-h_[n-2]*s[n-3])/h_[n-3];
-    for(std::size_t i=0;i+1<n;++i)m[i]=(v[i+1]-v[i])/h_[i]-h_[i]*(2*s[i]+s[i+1])/6;
-    m[n-1]=(v[n-1]-v[n-2])/h_[n-2]+h_[n-2]*(s[n-2]+2*s[n-1])/6;
-  }
-private:
-  std::vector<double> h_,d_,upper_,lower_factor_;
-};
 
 // H Hermite basis in order: left value, left slope, right value, right slope.
 std::array<double,4> hydrogen_weights(double u,double h,unsigned d) {
@@ -111,12 +73,7 @@ SmoothMetalHelmholtzEos::SmoothMetalHelmholtzEos(const std::filesystem::path& pa
     }
   // Slope masks can be narrower than source masks near an isolated fragment.
   // Density inversion must see exactly the same contiguous support as eval.
-  for(auto& p:slopes_)for(std::size_t it=0;it+1<p->t_.size();++it) {
-    std::size_t hi=0;
-    while(hi<p->q_.size() && p->nodes_[it*p->q_.size()+hi].valid &&
-        p->nodes_[(it+1)*p->q_.size()+hi].valid)++hi;
-    p->supported_hi_[it]=hi;
-  }
+  for(auto& p:slopes_)p->initialize_support();
 }
 
 SmoothMetalHelmholtzEos::WeightedTables
@@ -173,6 +130,17 @@ std::optional<Eos::DensityRange> SmoothMetalHelmholtzEos::density_range(double T
   return result;
 }
 
+std::optional<Eos::DensityRange> SmoothMetalHelmholtzEos::density_range_near(double T,const Composition& c,double rho) const {
+  DensityRange result{0,std::numeric_limits<double>::infinity()};
+  const auto tables=weights(c,0,0);
+  for(const auto& w:tables.span()) {
+    const auto range=w.table->material_density_range_near(T,rho);
+    result.min=std::max(result.min,range.min);result.max=std::min(result.max,range.max);
+  }
+  if(result.min>=result.max)throw std::domain_error("smooth EOS: empty source overlap");
+  return result;
+}
+
 EosResponse SmoothMetalHelmholtzEos::eval_with_derivatives(double T,double rho,const Composition& c) const {
   auto f=residual_jet(T,rho,c,0,0);f[0][0]+=full_mixing(c);
   return helmholtz_response(T,rho,f);
@@ -209,6 +177,27 @@ CompositionPotentialResponse SmoothMetalHelmholtzEos::composition_potential(doub
   return result;
 }
 
+CompositionPotentialResponse SmoothMetalHelmholtzEos::regular_composition_potential(
+    double T,double rho,const Composition& c) const {
+  const auto f=residual_jet(T,rho,c,0,0);
+  if(c.X[2]<=0)throw std::domain_error("regular chemical derivatives require positive reference He4");
+  CompositionPotentialResponse result;result.phi=f[0][0]+full_mixing(c);
+  const double reference=-.25*constants::R_gas*(std::log(c.X[2]/4)+1);
+  const double reference_curvature=.25*constants::R_gas/c.X[2];
+  constexpr double mass[2]={1,3};
+  for(unsigned k=0;k<2;++k) {
+    const auto g=residual_jet(T,rho,c,k==0?1:0,k==1?1:0);
+    result.gradient[k]=g[0][0]+constants::R_gas/mass[k]*(1-std::log(mass[k]))+reference;
+    result.dgradient_dlnT[k]=g[1][0];result.dgradient_dlnRho[k]=g[0][1];
+    for(unsigned l=k;l<2;++l) {
+      const auto second=residual_jet(T,rho,c,(k==0?1:0)+(l==0?1:0),(k==1?1:0)+(l==1?1:0));
+      result.hessian[k][l]=result.hessian[l][k]=second[0][0]+reference_curvature;
+    }
+  }
+  result.gradient[1]-=.5*constants::R_gas*std::log(nuclides[1].A/nuclides[2].A);
+  return result;
+}
+
 CompositionPotentialResponse SmoothMetalHelmholtzEos::active_composition_potential(
     double T,double rho,const Composition& c,std::array<bool,2> active) const {
   if(active[0] && active[1])return composition_potential(T,rho,c);
@@ -238,6 +227,76 @@ CompositionPotentialResponse SmoothMetalHelmholtzEos::active_composition_potenti
     }
   }
   if(active[1])result.gradient[1]-=.5*constants::R_gas*std::log(nuclides[1].A/nuclides[2].A);
+  return result;
+}
+
+CompositionHeatResponse SmoothMetalHelmholtzEos::composition_heat(double T,double rho,
+    const Composition& c,std::array<bool,2> active,bool derivatives) const {
+  const auto f=residual_jet(T,rho,c,0,0);
+  // Validate the same caloric/stability conditions used by the structural EOS.
+  // The ideal mixing addition is constant in T,rho and cannot alter these.
+  (void)helmholtz_response(T,rho,f);
+  if((active[0] && c.X[0]<=0) || (active[1] && c.X[1]<=0) ||
+      ((active[0] || active[1]) && c.X[2]<=0))
+    throw std::domain_error("enthalpy derivatives require positive active species and He4");
+  const double denominator=f[0][1]+f[0][2];
+  if(!(denominator>0) || !std::isfinite(denominator))
+    throw std::domain_error("composition heat: nonpositive material compressibility");
+  CompositionHeatResponse result;
+  const double delta=(f[0][1]+f[1][1])/denominator;
+  const double radiation_delta=4*constants::a_rad*T*T*T/(3*rho*denominator);
+  if(!std::isfinite(delta))throw std::domain_error("composition heat: invalid thermal expansion");
+  if(!std::isfinite(radiation_delta))throw std::domain_error("composition heat: invalid radiation expansion");
+  result.material_delta=delta;
+  const double absent=std::numeric_limits<double>::quiet_NaN();
+  result.exchange_enthalpy.fill(absent);result.delta_partials.fill(absent);
+  result.radiation_enthalpy.fill(absent);
+  for(auto& row:result.enthalpy_partials)row.fill(absent);
+  for(auto& row:result.radiation_enthalpy_partials)row.fill(absent);
+  std::array<HelmholtzJet,2> gradients{};
+  for(unsigned k=0;k<2;++k)if(active[k]) {
+    const auto g=residual_jet(T,rho,c,k==0?1:0,k==1?1:0);
+    gradients[k]=g;
+    result.exchange_enthalpy[k]=T*(delta*g[0][1]-g[1][0]);
+    result.radiation_enthalpy[k]=T*radiation_delta*g[0][1];
+    if(!std::isfinite(result.exchange_enthalpy[k]))throw std::domain_error("composition heat: nonfinite enthalpy");
+    if(!std::isfinite(result.radiation_enthalpy[k]))throw std::domain_error("composition heat: nonfinite radiation enthalpy");
+  }
+  if(!derivatives)return result;
+  auto& d=result.delta_partials;
+  std::array<double,4> dr{radiation_delta*(3-(f[1][1]+f[1][2])/denominator),
+                        radiation_delta*(-1-(f[0][2]+f[0][3])/denominator),absent,absent};
+  d[0]=(f[1][1]+f[2][1]-delta*(f[1][1]+f[1][2]))/denominator;
+  d[1]=(f[0][2]+f[1][2]-delta*(f[0][2]+f[0][3]))/denominator;
+  if(!std::isfinite(d[0]) || !std::isfinite(d[1]))throw std::domain_error("composition heat: nonfinite thermal derivative");
+  for(unsigned k=0;k<2;++k)if(active[k]) {
+    const auto& g=gradients[k];
+    d[2+k]=(g[0][1]+g[1][1]-delta*(g[0][1]+g[0][2]))/denominator;
+    dr[2+k]=-radiation_delta*(g[0][1]+g[0][2])/denominator;
+    auto& h=result.enthalpy_partials[k];
+    h[0]=result.exchange_enthalpy[k]+T*(d[0]*g[0][1]+delta*g[1][1]-g[2][0]);
+    h[1]=T*(d[1]*g[0][1]+delta*g[0][2]-g[1][1]);
+    auto& hr=result.radiation_enthalpy_partials[k];
+    hr[0]=result.radiation_enthalpy[k]+T*(dr[0]*g[0][1]+radiation_delta*g[1][1]);
+    hr[1]=T*(dr[1]*g[0][1]+radiation_delta*g[0][2]);
+  }
+  // Reuse each symmetric composition Hessian jet for both enthalpy rows.
+  for(unsigned k=0;k<2;++k)if(active[k])for(unsigned l=k;l<2;++l)if(active[l]) {
+    const auto second=residual_jet(T,rho,c,(k==0?1:0)+(l==0?1:0),(k==1?1:0)+(l==1?1:0));
+    const double fixed_delta=T*(delta*second[0][1]-second[1][0]);
+    result.enthalpy_partials[k][2+l]=fixed_delta+T*d[2+l]*gradients[k][0][1];
+    result.enthalpy_partials[l][2+k]=fixed_delta+T*d[2+k]*gradients[l][0][1];
+    const double radiation_fixed_delta=T*radiation_delta*second[0][1];
+    result.radiation_enthalpy_partials[k][2+l]=radiation_fixed_delta+T*dr[2+l]*gradients[k][0][1];
+    result.radiation_enthalpy_partials[l][2+k]=radiation_fixed_delta+T*dr[2+k]*gradients[l][0][1];
+  }
+  for(unsigned k=0;k<2;++k)if(active[k]) {
+    if(!std::isfinite(result.exchange_enthalpy[k]))throw std::domain_error("composition heat: nonfinite enthalpy");
+    for(unsigned j=0;j<4;++j)if(j<2 || active[j-2])
+      if(!std::isfinite(result.enthalpy_partials[k][j]) || !std::isfinite(d[j])
+          || !std::isfinite(result.radiation_enthalpy_partials[k][j]) || !std::isfinite(dr[j]))
+        throw std::domain_error("composition heat: nonfinite derivative");
+  }
   return result;
 }
 } // namespace ember

@@ -29,6 +29,47 @@ public:
   OpacityState eval(double,double,const Composition&) const override {return {1,0,0};}
   const char* name() const override {return "test opacity";}
 };
+// Dense tables can have a supported interval even when the dilute branch
+// selected without a density guess has no overlap with the cold EOS.
+class DenseGas final:public Eos {
+public:
+  EosState eval(double T,double rho,const Composition& c) const override {
+    if(rho<1e3 || rho>1e5)throw std::domain_error("outside dense gas interval");
+    return gas_.eval(T,rho,c);
+  }
+  std::optional<DensityRange> density_range(double,const Composition&) const override {
+    throw std::domain_error("no dilute gas interval");
+  }
+  std::optional<DensityRange> density_range_near(double,const Composition&,double rho) const override {
+    if(rho<1e3 || rho>1e5)throw std::domain_error("no interval near this density");
+    return DensityRange{1e3,1e5};
+  }
+  const char* name() const override {return "dense test gas";}
+private:
+  Gas gas_;
+};
+// The same pressure has roots in two disconnected supported intervals.
+// Reusing a seed must honor the branch selected by the caller's guess.
+class SplitGas final:public Eos {
+public:
+  double exponent=1;
+  EosState eval(double T,double rho,const Composition& c) const override {
+    const bool dense=rho>=10 && rho<=20;
+    if(!dense && !(rho>=1 && rho<=2))throw std::domain_error("masked density");
+    const double n=dense?2*exponent:exponent;
+    EosState s{};s.P=T*(1+c.h1())*std::pow(rho/(dense?10:1),n);
+    s.chiRho=n;s.chiT=1;s.delta=1/n;return s;
+  }
+  std::optional<DensityRange> density_range(double,const Composition&) const override {
+    return DensityRange{1,2};
+  }
+  std::optional<DensityRange> density_range_near(double,const Composition&,double rho) const override {
+    if(rho>=1 && rho<=2)return DensityRange{1,2};
+    if(rho>=10 && rho<=20)return DensityRange{10,20};
+    throw std::domain_error("masked density");
+  }
+  const char* name() const override {return "split test gas";}
+};
 double jacobian_error(const Model& m,const Physics& p) {
   const auto a=zone_residual(m,0,p,0),b=zone_residual_numerical(m,0,p,0,nullptr,1e-5);
   double worst=0;
@@ -74,6 +115,37 @@ int main() {
     derivative=std::max(derivative,std::abs((plus.B-minus.B)/(2*h)-d[k])/std::max(1.,std::abs(d[k])));
   }
   check(derivative<2e-7,"nonideal EOS buoyancy derivatives match independent perturbations",derivative);
+  DenseGas dense;
+  const auto dense_exact=composition_buoyancy(dense,T,100*P,1,contrast,inner,outer,1e4);
+  set_composition_buoyancy_reuse(1e-4,true);
+  bool dense_reused=false;
+  try {
+    const auto first=composition_buoyancy(dense,T,100*P,1,contrast,inner,outer,1e4);
+    const auto next=composition_buoyancy(dense,T,100*P,1,contrast,inner,outer,1e4);
+    const auto stats=composition_buoyancy_reuse_statistics();
+    dense_reused=std::abs(first.B-dense_exact.B)<1e-10
+        && next.B==first.B && stats.hits>0;
+  } catch(const std::domain_error&) {}
+  check(dense_reused,"buoyancy reuse selects the dense connected EOS interval");
+  set_composition_buoyancy_reuse(0);
+  {
+    SplitGas split;
+    auto parcel_a=solar_scaled(.5,.02),parcel_b=solar_scaled(.51,.02);
+    const double split_expected=std::log((1+parcel_a.h1())/(1+parcel_b.h1()))/contrast;
+    const auto first=composition_buoyancy(split,1,2.4,1,contrast,parcel_a,parcel_b,1.5);
+    const auto other=composition_buoyancy(split,1,2.4,1,contrast,parcel_a,parcel_b,15);
+    check(std::abs(first.B-split_expected)<1e-11 && std::abs(other.B-.5*split_expected)<1e-11,
+          "an old seed cannot choose a different supported density branch");
+    split.exponent=1.5;
+    const auto changed=composition_buoyancy(split,1,2.4,1,contrast,parcel_a,parcel_b,15);
+    check(std::abs(changed.B-split_expected/3)<1e-11,
+          "old density seeds are solved again after changing the EOS");
+    parcel_b=solar_scaled(.51001,.02);
+    const double next_split_expected=std::log((1+parcel_a.h1())/(1+parcel_b.h1()))/(3*contrast);
+    const auto nearby=composition_buoyancy(split,1,2.4,1,contrast,parcel_a,parcel_b,15);
+    check(std::abs(nearby.B-next_split_expected)<1e-11,
+          "nearby composition uses the current pressure root");
+  }
   Model m;m.M=.1*constants::Msun;m.m={.4*m.M,m.M};m.comp={inner,outer};
   m.y={{std::log(3e9),std::log(gas.rho_from_PT(T,P,inner)),std::log(T),0},
        {std::log(4e9),std::log(gas.rho_from_PT(.98*T,P*std::exp(contrast),outer)),std::log(.98*T),0}};
@@ -86,9 +158,12 @@ int main() {
   luminosity(.6);
   check(schwarzschild_mixing_regions(m,physics).size()==1 && convective_mixing_regions(m,physics).size()==2,
         "mixing partition honors Ledoux barrier while Schwarzschild control remains explicit");
+  {const auto margin=convective_stability_margins(m,physics);
+   check(margin.size()==1 && margin[0]<=0 && std::isfinite(margin[0]),"stability margin is non-positive at a Ledoux boundary face");}
   check(jacobian_error(m,physics)<2e-6,"stable stratified structure Jacobian",jacobian_error(m,physics));
   luminosity(.6+b.B);
   check(convective_mixing_regions(m,physics).size()==1,"supercritical flux connects convective mixing region");
+  check(convective_stability_margins(m,physics).at(0)>0,"stability margin is positive on a mixing face");
   check(jacobian_error(m,physics)<2e-6,"unstable stratified structure Jacobian",jacobian_error(m,physics));
   m.comp[1]=inner;luminosity(.8);
   auto schwarzschild=physics;schwarzschild.criterion=ConvectiveCriterion::schwarzschild;

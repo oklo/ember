@@ -41,3 +41,28 @@ Composition solar_scaled(double X, double Z) {
 }
 
 } // namespace ember
+
+namespace ember {
+namespace {
+// GS98 indices of the sidecar groups: O (2), Ne (3), Fe (17); residual R = every other element except C (0), N (1).
+constexpr std::size_t GROUP_O=2,GROUP_NE=3,GROUP_FE=17;
+std::size_t group_of(std::size_t j){return j==GROUP_O?0:j==GROUP_NE?1:j==GROUP_FE?2:3;}
+struct GroupTotals {double inert{},group[4]{};};
+GroupTotals group_totals(){GroupTotals t;for(std::size_t j=2;j<gs98_metals.size();++j){t.inert+=gs98_metals[j].fraction;t.group[group_of(j)]+=gs98_metals[j].fraction;}return t;}
+}
+double Composition::metal_species_fraction(std::size_t j) const {
+  if(j>=gs98_metals.size())throw std::out_of_range("metal_species_fraction: index");
+  if(!inert_group_shares || j<2)return gs98_metals[j].fraction;
+  static const GroupTotals t=group_totals();const auto& f=*inert_group_shares;
+  // inert pattern fraction of Z, times the group share, times the element's pattern weight inside its group
+  const std::size_t k=group_of(j);
+  return t.inert*f[k]*gs98_metals[j].fraction/t.group[k];
+}
+double Composition::group_ion_moment(int power) const {
+  if(!inert_group_shares)return gs98_ion_moment(power);
+  double sum=0;
+  for(std::size_t j=0;j<gs98_metals.size();++j){double w=metal_species_fraction(j)/gs98_metals[j].mass_number;
+    for(int i=0;i<power;++i)w*=gs98_metals[j].charge;sum+=w;}
+  return sum;
+}
+} // namespace ember

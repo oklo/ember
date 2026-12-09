@@ -23,6 +23,10 @@ public:
 };
 class Gas final:public Eos {
 public:
+  double solid{},solid_density{};
+  double solid_fraction(double,double rho,const Composition&) const override {
+    return rho>=solid_density?solid:0.;
+  }
   EosState eval(double T,double rho,const Composition& c) const override {
     const double R=constants::R_gas*(c.mu_ions_inv()+c.mu_elec_inv());
     EosState s{};s.P=R*rho*T;s.cv=1.5*R;s.cp=2.5*R;s.delta=s.chiT=s.chiRho=1;s.grad_ad=.4;return s;
@@ -101,11 +105,42 @@ int main() {
   };
   luminosity(.5);auto coefficients=secular_mixing_diffusivities(m,physics);
   check(coefficients[0]>0 && convective_mixing_regions(m,physics).size()==2,"semiconvection acts between Schwarzschild and Ledoux thresholds");
+  eos.solid=1;
+  check(secular_mixing_diffusivities(m,physics)[0]==0,"crystalline material excludes fluid semiconvection");
+  eos.solid=0;
+  m.luminosity_grid=LuminosityGrid::volume_faces;
+  auto face_coefficients=secular_mixing_diffusivities(m,physics);
+  check(std::abs(face_coefficients[0]/coefficients[0]-1)<2e-14,
+        "isothermal face and nodal semiconvection agree to arithmetic precision");
+  m.y[1].L=-3*m.y[0].L;
+  check(secular_mixing_diffusivities(m,physics)==face_coefficients,
+        "semiconvection uses face luminosity, independent of the next volume flux");
+  m.luminosity_grid=LuminosityGrid::mass_nodes;
   luminosity(2);check(secular_mixing_diffusivities(m,physics)[0]==0,"MLT-unstable face excludes secular transport");
+  check(convective_mixing_regions(m,physics).size()==1 && convective_mixing_faces(m,physics)[0].diffusivity>0,
+        "liquid fixture supports instantaneous and finite convection");
+  eos.solid_density=.5*(m.rho(0)+m.rho(1));eos.solid=1;
+  check(convective_mixing_regions(m,physics).size()==2 && finite_mixing_conductances(m,physics)[0]==0,
+        "one solid endpoint prevents fluid mixing across the face");
+  eos.solid_density=0;eos.solid=.499;
+  check(convective_mixing_regions(m,physics).size()==1,"liquid-majority material retains fluid convection");
+  eos.solid=.5;
+  check(convective_mixing_regions(m,physics).size()==2,"half-solid convention applies at its boundary");
+  eos.solid=0;
   std::swap(m.comp[0],m.comp[1]);
   m.y[0].lnrho=std::log(eos.rho_from_PT(T,P,m.comp[0]));m.y[1].lnrho=std::log(eos.rho_from_PT(T,P*std::exp(contrast),m.comp[1]));
   luminosity(-.1);coefficients=secular_mixing_diffusivities(m,physics);
   check(coefficients[0]>0,"thermohaline mixing acts for thermally stable inverted composition");
+  eos.solid=1;
+  check(secular_mixing_diffusivities(m,physics)[0]==0,"crystalline material excludes fluid thermohaline mixing");
+  eos.solid=0;
+  m.luminosity_grid=LuminosityGrid::volume_faces;
+  face_coefficients=secular_mixing_diffusivities(m,physics);
+  check(std::abs(face_coefficients[0]/coefficients[0]-1)<2e-14,
+        "isothermal face and nodal thermohaline coefficients agree to arithmetic precision");
+  m.y[1].L=-3*m.y[0].L;
+  check(secular_mixing_diffusivities(m,physics)==face_coefficients,
+        "thermohaline mixing uses face luminosity, independent of the next volume flux");
   physics.alpha_semiconvection=physics.alpha_thermohaline=0;
   check(secular_mixing_diffusivities(m,physics)[0]==0,"zero efficiencies retain explicit no-secular-mixing control");
   return failures?1:0;

@@ -10,6 +10,17 @@ struct CompositionPotentialResponse {
   std::array<double,2> gradient{}, dgradient_dlnT{}, dgradient_dlnRho{};
   std::array<std::array<double,2>,2> hessian{};
 };
+struct CompositionHeatResponse {
+  double material_delta{};
+  std::array<double,2> exchange_enthalpy{}; // erg/g, independent species replace He4
+  // Coordinates ln T, ln rho, XH, X3, with the metal inventory fixed.
+  std::array<double,4> delta_partials{};
+  std::array<std::array<double,4>,2> enthalpy_partials{};
+  // Additional composition enthalpy of radiation in a pressure-balanced LTE
+  // fluid parcel, separate from the microscopic material convention.
+  std::array<double,2> radiation_enthalpy{};
+  std::array<std::array<double,4>,2> radiation_enthalpy_partials{};
+};
 
 // Explicit, independently selectable composition interpolation. Requires
 // three or four He3 planes; uses a quadratic or cubic polynomial there,
@@ -27,13 +38,25 @@ public:
   EosResponse eval_with_derivatives(double,double,const Composition&) const override;
   EosCompositionResponse composition_response(double,double,const Composition&) const override;
   CompositionPotentialResponse composition_potential(double,double,const Composition&) const;
+  // Finite chemical part psi_k = Phi_k - (R_gas/A_k)*ln(X_k).
+  // Returned gradient/Hessian are psi and dpsi/dX; phi remains full F/T.
+  // Defined at XH=0 or X3=0, with positive reference He4. The omitted ideal
+  // logarithm must be treated analytically in a finite species flux.
+  CompositionPotentialResponse regular_composition_potential(double,double,const Composition&) const;
   // Select independent directions [H1 replacing He4, He3 replacing He4].
   // Only selected species and the He4 reference must be positive. Derivatives
   // in unselected directions are NaN, not zero; phi always remains defined.
   // Selecting neither returns only phi. No absent species is given a floor.
   CompositionPotentialResponse active_composition_potential(
       double,double,const Composition&,std::array<bool,2> active) const;
+  // Material partial enthalpy differences and analytic derivatives. Radiation
+  // is excluded from delta. Unselected species and their composition partials
+  // are NaN, as in active_composition_potential; no abundance floor is used.
+  // Separate radiation fields give the extra isobaric parcel coefficient.
+  CompositionHeatResponse composition_heat(double,double,const Composition&,
+      std::array<bool,2> active,bool derivatives=true) const;
   std::optional<DensityRange> density_range(double,const Composition&) const override;
+  std::optional<DensityRange> density_range_near(double,const Composition&,double) const override;
   const char* name() const override {
     return "FreeEOS GS98 smooth H/He3 potential; trace K omission and isotope approximation";
   }

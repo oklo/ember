@@ -22,7 +22,7 @@ struct EosState {
   double Gamma1{};   // dlnP/dlnrho at constant S
   double delta{};    // -dlnrho/dlnT at constant P
   double mu{};       // mean molecular weight
-  double free_e{};   // free electrons per nucleon
+  double free_e{};   // free electrons per nucleus (NaN if unavailable)
 
   // Derived, so callers never re-derive them inconsistently.
   double dPdT_rho(double T)     const { return P * chiT / T; }
@@ -44,17 +44,34 @@ struct EosCompositionResponse {
   std::array<double,2> dP{}, dE{};
 };
 
-class Eos {
+// Tabulated atmospheres supply T and P independently of the interior EOS.
+// They need only a density inversion, which may come from the envelope source.
+class PressureDensity {
+public:
+  virtual ~PressureDensity() = default;
+  virtual double rho_from_PT(double T, double P, const Composition&,
+                             double rho_guess = 0.0) const = 0;
+};
+
+class Eos : public PressureDensity {
 public:
   virtual ~Eos() = default;
   virtual EosState eval(double T, double rho, const Composition&) const = 0;
   virtual const char* name() const = 0;
+  // Mass fraction in the solid phase selected by this material model.
+  // Gas/liquid providers retain zero; wrappers must preserve phase information.
+  virtual double solid_fraction(double, double, const Composition&) const { return 0.; }
   // A pressure/entropy table can support static structure without a reliable
   // caloric energy. Such implementations return false and E=NaN; time-
   // dependent structure must reject them before using E or its derivatives.
   virtual bool has_internal_energy() const { return true; }
   struct DensityRange { double min, max; };
   virtual std::optional<DensityRange> density_range(double, const Composition&) const { return {}; }
+  // Select the connected supported interval containing an existing state.
+  // A table inversion must not cross a masked interval to find another root.
+  virtual std::optional<DensityRange> density_range_near(double T,const Composition& c,double) const {
+    return density_range(T,c);
+  }
   virtual EosResponse eval_with_derivatives(double, double, const Composition&) const {
     throw std::logic_error("Eos: analytic transport derivatives are not implemented");
   }
@@ -68,7 +85,7 @@ public:
   // Invalid states and failure to converge throw; no approximate density is
   // returned as if the pressure constraint had been satisfied.
   virtual double rho_from_PT(double T, double P, const Composition&,
-                     double rho_guess = 0.0) const;
+                     double rho_guess = 0.0) const override;
 };
 
 // Ideal gas + radiation + analytic Fermi-Dirac electron degeneracy.

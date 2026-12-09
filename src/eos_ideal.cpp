@@ -4,6 +4,8 @@
 #include "fermi.hpp"
 #include <algorithm>
 #include <cmath>
+#include <iomanip>
+#include <sstream>
 #include <limits>
 #include <stdexcept>
 
@@ -109,39 +111,68 @@ double Eos::rho_from_PT(double T, double P, const Composition& comp,
   if (!std::isfinite(T) || !(T > 0.0) || !std::isfinite(P) || !(P > 0.0)
       || !std::isfinite(rho_guess) || rho_guess < 0.0)
     throw std::domain_error("Eos::rho_from_PT: invalid T, P, or density guess");
-  double rho = rho_guess > 0.0 ? rho_guess
-             : P / (comp.mu_ions_inv() + comp.mu_elec_inv()) / (R_gas * T);
-  double lo=-std::numeric_limits<double>::infinity(),hi=std::numeric_limits<double>::infinity();
-  if(const auto bounds=density_range(T,comp)) {
-    if(!(bounds->min>0) || !std::isfinite(bounds->max) || bounds->min>=bounds->max)
-      throw std::domain_error("Eos::rho_from_PT: invalid density bounds");
-    lo=std::log(bounds->min);hi=std::log(bounds->max);
-    if(eval(T,bounds->min,comp).P>P || eval(T,bounds->max,comp).P<P)
-      throw std::domain_error("Eos::rho_from_PT: pressure outside supported density interval");
-    rho=std::clamp(rho,bounds->min,bounds->max);
+  const auto solve=[&](double guess) {
+    double rho = guess > 0.0 ? guess
+               : P / (comp.mu_ions_inv() + comp.mu_elec_inv()) / (R_gas * T);
+    double lo=-std::numeric_limits<double>::infinity(),hi=std::numeric_limits<double>::infinity();
+    const auto bounds=guess>0?density_range_near(T,comp,guess):density_range(T,comp);
+    if(bounds) {
+      if(!(bounds->min>0) || !std::isfinite(bounds->max) || bounds->min>=bounds->max)
+        throw std::domain_error("Eos::rho_from_PT: invalid density bounds");
+      lo=std::log(bounds->min);hi=std::log(bounds->max);
+      // The tabulated range bounds possible queries, not thermodynamic stability
+      // throughout that range. Start near the requested state: a remote unstable
+      // interpolant must not veto an otherwise valid local pressure inversion.
+      // Every density used below still passes the EOS's own stability checks.
+      rho=std::clamp(rho,bounds->min,bounds->max);
+    }
+    for (int it = 0; it < 200; ++it) {
+      if (!std::isfinite(rho) || !(rho > 0.0))
+        throw std::domain_error("Eos::rho_from_PT: density outside representable range");
+      const EosState s = eval(T, rho, comp);
+      if (!std::isfinite(s.P) || !(s.P > 0.0) || !std::isfinite(s.chiRho) || !(s.chiRho > 0.0))
+        throw std::domain_error("Eos::rho_from_PT: invalid EOS pressure or density derivative");
+      if (s.chiRho < 32.0 * std::numeric_limits<double>::epsilon())
+        throw std::domain_error("Eos::rho_from_PT: density is unresolved by total pressure");
+      const double f = std::abs(s.P - P) < 0.5 * P
+          ? std::log1p((s.P - P) / P) : std::log(s.P) - std::log(P);
+      double step = f / s.chiRho;
+      // A small relative pressure residual alone is insufficient when radiation
+      // dominates: require convergence in the inferred density as well.
+      if (std::abs(f) < 1e-12 && std::abs(step) < 1e-10) return rho;
+      if (step >  0.7) step =  0.7;
+      if (step < -0.7) step = -0.7;
+      const double r=std::log(rho);
+      if(f<0)lo=r;else hi=r;
+      const double next=r-step;
+      const double candidate=std::exp(next>lo && next<hi?next:.5*(lo+hi));
+      if(candidate==rho) {
+        std::ostringstream message;
+        message<<std::scientific<<std::setprecision(3)
+          <<"Eos::rho_from_PT: no supported density resolves the requested pressure"
+          <<"; T="<<T<<", P="<<P<<", rho="<<rho<<", X="<<comp.X[0]
+          <<", He3="<<comp.X[1]<<", Z="<<comp.Z()<<", lnP_error="<<f;
+        if(bounds)message<<", density_range=["<<bounds->min<<','<<bounds->max<<']';
+        throw std::domain_error(message.str());
+      }
+      rho=candidate;
+    }
+    throw std::runtime_error("Eos::rho_from_PT: density inversion did not converge");
+  };
+  try{return solve(rho_guess);}
+  catch(const std::domain_error&) {
+    // A displaced parcel can start inside a masked interval even when its
+    // pressure root is supported nearby. Retry a bounded set of local seeds;
+    // each attempt keeps the original bounds, EOS checks and root tolerance.
+    if(rho_guess==0)throw;
+    const double initial=std::log(rho_guess);
+    for(double distance:{.1,.25,.5,.7})for(double sign:{1.,-1.}) {
+      const double candidate=std::exp(initial+sign*distance);
+      if(!(candidate>0 && std::isfinite(candidate)))continue;
+      try{return solve(candidate);}catch(const std::domain_error&){}
+    }
+    throw;
   }
-  for (int it = 0; it < 200; ++it) {
-    if (!std::isfinite(rho) || !(rho > 0.0))
-      throw std::domain_error("Eos::rho_from_PT: density outside representable range");
-    const EosState s = eval(T, rho, comp);
-    if (!std::isfinite(s.P) || !(s.P > 0.0) || !std::isfinite(s.chiRho) || !(s.chiRho > 0.0))
-      throw std::domain_error("Eos::rho_from_PT: invalid EOS pressure or density derivative");
-    if (s.chiRho < 32.0 * std::numeric_limits<double>::epsilon())
-      throw std::domain_error("Eos::rho_from_PT: density is unresolved by total pressure");
-    const double f = std::abs(s.P - P) < 0.5 * P
-        ? std::log1p((s.P - P) / P) : std::log(s.P) - std::log(P);
-    double step = f / s.chiRho;
-    // A small relative pressure residual alone is insufficient when radiation
-    // dominates: require convergence in the inferred density as well.
-    if (std::abs(f) < 1e-12 && std::abs(step) < 1e-10) return rho;
-    if (step >  0.7) step =  0.7;
-    if (step < -0.7) step = -0.7;
-    const double r=std::log(rho);
-    if(f<0)lo=r;else hi=r;
-    const double next=r-step;
-    rho=std::exp(next>lo && next<hi?next:.5*(lo+hi));
-  }
-  throw std::runtime_error("Eos::rho_from_PT: density inversion did not converge");
 }
 
 } // namespace ember

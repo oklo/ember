@@ -1,0 +1,9 @@
+# Ember reporting preferences
+
+When Greg asks for the **grid table** or **laptop table**, use `python3 -B scripts/solar_grid/grid_diagnostics.py` from the project root. With no arguments it prints both tables from one observation. Use `--table grid` or `--table laptops` for a single table. Add `--csv-dir out/solar-grid-z01648-nov23/first-pass/diagnostics` when providing downloadable copies.
+
+The grid table covers all 30 nominal masses at initial Z = 0.016482259798651158, including 0.01–0.07 M☉. Show age from birth, effective temperature, central hydrogen when available, the nuclear, cooling/contraction and deposited radioactive shares of surface luminosity, the machine, and run status. Use the first downward 1 K crossing for completed tracks and the latest birth-connected accepted model for the others. Keep the interpolated endpoints provisional. Preserve signed cooling/contraction as the energy-budget remainder. Percentages can exceed 100 or be negative.
+
+The laptop table has one row each for **This laptop**, **2012 laptop** and **2019 laptop**. Report the actual work, including stellar evolution, atmosphere columns, opacity calculations, idle time, and unavailable hosts. During table work the stellar values describe the associated mass at its last accepted model. Use `--offline` for a disconnected report and distinguish the last observation from current activity. Include the observation time in each report.
+
+Greg wants the controller to queue sensible work autonomously, prioritize birth-to-1 K tracks, and use the minimum targeted table work needed to advance them. Ember may use one third of this laptop. On the older laptops the CPU quota is three quarters of logical CPUs (6 on the 2012 and 9 on the 2019). The memory allowance is half the installed RAM (4 GiB and 8 GiB respectively).

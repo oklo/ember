@@ -95,6 +95,8 @@ def main():
     p.add_argument("cache", type=Path)
     p.add_argument("--compiler", default="gfortran")
     p.add_argument("--offline", action="store_true")
+    p.add_argument("--cold-algebra", action="store_true",
+                   help="avoid overflow and artificial pressure floors in cold LTE opacity and atmosphere calculations")
     a = p.parse_args()
     root = a.cache.resolve(); downloads = root / "downloads"
     downloads.mkdir(parents=True, exist_ok=True)
@@ -108,6 +110,32 @@ def main():
     for name, directory in [("tlusty208", tl), ("synspec54", sy)]:
         with (SOURCES / (name + "-ember.patch")).open("rb") as patch:
             run(["patch", "-p1", "--batch"], directory, root / (name + "-patch.log"), patch)
+    with (SOURCES / "tlusty208-russel.patch").open("rb") as patch:
+        run(["patch", "-p1", "--batch"], tl, root / "tlusty-russel-patch.log", patch)
+    for name, directory in [("tlusty208", tl), ("synspec54", sy)]:
+        with (SOURCES / (name + "-absent-molecules.patch")).open("rb") as patch:
+            run(["patch", "-p1", "--batch"], directory,
+                root / (name + "-absent-molecules-patch.log"), patch)
+    with (SOURCES / "synspec54-molecular-rewind.patch").open("rb") as patch:
+        run(["patch", "-p1", "--batch", "--fuzz=0"], sy,
+            root / "synspec-molecular-rewind-patch.log", patch)
+    with (SOURCES / "tlusty208-temperature-axis.patch").open("rb") as patch:
+        run(["patch", "-p1", "--batch", "--fuzz=0"], tl,
+            root / "tlusty-temperature-axis-patch.log", patch)
+    with (SOURCES / "tlusty208-radiation-moments.patch").open("rb") as patch:
+        run(["patch", "-p1", "--batch", "--fuzz=0"], tl,
+            root / "tlusty-radiation-moments-patch.log", patch)
+    with (SOURCES / "tlusty208-bottom-flux.patch").open("rb") as patch:
+        run(["patch", "-p1", "--batch", "--fuzz=0"], tl,
+            root / "tlusty-bottom-flux-patch.log", patch)
+    if a.cold_algebra:
+        for name, directory in [("synspec54-cold-algebra.patch", sy),
+                                ("synspec54-cold-pressure-floor.patch", sy),
+                                ("synspec54-neutral-limit.patch", sy),
+                                ("tlusty208-cold-pressure-floor.patch", tl)]:
+            with (SOURCES / name).open("rb") as patch:
+                run(["patch", "-p1", "--batch", "--fuzz=0"], directory,
+                    root / (name + ".log"), patch)
     flags = [a.compiler, "-O2", "-g", "-fno-automatic", "-std=legacy", "-fallow-argument-mismatch"]
     run(flags + ["-fcheck=bounds", "-fbacktrace", "-o", "tlusty.exe", "tlusty208.f"], tl / "tlusty", root / "tlusty-build.log")
     run(flags + ["-fcheck=bounds", "-fbacktrace", "-o", "synspec54", "synspec54.f"],
@@ -142,11 +170,15 @@ def main():
         "tlusty_source": str(tl), "benchmark_tables": str(tables),
         "line_lists": binary,
         "inputs": {name: {"url": url, "sha256": sha} for name, (url, sha) in ASSETS.items()},
-        "patches": {name: digest(SOURCES / name) for name in ["tlusty208-ember.patch", "synspec54-ember.patch", "synspec54-sampling.patch"]},
+        "patches": {name: digest(SOURCES / name) for name in ["tlusty208-ember.patch", "tlusty208-russel.patch", "tlusty208-absent-molecules.patch", "tlusty208-temperature-axis.patch", "tlusty208-radiation-moments.patch", "tlusty208-bottom-flux.patch", "synspec54-ember.patch", "synspec54-absent-molecules.patch", "synspec54-molecular-rewind.patch", "synspec54-sampling.patch"]},
         "line_list_sha256": [digest(path) for path in binary],
         "data_sha256": data_digest(sy / "data"),
         "compiler": subprocess.check_output([a.compiler, "--version"], text=True).splitlines()[0],
     }
+    if a.cold_algebra:
+        for name in ["synspec54-cold-algebra.patch", "synspec54-cold-pressure-floor.patch",
+                     "synspec54-neutral-limit.patch", "tlusty208-cold-pressure-floor.patch"]:
+            receipt["patches"][name] = digest(SOURCES / name)
     receipt["executables"] = {name: digest(receipt[name]) for name in ["tlusty", "synspec", "dense_synspec"]}
     (root / "prepared.json").write_text(json.dumps(receipt, indent=2) + "\n")
     print(root / "prepared.json")

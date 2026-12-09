@@ -11,9 +11,10 @@ from pathlib import Path
 import struct
 import sys
 
-# The original TLUSTY reader's temporary arrays support 100 temperature
-# rows. Its compiled atmosphere capacity is checked separately at launch.
+# TLUSTY's input buffers support 100 rows on each material axis.
+# This is a file-format limit; compiled solver capacities are checked separately.
 MAX_TEMPERATURE_ROWS = 100
+MAX_DENSITY_ROWS = 100
 
 
 def read_table(path):
@@ -31,7 +32,7 @@ def read_table(path):
         ifmol, tmolim = struct.unpack("<id", record(12))
         flags = struct.unpack("<10i", record(40))
         nf, nt, nr = struct.unpack("<3i", record(12))
-        if not (2 <= nf <= 100000 and 1 <= nt <= MAX_TEMPERATURE_ROWS and 2 <= nr <= 19):
+        if not (2 <= nf <= 100000 and 1 <= nt <= MAX_TEMPERATURE_ROWS and 2 <= nr <= MAX_DENSITY_ROWS):
             raise ValueError("unsupported opacity table dimensions")
         lt = struct.unpack(f"<{nt}d", record(8*nt))
         lr = struct.unpack(f"<{nr}d", record(8*nr))

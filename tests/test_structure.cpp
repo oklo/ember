@@ -41,6 +41,8 @@ public:
 // changes in the adiabatic gradient of a partially degenerate EOS.
 class TestIdealEos final : public Eos {
 public:
+  double solid{};
+  double solid_fraction(double,double,const Composition&) const override {return solid;}
   EosState eval(double T, double rho, const Composition&) const override {
     const double gas = constants::R_gas / 0.6;
     EosState e{};
@@ -128,6 +130,21 @@ int main() {
 
   // 2. The production Jacobian must differentiate the value-only equations.
   check_jacobian(m, phys, -1.0, nullptr, "low-mass interior");
+  {
+    std::vector<BurningResponse> response(m.size());
+    for(std::size_t i=0;i<m.size();++i)
+      response[i]={7.,-3.,m.y[i].lnT,m.y[i].lnrho};
+    auto assisted=phys;assisted.burning_response=response;
+    const auto original=zone_equations(m,0,phys,1e10,&m);
+    const auto anchored=zone_equations(m,0,assisted,1e10,&m);
+    check(original==anchored,"burning response vanishes at reference",original[2],anchored[2]);
+    auto shifted=m;shifted.y[1].lnT+=.001;shifted.y[0].lnrho-=.002;
+    check_jacobian(shifted,assisted,1e10,&m,"implicit burning response");
+    assisted.burning_response=std::span<const BurningResponse>(response.data(),1);
+    rejects([&]{(void)zone_equations(m,0,assisted,1e10,&m);},"short burning response rejected");
+    assisted.burning_response=response;response[0].dEps_dlnT=std::numeric_limits<double>::quiet_NaN();
+    rejects([&]{(void)zone_equations(m,0,assisted,1e10,&m);},"nonfinite burning response rejected");
+  }
   {
     FergusonOpacity low(std::string(EMBER_DATA_DIR) + "/opacity/ferguson_gs98_z020.dat");
     OpalOpacity high(std::string(EMBER_DATA_DIR) + "/opacity/opal_gs98_z020.dat");
@@ -240,6 +257,12 @@ int main() {
         worst = std::max(worst, error / scale);
       }
       check(worst < 2e-6, "transport Jacobian matches at both zone endpoints", worst, 0.0);
+      ideal.solid=1;
+      const double solid_grad=implied_grad(zone_residual(t,0,p,-1.));
+      check(std::abs(solid_grad/rad-1)<1e-12,
+            "solid material retains diffusive thermal transport",solid_grad,rad);
+      check_jacobian(t,p,-1.,nullptr,"solid transport");
+      ideal.solid=0;
     }
   }
 

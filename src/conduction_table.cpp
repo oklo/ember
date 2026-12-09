@@ -1,3 +1,4 @@
+#include "ember/ion_phase.hpp"
 #include "ember/conduction_table.hpp"
 #include "ember/constants.hpp"
 #include "ember/interp.hpp"
@@ -7,6 +8,14 @@
 #include <fstream>
 #include <limits>
 
+namespace {
+// Electron fraction with the composition's metal-group pattern (equals mu_elec_inv() without group shares).
+double conduction_ye(const ember::Composition& c){
+  if(!c.inert_group_shares||c.metal_inventory!=ember::MetalInventory::gs98)return c.mu_elec_inv();
+  return c.mu_elec_inv()+c.Z()*(c.group_ion_moment(1)-ember::gs98_ion_moment(1))
+      /(c.basis==ember::AbundanceBasis::baryon_mass?1.:ember::gs98_atomic_mass_scale());
+}
+}
 namespace ember {
 namespace {
 void check_state(double T, double rho, const Composition& c) {
@@ -61,8 +70,16 @@ TabulatedConduction::TabulatedConduction(const std::filesystem::path& file) {
 TabulatedConduction::Conductivity TabulatedConduction::pure(std::size_t z, double lt, double le) const {
   // Electron number density is rho*Ye/m_u. The tables use integer A.
   const double lr = le + std::log10(mass_[z]) - logZ_[z];
+  // Cold closure: below the 1000 K table edge continue log K linearly in log T with the edge slope
+  // (Wiedemann-Franz with a slowly varying collision rate). Only reached in the outer envelope.
+  if (ion_mixture_phase_cold_interface && (lt < logT_.front() || lr < logRho_.front())) {
+    const double tc = std::max(lt, logT_.front()), lc = std::max(lr, logRho_.front());
+    auto edge = pure(z, tc, le + (lc - lr));
+    edge.logK += edge.dT * (lt - tc) + edge.drho * (lr - lc);
+    return edge;
+  }
   if (lt < logT_.front() || lt > logT_.back() || lr < logRho_.front() || lr > logRho_.back())
-    throw std::domain_error("TabulatedConduction: T/electron density outside source support");
+    throw std::domain_error("TabulatedConduction: T/electron density outside source support: lt="+std::to_string(lt)+" lr="+std::to_string(lr));
   const std::size_t it = interp::locate(logT_, lt), ir = interp::locate(logRho_, lr);
   const std::size_t t0 = it ? it - 1 : 0, t1 = std::min(it + 2, logT_.size() - 1);
   const std::size_t r0 = ir ? ir - 1 : 0, r1 = std::min(ir + 2, logRho_.size() - 1);
@@ -98,7 +115,7 @@ TabulatedConduction::Conductivity TabulatedConduction::ion(
 }
 OpacityState TabulatedConduction::eval(double T, double rho, const Composition& c) const {
   check_state(T, rho, c);
-  const double Ye = c.mu_elec_inv(), lt = std::log10(T), le = std::log10(rho * Ye);
+  const double Ye = conduction_ye(c), lt = std::log10(T), le = std::log10(rho * Ye);
   // Several elements interpolate between the same source ions, and both
   // helium isotopes use the same charge. All share exactly this T and electron
   // density. Reuse each source lookup within this call, preserving the order
@@ -119,7 +136,8 @@ OpacityState TabulatedConduction::eval(double T, double rho, const Composition& 
       dc[v] += ik * ((dej[v] - f * de[v]) / Ye - f * k.drho * de[v] / Ye);
     }
   };
-  for (std::size_t j = 0; j < (c.metal_inventory==MetalInventory::gs98?3:NSPEC); ++j) {
+  for (std::size_t j = 0; j < NSPEC; ++j) {
+    if(c.metal_inventory==MetalInventory::gs98 && is_metal_species(j))continue;
     if(c.X[j]==0 && j>=3)continue;
     const double charge=nuclides[j].Z;
     std::array<double,2> dej{};
@@ -127,8 +145,10 @@ OpacityState TabulatedConduction::eval(double T, double rho, const Composition& 
     add_ion(charge,c.X[j]*charge/c.abundance_weight(j),dej);
   }
   if(c.metal_inventory==MetalInventory::gs98 && c.Z()>0)
-    for(const auto& e:gs98_metals)add_ion(e.charge,c.Z()*e.fraction*e.charge/e.mass_number/
-        (c.basis==AbundanceBasis::baryon_mass?1.:gs98_atomic_mass_scale()),{});
+    for(std::size_t j=0;j<gs98_metals.size();++j){const auto& e=gs98_metals[j];
+      if(c.inert_group_shares && c.metal_species_fraction(j)==0)continue;
+      add_ion(e.charge,c.Z()*c.metal_species_fraction(j)*e.charge/e.mass_number/
+        (c.basis==AbundanceBasis::baryon_mass?1.:gs98_atomic_mass_scale()),{});}
   OpacityState out{};
   out.kappa = 16 * constants::sigma_SB * T * T * T / (3 * rho) * resistance;
   out.dlnk_dlnT = 3 + dT / resistance;
@@ -141,7 +161,7 @@ OpacityState TabulatedConduction::eval(double T, double rho, const Composition& 
 std::optional<Opacity::DensityRange> TabulatedConduction::density_range(double T,
                                                                         const Composition& c) const {
   check_state(T, 1, c);
-  const double lt = std::log10(T), Ye = c.mu_elec_inv();
+  const double lt = std::log10(T), Ye = conduction_ye(c);
   if (lt < logT_.front() || lt > logT_.back())
     throw std::domain_error("TabulatedConduction: temperature outside source support");
   Opacity::DensityRange range{0, std::numeric_limits<double>::infinity()};
@@ -163,8 +183,9 @@ std::optional<Opacity::DensityRange> TabulatedConduction::density_range(double T
       include(i + 1);
     }
   };
-  for(std::size_t j=0;j<(c.metal_inventory==MetalInventory::gs98?3:NSPEC);++j)
-    if(c.X[j]!=0 || j<3)include_charge(nuclides[j].Z);
+  for(std::size_t j=0;j<NSPEC;++j)
+    if((c.metal_inventory!=MetalInventory::gs98 || !is_metal_species(j)) &&
+       (c.X[j]!=0 || j<3))include_charge(nuclides[j].Z);
   if(c.metal_inventory==MetalInventory::gs98 && c.Z()>0)
     for(const auto& e:gs98_metals)include_charge(e.charge);
   if (range.min >= range.max)

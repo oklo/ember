@@ -1,4 +1,4 @@
-#include "../examples/stellar_seed.hpp"
+#include "ember/stellar_seed.hpp"
 #include "ember/eos_composition.hpp"
 #include "ember/evolution.hpp"
 #include "ember/evolution_proxies.hpp"
@@ -74,6 +74,28 @@ int main() {
           "cooling luminosity is subtracted from the complete discrete energy balance",cooled.luminosity_balance);
     check(std::abs(cooled.nuclear_mass_balance)<1e-7,
           "thermal neutrinos do not enter the nuclear rest-mass accounting",cooled.nuclear_mass_balance);
+  }
+  // Amplify the trace source for this numerical control so omitted deposition
+  // cannot hide below the thermal residual. This is not a physical star model.
+  RadioactiveHeating radioactivity;auto heated_physics=physics;
+  heated_physics.radioactive_source=&radioactivity;heated_physics.radioactive_inventory_scale=1e14;
+  auto aged=initial;aged.age=3.9e12*365.25*86400.;
+  const auto heated=evolve_step(aged,heated_physics,atmosphere,duration,options);
+  check(heated.converged,"implicit structure converges with appreciable radioactive heating");
+  if(heated.converged) {
+    check(heated.radioactive_luminosity/heated.model.y.back().L>.01 && std::abs(heated.luminosity_balance)<1e-8,
+          "radioactivity supplies appreciable light with a closed first-law budget",heated.luminosity_balance);
+    const auto mean=radioactivity.average_rates(aged.age,duration);
+    auto prescribed=heated_physics;prescribed.radioactive_source=nullptr;prescribed.radioactive=mean;
+    const auto control=evolve_step(aged,prescribed,atmosphere,duration,options);
+    check(control.converged,"prescribed interval-average control converges");
+    if(control.converged) {
+      double difference=0;
+      for(std::size_t i=0;i<control.model.size();++i)
+        difference=std::max(difference,std::abs(control.model.y[i].lnT-heated.model.y[i].lnT));
+      check(difference<1e-10,"evolution uses interval-average radioactive power",difference);
+    }
+    check(std::abs(heated.nuclear_mass_balance)<1e-7,"untracked radioactivity does not enter the nuclear mass audit",heated.nuclear_mass_balance);
   }
   options.max_abundance_change=1e-10;
   const auto rejected=evolve_step(initial,physics,atmosphere,duration,options);

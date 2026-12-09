@@ -39,7 +39,7 @@ def main():
     expected_eps=[a.hydrogen/1.00782503,helium/4.00260325]+[0.]*18
     if baryonic:
         from metal_eos_composition import mixture
-        expected = mixture(src['hydrogen'],src['helium3'])
+        expected = mixture(src['hydrogen'],src['helium3'],metallicity=src.get('metallicity'))
         for key,value in expected.items():
             if src.get(key) != value:
                 raise ValueError(f'metal source metadata mismatch: {key}')
@@ -105,7 +105,11 @@ def main():
         p[0]=em/T-sm; p[1]=qr; p[2]=qrr
         p[3]=qt+1.5*qr; p[4]=qtr+1.5*qrr
         p[6]=qtt+3*qtr+2.25*qrr
-        good.append(P>pr and chir>0 and Et>0 and cp>0 and ad>0 and delta>0)
+        # Positive heat capacity and compressibility define local stability.
+        # Thermal expansion can be negative in a stable component; its sign
+        # must not mask neighboring source points. Transport evaluates the
+        # response of the assembled mixture separately.
+        good.append(P>pr and chir>0 and Et>0 and cp>0)
     first=[1.,-8.,0.,8.,-1.]
     second=[-1.,16.,-30.,16.,-1.]
     def diff(k, col, stride, h, order):

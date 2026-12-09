@@ -18,10 +18,17 @@ GAS_CALCULATION = 'TLUSTY208/SYNSPEC54 non-grey LTE convection'
 CONDENSATE_CALCULATION = GAS_CALCULATION+' with FastChem4 equilibrium depletion'
 
 
+def source_float(token):
+    """Read Fortran E/D output, including an omitted E before a three-digit exponent."""
+    token = token.replace('D', 'E').replace('d', 'e')
+    token = re.sub(r'^([+-]?(?:\d+(?:\.\d*)?|\.\d+))([+-]\d{3})$', r'\1e\2', token)
+    return float(token)
+
+
 def source_failure(log):
     """Recognize fatal source messages even when Fortran STOP exits zero."""
     match=re.search(r'runtime error|DOES NOT CONVERGE|NOT CONVERGE IN|\bNaN\b|\bInfinity\b|SIGBUS|SIGSEGV|'
-                    r'^[ \t]*STOP[ \t]+[^\r\n]+|\*{4}[ \t]+STOP in[^\r\n]+|h2minus:Stop',log,re.I|re.M)
+                    r'CIA H2-(?:H2|He) opacity set to 0|^[ \t]*STOP[ \t]+[^\r\n]+|\*{4}[ \t]+STOP in[^\r\n]+|h2minus:Stop',log,re.I|re.M)
     return match.group(0).strip() if match else None
 
 
@@ -32,7 +39,7 @@ def read_text(path):
 
 def source_inputs(inputs, spec, x, y, teff, logg, log):
     """Check archived input physics independently of the model's grid label."""
-    from generate_nongrey_grid import composition
+    from generate_nongrey_grid import composition, energy_balance_tau_division, temperature_convergence, bottom_integral_exclusion_depths
     abundance, masses = composition(x, y, spec["metals"])
     rows = inputs["atmosphere_input"].splitlines()
     if len(rows) != 98 or [float(v) for v in rows[0].split()] != [teff, logg]:
@@ -56,16 +63,26 @@ def source_inputs(inputs, spec, x, y, teff, logg, log):
     if not marker or any(not math.isclose(float(a.replace("D","E")),b,rel_tol=1e-12) for a,b in zip(marker[-1],masses)):
         raise ValueError("source did not load the baryonic element masses")
     chemistry=re.findall(r"EMBER MOLECULAR EQUILIBRIUM TOLERANCE:\s*([0-9.eEdD+-]+)",log)
-    if not chemistry or float(chemistry[-1].replace("D","E")) != 1e-8:
+    expected_chemistry = spec.get("molecular_equilibrium_tolerance", 1e-8)
+    if not math.isfinite(expected_chemistry) or not 0 < expected_chemistry <= 1e-8:
+        raise ValueError("invalid source molecular equilibrium tolerance")
+    if not chemistry or any(float(v.replace("D","E")) != expected_chemistry for v in chemistry):
         raise ValueError("source molecular equilibrium tolerance mismatch")
     settings = {k:float(v.replace("D","E")) for k,v in re.findall(
         r"([A-Z][A-Z0-9]*)\s*=\s*([0-9.eEdD+-]+)",inputs["parameters"].upper())}
-    required = {"IOPTAB":-1,"IFRYB":1,"IFMOL":1,"TMOLIM":10000,"IDLST":0,"IFRAYL":1,
+    bottom = bottom_integral_exclusion_depths(spec)
+    if bottom and "EMBER BOTTOM TOTAL FLUX: IDLST=1" not in log:
+        raise ValueError("source did not enable the bottom total-flux option")
+    required = {"IOPTAB":-1,"IFRYB":1,"IFMOL":1,"TMOLIM":10000,"IDLST":bottom,"IFRAYL":1,
                 "HMIX0":spec["alpha"],"IFRSET":spec["atmosphere_frequencies"],"ND":spec["depths"],
-                "TAUFIR":spec["tau_top"],"TAULAS":spec["tau_bottom"],"TAUDIV":.01,
+                "TAUFIR":spec["tau_top"],"TAULAS":spec["tau_bottom"],"TAUDIV":energy_balance_tau_division(spec),
                 "ILGDER":1,"NITER":200,"DPSILT":spec.get("temperature_step_limit",1.03),
                 "DERT":spec.get("convection_derivative_step",.001)}
-    if any(settings.get(k) != v for k,v in required.items()) or not 0 < settings.get("CHMAX",1) <= 1e-6:
+    if "newton_relaxation" in spec:
+        required["ORELAX"] = spec["newton_relaxation"]
+    if "temperature_convergence" in spec:
+        required["CHMAX"] = temperature_convergence(spec)
+    if any(settings.get(k) != v for k,v in required.items()) or not 0 < settings.get("CHMAX",1) <= 5e-6:
         raise ValueError("source atmosphere physical/numerical settings mismatch")
 
 
@@ -82,7 +99,7 @@ def source_state(log, convergence, teff, logg, opacity, tau=100., max_flux_error
         tokens = line.replace("D", "E").split()
         if len(tokens) != 11 or not tokens[0].isdigit():
             continue
-        row = [float(v) for v in tokens]
+        row = [source_float(v) for v in tokens]
         if int(row[0]) != len(rows) + 1 or not all(math.isfinite(v) for v in row):
             raise ValueError("invalid source profile ordering or values")
         if any(row[j] <= 0 for j in [1, 2, 3, 4, 5, 6]):
@@ -102,7 +119,7 @@ def source_state(log, convergence, teff, logg, opacity, tau=100., max_flux_error
         for expected, words in zip(rows,chemical):
             if len(words) != 5:
                 raise ValueError("invalid chemical density record")
-            i,t,p,rho,actual = map(float,words)
+            i,t,p,rho,actual = map(source_float,words)
             if i != expected[0] or any(not math.isfinite(v) or v <= 0 for v in [t,p,rho,actual]):
                 raise ValueError("invalid chemical density state")
             if any(not math.isclose(a,b,rel_tol=1e-8) for a,b in zip([t,p,rho],[expected[3],expected[6],expected[5]])):
@@ -115,7 +132,7 @@ def source_state(log, convergence, teff, logg, opacity, tau=100., max_flux_error
     for line in convergence.splitlines():
         words = line.replace("D", "E").split()
         if len(words) == 9 and words[0].isdigit() and words[1].isdigit():
-            values = [float(v) for v in words]
+            values = [source_float(v) for v in words]
             if not all(math.isfinite(v) for v in values):
                 raise ValueError("nonfinite convergence diagnostic")
             changes.append(values)
@@ -133,7 +150,7 @@ def source_state(log, convergence, teff, logg, opacity, tau=100., max_flux_error
     surface = re.findall(r"TOTAL SURFACE FLUX\s*([0-9.+EDed-]+)", log)
     if not surface:
         raise ValueError("missing emergent bolometric flux")
-    flux = 4 * math.pi * float(surface[-1].replace("D", "E"))
+    flux = 4 * math.pi * source_float(surface[-1])
     effective_error = abs(flux / (5.670374419e-5 * teff**4) - 1)
     if effective_error > max_flux_error:
         raise ValueError("emergent flux does not match requested Teff")
